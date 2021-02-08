@@ -13,4 +13,5 @@ Hive использует иерархическую систему ключей
 * Memo
  
 Для авторизации в систему Waivio можно использовать пароль или приватные ключи.
-![aa](file:///home/diana/Downloads/waiviologo.png)
+![2021-02-08_17-40](https://user-images.githubusercontent.com/67378322/107242553-c58b0c80-6a34-11eb-9ad6-53dba26246b6.png)
+
