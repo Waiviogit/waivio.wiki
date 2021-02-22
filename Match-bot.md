@@ -8,7 +8,7 @@
 ![2021-02-22_17-19](https://user-images.githubusercontent.com/67378322/108733767-74e8d880-7537-11eb-8b94-96d009df7fc3.png)
 
 2. Нажать на "Continue"
-![2021-02-22_17-58](https://user-images.githubusercontent.com/67378322/108733955-9f3a9600-7537-11eb-8b50-b56b4060aff6.png)
+![2021-02-22_18-08](https://user-images.githubusercontent.com/67378322/108735279-060c7f00-7539-11eb-8745-7ee5c150a1c9.png)
 
 3. Авторизоваться
 
