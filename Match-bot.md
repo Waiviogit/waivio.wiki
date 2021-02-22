@@ -29,3 +29,7 @@
 
 ![2021-02-22_18-06](https://user-images.githubusercontent.com/67378322/108735002-b4fc8b00-7538-11eb-8de0-da23a39ca150.png)
 
+Для того чтобы спонсор мог добавить match бота в кампанию. Match бот должен в свою очередь добавить спонсора. Для этого во вкладке "Match bot" нужно нажать на кнопку "Add sponsor"
+
+![2021-02-22_18-17](https://user-images.githubusercontent.com/67378322/108736350-3274cb00-753a-11eb-8d10-bf71c286fa68.png)
+
