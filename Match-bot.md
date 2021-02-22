@@ -25,6 +25,7 @@
 Чтобы изменить, нужно нажать на ссылку "change" 
 ![2021-02-22_18-04](https://user-images.githubusercontent.com/67378322/108734939-a44c1500-7538-11eb-84fa-c2d9475ea494.png)
 
- откроется модальное окно "Change minimum voting power", где с помощью слайдера нужно изменить силу голоса и нажать "ОК".
+ Откроется модальное окно "Change minimum voting power", где с помощью слайдера нужно изменить силу голоса и нажать "ОК".
+
 ![2021-02-22_18-06](https://user-images.githubusercontent.com/67378322/108735002-b4fc8b00-7538-11eb-8de0-da23a39ca150.png)
 
