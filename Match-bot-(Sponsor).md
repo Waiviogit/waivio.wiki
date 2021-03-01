@@ -54,7 +54,45 @@
 ![2021-02-23_11-15](https://user-images.githubusercontent.com/67378322/108823015-8cbc6d00-75c8-11eb-8629-4a327032d615.png)
 
 
+## Таблица элементов
 
+| Element  | Description |
+| ------------- | ------------- |
+| `<GENERAL INFORMATION>`  | общая информация с примером об управлении Match Bots  |
+| `<SWITCH BUTTON>`  |  переключатель для включения / выключения Match Bots. При переключении необходимо повторно пройти авторизацию в аккаунте.  |
+| `<ACTIVE SWITCH>` | переключатель зеленого цвета |
+| `<INACTIVE SWITCH>` | переключатель красного цвета |
+| `<AUTHORIZE NOW> / <REMOVE AUTHORIZATION>` | работает идентично переключателю |
+| `<MINIMUM VOTING POWER>` | сила голоса Match Bots |
+| `<CHANGE>` | возможность изменить силу голоса в `<CHANGE MIN VOTING POWER MODAL>` |
+| `<ACTIVE>` | активация правила Match Bot | 
+| `<SPONSOR>` | список пользователей, выступающих в качестве Match Bot |
+| `<UPVOTE>` | установленная сила голоса |
+| `<ACTION>` | по нажатию на <EDIT BUTTON> переход на <EDIT MATCH BOT RULES MODAL> |
+| `<TITLE> + <X BUTTON>` | |
+| <UPVOTE VALUE> | установка или изменение силы голоса в % |
+| <EXPIRY DATE> | установка или изменение срока действия активного Match Bot |
+|<NOTE> | дополнительная информация, не доступна к публичному просмотру |
+| <CANCEL BUTTON> | отменить установленные изменения |
+| <SAVE CHANGES BUTTON> | сохранить установленные изменения |
+| <DELETE RULE BUTTON> | удалить правило для Match Bot |
+| <EXPIRY DATE> | срок действия активного Match Bot |
+| <NOTES> | дополнительная информация, не доступна к публичному просмотру |
+| <ADD SPONSOR BUTTON> | переход на <ADD NEW SPONSOR MODAL> |
+| <TITLE> + <X BUTTON> | |
+| <SPONSOR> | имя пользователя, выступающего в качестве Match Bot |
+| <UPVOTE VALUE> | установка или изменение силы голоса в % |
+| <EXPIRY DATE> | установка или изменение срока действия активного Match Bot |
+| <NOTE> | дополнительная информация, не доступна к публичному просмотру |
+| <CANCEL BUTTON> | отменить установленные изменения |
 
+| <ADD SPONSOR BUTTON> | переход на <RULE CREATION CONFIRMATION> |
 
+| <TITLE>| Do you want to create rule with sponsor @username and with upvote ... %? |
+
+|<CANCEL BUTTON> | отменить создание правила |
+
+| <OK BUTTON> | добавить правило в таблицу. |
+
+|| в <ADD NEW SPONSOR MODAL> поле <SPONSOR> является обязательным при заполнении |
 
