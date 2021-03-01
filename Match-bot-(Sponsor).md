@@ -70,29 +70,24 @@
 | `<UPVOTE>` | установленная сила голоса |
 | `<ACTION>` | по нажатию на <EDIT BUTTON> переход на <EDIT MATCH BOT RULES MODAL> |
 | `<TITLE> + <X BUTTON>` | |
-| <UPVOTE VALUE> | установка или изменение силы голоса в % |
-| <EXPIRY DATE> | установка или изменение срока действия активного Match Bot |
-|<NOTE> | дополнительная информация, не доступна к публичному просмотру |
-| <CANCEL BUTTON> | отменить установленные изменения |
-| <SAVE CHANGES BUTTON> | сохранить установленные изменения |
-| <DELETE RULE BUTTON> | удалить правило для Match Bot |
-| <EXPIRY DATE> | срок действия активного Match Bot |
-| <NOTES> | дополнительная информация, не доступна к публичному просмотру |
-| <ADD SPONSOR BUTTON> | переход на <ADD NEW SPONSOR MODAL> |
-| <TITLE> + <X BUTTON> | |
-| <SPONSOR> | имя пользователя, выступающего в качестве Match Bot |
-| <UPVOTE VALUE> | установка или изменение силы голоса в % |
-| <EXPIRY DATE> | установка или изменение срока действия активного Match Bot |
-| <NOTE> | дополнительная информация, не доступна к публичному просмотру |
-| <CANCEL BUTTON> | отменить установленные изменения |
-
-| <ADD SPONSOR BUTTON> | переход на <RULE CREATION CONFIRMATION> |
-
-| <TITLE>| Do you want to create rule with sponsor @username and with upvote ... %? |
-
-|<CANCEL BUTTON> | отменить создание правила |
-
-| <OK BUTTON> | добавить правило в таблицу. |
-
-|| в <ADD NEW SPONSOR MODAL> поле <SPONSOR> является обязательным при заполнении |
+| `<UPVOTE VALUE>` | установка или изменение силы голоса в % |
+| `<EXPIRY DATE>` | установка или изменение срока действия активного Match Bot |
+| `<NOTE>` | дополнительная информация, не доступна к публичному просмотру |
+| `<CANCEL BUTTON>` | отменить установленные изменения |
+| `<SAVE CHANGES BUTTON>` | сохранить установленные изменения |
+| `<DELETE RULE BUTTON>` | удалить правило для Match Bot |
+| `<EXPIRY DATE>` | срок действия активного Match Bot |
+| `<NOTES>` | дополнительная информация, не доступна к публичному просмотру |
+| `<ADD SPONSOR BUTTON>` | переход на <ADD NEW SPONSOR MODAL> |
+| `<TITLE> + <X BUTTON>` | |
+| `<SPONSOR>` | имя пользователя, выступающего в качестве Match Bot |
+| `<UPVOTE VALUE>` | установка или изменение силы голоса в % |
+| `<EXPIRY DATE>` | установка или изменение срока действия активного Match Bot |
+| `<NOTE>` | дополнительная информация, не доступна к публичному просмотру |
+| `<CANCEL BUTTON>` | отменить установленные изменения |
+| `<ADD SPONSOR BUTTON>` | переход на <RULE CREATION CONFIRMATION> |
+| `<TITLE>` | Do you want to create rule with sponsor @username and with upvote ... %? |
+| `<CANCEL BUTTON>` | отменить создание правила |
+| `<OK BUTTON>` | добавить правило в таблицу. |
+|| в `<ADD NEW SPONSOR MODAL>` поле `<SPONSOR>` является обязательным при заполнении |
 
