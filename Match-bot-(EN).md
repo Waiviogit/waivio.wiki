@@ -1,5 +1,5 @@
-Match bot - это аккаунт, который дал согласие на то, чтобы его лайк использовали. Match ботам выгодно, чтобы их лайк использовали.
-Есть три вида match бота:
-* [Спонсор](https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)-(RU))
-* Автор
-* Куратор
+A match bot is an account that has given consent to the use of a like. 
+There are three types of match bots:
+* [Sponsor](https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)-(EN))
+* Author
+* Curator
