@@ -1,11 +1,11 @@
 > **Match bot** (sponsor)- is an account for paying part of the reward for reviews in the form of votes, thereby reducing the amount of direct payment.
-If a user wants to become a Match bot, he needs to activate the toggler on the "Rewards" page in the "Match bot" tab.
+If a user wants to become a Match bot, he needs to activate the toggle on the "Rewards" page in the "Match bot" tab.
 
 For example the user has posted a review that is eligible to receive a direct reward of 5.00 HIVE. Match bot can upvote that post for a specified value of, say, 10% of the reward (assuming Match bot has enough voting value). This way, the user will receive 0.50 HIVE in author's rewards and the direct payment can be reduced to 4.50 HIVE.
 
 ## How to become a match bot
 
-1. Click on the toggler or on the link "Authorize now"
+1. Click on the toggle or on the link "Authorize now"
 
 ![2021-02-23_10-45](https://user-images.githubusercontent.com/67378322/108820229-8fb55e80-75c4-11eb-8984-210991fd2570.png)
 
@@ -70,10 +70,10 @@ and confirmation of the action in the "Confirm rule inactivation" modal window
 | `<TABLE>` | a table for displaying a list of sponsors, and basic information of rules with sponsors |
 | ------------- | ------------- |
 | `<ACTIVE>` | a column with a checkbox to activate the Match Bot rule for each specific user added to the list of match bot sponsors. After clicking on `<ACTIVE>` the modal window `<CONFIRM RULE ACTIVATION>` |
-| `<SPONSOR>` | column with the names of users acting as sponsors, which the matchbot will like (if the matchbot was specified as a curated account when creating a campaign) |
-| `<UPVOTE>` | established power of the vote in% |
-| `<ACTION>` | the column consists of links "Edit", for editing the rules of each specific sponsor. After clicking on the link, the modal window `<EDIT MATCH BOT RULES MODAL>` |
-| `<EXPIRY DATE>` | the column displays the time until which this rule is in effect. The time is selected when adding a sponsor (in the modal `<ADD NEW SPONSOR MODAL>`), or when editing a rule (in the modal `<EDIT MATCH BOT RULES MODAL>`), if the time was not specified, it is displayed - "indefinitely" - which means the rule is valid until the matchbot deactivates the rule |
+| `<SPONSOR>` | column with the names of users acting as sponsors, which the match bot will like (if the match bot was specified as a curated account when creating a campaign) |
+| `<UPVOTE>` | established power of the vote in % |
+| `<ACTION>` | the column consists of links "Edit", for editing the rules of each specific sponsor. After clicking on the link, the modal window `<EDIT MATCH BOT RULES MODAL>` opens |
+| `<EXPIRY DATE>` | the column displays the time until which this rule is in effect. The time is selected when adding a sponsor (in the modal `<ADD NEW SPONSOR MODAL>`), or when editing a rule (in the modal `<EDIT MATCH BOT RULES MODAL>`), if the time was not specified, it is displayed - "termless" - which means the rule is valid until the match bot deactivates the rule |
 | `<NOTES>` | a column with additional notes that can be added when adding a sponsor (in the `<ADD NEW SPONSOR MODAL>` modal), or when editing a rule (in the `<EDIT MATCH BOT RULES MODAL>` modal). These notes will be displayed only for the match bot who created the rule |
 | `<ADD SPONSOR BUTTON>` | button to add sponsor. After pressing the modal window `<ADD NEW SPONSOR MODAL>` |
 
@@ -100,7 +100,7 @@ and confirmation of the action in the "Confirm rule inactivation" modal window
 | ------------- | ------------- |
 | `<TITLE>` | Title - "Edit rule {userName}" |
 | `<X BUTTON>` | button to close modal window |
-| `<UPVOTE VALUE>` | slider to set or change the strength of the voice in% |
+| `<UPVOTE VALUE>` | slider to set or change the strength of the voice in % |
 | `<EXPIRY DATE>` | to set or change the expiration date of an active Match Bot |
 | `<NOTE>` | text box for additional information, not available for public viewing |
 | `<CANCEL BUTTON>` | button to undo new changes |
@@ -114,7 +114,7 @@ and confirmation of the action in the "Confirm rule inactivation" modal window
 | `<TITLE> + <X BUTTON>` | Title - "Add new sponsor", X button - to close the modal window |
 | `<X BUTTON>` | button to close modal window |
 | `<SPONSOR>` | Required Search Box for Selecting a User to Acting as a Match Bot |
-| `<UPVOTE VALUE>` | slider for setting or changing the strength of the voice in% |
+| `<UPVOTE VALUE>` | slider for setting or changing the strength of the voice in % |
 | `<EXPIRY DATE>` | field to set or change the active Match Bot expiration date |
 | `<NOTE>` | field for entering additional information, not available for public viewing |
 | `<CANCEL BUTTON>` | button to undo new changes |
