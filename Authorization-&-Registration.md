@@ -16,9 +16,9 @@ Authorization via social networks is also available:
 * Facebook
 
 ### User types
-** Hive-user ** - the user has the right to use all the functionality of the application. A hive user is a user registered through hiveSigner.
+**Hive-user** - the user has the right to use all the functionality of the application. A hive user is a user registered through hiveSigner.
 
-** Guest-user ** - the user does not have access to such functionality:
+**Guest-user** - the user does not have access to such functionality:
 * creating campaigns;
 * creating websites;
 * Voting Power = 0.
