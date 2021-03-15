@@ -2,7 +2,7 @@ All campaigns that have been created are shown, regardless of the possibility fo
 
 The criteria for booking a campaign are specified by the sponsor when creating it.
 
-The cards of primary objects are displayed with all the necessary information: 
+The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wiki/Primary-card) are displayed with all the necessary information: 
 * avatar
 * name
 * weight
