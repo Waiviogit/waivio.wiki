@@ -1,12 +1,12 @@
 | Hive-user | Guest-user | 
 |-----------|---------|
-| **Rewards**________________ | _______________________|
+| **Rewards:**_______________ | _______________________|
 | All | All |
 | Eligible | Eligible |
 | Reserved | Reserved |
 | Receivables | Receivables |
 | History | History |
-| **Campaigns** ______________| _______________________|
+| **Campaigns:** _____________| _______________________|
 | Create | Reports |
 | Manage |
 | Payables |
