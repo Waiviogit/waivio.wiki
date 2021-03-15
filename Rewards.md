@@ -1,12 +1,12 @@
-| Hive-user | Guest-user |
+| Hive-user | Guest-user | 
 |-----------|---------|
-| **Rewards** |
+| **Rewards**________________ | _______________________|
 | All | All |
 | Eligible | Eligible |
 | Reserved | Reserved |
 | Receivables | Receivables |
 | History | History |
-| **Campaigns** |
+| **Campaigns** ______________| _______________________|
 | Create | Reports |
 | Manage |
 | Payables |
@@ -15,3 +15,16 @@
 | Messages |
 | [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
 | Blacklist |
+
+![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
+![2021-03-15_14-20](https://user-images.githubusercontent.com/67378322/111152593-8f8ff980-8599-11eb-995a-653592413f19.png)
+
+After clicking on “-” - the list is collapsed.
+
+After clicking on the "+" - the list expands.
+
+When an item is selected, the text is highlighted in orange.
+
+An unauthorized user only sees All tab
+
+![2020-09-25_11-13](https://user-images.githubusercontent.com/67378322/111152074-feb91e00-8598-11eb-8966-d31772f072c0.png)
