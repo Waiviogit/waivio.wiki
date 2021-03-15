@@ -30,6 +30,7 @@ Expiry - sort by campaign expiration date (nearest to farthest)
 Proximity - closest in distance to the user (from nearest to farthest).
 
 The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
+
 ![2021-03-15_16-40](https://user-images.githubusercontent.com/67378322/111170905-19958d80-85ad-11eb-847e-145c7c39a15e.png)
 
 Filters availability:
