@@ -41,6 +41,6 @@ Filters availability:
 
 ![2021-03-15_16-41](https://user-images.githubusercontent.com/67378322/111171122-506ba380-85ad-11eb-9263-405aac4899f4.png)
 
-After clicking on "Earn (price) ..." all (available) secondary objects associated with the primary are opened
+After clicking on "Earn (price) ..." all (available) secondary objects associated with the primary are opened, the delay of the central feed changes, at the top is displayed breadcrumbs (path).
 
 ![2021-03-15_16-43](https://user-images.githubusercontent.com/67378322/111171419-96286c00-85ad-11eb-9526-5ab5be6eb017.png)
