@@ -4,6 +4,7 @@
 **Tutorial (EN)**
 
 * [Authorization and Registration](https://github.com/Waiviogit/waivio/wiki/Authorization-&-Registration)
+* [Rewards](https://github.com/Waiviogit/waivio/wiki/Rewards)
 * [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN))
 
 **Tutorial (RU)**
