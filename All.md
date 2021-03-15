@@ -13,7 +13,7 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 * tags 
 * address 
 * title or description
-* the button "Earn (price) ..."
+* the button "Earn {price} USD" \ "Earn up to {price} USD"
 
 ***
 ![2021-03-15_16-35](https://user-images.githubusercontent.com/67378322/111170343-7d6b8680-85ac-11eb-8bbe-a0abf3774d2b.png)
