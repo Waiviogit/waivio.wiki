@@ -1,7 +1,7 @@
 | Hive-user | Guest-user | 
 |-----------|---------|
 | **Rewards:**_______________ | _______________________|
-| All | All |
+| [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
 | Eligible | Eligible |
 | Reserved | Reserved |
 | Receivables | Receivables |
