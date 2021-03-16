@@ -3,7 +3,7 @@
 | **Rewards:**_______________ | _______________________|
 | [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
 | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) |
-| Reserved | Reserved |
+| [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) |
 | Receivables | Receivables |
 | History | History |
 | **Campaigns:** _____________| _______________________|
