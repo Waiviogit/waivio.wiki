@@ -2,7 +2,7 @@
 |-----------|---------|
 | **Rewards:**_______________ | _______________________|
 | [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
-| Eligible | Eligible |
+| [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) |
 | Reserved | Reserved |
 | Receivables | Receivables |
 | History | History |
