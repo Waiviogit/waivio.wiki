@@ -4,7 +4,7 @@
 | [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
 | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) |
 | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) |
-| Receivables | Receivables |
+| [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) |
 | History | History |
 | **Campaigns:** _____________| _______________________|
 | Create | Reports |
