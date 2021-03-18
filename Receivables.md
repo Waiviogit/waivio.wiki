@@ -13,3 +13,9 @@ Sorting:
 
 ![2021-03-18_11-24](https://user-images.githubusercontent.com/67378322/111603049-a2ded700-87dc-11eb-8c0a-c9c8306b1f4f.png)
 
+After clicking on the arrow
+
+![2021-03-18_13-36](https://user-images.githubusercontent.com/67378322/111620155-02de7900-87ef-11eb-8b0c-94428fc87af1.png)
+
+The table opens
+![2021-03-18_17-10](https://user-images.githubusercontent.com/67378322/111649341-f5d08280-880c-11eb-9b80-fa53a0b2f2a5.png)
