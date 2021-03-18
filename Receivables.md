@@ -19,3 +19,20 @@ After clicking on the arrow
 
 The table opens
 ![2021-03-18_17-10](https://user-images.githubusercontent.com/67378322/111649341-f5d08280-880c-11eb-9b80-fa53a0b2f2a5.png)
+
+||User card|
+|---|---|
+|`AVATAR`| after clicking the transition to the sponsor page|
+|`USER'S NAME`| after clicking the transition to the sponsor page |
+|`WAIVIO NAME`| after clicking the transition to the sponsor page |
+|`ARROW ICON`| after clicking, there is a transition to the payment history between the sponsor user and the executor user (open table)|
+|`SUM HIVE`| amount of rewards |
+
+
+|TABLE| table where history of actions and transfers between sponsor and selected user is displayed, in chronological order|
+|---|---|
+|`DATE`| the date of the transfer|
+|`ACTION`| Transfer from @username to @sponsorname|
+|`DETAILS`| Payment|
+|`AMOUNT HIVE`| the amount of remuneration for a specific review|
+|`BALANCE HIVE`| running total |
