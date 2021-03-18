@@ -7,7 +7,7 @@
 | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) |
 | [History](https://github.com/Waiviogit/waivio/wiki/History) | [History](https://github.com/Waiviogit/waivio/wiki/History) |
 | **Campaigns:** _____________| _______________________|
-| Create | Reports |
+| [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | Reports |
 | Manage |
 | Payables |
 | Reports |
