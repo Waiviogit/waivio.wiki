@@ -1,7 +1,20 @@
 CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor (guide). It implies the creation of a campaign with certain conditions for writing a review on the proposed objects.
 
-  |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | --
-|`CAMPAIGN NAME` | - the name of the new campaign being created by the sponsor| campaign names are used only for internal reports (Manage tab)
-the field cannot be empty| 
-|---|---|---|
+| Element|  Description |
+|------ | ------ |
+|`CAMPAIGN NAME` | - the name of the new campaign being created by the sponsor. <br>Campaign names are used only for internal reports (Manage tab) the field cannot be empty. <br>Also used for the type of notification when the user sends a comment in the object's secondary card.| 
+|`CAMPAIGN TYPE`| - at the moment one type is available - reviews campaign parameters depend on the type of campaign|
+|`CAMPAIGN BUDGET (MONTHLY,  USD)`| - funds for payment of rewards. <br>All completed reviews from the 1st of the current month are taken into account. <br>The Unused part of the budget is not accumulated (reset to zero once a month). <br>Each new month starts with a fixed amount of the campaign budget specified when it was created (this is spelled out in the rules) |
+|`REWARDS (PER REVIEW, USD)`| -amount of reward for one review part of the reward can be paid with votes from registered accounts. <br>The amount per review is not necessarily a multiple of the campaign budget amount|
+|`REGISTERED CURATED ACCOUNTS` | - list of match bots. in the form of curated accounts or match bots, the sponsor can act and the accounts that the sponsor will add here. <br>The sponsor does not have to add himself, since by default all likes to set by the sponsor are tracked, the debt is also recalculated if the like is set manually by the sponsor. <br>The value of likes can be accumulated on a special compensation account.|
+|`COMPENSATION ACCOUNT`| - accumulates the value of likes from registered upvoting accounts. Not required. <br>This is a sponsor account specified by the sponsor himself, to which he will transfer the amount of the likes set using match bots. <br>This is an additional income of the sponsor, since he does not give anything to match bots. <br>Example: <ol><li>Sponsor added 3 matchbots</li><li>Users wrote reviews (1 review = 10 Hive)</li><li>match bots set likes to 5 Hive</li><li>The sponsor must provide campaign reporting that he has actually spent the allocated budget</li></ol>|
+|`MAXIMUM BOOKING PERIOD (DAUS)`| review period, priority filter compared to target days for reviews|
+| `TARGET DAYS FOR REVIEWS`| - the sponsor can choose the days on which he wants to receive feedback. The period of the reservation will be dynamically adjusted in accordance with the target days|
+|`ACCEPTABLE REVIEWS (REVIEWS REQUIREMENTS)`| - a list of editable parameters by which you can configure the sponsor's expectations from the result (recall). <ul><li>minimum number of original photos (per review) - 2 by default</li><li>photo receipt request (without personal data) - if selected, the number of required photos will be increased by one</li><li>a link to the main (parent) object (business, brand, restaurant, etc.) is required</li><li>a link to one (or several) secondary objects (goods, services, dishes, etc.) is required</li><li>additional review requirements (optional) - information will be shown to users when booking an award</li></ul> |
+|`LINK TO AGREEMENT`| - a link to an agreement that will govern the relationship between sponsor and reviewers. Object reference. Optional|
+|`NOTE`| - a note to draw users' attention to specific terms of the agreement. Optional|
+|`CHECKBOX`| - mandatory checkbox for agreeing to the terms and conditions for creating a campaign. <br>I agree to the Terms of Service for the service and acknowledge that this campaign does not violate any laws of British Columbia, Canada.|
+|`CAMPAIGN END DATE`| selection of the end date of the campaign. Mandatory setting of the date using the calendar|
+|`SLIDER`| - slider "I agree to pay the specified commission to Waivio and partners". <ul><li>not less than 5% (available for editing)</li><li>commissions and rewards to users must be paid in full within 14 days</li><li>from the date of payment obligations</li><li>the created campaign can be activated on the Campaigns /</li><li>Management tab.</li></ul> |
+
+
