@@ -2,7 +2,7 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 
 | Element|  Description |
 |------ | ------ |
-|`CAMPAIGN NAME` | - the name of the new campaign being created by the sponsor. <br>Campaign names are used only for internal reports (Manage tab) the field cannot be empty. <br>Also used for the type of notification when the user sends a comment in the object's secondary card.| 
+|`CAMPAIGN NAME` | - the name of the new campaign being created by the sponsor. <br>Campaign names are used only for internal reports (Manage tab) the field cannot be empty. <br>Also used for the type of notification when the user sends a comment in the object's secondary card. <br>"Campaign name" inscription above the field. <br>"Campaign names are used only for internal reports" - inscription under the field. <br>Required field| 
 |`CAMPAIGN TYPE`| - at the moment one type is available - reviews campaign parameters depend on the type of campaign|
 |`CAMPAIGN BUDGET (MONTHLY,  USD)`| - funds for payment of rewards. <br>All completed reviews from the 1st of the current month are taken into account. <br>The Unused part of the budget is not accumulated (reset to zero once a month). <br>Each new month starts with a fixed amount of the campaign budget specified when it was created (this is spelled out in the rules) |
 |`REWARDS (PER REVIEW, USD)`| -amount of reward for one review part of the reward can be paid with votes from registered accounts. <br>The amount per review is not necessarily a multiple of the campaign budget amount|
@@ -14,7 +14,8 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 |`LINK TO AGREEMENT`| - a link to an agreement that will govern the relationship between sponsor and reviewers. Object reference. Optional|
 |`NOTE`| - a note to draw users' attention to specific terms of the agreement. Optional|
 |`CHECKBOX`| - mandatory checkbox for agreeing to the terms and conditions for creating a campaign. <br>I agree to the Terms of Service for the service and acknowledge that this campaign does not violate any laws of British Columbia, Canada.|
-|`CAMPAIGN END DATE`| selection of the end date of the campaign. Mandatory setting of the date using the calendar|
+|`CAMPAIGN END DATE`| - selection of the end date of the campaign. Mandatory setting of the date using the calendar|
 |`SLIDER`| - slider "I agree to pay the specified commission to Waivio and partners". <ul><li>not less than 5% (available for editing)</li><li>commissions and rewards to users must be paid in full within 14 days</li><li>from the date of payment obligations</li><li>the created campaign can be activated on the Campaigns /</li><li>Management tab.</li></ul> |
+|`STAR`| - required fields are marked with a star|
 
 
