@@ -8,7 +8,7 @@
 | [History](https://github.com/Waiviogit/waivio/wiki/History) | [History](https://github.com/Waiviogit/waivio/wiki/History) |
 | **Campaigns:** _____________| _______________________|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | Reports |
-| [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign) |
+| [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) |
 | Payables |
 | Reports |
 | Reservation |
