@@ -9,7 +9,7 @@
 | **Campaigns:** _____________| _______________________|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | Reports |
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) |
-| Payables |
+| [Payables](https://github.com/Waiviogit/waivio/wiki/Payables) |
 | Reports |
 | Reservation |
 | Messages |
