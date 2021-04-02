@@ -11,7 +11,7 @@
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) |
 | [Payables](https://github.com/Waiviogit/waivio/wiki/Payables) |
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
-| Reservation |
+| [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
 | Messages |
 | [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
 | Blacklist |
