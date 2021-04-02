@@ -4,14 +4,6 @@ Sorting:
 * amount - by the amount of reward
 * time - by time
 
-New:
-In order for the sponsor to control late payments (after 21 days - in orange): 
-1. Show the number of days to each line 
-2. filters 7/14/21 days 
-3. show orange (!) if there is a delay > 21 days 
-4. In the report, paint with words (Over ... days)
-![2021-04-02_13-43](https://user-images.githubusercontent.com/67378322/113409202-74a2ef00-93b9-11eb-8f70-45a64ef44923.png)
-
 
 Filters:
 * Over 7 days - the sponsor gets stuck in front of the recipient for more than 7 days
@@ -49,3 +41,12 @@ The table opens
 |`DETAILS`| links:<ul><li>Reservation - link to reservation</li><li>Report - link to report</li></ul>|
 |`AMOUNT HIVE`| the amount of remuneration for a specific review. The amount for the review, if a new one appears, then a new one is added to the old amount|
 |`BALANCE HIVE`| running total |
+
+
+New:
+In order for the sponsor to control late payments (after 21 days - in orange): 
+1. Show the number of days to each line 
+2. filters 7/14/21 days 
+3. show orange (!) if there is a delay > 21 days 
+4. In the report, paint with words (Over ... days)
+![2021-04-02_13-43](https://user-images.githubusercontent.com/67378322/113409202-74a2ef00-93b9-11eb-8f70-45a64ef44923.png)
