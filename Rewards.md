@@ -7,10 +7,10 @@
 | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) |
 | [History](https://github.com/Waiviogit/waivio/wiki/History) | [History](https://github.com/Waiviogit/waivio/wiki/History) |
 | **Campaigns:** _____________| _______________________|
-| [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | Reports |
+| [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) |
 | [Payables](https://github.com/Waiviogit/waivio/wiki/Payables) |
-| Reports |
+| [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | Reservation |
 | Messages |
 | [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
