@@ -10,6 +10,8 @@ In order for the sponsor to control late payments (after 21 days - in orange):
 2. filters 7/14/21 days 
 3. show orange (!) if there is a delay > 21 days 
 4. In the report, paint with words (Over ... days)
+![2021-04-02_13-43](https://user-images.githubusercontent.com/67378322/113409202-74a2ef00-93b9-11eb-8f70-45a64ef44923.png)
+
 
 Filters:
 * Over 7 days - the sponsor gets stuck in front of the recipient for more than 7 days
