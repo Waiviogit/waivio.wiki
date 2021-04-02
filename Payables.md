@@ -4,10 +4,17 @@ Sorting:
 * amount - by the amount of reward
 * time - by time
 
+New:
+In order for the sponsor to control late payments (after 21 days - in orange): 
+1. Show the number of days to each line 
+2. filters 7/14/21 days 
+3. show orange (!) if there is a delay > 21 days 
+4. In the report, paint with words (Over ... days)
+
 Filters:
 * Over 7 days - the sponsor gets stuck in front of the recipient for more than 7 days
-* Over 15 days - the sponsor's congestion in front of the recipient is more than 15 days
-* Over 30 days - the sponsor's congestion in front of the recipient is more than 30 days
+* Over 15 days - the sponsor's congestion in front of the recipient is more than 14 days
+* Over 30 days - the sponsor's congestion in front of the recipient is more than 21 days
 * Over 10 HIVE - the sponsor's mortgage in front of the recipient is more than 10 HIVE
 
 ![2021-03-30_14-13](https://user-images.githubusercontent.com/67378322/112980147-2e078780-9162-11eb-8690-a34064460165.png)
