@@ -28,3 +28,8 @@ When an item is selected, the text is highlighted in orange.
 An unauthorized user only sees All tab
 
 ![2020-09-25_11-13](https://user-images.githubusercontent.com/67378322/111152074-feb91e00-8598-11eb-8966-d31772f072c0.png)
+
+"All", "Eligible", "Reserved" tabs are opened on the basis of priority. So after clicking on the Rewards tab, it opens:
+- Reserved - if there is a reservation
+- Eligible - if there is no reservation, but there are available campaigns for reservation
+- All - if there are no reservations, and if there are no campaigns available for reservation
