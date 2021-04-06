@@ -15,7 +15,7 @@ At the moment, the check is carried out as follows:
 
 <li>the date of creation of the image is checked - it must be no earlier than 14 days before the reservation of the company.</li>
 
-<br>1st two digits - code, 2nd last random. Code:
+<br>1st two digits - code, 2nd last random. <br>Code:
 <br>01 - metadata is missing on all photos
 <br>02 - metadata is missing in one of the photos
 <br>03 - photo resolutions differ (no triggering on vertical / horizontal)
