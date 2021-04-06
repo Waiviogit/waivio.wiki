@@ -14,6 +14,7 @@
 | [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
 | [Messages](https://github.com/Waiviogit/waivio/wiki/Messages) |
 | [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
+|Fraud detection||
 | [Blacklist](https://github.com/Waiviogit/waivio/wiki/Blacklist) |
 
 ![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
