@@ -12,7 +12,7 @@
 | [Payables](https://github.com/Waiviogit/waivio/wiki/Payables) |
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
-| Messages |
+| [Messages](https://github.com/Waiviogit/waivio/wiki/Messages) |
 | [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
 | Blacklist |
 
