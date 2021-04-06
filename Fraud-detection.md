@@ -1,4 +1,5 @@
 Technology for detecting fraud attempts in reviews. The tab displays the results of the Fraud detection assistant.
+<br>Page for displaying campaigns where “dubious” photos were identified in review.
 
 A tab is added under the Rewards / Campaigns section and is accompanied by a disclaimer stating that this is an experimental service only and should not be relied upon.
 
