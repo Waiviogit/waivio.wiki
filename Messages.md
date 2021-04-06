@@ -5,15 +5,19 @@ The tab is intended primarily for communication between the sponsor and the camp
 Cards can be filtered by status and campaign. And sorting - by the date of reservation or by the date of the last action.
 ![2021-04-06_11-22](https://user-images.githubusercontent.com/67378322/113681260-6e1ebb00-96ca-11eb-892c-287adc09a1a0.png)
 
-Filtering by status:
+Filtering by general status ("Case status"):
+
+* all
+* open
+* closed
+
+Filtering by campaign status:
 
 * Reserved
 * Completed
 * Released
 * Expired
 * Rejected
-
-Filtering by campaign - the names of the campaigns are displayed.
 
 Sorting:
 
@@ -41,3 +45,9 @@ The footer of the card changes to:
 * Rejection note
 * Reject review
 * Reinstate reward
+
+Sorting:
+
+* Inquiry date - by date of inquiry (most recent at the top)
+* Latest - by the last message (the most recent at the top)
+* Reservation - by date of reservation
