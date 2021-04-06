@@ -27,5 +27,8 @@ At the moment, the check is carried out as follows:
 
 ||Page elements|
 |---|---|
-|TITLE||
-|DESCRIPTION||
+|`TITLE`|"Fraud detection assistant"|
+|`DESCRIPTION`| "**Disclaimer**: It is an experimental service with a limited scope and is provided "as is" with no guarantee of applicability for the detection of probable fraud attempts. All submissions must always be manually verified and confirmed by the campaign sponsor."|
+|`SORT`|Sort by <ul><li>Reservation</li><li>Action (date)</li></ul>|
+|`CARD`| secondary cards with status "Completed" are displayed|
+|`CODES`|codes with the reason for suspicion of fraud are displayed, under the comment field|
