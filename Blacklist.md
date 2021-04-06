@@ -57,3 +57,5 @@ At the top of the page there is a navbar with three tabs.
 |`TITLE`|"Whitelist"|
 |`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
+
+<br> * Several users can be added to the lists at once
