@@ -12,5 +12,48 @@ At the top of the page there is a navbar with three tabs.
 ||User search block|
 |-----|---|
 |`TITLE`|"Add user to the blacklist"|
-|||
-|||
+|`FIELD`|user search field. Placeholder - "Find users"|
+|`DESCRIPTION`|"Blacklisted users cannot participate in any campaign sponsored by {userName}". {userName} - clickable, after clicking the user page opens|
+|`USER CARD`|after clicking on the username when searching through the `FIELD`, the user card is displayed. The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>delete button - button to delete a user, cancel adding a user to the list</li></ul>|
+|`ADD`|button to add a user to the list|
+
+
+|List|after clicking on the button to add a user, the user card is displayed in this block |
+|-----|---|
+|`TITLE`|"Blacklist"|
+|`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
+|`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
+
+
+# References
+||User search block|
+|-----|---|
+|`TITLE`|"Recognize other users' blacklists"|
+|`FIELD`|user search field. Placeholder - "Find users"|
+|`DESCRIPTION`|"When you reference another user's blacklist, you also recognize all other blacklists referred to by that user"|
+|`USER CARD`|after clicking on the username when searching through the `FIELD`, the user card is displayed. The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>delete button - button to delete a user, cancel adding a user to the list</li></ul>|
+|`SUBSCRIBE`|button to add a user to the list|
+
+
+|List|after clicking on the button to add a user, the user card is displayed in this block |
+|-----|---|
+|`TITLE`|"References"|
+|`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
+|`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
+
+
+# Whitelist
+||User search block|
+|-----|---|
+|`TITLE`|"Add user to the whitelist"|
+|`FIELD`|user search field. Placeholder - "Find users"|
+|`DESCRIPTION`|Whitelisted users can participate in any campaign (subject to campaign eligibility criteria) sponsored by {userName}". {userName} - clickable, after clicking the user page opens|
+|`USER CARD`|after clicking on the username when searching through the `FIELD`, the user card is displayed. The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>delete button - button to delete a user, cancel adding a user to the list</li></ul>|
+|`ADD`|button to add a user to the list|
+
+
+|List|after clicking on the button to add a user, the user card is displayed in this block |
+|-----|---|
+|`TITLE`|"Whitelist"|
+|`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
+|`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
