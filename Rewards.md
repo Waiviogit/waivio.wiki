@@ -17,7 +17,7 @@
 | [Fraud detection](https://github.com/Waiviogit/waivio/wiki/Fraud-detection) ||
 | [Blacklist](https://github.com/Waiviogit/waivio/wiki/Blacklist) |
 | **Referrals:** _____________| _______________________|
-| [Details]()||
+| [Details](https://github.com/Waiviogit/waivio/wiki/Details)||
 | [Instructions]()||
 | [Status]()||
 
