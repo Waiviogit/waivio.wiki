@@ -1,3 +1,5 @@
+To get started, the user must agree to the legal working conditions.
+
 |`TITLE`|"Referral instructions:"|
 |----|----|
 |`DESCRIPTION`|"To reveal the instructions and to participate in the Referral program you must agree to the terms on conditions of the service."|
