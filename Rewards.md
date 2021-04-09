@@ -18,7 +18,7 @@
 | [Blacklist](https://github.com/Waiviogit/waivio/wiki/Blacklist) |
 | **Referrals:** _____________| _______________________|
 | [Details](https://github.com/Waiviogit/waivio/wiki/Details)||
-| [Instructions]()||
+| [Instructions](https://github.com/Waiviogit/waivio/wiki/Instructions)||
 | [Status]()||
 
 ![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
