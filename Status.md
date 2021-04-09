@@ -16,7 +16,7 @@ When you click on the user's line, send to the plate similar to Receivables, onl
 
 |TABLE| table where history of actions and transfers between sponsor and selected user is displayed, in chronological order|
 |---|---|
-|`TITLE`| look like this "Sponsored rewards: {user}". |
+|`TITLE`| look like this "Sponsored rewards: {user}". Where {user} - link to user page |
 |`DATE`| the date of the transfer|
 |`ACTION`| additional information about the written review:<ul><li>Review by @{user} (requested by @sponsor)</li><li>Review: {primaryObject}, {secondaryObject}</li><li>Beneficiaries: {mainApp} (3%), {sponsor} (97%)</li></ul> <br>All names (users and objects) are clickable, after clicking the corresponding page opens. In the second line of the review is also clickable, after clicking a full screen of the review of the post opens. All clickable links are highlighted in orange.|
 |`DETAILS`| links:<ul><li>Reservation - link to reservation</li><li>Report - link to report</li></ul>|
