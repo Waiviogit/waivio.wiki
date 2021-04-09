@@ -14,5 +14,14 @@ When clicking on the user's line, send to the plate similar to Receivables, only
 * When a user goes beyond the Referral period, he disappears from this plate without a trace.
 When you click on the user's line, send to the plate similar to Receivables, only for all sponsors at once for this person. It is not necessary to include payments in the plate. The last column simply calculates the total of all sponsors for this user.
 
+|TABLE| table where history of actions and transfers between sponsor and selected user is displayed, in chronological order|
+|---|---|
+|`TITLE`| look like this "Sponsored rewards: {user}". |
+|`DATE`| the date of the transfer|
+|`ACTION`| additional information about the written review:<ul><li>Review by @{user} (requested by @sponsor)</li><li>Review: {primaryObject}, {secondaryObject}</li><li>Beneficiaries: {mainApp} (3%), {sponsor} (97%)</li></ul> <br>All names (users and objects) are clickable, after clicking the corresponding page opens. In the second line of the review is also clickable, after clicking a full screen of the review of the post opens. All clickable links are highlighted in orange.|
+|`DETAILS`| links:<ul><li>Reservation - link to reservation</li><li>Report - link to report</li></ul>|
+|`AMOUNT HIVE`| the amount of remuneration for a specific review. The amount for the review, if a new one appears, then a new one is added to the old amount|
+|`BALANCE HIVE`| running total |
+
 ![2021-04-09_13-36](https://user-images.githubusercontent.com/67378322/114168158-901d7500-9938-11eb-8610-22d9b7a834db.png)
 ![2021-04-09_13-41](https://user-images.githubusercontent.com/67378322/114168733-539e4900-9939-11eb-80d9-7e2306988686.png)
