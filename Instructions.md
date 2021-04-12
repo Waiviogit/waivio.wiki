@@ -20,3 +20,6 @@ To get started, the user must agree to the legal working conditions.
 ![2021-04-09_13-08](https://user-images.githubusercontent.com/67378322/114165086-bccf8d80-9934-11eb-88af-155a0d2d7ce7.png)
 
 ![2021-04-09_13-07](https://user-images.githubusercontent.com/67378322/114165003-a45f7300-9934-11eb-845f-7d946539c0df.png)
+
+If the user is included in the blacklist, then he will not be able to participate in the program and the section with instructions looks like this:
+![2021-04-12_13-32](https://user-images.githubusercontent.com/67378322/114381216-8b083200-9b93-11eb-8a33-dd15aa599640.png)
