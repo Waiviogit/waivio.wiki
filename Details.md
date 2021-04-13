@@ -1,3 +1,5 @@
+https://github.com/Waiviogit/waivio/issues/1093
+
 Any Waivio user can participate in the Referral program if his account is not included in the blacklist (the same as for receiving rewards).
 The point of the program is that the referral partner sends traffic to any waivio.com URL to which an instruction like? Ref = username is added and we temporarily remember this information either through cookies or through session. New users are associated with referrers for 90 days, and existing users must be associated with referrers for 5 days.
 
@@ -42,7 +44,7 @@ About referral commissions:
 
 ![2021-04-08_15-44](https://user-images.githubusercontent.com/67378322/114028604-563d6780-9881-11eb-99ce-9b6b32919d43.png)
 
-https://github.com/Waiviogit/waivio/issues/1093
+
 
 * The word "Receivables" is link, after clicking [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) page is opened
 * The word "Status" is link, after clicking [Status]() page is opened
