@@ -4,17 +4,13 @@ To open the editor, you can click on the pencil picture in the header or on the 
 
 ![2021-04-14_11-00](https://user-images.githubusercontent.com/67378322/114675221-ae0c2080-9d10-11eb-8ed3-355563f8cece.png)
 
-|||
-|---|---|
-|||
-
 
 - when open the editor, the cursor is in the field for writing text
 - if the cursor is in the title field, the field is highlighted
 - the maximum number of characters in the title field is - 255, when entering 256 - a character cannot be entered, a notification is displayed "Title can't be longer than 255 characters."
 - Placeholders: <ul><li>title - Title</li><li>field for text - Write your story...</li><li>field for search - Search by name</li></ul>
 
-||Plus button |
+|| Plus button |
 |-------|------|
 |||
 - follows cursor
@@ -33,7 +29,7 @@ To open the editor, you can click on the pencil picture in the header or on the 
 https://user-images.githubusercontent.com/67378322/115017601-6f689880-9ebf-11eb-8b57-a94e1a0615f8.mp4
 
 
-||Add image|
+|| Add image - modal window|
 |---|---|
 |`TITLE`|"*Add images"|
 |`PREVIEW`| area for displaying uploaded images. Pictures are displayed in preview after they are loaded. There is also a cross in the pictures - to remove the added picture|
@@ -46,7 +42,18 @@ https://user-images.githubusercontent.com/67378322/115017601-6f689880-9ebf-11eb-
 https://user-images.githubusercontent.com/67378322/115026706-7b5a5780-9ecb-11eb-9adf-2a1ed36ab1d5.mp4
 
 
-Fix:
+### Draft status
+A status that displays the status of changes. If nothing is entered in the editor, only open, there is no status. If something was entered, added, then it will be displayed.
+<br>During saving - "Saving..."with a red dot at the beginning.
+<br>With a successful save - "Saved" with a green dot at the beginning.
+
+### Ready to publish button
+Button "Ready to publish" blocked if one of the fields is empty (title, context).
+
+### Attach
+A field for inserting an object link opens. This is the object search field. After searching for an object and clicking on it, the field will collapse the object will be added - a link in the text and a card under the field
+
+## Fix:
 - if the cursor is in the field for writing text, then it is highlighted (as in the title)
 - so that the cursor does not jump to the end, after adding something
 - so that the cursor does not twitch after adding something
