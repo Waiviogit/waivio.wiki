@@ -14,11 +14,29 @@ To open the editor, you can click on the pencil picture in the header or on the 
 - the maximum number of characters in the title field is - 255, when entering 256 - a character cannot be entered, a notification is displayed "Title can't be longer than 255 characters."
 - Placeholders: <ul><li>title - Title</li><li>field for text - Write your story...</li><li>field for search - Search by name</li></ul>
 
+||Plus button |
+|-------|------|
+|||
+- follows cursor
+- after clicking, menu is opened
+- if the menu is open, the plus button is turned over, pressing the button again will close the menu
 
+|||
+|---|---|
+|`PHOTO`| "Photo" after clicking "Add image" modal window is opened. |
+|`VIDEO`| after clicking, a field for inserting a video link opens. Resources:<ul><li>YouTube</li><li>DTube</li><li>Vimeo</li><li>3Speak</li></ul> <br>Placeholder: "Paste link (YouTube, DTube, Vimeo, 3Speak) and press 'Enter'". After inserting the link and clicking in the center, a video player with a preview opens <br> https://user-images.githubusercontent.com/67378322/115019722-4269b500-9ec2-11eb-9643-af2c47250889.mp4|
+|`OBJECT`| after clicking, a field for inserting an object link opens. This is the object search field. After searching for an object and clicking on it, the field will collapse the object will be added - a link in the text and a card under the field. <br> https://user-images.githubusercontent.com/67378322/115018935-29accf80-9ec1-11eb-9cd0-f5f92e85d5e1.mp4|
+|`LINE`| after clicking a line appears.|
 
+- you can transfer many pictures at once from the computer to the editor
+
+https://user-images.githubusercontent.com/67378322/115017601-6f689880-9ebf-11eb-8b57-a94e1a0615f8.mp4
 
 
 
 Fix:
 - if the cursor is in the field for writing text, then it is highlighted (as in the title)
+- so that the cursor does not jump to the end, after adding something
+- so that the cursor does not twitch after adding something
 
+https://user-images.githubusercontent.com/67378322/115019327-b9eb1480-9ec1-11eb-9379-20e9f084cff7.mp4
