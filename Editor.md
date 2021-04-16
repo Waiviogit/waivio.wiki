@@ -33,6 +33,18 @@ To open the editor, you can click on the pencil picture in the header or on the 
 https://user-images.githubusercontent.com/67378322/115017601-6f689880-9ebf-11eb-8b57-a94e1a0615f8.mp4
 
 
+||Add image|
+|---|---|
+|`TITLE`|"*Add images"|
+|`PREVIEW`| area for displaying uploaded images. Pictures are displayed in preview after they are loaded. There is also a cross in the pictures - to remove the added picture|
+|`UPLOAD`|button to open computer folder. When you hover the cursor over the field - it is highlighted in orange, and the cursor becomes a pointer. Title "Upload"|
+|`PASTE LINK`|a field for inserting a picture link|
+|`CLOSE MODAL WINDOW`|cross to close the modal window. After clicking the modal window closes, the menu for adding is open|
+|`OK`|button to confirm the addition. After clicking, the pictures are added, the modal window is closed|
+|`CANCEL`|button to cancel the action, after clicking the modal window closes, the menu for adding is open|
+
+https://user-images.githubusercontent.com/67378322/115026706-7b5a5780-9ecb-11eb-9adf-2a1ed36ab1d5.mp4
+
 
 Fix:
 - if the cursor is in the field for writing text, then it is highlighted (as in the title)
