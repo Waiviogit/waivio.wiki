@@ -44,8 +44,9 @@ https://user-images.githubusercontent.com/67378322/115026706-7b5a5780-9ecb-11eb-
 
 ### Draft status
 A status that displays the status of changes. If nothing is entered in the editor, only open, there is no status. If something was entered, added, then it will be displayed.
-<br>During saving - "Saving..."with a red dot at the beginning.
+<br>During saving - "Saving..." with a red dot at the beginning.
 <br>With a successful save - "Saved" with a green dot at the beginning.
+<br>After 1.5 seconds of inactivity, the draft is saved
 
 ### Ready to publish button
 Button "Ready to publish" blocked if one of the fields is empty (title, context).
