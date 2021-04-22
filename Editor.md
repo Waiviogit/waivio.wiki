@@ -12,10 +12,9 @@ To open the editor, you can click on the pencil picture in the header or on the 
 
 || Plus button |
 |-------|------|
-|||
-- follows cursor
-- after clicking, menu is opened
-- if the menu is open, the plus button is turned over, pressing the button again will close the menu
+|* |follows cursor|
+|* |after clicking, menu is opened|
+|* |if the menu is open, the plus button is turned over, pressing the button again will close the menu|
 
 |||
 |---|---|
@@ -60,3 +59,30 @@ A field for inserting an object link opens. This is the object search field. Aft
 - so that the cursor does not twitch after adding something
 
 https://user-images.githubusercontent.com/67378322/115019327-b9eb1480-9ec1-11eb-9379-20e9f084cff7.mp4
+
+
+## Drafts
+Right sidebar showing 4 most recent drafts. The most recent draft is the topmost. After 1.5 seconds of inactivity, the draft is saved
+
+![2021-04-22_13-41](https://user-images.githubusercontent.com/67378322/115701419-70427400-a370-11eb-9776-ea1350f0fb5d.png)
+
+||Right sidebar. Drafts|
+|-------|------|
+|`SIDEBAR TITLE`| "Last drafts"|
+|`DRAFT TITLE`|the title of the title is pulled up from the title of the post. If no title has been entered, it will be saved with the name "Untitled draft".|
+|`TIME`|time saving last changes|
+|`SHOW MORE`|link to go to the drafts page|
+
+https://user-images.githubusercontent.com/67378322/115702910-29ee1480-a372-11eb-9d38-ebacf5f1c1b0.mp4
+
+## Create new object
+Right sidebar of the ability to create new objects. After clicking on one of the items, a modal opens to add an object with a locked type of object that you clicked on.
+
+![2021-04-22_13-57](https://user-images.githubusercontent.com/67378322/115703707-1db68700-a373-11eb-920c-b5d30838a6aa.png)
+
+||New object|
+|--|---|
+|`TITLE`|"Create new object"|
+|`INITIAL LIST`|5 types of objects are displayed:<ul><li>hashtag</li><li>restaurant</li><li>dish</li><li>business</li><li>product</li></ul>|
+|`SHOW MORE`|link to increase the list by 5 points. When the list is over, the link disappears|
+
