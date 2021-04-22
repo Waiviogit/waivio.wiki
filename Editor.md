@@ -1,6 +1,6 @@
 Only an authorized user can create posts, no difference is the hive user or the guest.
 
-To open the editor, you can click on the pencil picture in the header or on the "Write quick post" block in feeds (Trending, hot, New, My feed, and other feeds.
+To open the editor, you can click on the pencil picture in the header or on the "Write quick post" block in feeds (Trending, Hot, New, My feed, and other feeds.
 
 ![2021-04-14_11-00](https://user-images.githubusercontent.com/67378322/114675221-ae0c2080-9d10-11eb-8ed3-355563f8cece.png)
 
@@ -9,6 +9,8 @@ To open the editor, you can click on the pencil picture in the header or on the 
 - if the cursor is in the title field, the field is highlighted
 - the maximum number of characters in the title field is - 255, when entering 256 - a character cannot be entered, a notification is displayed "Title can't be longer than 255 characters."
 - Placeholders: <ul><li>title - Title</li><li>field for text - Write your story...</li><li>field for search - Search by name</li></ul>
+
+***
 
 || Plus button |
 |-------|------|
@@ -40,6 +42,8 @@ https://user-images.githubusercontent.com/67378322/115017601-6f689880-9ebf-11eb-
 
 https://user-images.githubusercontent.com/67378322/115026706-7b5a5780-9ecb-11eb-9adf-2a1ed36ab1d5.mp4
 
+***
+
 
 ### Draft status
 A status that displays the status of changes. If nothing is entered in the editor, only open, there is no status. If something was entered, added, then it will be displayed.
@@ -53,6 +57,8 @@ Button "Ready to publish" blocked if one of the fields is empty (title, context)
 ### Attach
 A field for inserting an object link opens. This is the object search field. After searching for an object and clicking on it, the field will collapse the object will be added - a link in the text and a card under the field
 
+***
+
 ## Fix:
 - if the cursor is in the field for writing text, then it is highlighted (as in the title)
 - so that the cursor does not jump to the end, after adding something
@@ -60,6 +66,8 @@ A field for inserting an object link opens. This is the object search field. Aft
 
 https://user-images.githubusercontent.com/67378322/115019327-b9eb1480-9ec1-11eb-9379-20e9f084cff7.mp4
 
+
+***
 
 ## Drafts
 Right sidebar showing 4 most recent drafts. The most recent draft is the topmost. After 1.5 seconds of inactivity, the draft is saved
@@ -74,6 +82,8 @@ Right sidebar showing 4 most recent drafts. The most recent draft is the topmost
 |`SHOW MORE`|link to go to the drafts page|
 
 https://user-images.githubusercontent.com/67378322/115702910-29ee1480-a372-11eb-9d38-ebacf5f1c1b0.mp4
+
+***
 
 ## Create new object
 Right sidebar of the ability to create new objects. After clicking on one of the items, a modal opens to add an object with a locked type of object that you clicked on.
