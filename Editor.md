@@ -109,20 +109,20 @@ Modal window to display the post in the final result. The modal window opens aft
 |`POST`|directly the post itself, with the display of all video elements, pictures, etc.|
 |`HASHTAGS`|field for adding a hashtag. You need to enter the name of the hashtag and click on the enter - the hashtag will appear. Placeholder - "Add hashtags (without #) here)|
 |`LEGAL`|checkbox for confirming a legal agreement to publish a post on the blockchain. <br>Text: "I understand that this post will be published on the Hive social blockchain and that it could be reproduced on many websites around the world. I also acknowledge that the content and images in this post do not infringe the rights of other parties.". <br>After activating the checkbox, you can publish the post, the button "Publish" is activated.|
-|ADVANCE SETTINGS||
+|ADVANCED SETTINGS|advanced settings are different for the guest-user and for the hive-user|
 
-|Guest| Advance setting|
+|Guest| Advanced setting|
 |--|---|
 |`AREA`|after clicking on the area with the inscription "Advance settings", a block with additional parameters will open|
 |`REWARD`|"Reward: 100% Hive Power"|
 |`BENEFICIARIES`|Text if guest-user doesn't have a linked hive account "Share 3% of this post rewards with Waivio", and if he has a linked hive account "Share 3% of this post rewards with Waivio and 97% {hiveAccount}".  |
 |`NOTE`|"Note: Guest accounts can not change these settings"|
-|`OBJECT WEIGHTS`||
+|`OBJECT WEIGHTS`|if there are no attached objects in the post, then nothing is displayed. If there are objects in the post, then the overall progress bar is displayed - 100%, it cannot be changed. And below there is a conditional list with the name of the object and the progress bar, the percentage of the total. By default, percentages are distributed evenly, that is, 1 object - 100%, 2 objects - 50% each, etc. The percentage of objects can be changed. If there is only one object, then one general progress bar is displayed|
 
-|Hive-user| Advance setting|
+|Hive-user| Advanced setting|
 |--|---|
 |`AREA`|after clicking on the area with the inscription "Advance settings", a block with additional parameters will open|
 |`REWARD`|drop-down to select an option to receive a reward.<ul><li>100% Hive Power</li><li>50% HBD and HP</li><li>Declined</li></ul> <br>The default is "50% HBD and HP"|
 |`LIKE`|checkbox, after activation, so that after the post is published on the post, the author is immediately liked|
 |`BENEFICIARIES`| field for user search. You can add a user who will receive a certain percentage of the post reward. Below is a conditional list of users with a progress bar that receive rewards for the post: <ul><li>the author himself - his progress bar cannot be changed manually, it depends on the percentage of others</li><li>waivio - by default 3%, can be changed</li><li>and other users if they were added</li></ul> |
-|`OBJECT WEIGHTS`||
+|`OBJECT WEIGHTS`|if there are no attached objects in the post, then nothing is displayed. If there are objects in the post, then the overall progress bar is displayed - 100%, it cannot be changed. And below there is a conditional list with the name of the object and the progress bar, the percentage of the total. By default, percentages are distributed evenly, that is, 1 object - 100%, 2 objects - 50% each, etc. The percentage of objects can be changed. If there is only one object, then one general progress bar is displayed|
