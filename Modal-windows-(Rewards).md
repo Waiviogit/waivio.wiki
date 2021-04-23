@@ -22,3 +22,35 @@ The modal window for reservation opens after clicking on the "Reserve" button in
 |`PERIOD`|number of days of reservation|
 
 ![2021-04-23_11-40](https://user-images.githubusercontent.com/67378322/115844703-c4a92a80-a428-11eb-9764-62f28fe81ab6.png)
+
+
+***
+# Reservation modal window after booking a campaign, in order to write a review
+
+|Element|Description|
+|---|---|
+|`TITLE`|We seek honest reviews!|
+|`BUTTON TO CLOSE`|button to close the modal window|
+|`TITLE ABOUT REWARD`|Reward for reviews|
+|`EARN`|Earn {number} USD|
+|`WAIVIO SPONSOR’S NAME`|{sponsorName} (Sponsor) |
+|`WAIVIO SPONSOR’S ADDRESS`|@{sponsorName}|
+|`TOTAL PAID`|	Total paid (liquid):<br>{number} HIVE (100%)|
+|`POST REQUIREMENTS`|**Post requirements:**<br>For the review to be eligible for the award, all the following requirements must be met: <ol><li>Minimum {number} original photos of {secondaryObject};</li><li>Link to {secondaryObject};</li><li>Link to {primaryObject};</li><li>[special requirements of the sponsor];</li></ol><br>Sponsor reserves the right to refuse the payment if review is suspected to be fraudulent, spam, poorly written or for other reasons as stated in the agreement.|
+|`CANCEL`|button "Cancel" for canceling the reservation and closing the modal window|
+|`WRITE REVIEW`|button "Write review" to go to the editor, to write a review|
+|`PERIOD`|number of days of reservation|
+
+* After clicking on the button for writing a review, the editor opens where the title "Review: {primaryObject}, {secondaryObject}" is pulled up, and the objects for which the review is written
+
+![2021-04-23_13-09](https://user-images.githubusercontent.com/67378322/115857667-9fbbb400-a436-11eb-9c33-d731c77889b0.png)
+
+# Release reservation
+The modal window to confirm the action of canceling the reservation. After canceling, the campaign is displayed as available to the user again
+|Element|Description|
+|---|---|
+|`TITLE`|Release reservation|
+|`BUTTON TO CLOSE`|button to close the modal window|
+|`QUESTION`|Do you want to release this reservation?|
+|`CANCEL`|button "Cancel" for canceling the reservation and closing the modal window|
+|`OK`|button to confirm the action|
