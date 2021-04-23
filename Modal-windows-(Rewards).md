@@ -1,6 +1,7 @@
-[Reservation modal window]()
-[Reservation modal window after booking a campaign, in order to write a review]()
-[Release reservation]()
+Contents:
+* [Reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window)
+* [Reservation modal window after booking a campaign, in order to write a review](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window-after-booking-a-campaign-in-order-to-write-a-review)
+* [Release reservation](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#release-reservation)
 
 # Reservation modal window
 The modal window for reservation opens after clicking on the "Reserve" button in the card, if the user is authorized.
