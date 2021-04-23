@@ -2,7 +2,7 @@
 The modal window for reservation opens after clicking on the "Reserve" button in the card, if the user is authorized.
 ![2020-09-25_16-28](https://user-images.githubusercontent.com/67378322/115844595-a6dbc580-a428-11eb-9d08-e775509d7078.png)
 
-![2021-04-23_11-40](https://user-images.githubusercontent.com/67378322/115844703-c4a92a80-a428-11eb-9764-62f28fe81ab6.png)
+
 
 |Element|Description|
 |---|---|
@@ -20,3 +20,5 @@ The modal window for reservation opens after clicking on the "Reserve" button in
 |`CANCEL`|button "Cancel" for canceling the reservation and closing the modal window|
 |`RESERVE`|reservation button. After clicking, a secondary object reservation card opens in the Reserved tab (automatic transition).|
 |`PERIOD`|number of days of reservation|
+
+![2021-04-23_11-40](https://user-images.githubusercontent.com/67378322/115844703-c4a92a80-a428-11eb-9764-62f28fe81ab6.png)
