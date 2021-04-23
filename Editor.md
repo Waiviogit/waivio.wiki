@@ -96,3 +96,16 @@ Right sidebar of the ability to create new objects. After clicking on one of the
 |`INITIAL LIST`|5 types of objects are displayed:<ul><li>hashtag</li><li>restaurant</li><li>dish</li><li>business</li><li>product</li></ul>|
 |`SHOW MORE`|link to increase the list by 5 points. When the list is over, the link disappears|
 
+
+
+# Preview
+Modal window to display the post in the final result. The modal window opens after clicking on "Ready to publish" button.
+
+|||
+|---|---|
+|`MODAL WINDOW TITLE`|"Preview"|
+|`CLOSE`|cross button, to close the modal window, return to the post writing mode|
+|`POST TITLE`|post title display|
+|`POST`|directly the post itself, with the display of all video elements, pictures, etc.|
+|`HASHTAGS`|field for adding a hashtag. You need to enter the name of the hashtag and click on the enter - the hashtag will appear. Placeholder - "Add hashtags (without #) here)|
+|`LEGAL`|checkbox for confirming a legal agreement to publish a post on the blockchain. Text: "I understand that this post will be published on the Hive social blockchain and that it could be reproduced on many websites around the world. I also acknowledge that the content and images in this post do not infringe the rights of other parties."|
