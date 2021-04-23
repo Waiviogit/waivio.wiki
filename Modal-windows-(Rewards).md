@@ -1,7 +1,7 @@
 Contents:
 * [Reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window)
 * [Reservation modal window after booking a campaign, in order to write a review](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window-after-booking-a-campaign-in-order-to-write-a-review)
-* [Release reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#release-reservation)
+* [Release reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#release-reservation-modal-window)
 
 ***
 
