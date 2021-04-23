@@ -115,6 +115,14 @@ Modal window to display the post in the final result. The modal window opens aft
 |--|---|
 |`AREA`|after clicking on the area with the inscription "Advance settings", a block with additional parameters will open|
 |`REWARD`|"Reward: 100% Hive Power"|
-|`BENEFICIARIES`|"Reward: 100% Hive Power"|
+|`BENEFICIARIES`|Text if guest-user doesn't have a linked hive account "Share 3% of this post rewards with Waivio", and if he has a linked hive account "Share 3% of this post rewards with Waivio and 97% {hiveAccount}".  |
 |`NOTE`|"Note: Guest accounts can not change these settings"|
+|`OBJECT WEIGHTS`||
+
+|Hive-user| Advance setting|
+|--|---|
+|`AREA`|after clicking on the area with the inscription "Advance settings", a block with additional parameters will open|
+|`REWARD`|drop-down to select an option to receive a reward.<ul><li>100% Hive Power</li><li>50% HBD and HP</li><li>Declined</li></ul> <br>The default is "50% HBD and HP"|
+|`LIKE`|checkbox, after activation, so that after the post is published on the post, the author is immediately liked|
+|`BENEFICIARIES`| field for user search. You can add a user who will receive a certain percentage of the post reward. Below is a conditional list of users with a progress bar that receive rewards for the post: <ul><li>the author himself - his progress bar cannot be changed manually, it depends on the percentage of others</li><li>waivio - by default 3%, can be changed</li><li>and other users if they were added</li></ul> |
 |`OBJECT WEIGHTS`||
