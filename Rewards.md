@@ -24,6 +24,8 @@
 ![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
 ![2021-03-15_14-20](https://user-images.githubusercontent.com/67378322/111152593-8f8ff980-8599-11eb-995a-653592413f19.png)
 
+
+
 After clicking on “-” - the list is collapsed.
 
 After clicking on the "+" - the list expands.
@@ -38,3 +40,9 @@ An unauthorized user only sees All tab
 - Reserved - if there is a reservation
 - Eligible - if there is no reservation, but there are available campaigns for reservation
 - All - if there are no reservations, and if there are no campaigns available for reservation
+
+***
+
+[*About modal windows for Rewards](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards))
+
+***
