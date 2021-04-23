@@ -1,7 +1,7 @@
 Contents:
 * [Reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window)
 * [Reservation modal window after booking a campaign, in order to write a review](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#reservation-modal-window-after-booking-a-campaign-in-order-to-write-a-review)
-* [Release reservation](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#release-reservation)
+* [Release reservation modal window](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards)#release-reservation)
 
 # Reservation modal window
 The modal window for reservation opens after clicking on the "Reserve" button in the card, if the user is authorized.
@@ -50,7 +50,7 @@ The modal window for reservation opens after clicking on the "Reserve" button in
 
 ![2021-04-23_13-09](https://user-images.githubusercontent.com/67378322/115857667-9fbbb400-a436-11eb-9c33-d731c77889b0.png)
 
-# Release reservation
+# Release reservation modal window
 The modal window to confirm the action of canceling the reservation. After canceling, the campaign is displayed as available to the user again
 |Element|Description|
 |---|---|
