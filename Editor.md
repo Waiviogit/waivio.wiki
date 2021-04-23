@@ -108,4 +108,12 @@ Modal window to display the post in the final result. The modal window opens aft
 |`POST TITLE`|post title display|
 |`POST`|directly the post itself, with the display of all video elements, pictures, etc.|
 |`HASHTAGS`|field for adding a hashtag. You need to enter the name of the hashtag and click on the enter - the hashtag will appear. Placeholder - "Add hashtags (without #) here)|
-|`LEGAL`|checkbox for confirming a legal agreement to publish a post on the blockchain. Text: "I understand that this post will be published on the Hive social blockchain and that it could be reproduced on many websites around the world. I also acknowledge that the content and images in this post do not infringe the rights of other parties."|
+|`LEGAL`|checkbox for confirming a legal agreement to publish a post on the blockchain. <br>Text: "I understand that this post will be published on the Hive social blockchain and that it could be reproduced on many websites around the world. I also acknowledge that the content and images in this post do not infringe the rights of other parties.". <br>After activating the checkbox, you can publish the post, the button "Publish" is activated.|
+
+|Guest| Advance setting|
+|--|---|
+|`AREA`|after clicking on the area with the inscription "Advance settings", a block with additional parameters will open|
+|`REWARD`|"Reward: 100% Hive Power"|
+|`BENEFICIARIES`|"Reward: 100% Hive Power"|
+|`NOTE`|"Note: Guest accounts can not change these settings"|
+|`OBJECT WEIGHTS`||
