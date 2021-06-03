@@ -62,3 +62,5 @@ The modal window to confirm the action of canceling the reservation. After cance
 |`QUESTION`|Do you want to release this reservation?|
 |`CANCEL`|button "Cancel" for canceling the reservation and closing the modal window|
 |`OK`|button to confirm the action|
+
+![2021-06-03_13-43](https://user-images.githubusercontent.com/67378322/120632510-b7447e80-c471-11eb-82c9-b0f8f9fd6eb8.png)
