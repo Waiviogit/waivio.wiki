@@ -43,8 +43,10 @@ An unauthorized user only sees All tab
 
 ***
 
-[*About modal windows for Rewards](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards))
+[About modal windows for Rewards](https://github.com/Waiviogit/waivio/wiki/Modal-windows-(Rewards))
 
-[*Rewards cards](https://github.com/Waiviogit/waivio/wiki/Rewards-cards)
+[Reward cards](https://github.com/Waiviogit/waivio/wiki/Rewards-cards)
+
+[Campaign statuses](https://github.com/Waiviogit/waivio/wiki/Campaign-status)
 
 ***
