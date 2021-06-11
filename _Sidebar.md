@@ -8,7 +8,4 @@
 * [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN))
 * [Editor](https://github.com/Waiviogit/waivio/wiki/Editor)
 * [Updates](https://github.com/Waiviogit/waivio/wiki/Updates)
-
-**Tutorial (RU)**
-
-* [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU))
+* [Websites](https://github.com/Waiviogit/waivio/wiki/Websites)
