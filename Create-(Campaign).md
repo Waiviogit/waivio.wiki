@@ -1,3 +1,8 @@
+Post about [How to Launch a Rebate Program for a Restaurant on Waivio](https://www.waivio.com/@grampo/how-to-launch-a-rebate-program-for-a-restaurant-on-waivio6kj5va-)
+
+***
+
+
 CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor (guide). It implies the creation of a campaign with certain conditions for writing a review on the proposed objects.
 
 | Element|  Description |
