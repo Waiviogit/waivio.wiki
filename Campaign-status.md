@@ -2,5 +2,11 @@ Campaign statuses change depending on the actions of the sponsor and executors, 
 
 |Status|Description|Comments|
 |--|--|--|
-|Pending| <ul><li>status means that the sponsor has created a company</li><li>the campaign is displayed only in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) </li><li>the campaign can be edited</li></ul>|В блок-чейн кампания <br> еще не записана, <br>только в базе|
-|Active|<ul><li>||
+|**Pending**| <ul><li>status means that the sponsor has created a campaign</li><li>the campaign is displayed only in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) </li><li>the campaign can be edited</li></ul>|В блок-чейн кампания <br> еще не записана, <br>только в базе|
+|**Active**|<ul><li>the campaign is activated, after clicking on the checkbox next to the campaign, in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign))</li><li>you cannot edit fields, campaign information</li><li>other users can reserve a campaign, write a review, cancel a reservation</li></ul>||
+|**Inactive**|<ul><li>deactivation of the campaign - the campaign for the reservation is not available</li><li>deactivate by clicking on the active checkbox next to the campaign, in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign))</li><li>the campaign is displayed only in the tab [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign))</li><li>upon deactivation, the campaign cannot be resumed, provided there are no active reservations</li></ul>|
+|**OnHold**|<ul><li>status is displayed during deactivation, if there are active reservations</li><li>campaign activation impossible</li></ul>||
+|**Expired**|<ul><li>the maximum reservation period (days) specified when creating the campaign has expired</li></ul>|
+|**ReachedLimit**|<ul><li>status appears when the campaign's monthly budget has run out</li><li>users cannot reserve a campaign</li><li>the campaign is displayed only in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign))</li></ul>||
+|**Delete**|<ul><li>deleting a campaign</li></ul>|Implemented on the back-end|
+|**Suspended**|<ul><li>all active campaigns are blocked</li><li>status appears if “Remaining” is in the red, in the [Manage tab](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign))</li><li>status appears in case of non-payment of debts within 30 days</li></ul>||
