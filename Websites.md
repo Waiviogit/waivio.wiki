@@ -35,3 +35,7 @@ The same window can be used to explain how to get restaurant rebates.
 |`NOTICE`|Privacy Notice: <br>We use cookies to improve user experience. By using this site, you consent to the use of cookies. Learn more about website _Cookies Policy_, _Privacy Policy_, _Terms and Conditions_<br><br> <ul><li>_Cookies Policy_ link to https://dining.gifts/object/uid-cookies-policy/page</li><li> _Privacy Policy_ link to https://dining.gifts/object/poi-privacy-policy/page</li><li> _Terms and Conditions_ link to https://dining.gifts/object/xrj-terms-and-conditions/page</li></ul>|
 |`CLOSE`|button to close the modal window on the Step 1. Changes to a "Previous" button in steps 2 and 3, to return to the previous step|
 |`NEXT`|button to switch to the next step of the modal window on the Step 1 and 2. And changes to a "OK" button in steps 3|
+
+![2021-06-11_17-53](https://user-images.githubusercontent.com/67378322/121706136-01ff6f80-cade-11eb-82d5-8b1cdf918d0b.png)
+![2021-06-11_17-53_1](https://user-images.githubusercontent.com/67378322/121706141-03c93300-cade-11eb-9b55-891f01191dd0.png)
+![2021-06-11_17-53_2](https://user-images.githubusercontent.com/67378322/121706151-0592f680-cade-11eb-9c44-7861211b4f4a.png)
