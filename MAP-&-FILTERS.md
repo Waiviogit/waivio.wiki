@@ -152,7 +152,7 @@ Longitude = Only numbers -180 to 180
   </li>
 
 <ul>
-  <li><OVER 20 STEEM> - задолженность превышает 20 STEEM</ul>
+  <li><OVER 20 HIVE> - задолженность превышает 20 HIVE</ul>
   </li>
 
 <b>Payables
@@ -162,7 +162,7 @@ Longitude = Only numbers -180 to 180
   </li>
 
 <ul>
-  <li><OVER 10 STEEM> - задолженность превышает 10 STEEM</ul>
+  <li><OVER 10 HIVE> - задолженность превышает 10 HIVE</ul>
   </li></td>
     <td><ul>
   <li>только на страницах Receivables и Payables</ul>
