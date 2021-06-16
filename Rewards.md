@@ -50,4 +50,5 @@ An unauthorized user only sees All tab
 
 [- Campaign statuses](https://github.com/Waiviogit/waivio/wiki/Campaign-status)
 
+[- MAP & FILTERS ](https://github.com/Waiviogit/waivio/wiki/MAP-&-FILTERS)
 ***
