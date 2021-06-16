@@ -6,7 +6,7 @@
 <h2>MAP & FILTERS</h2>
 <table style="width:100%">
   <tr>
-    <th>Map - карта показывает положение primary объектов.</th>
+    <th colspan = 3>Map - карта показывает положение primary объектов.</th>
   </tr>
   <tr>
     <td><b>TITLE (+SEARCH AREA)</td>
@@ -94,8 +94,8 @@ Longitude = Only numbers -180 to 180
 </ul>
   </li>
 </td>
+<tr>
   </tr>
-  <tr>
     <td><b>FILTERS</td>
     <td>
 <FILTERS> - отображение в <MAIN CONTENT> результатов поиска, согласно отмеченного фильтра.
@@ -138,11 +138,11 @@ Longitude = Only numbers -180 to 180
   </li>
 <ul>
   <li>
-только на страницах All, Eligible, Reserved, History</ul>
+только на страницах <b>All, Eligible, Reserved, History</ul>
   </li></td>
   </tr>
 <tr>
-    <td></td>
+    <td><b>FILTERS</td>
     <td><TITLE>
 
 <b>Receivables
@@ -168,7 +168,7 @@ Longitude = Only numbers -180 to 180
   <li>только на страницах Receivables и Payables</ul>
   </li></td>
   </tr>
-  <tr>
+ 
 
 </table>
 </body>
