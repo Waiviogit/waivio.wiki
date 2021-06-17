@@ -152,7 +152,7 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 </ol></td>
 <td>Post disliked</td>
    </tr>
-
+<tr>
 <td>10</td>
     <td></td>
     <td>Check user can that find objects</td>
@@ -162,9 +162,30 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 </ol> </td>
     <td><ol>
 <li>Click on search field in header</li>
+<li>Enter text in search field </li>
 </ol></td>
-<td>Post disliked</td>
+<td>Appeared dropdown with results of search</td>
    </tr>
+
+<tr>
+<td>11</td>
+    <td></td>
+    <td>Check that user can sort feeds	</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+</ol> </td>
+    <td><ol>
+<li>Click on "Trending" tab </li>
+<li>Look through on the page</li>
+<li>Repeat step 1 with "Hot" tab</li>
+<li>Look through on the page</li>
+<li>Repeat step 1 with "New" tab</li>
+<li>Look through on the page</li>
+
+</ol></td>
+<td>Content on a page depend on kind of selected sort</td>
+   </tr>
+
 
 
 </table>
