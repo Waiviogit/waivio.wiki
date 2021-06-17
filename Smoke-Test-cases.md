@@ -188,4 +188,54 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 
 
 
+
+<tr>
+<td>12</td>
+    <td></td>
+    <td>Check that user can follow another users</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Open user page</li>
+<li>Click "Follow" button</li>
+<td>User following</td>
+   </tr>
+
+
+<tr>
+<td>13</td>
+    <td></td>
+    <td>Check that user can unfollow another users</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User followed another user</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Open followed user`s page</li>
+<li>Click "Following" button</li>
+<td>User unfollowed</td>
+   </tr>
+<tr>
+
+<td>14</td>
+    <td></td>
+    <td>Check that user can write comments on posts</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on trending tab</li>
+<li>Enter some text into field</li>
+<li>Click on send button</li>
+<td>Sent comment appear under post</td>
+
+   </tr>
+
+
+
+
 </table>
