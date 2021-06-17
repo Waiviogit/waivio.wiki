@@ -1,0 +1,170 @@
+<table> 
+  <tr>
+     <th>ID</th>
+     <th>Priority</th>
+     <th>Summary</th>
+     <th>Precondition</th>
+     <th>Steps</th>
+     <th>Expected</th>
+<tr/>
+<tr>
+    <td>1</td>
+    <td></td>
+    <td>Check that user can log in as a hive user</td>
+    <td> <ol>
+<li>Hive autorization page opened</li>
+<li>User with next credentials registered </li>
+<p> Username: waiviotest2
+Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
+</ol> </td>
+    <td><ol>
+<li>Enter in Username field "waiviotest2"</li>
+<li>Enter in Hivesigner password: field " qMshsG6qBz2TVB3nTR1iaocHYekuMSbm"</li>
+<li>Click button "login"</li>
+    <td>User authorized, opened MY FEED page</td>
+   </tr>
+
+<tr>
+
+<td>2</td>
+    <td></td>
+    <td>Check that user can log out</td>
+    <td> <ol>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header</li>
+<li>Click on button logout</li>
+    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+   </tr>
+
+<tr>
+<td>3</td>
+    <td></td>
+    <td>Check that user can log in as a guest</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User registered in google/facebook</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header</li>
+<li>Choose google/facebook</li>
+<li>Enter registered credentials</li>
+</ol></td>
+<td>User authorized, opened MY FEED page</td>
+   </tr>
+
+
+<tr>
+<td>4</td>
+    <td></td>
+    <td>Check that user can see feeds</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Pay attention on MY FEED page</li>
+</ol></td>
+<td>The are feeds list on a page, with posts and reviews</td>
+   </tr>
+
+<tr>
+<td>5</td>
+    <td></td>
+    <td>Check that user can create campaign</td>
+    <td> <ol>
+<li>Rewards page opened</li>
+<li>Hive user authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on create tab</li>
+<li>Fill every required field and click "Create"</li>
+</ol></td>
+<td>Campaign created with status pending, opened "Manage" tab </td>
+   </tr>
+
+<tr>
+<td>6</td>
+    <td></td>
+    <td>Check that user can create website</td>
+    <td> <ol>
+<li>Tools page opened</li>
+<li>Hive user authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on create tab</li>
+<li>Fill every required field and click "Create new website"</li>
+</ol></td>
+<td>Website created with status "pending, opened configuration tab" </td>
+   </tr>
+
+<tr>
+<td>7</td>
+    <td></td>
+    <td>Check that user can transfer HIVE</td>
+    <td> <ol>
+<li>Profile page opened</li>
+<li>Hive user authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on wallet tab</li>
+<li>Click on "transfer" button</li>
+<li>Fill the form in opened modal window</li>
+<li>Click "continue button"</li>
+<li>Click "continue button" on Confirm transaction page</li>
+<li>Fill form of authorization click login</li>
+<li>Click "approve" on confirm transaction page</li>
+</ol></td>
+<td>Appear notification "Your transaction is on the way! Here is the ID of the transaction:"ID"" </td>
+   </tr>
+
+<tr>
+<td>8</td>
+    <td></td>
+    <td>Check that user can like post</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+<li>User has hive power in wallet</li>
+</ol> </td>
+    <td><ol>
+<li>Click on create tab</li>
+<li>Click on "Trending" tab</li>
+<li>Click on like button</li>
+<li>>Choose worth of vote</li>
+<li>Click confirm</li>
+</ol></td>
+<td>Post liked</td>
+   </tr>
+
+<tr>
+<td>9</td>
+    <td></td>
+    <td>Check that user can dislike post</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+<li>User has liked post</li>
+</ol> </td>
+    <td><ol>
+<li>Click on like button</li>
+</ol></td>
+<td>Post disliked</td>
+   </tr>
+
+<td>10</td>
+    <td></td>
+    <td>Check user can that find objects</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on search field in header</li>
+</ol></td>
+<td>Post disliked</td>
+   </tr>
+
+
+</table>
