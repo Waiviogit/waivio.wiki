@@ -60,12 +60,12 @@
 
 </tr>
 <tr>
-    <td>Check user can that find objects</td>
+    <td>Check that user can find objects</td>
     <td>10</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can like post </td>
+    <td>Check that user can sort feeds </td>
     <td>11</td>    <td></td>
 
 </tr>
@@ -105,7 +105,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can write pay for review</td>
+    <td>Check that user can pay for review</td>
     <td>19</td>    <td></td>
 
 </tr>
