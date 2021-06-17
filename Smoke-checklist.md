@@ -25,7 +25,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can see feeds </td>
+    <td>Check that user can see feeds on my feeds page </td>
     <td>4</td>
     <td></td>
 
@@ -43,19 +43,19 @@
 
 </tr>
 <tr>
-    <td>Check that user can transfer HIVE </td>
+    <td>Check that hive user can transfer HIVE to another hive user</td>
     <td>7</td>
     <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can like post </td>
+    <td>Check that hive user can like post of another hive user from its user`s page </td>
     <td>8</td>
     <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can dislike post </td>
+    <td>Check that user can flag post </td>
     <td>9</td>    <td></td>
 
 </tr>
@@ -70,17 +70,17 @@
 
 </tr>
 <tr>
-    <td>Check that user can follow another users </td>
+    <td>Check that hive user can follow another hive user from it's user page </td>
     <td>12</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can unfollow another users </td>
+    <td>Check that hive user can unfollow another hive user from it's user page  </td>
     <td>13</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can write comments on posts </td>
+    <td>Check that hive user can write comments on review posts on author page </td>
     <td>14</td>    <td></td>
 
 </tr>
@@ -95,7 +95,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can reblog posts</td>
+    <td>Check that hive user can reblog review posts from object's pages</td>
     <td>17</td>    <td></td>
 
 </tr>
@@ -115,28 +115,28 @@
 
 </tr>
 <tr>
-    <td>Check that user can see objects on a map</td>
+    <td>Check that hive user can see all objects on a map on reward page, all tab</td>
     <td>21</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can change interface language </td>
+    <td>Check that hive user can change interface language in settings </td>
     <td>22</td>    <td></td>
 
 </tr>
 
 <tr>
-    <td>Check that user can change content language</td>
+    <td>Check that hive user can change content language</td>
     <td>23</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can block another user</td>
+    <td>Check that hive user can block another hive user in settings</td>
     <td>24</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can add post to bookmarks</td>
+    <td>Check that hive user can add review post  to bookmarks from feed list</td>
     <td>25</td>     <td></td>
 
 </tr>
