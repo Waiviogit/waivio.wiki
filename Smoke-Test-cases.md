@@ -330,6 +330,20 @@
    </tr>
 
 <tr>
+<td>20</td>
+    <td></td>
+    <td>Check that user can see objects on a map</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Pay attention on a map</li>
+<td>There are objects on a map</td>
+   </tr>
+
+<tr>
 <td>21</td>
     <td></td>
     <td>Check that user can see objects on a map</td>
@@ -343,23 +357,9 @@
 <td>There are objects on a map</td>
    </tr>
 
+
 <tr>
 <td>22</td>
-    <td></td>
-    <td>Check that user can see objects on a map</td>
-    <td> <ol>
-<li>REWARDS page opened</li>
-<li>User authorized</li>
-</ol> </td>
-    <td><ol>
-<li>Click on All tab</li>
-<li>Pay attention on a map</li>
-<td>There are objects on a map</td>
-   </tr>
-
-
-<tr>
-<td>23</td>
     <td></td>
     <td>Check that user can change content language</td>
     <td> <ol>
@@ -372,9 +372,8 @@
 <li>Click "save" button</li>
 <td>language appear in a field</td> 
    </tr>
-
 <tr>
-<td>24</td>
+<td>23</td>
     <td></td>
     <td>Check that user can change interface language</td>
     <td> <ol>
@@ -387,7 +386,37 @@
 <li>Click on needed language</li>
 <li>Click "save" button</li>
 <td>language appear in a field, interface translated</td> 
-
    </tr>
 
+<tr>
+<td>24</td>
+    <td></td>
+    <td>Check that user can block another user</td>
+    <td> <ol>
+<li>Rewards page opened</li>
+<li>User authorized</li>
+
+</ol> </td>
+    <td><ol>
+<li>click on Blacklist tab </li>
+<li>Enter in "Add user to the blacklist" field name of user </li>
+<li>Click on add button</li>
+<td>User added to blacklist</td> 
+   </tr>
+
+<tr>
+<td>25</td>
+    <td></td>
+    <td>Check that user can add post to bookmarks</td>
+    <td> <ol>
+<li>My Feed page opened</li>
+<li>User authorized</li>
+
+</ol> </td>
+    <td><ol>
+<li>Click on Trending tab  </li>
+<li>Clisk on "ellipsis" button</li>
+<li>Click add to bookmarks</li>
+<td>Post is added to bookmarks</td> 
+   </tr>
 </table>
