@@ -26,7 +26,7 @@
 
 <td>2</td>
     <td></td>
-    <td>Check that user can log out</td>
+    <td>Check that hive user can log out</td>
     <td> <ol>
 <li>User authorized</li>
 </ol> </td>
@@ -36,27 +36,68 @@
     <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
    </tr>
 
-<tr>
-<td>3</td>
+<td>2.1</td>
     <td></td>
-    <td>Check that user can log in as a guest</td>
+    <td>Check that google guest user can log out</td>
     <td> <ol>
-<li>MY FEED page opened</li>
-<li>User registered in google/facebook</li>
+<li>User authorized</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header</li>
-<li>Choose google/facebook</li>
+<li>Click on button logout</li>
+    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+   </tr>
+<tr >
+<td>2.2</td>
+    <td></td>
+    <td>Check that facebook guest user can log out</td>
+    <td> <ol>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header</li>
+<li>Click on button logout</li>
+    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+   </tr>
+
+
+
+<tr>
+<td>3</td>
+    <td></td>
+    <td>Check that user can log in as a google guest</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User registered in google</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header</li>
+<li>Choose google</li>
+<li>Enter registered credentials</li>
+</ol></td>
+<td>User authorized, opened MY FEED page</td>
+   </tr>
+<tr>
+
+<td>3.1</td>
+    <td></td>
+    <td>Check that user can log in as a facebook guest</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User registered in twitter</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header</li>
+<li>Choose facebook</li>
 <li>Enter registered credentials</li>
 </ol></td>
 <td>User authorized, opened MY FEED page</td>
    </tr>
 
-
 <tr>
 <td>4</td>
     <td></td>
-    <td>Check that user can see feeds</td>
+    <td>Check that user can see feeds on my feeds page</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
@@ -100,7 +141,7 @@
 <tr>
 <td>7</td>
     <td></td>
-    <td>Check that user can transfer HIVE</td>
+    <td>Check that hive user can transfer HIVE to another hive user</td>
     <td> <ol>
 <li>Profile page opened</li>
 <li>Hive user authorized</li>
@@ -120,15 +161,14 @@
 <tr>
 <td>8</td>
     <td></td>
-    <td>Check that user can like post</td>
+    <td>Check that hive user can like post of another hive user from its user`s page</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
 <li>User has hive power in wallet</li>
 </ol> </td>
     <td><ol>
-<li>Click on create tab</li>
-<li>Click on "Trending" tab</li>
+<li>Open hive user's page</li>
 <li>Click on like button</li>
 <li>Choose worth of vote</li>
 <li>Click confirm</li>
@@ -139,16 +179,16 @@
 <tr>
 <td>9</td>
     <td></td>
-    <td>Check that user can dislike post</td>
+    <td>Check that hive user can flag another hive user's post from its user`s page</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
 <li>User has liked post</li>
 </ol> </td>
     <td><ol>
-<li>Click on like button</li>
-</ol></td>
-<td>Post disliked</td>
+<li>Click on ellipsis</li>
+</o>Choose flag</td>
+<td>Post disliked and appear unflag button</td>
    </tr>
 <tr>
 <td>10</td>
@@ -190,7 +230,7 @@
 <tr>
 <td>12</td>
     <td></td>
-    <td>Check that user can follow another users</td>
+    <td>Check that hive user can follow another hive user from it's user page </td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
@@ -205,7 +245,7 @@
 <tr>
 <td>13</td>
     <td></td>
-    <td>Check that user can unfollow another users</td>
+    <td>Check that hive user can unfollow another hive user from it's user page </td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User followed another user</li>
@@ -220,13 +260,13 @@
 <tr>
 <td>14</td>
     <td></td>
-    <td>Check that user can write comments on posts</td>
+    <td>Check that hive user can write comments on review posts on author page </td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
 </ol> </td>
     <td><ol>
-<li>Click on trending tab</li>
+<li>Open hive user`s page</li>
 <li>Enter some text into comment field</li>
 <li>Click on send button</li>
 <td>Sent comment appear under post</td>
@@ -235,7 +275,7 @@
 <tr>
 <td>15/16</td>
     <td></td>
-    <td>Check that user can share content on facebook/twitter</td>
+    <td>Check that user can reblog content on facebook/twitter</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User registered in twitter/facebook</li>
@@ -276,7 +316,7 @@
 <tr>
 <td>18</td>
     <td></td>
-    <td>Check that user can write review</td>
+    <td>Check that hive user can write review</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
@@ -295,7 +335,28 @@
 <li>Click on submit button</li>
 <td>Review appear on object page</td>
    </tr>
-
+<tr>
+<td>18.1</td>
+    <td></td>
+    <td>Check that guest user can write review</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized through google/twitter</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Click on Earn "price" USD button </li>
+<li>Click on "Reserve" button </li>
+<li>Repeat step 3</li>
+<li>Click on "Write review" button</li>
+<li>Repeat step 6</li>
+<li>Write text of review</li>
+<li>Clock on button"Ready to publish"</li>
+<li>Add Hashtag and click on checkbox</li>
+<li>Click on button publish</li>
+<li>Click on submit button</li>
+<td>Review appear on object page</td>
+   </tr>
 
 <tr>
 <td>19</td>
