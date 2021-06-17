@@ -97,6 +97,14 @@
     <td>Check that user can change content language</td>
     <td></td>
 </tr>
+<tr>
+    <td>Check that user can block another user</td>
+    <td></td>
+</tr>
+<tr>
+    <td>Check that user can add post to bookmarks</td>
+    <td></td>
+</tr>
 
 
 
