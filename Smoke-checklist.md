@@ -110,7 +110,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can write review</td>
+    <td>Check that user can create report</td>
     <td>20</td>    <td></td>
 
 </tr>
