@@ -297,7 +297,97 @@
    </tr>
 
 
+<tr>
+<td>19</td>
+    <td></td>
+    <td>Check that user can pay for review</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on payables tab</li>
+<li>Click on pay "price" HIVE button </li>
+<li>Click "continue button" on Confirm transaction page</li>
+<li>Fill form of authorization click login</li>
+<li>Click "approve" on confirm transaction page</li>
+<td>Author of review received HIVE</td>
+   </tr>
+
+<tr>
+<td>20</td>
+    <td></td>
+    <td>Check that user can create report</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on reports tab</li>
+<li>Fill Sponsor field </li>
+<li>Click "Submit" button</li>
+<td>Appear list of sponsors transactions</td>
+   </tr>
+
+<tr>
+<td>21</td>
+    <td></td>
+    <td>Check that user can see objects on a map</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Pay attention on a map</li>
+<td>There are objects on a map</td>
+   </tr>
+
+<tr>
+<td>22</td>
+    <td></td>
+    <td>Check that user can see objects on a map</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Pay attention on a map</li>
+<td>There are objects on a map</td>
+   </tr>
 
 
+<tr>
+<td>23</td>
+    <td></td>
+    <td>Check that user can change content language</td>
+    <td> <ol>
+<li>My Feed page opened</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header </li>
+<li>Choose Setting</li>
+<li>Enter in field "Content language preferences" needed language</li>
+<li>Click "save" button</li>
+<td>language appear in a field</td> 
+   </tr>
+
+<tr>
+<td>24</td>
+    <td></td>
+    <td>Check that user can change interface language</td>
+    <td> <ol>
+<li>My Feed page opened</li>
+</ol> </td>
+    <td><ol>
+<li>Click on dropdown in header </li>
+<li>Choose Setting</li>
+<li>Click on Interface language dropdown</li>
+<li>Click on needed language</li>
+<li>Click "save" button</li>
+<td>language appear in a field, interface translated</td> 
+
+   </tr>
 
 </table>
