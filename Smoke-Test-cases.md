@@ -13,13 +13,11 @@
     <td>Check that user can log in as a hive user</td>
     <td> <ol>
 <li>Hive autorization page opened</li>
-<li>User with next credentials registered </li>
-<p> Username: waiviotest2
-Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
+<li>User waiviotest registered </li>
+
 </ol> </td>
     <td><ol>
-<li>Enter in Username field "waiviotest2"</li>
-<li>Enter in Hivesigner password: field " qMshsG6qBz2TVB3nTR1iaocHYekuMSbm"</li>
+<li>Fill every fields with waiviotest credentials </li>
 <li>Click button "login"</li>
     <td>User authorized, opened MY FEED page</td>
    </tr>
@@ -270,14 +268,32 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 <li>Add Hashtag and click on checkbox</li>
 <li>Click on button publish</li>
 <li>Click on submit button</li>
+<td>Review appear on object page</td>
+   </tr>
 
 
 
-
-
-
-
-<td>Shared post appear on user page</td>
+<tr>
+<td>18</td>
+    <td></td>
+    <td>Check that user can write review</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Click on Earn "price" USD button </li>
+<li>Click on "Reserve" button </li>
+<li>Repeat step 3</li>
+<li>Click on "Write review" button</li>
+<li>Repeat step 6</li>
+<li>Write text of review</li>
+<li>Clock on button"Ready to publish"</li>
+<li>Add Hashtag and click on checkbox</li>
+<li>Click on button publish</li>
+<li>Click on submit button</li>
+<td>Review appear on object page</td>
    </tr>
 
 
