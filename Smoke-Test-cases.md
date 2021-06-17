@@ -132,7 +132,7 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 <li>Click on create tab</li>
 <li>Click on "Trending" tab</li>
 <li>Click on like button</li>
-<li>>Choose worth of vote</li>
+<li>Choose worth of vote</li>
 <li>Click confirm</li>
 </ol></td>
 <td>Post liked</td>
@@ -218,8 +218,8 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 <li>Click "Following" button</li>
 <td>User unfollowed</td>
    </tr>
-<tr>
 
+<tr>
 <td>14</td>
     <td></td>
     <td>Check that user can write comments on posts</td>
@@ -229,11 +229,57 @@ Hivesigner password:  qMshsG6qBz2TVB3nTR1iaocHYekuMSbm
 </ol> </td>
     <td><ol>
 <li>Click on trending tab</li>
-<li>Enter some text into field</li>
+<li>Enter some text into comment field</li>
 <li>Click on send button</li>
 <td>Sent comment appear under post</td>
-
    </tr>
+
+<tr>
+<td>15/16</td>
+    <td></td>
+    <td>Check that user can share content on facebook/twitter</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User registered in twitter/facebook</li>
+</ol> </td>
+    <td><ol>
+<li>Click on trending tab</li>
+<li>Click on "ellipsis" button</li>
+<li>Click on "Share to Twitter/Facebook"</li>
+<li>Click on Tweet/Send button</li>
+
+<td>Shared post appear on user page</td>
+   </tr>
+<tr>
+<td>17</td>
+    <td></td>
+    <td>Check that user can write review</td>
+    <td> <ol>
+<li>REWARDS page opened</li>
+<li>User authorized</li>
+</ol> </td>
+    <td><ol>
+<li>Click on All tab</li>
+<li>Click on Earn "price" USD button </li>
+<li>Click on "Reserve" button </li>
+<li>Repeat step 3</li>
+<li>Click on "Write review" button</li>
+<li>Repeat step 6</li>
+<li>Write text of review</li>
+<li>Clock on button"Ready to publish"</li>
+<li>Add Hashtag and click on checkbox</li>
+<li>Click on button publish</li>
+<li>Click on submit button</li>
+
+
+
+
+
+
+
+<td>Shared post appear on user page</td>
+   </tr>
+
 
 
 
