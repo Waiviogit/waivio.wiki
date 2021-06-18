@@ -7,7 +7,7 @@
 
 <tr/>
 <tr>
-    <td>Check that user can log in as a hive user</td>
+    <td>Check that hive user can log in as a hive user</td>
     <td>1</td>
     <td></td>
 
@@ -19,8 +19,26 @@
 
 </tr>
 <tr>
-    <td>Check that user can log in as a guest</td>
+    <td>Check that google guest user can log out</td>
+    <td>2.1</td>
+    <td></td>
+
+</tr>
+<tr>
+    <td>Check that facebook guest user can log out</td>
+    <td>2.2</td>
+    <td></td>
+
+</tr>
+<tr>
+    <td>Check that user can log in as a google guest</td>
     <td>3</td>
+    <td></td>
+
+</tr>
+<tr>
+    <td>Check that user can log in as a google guest</td>
+    <td>3.1</td>
     <td></td>
 
 </tr>
@@ -55,12 +73,12 @@
 
 </tr>
 <tr>
-    <td>Check that user can flag post </td>
+    <td>Check that hive user can flag another hive user's post from its user`s page</td>
     <td>9</td>    <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can find objects</td>
+    <td>Check that user can find objects in search field in header</td>
     <td>10</td>    <td></td>
 
 </tr>
@@ -100,7 +118,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can write review</td>
+    <td>Check that hive user who reserved company and fit the requirements can write review</td>
     <td>18</td>    <td></td>
 
 </tr>
