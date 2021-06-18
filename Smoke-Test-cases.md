@@ -428,7 +428,7 @@
 <tr>
 <td>21</td>
     <td></td>
-    <td>Check that user can see objects on a map</td>
+    <td>Check that hive user can see all objects on a map on reward page, all tab</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
