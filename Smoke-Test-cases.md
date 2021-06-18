@@ -193,7 +193,7 @@
 <tr>
 <td>10</td>
     <td></td>
-    <td>Check user can that find objects</td>
+    <td>Check that user can find objects in search field in header</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 <li>User authorized</li>
@@ -273,21 +273,42 @@
    </tr>
 
 <tr>
-<td>15/16</td>
+<td>15</td>
     <td></td>
-    <td>Check that user can reblog content on facebook/twitter</td>
+    <td>Check that user can reblog content on facebook</td>
     <td> <ol>
 <li>MY FEED page opened</li>
-<li>User registered in twitter/facebook</li>
+<li>User registered in facebook</li>
 </ol> </td>
     <td><ol>
 <li>Click on trending tab</li>
+<li>Find review post </li>
 <li>Click on "ellipsis" button</li>
-<li>Click on "Share to Twitter/Facebook"</li>
-<li>Click on Tweet/Send button</li>
+<li>Click on "Share to Facebook"</li>
+<li>Click on Send button</li>
 
 <td>Shared post appear on user page</td>
    </tr>
+
+<tr>
+<td>16</td>
+    <td></td>
+    <td>Check that user can reblog content on twitter</td>
+    <td> <ol>
+<li>MY FEED page opened</li>
+<li>User registered in twitter</li>
+</ol> </td>
+    <td><ol>
+<li>Click on trending tab</li>
+<li>Find review post </li>
+<li>Click on "ellipsis" button</li>
+<li>Click on "Share to twiter"</li>
+<li>Click on Send button</li>
+
+<td>Shared post appear on user page</td>
+   </tr>
+
+
 <tr>
 <td>17</td>
     <td></td>
@@ -316,7 +337,7 @@
 <tr>
 <td>18</td>
     <td></td>
-    <td>Check that hive user can write review</td>
+    <td>Check that hive user who reserved company and fit the requirements can write review</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
@@ -338,7 +359,7 @@
 <tr>
 <td>18.1</td>
     <td></td>
-    <td>Check that guest user can write review</td>
+    <td>Check that guest user who reserved company and fit the requirements can write review</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized through google/twitter</li>
