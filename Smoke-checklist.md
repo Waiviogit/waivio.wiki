@@ -118,8 +118,12 @@
 
 </tr>
 <tr>
-    <td>Check that hive user who reserved company and fit the requirements can write review</td>
+    <td>Check that guest user who reserved company and fit the requirements can write review</td>
     <td>18</td>    <td></td>
+</tr>
+<tr>
+    <td>Check that hive user who reserved company and fit the requirements can write review</td>
+    <td>18.1</td>    <td></td>
 
 </tr>
 <tr>
