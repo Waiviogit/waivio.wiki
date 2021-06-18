@@ -312,7 +312,7 @@
 <tr>
 <td>17</td>
     <td></td>
-    <td>Check that user can write review</td>
+    <td>Check that hive user can reblog review posts from object's pages</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
