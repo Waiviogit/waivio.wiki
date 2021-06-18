@@ -443,7 +443,7 @@
 <tr>
 <td>22</td>
     <td></td>
-    <td>Check that user can change content language</td>
+    <td>Check that hive user can change interface language in settings</td>
     <td> <ol>
 <li>My Feed page opened</li>
 </ol> </td>
@@ -457,7 +457,7 @@
 <tr>
 <td>23</td>
     <td></td>
-    <td>Check that user can change interface language</td>
+    <td>Check that hive user can change content language</td>
     <td> <ol>
 <li>My Feed page opened</li>
 </ol> </td>
@@ -473,7 +473,7 @@
 <tr>
 <td>24</td>
     <td></td>
-    <td>Check that user can block another user</td>
+    <td>Check that hive user can block another hive user in settings</td>
     <td> <ol>
 <li>Rewards page opened</li>
 <li>User authorized</li>
@@ -489,7 +489,7 @@
 <tr>
 <td>25</td>
     <td></td>
-    <td>Check that user can add post to bookmarks</td>
+    <td>Check that hive user can add review post to bookmarks from feed list</td>
     <td> <ol>
 <li>My Feed page opened</li>
 <li>User authorized</li>
