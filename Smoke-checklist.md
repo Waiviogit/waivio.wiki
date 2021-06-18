@@ -83,7 +83,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can sort feeds </td>
+    <td>Check that user can filter feeds</td>
     <td>11</td>    <td></td>
 
 </tr>
@@ -132,7 +132,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can create report</td>
+    <td>Check that user can create report in reports - rewards tab </td>
     <td>20</td>    <td></td>
 
 </tr>
