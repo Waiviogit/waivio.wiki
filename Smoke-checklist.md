@@ -13,7 +13,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can log out</td>
+    <td>Check that hive user can log out</td>
     <td>2</td>
     <td></td>
 
@@ -37,13 +37,13 @@
 
 </tr>
 <tr>
-    <td>Check that user can log in as a google guest</td>
+    <td>Check that user can log in as a facebook guest</td>
     <td>3.1</td>
     <td></td>
 
 </tr>
 <tr>
-    <td>Check that user can see feeds on my feeds page </td>
+    <td>Check that hive user can see feeds on my feeds page </td>
     <td>4</td>
     <td></td>
 
@@ -55,7 +55,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can create site</td>
+    <td>Check that hive user can create site</td>
     <td>6</td>
     <td></td>
 
@@ -127,7 +127,7 @@
 
 </tr>
 <tr>
-    <td>Check that user can pay for review</td>
+    <td>Check that sponsor can pay for review</td>
     <td>19</td>    <td></td>
 
 </tr>
@@ -153,7 +153,7 @@
 
 </tr>
 <tr>
-    <td>Check that hive user can block another hive user in settings</td>
+    <td>Check that hive user can add another hive user to blacklist in settings</td>
     <td>24</td>    <td></td>
 
 </tr>
