@@ -126,7 +126,7 @@
 <tr>
 <td>6</td>
     <td></td>
-    <td>Check that user can create website</td>
+    <td>Check that hive user can create website</td>
     <td> <ol>
 <li>Tools page opened</li>
 <li>Hive user authorized</li>
@@ -208,7 +208,7 @@
 <tr>
 <td>11</td>
     <td></td>
-    <td>Check that user can sort feeds	</td>
+    <td>Check that user can filter feeds	</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 </ol> </td>
@@ -221,7 +221,7 @@
 <li>Look through on the page</li>
 
 </ol></td>
-<td>Content on a page depend on kind of selected sort</td>
+<td>Content on a page depend on kind of selected filter</td>
    </tr>
 
 
@@ -382,7 +382,7 @@
 <tr>
 <td>19</td>
     <td></td>
-    <td>Check that user can pay for review</td>
+    <td>Check that sponsor can pay for review</td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
@@ -399,7 +399,7 @@
 <tr>
 <td>20</td>
     <td></td>
-    <td>Check that user can create report</td>
+    <td>Check that user can create report in reports - rewards tab  </td>
     <td> <ol>
 <li>REWARDS page opened</li>
 <li>User authorized</li>
@@ -409,20 +409,6 @@
 <li>Fill Sponsor field </li>
 <li>Click "Submit" button</li>
 <td>Appear list of sponsors transactions</td>
-   </tr>
-
-<tr>
-<td>20</td>
-    <td></td>
-    <td>Check that user can see objects on a map</td>
-    <td> <ol>
-<li>REWARDS page opened</li>
-<li>User authorized</li>
-</ol> </td>
-    <td><ol>
-<li>Click on All tab</li>
-<li>Pay attention on a map</li>
-<td>There are objects on a map</td>
    </tr>
 
 <tr>
@@ -473,7 +459,7 @@
 <tr>
 <td>24</td>
     <td></td>
-    <td>Check that hive user can block another hive user in settings</td>
+    <td>Check that hive user can add another hive user to blacklist in settings</td>
     <td> <ol>
 <li>Rewards page opened</li>
 <li>User authorized</li>
