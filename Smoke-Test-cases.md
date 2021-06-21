@@ -14,16 +14,13 @@
     <td> <ol>
 <li>Hive autorization page opened</li>
 <li>User {user} registered </li>
-
 </ol> </td>
-    <td><ol>
+<td><ol>
 <li>Fill every fields with {user} credentials </li>
 <li>Click button "login"</li>
     <td>{user} authorized, opened MY FEED page</td>
    </tr>
-
 <tr>
-
 <td>2</td>
     <td></td>
     <td>Check that hive user can log out</td>
@@ -34,8 +31,7 @@
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
     <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
-   </tr>
-
+</tr>
 <td>2.1</td>
     <td></td>
     <td>Check that google guest user can log out</td>
@@ -46,7 +42,7 @@
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
     <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
-   </tr>
+</tr>
 <tr >
 <td>2.2</td>
     <td></td>
@@ -58,10 +54,7 @@
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
     <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
-   </tr>
-
-
-
+</tr>
 <tr>
 <td>3</td>
     <td></td>
@@ -76,9 +69,8 @@
 <li>Enter registered credentials</li>
 </ol></td>
 <td>User authorized, opened MY FEED page</td>
-   </tr>
+</tr>
 <tr>
-
 <td>3.1</td>
     <td></td>
     <td>Check that user can log in as a facebook guest</td>
@@ -92,8 +84,7 @@
 <li>Enter registered credentials</li>
 </ol></td>
 <td>User authorized, opened MY FEED page</td>
-   </tr>
-
+</tr>
 <tr>
 <td>4</td>
     <td></td>
@@ -106,8 +97,7 @@
 <li>Pay attention on MY FEED page</li>
 </ol></td>
 <td>The are feeds list on a page, with posts and reviews</td>
-   </tr>
-
+</tr>
 <tr>
 <td>5</td>
     <td></td>
@@ -122,7 +112,6 @@
 </ol></td>
 <td>Campaign created with status pending, opened "Manage" tab </td>
    </tr>
-
 <tr>
 <td>6</td>
     <td></td>
@@ -136,8 +125,7 @@
 <li>Fill every required field and click "Create new website"</li>
 </ol></td>
 <td>Website created with status "pending, opened configuration tab" </td>
-   </tr>
-
+</tr>
 <tr>
 <td>7</td>
     <td></td>
@@ -156,8 +144,7 @@
 <li>Click "approve" on confirm transaction page</li>
 </ol></td>
 <td>Appear notification "Your transaction is on the way! Here is the ID of the transaction:"ID"" </td>
-   </tr>
-
+</tr>
 <tr>
 <td>8</td>
     <td></td>
@@ -174,8 +161,7 @@
 <li>Click confirm</li>
 </ol></td>
 <td>Post liked</td>
-   </tr>
-
+</tr>
 <tr>
 <td>9</td>
     <td></td>
@@ -189,7 +175,7 @@
 <li>Click on ellipsis</li>
 </o>Choose flag</td>
 <td>Post disliked and appear unflag button</td>
-   </tr>
+</tr>
 <tr>
 <td>10</td>
     <td></td>
@@ -203,8 +189,7 @@
 <li>Enter text in search field </li>
 </ol></td>
 <td>Appeared dropdown with results of search</td>
-   </tr>
-
+</tr>
 <tr>
 <td>11</td>
     <td></td>
@@ -219,14 +204,9 @@
 <li>Look through on the page</li>
 <li>Repeat step 1 with "New" tab</li>
 <li>Look through on the page</li>
-
 </ol></td>
 <td>Content on a page depend on kind of selected filter</td>
-   </tr>
-
-
-
-
+</tr>
 <tr>
 <td>12</td>
     <td></td>
@@ -239,9 +219,7 @@
 <li>Open user page</li>
 <li>Click "Follow" button</li>
 <td>User following</td>
-   </tr>
-
-
+</tr>
 <tr>
 <td>13</td>
     <td></td>
@@ -255,8 +233,7 @@
 <li>Open followed user`s page</li>
 <li>Click "Following" button</li>
 <td>User unfollowed</td>
-   </tr>
-
+</tr>
 <tr>
 <td>14</td>
     <td></td>
@@ -270,8 +247,7 @@
 <li>Enter some text into comment field</li>
 <li>Click on send button</li>
 <td>Sent comment appear under post</td>
-   </tr>
-
+</tr>
 <tr>
 <td>15</td>
     <td></td>
@@ -286,10 +262,8 @@
 <li>Click on "ellipsis" button</li>
 <li>Click on "Share to Facebook"</li>
 <li>Click on Send button</li>
-
 <td>Shared post appear on user page</td>
-   </tr>
-
+</tr>
 <tr>
 <td>16</td>
     <td></td>
@@ -304,11 +278,8 @@
 <li>Click on "ellipsis" button</li>
 <li>Click on "Share to twiter"</li>
 <li>Click on Send button</li>
-
 <td>Shared post appear on user page</td>
-   </tr>
-
-
+</tr>
 <tr>
 <td>17</td>
     <td></td>
@@ -330,10 +301,7 @@
 <li>Click on button publish</li>
 <li>Click on submit button</li>
 <td>Review appear on object page</td>
-   </tr>
-
-
-
+</tr>
 <tr>
 <td>18</td>
     <td></td>
@@ -355,7 +323,7 @@
 <li>Click on button publish</li>
 <li>Click on submit button</li>
 <td>Review appear on object page</td>
-   </tr>
+</tr>
 <tr>
 <td>18.1</td>
     <td></td>
@@ -377,8 +345,7 @@
 <li>Click on button publish</li>
 <li>Click on submit button</li>
 <td>Review appear on object page</td>
-   </tr>
-
+</tr>
 <tr>
 <td>19</td>
     <td></td>
@@ -439,7 +406,7 @@
 <li>Enter in field "Content language preferences" needed language</li>
 <li>Click "save" button</li>
 <td>language appear in a field</td> 
-   </tr>
+</tr>
 <tr>
 <td>23</td>
     <td></td>
@@ -454,8 +421,7 @@
 <li>Click on needed language</li>
 <li>Click "save" button</li>
 <td>language appear in a field, interface translated</td> 
-   </tr>
-
+</tr>
 <tr>
 <td>24</td>
     <td></td>
@@ -463,15 +429,13 @@
     <td> <ol>
 <li>Rewards page opened</li>
 <li>User authorized</li>
-
 </ol> </td>
-    <td><ol>
+<td><ol>
 <li>click on Blacklist tab </li>
 <li>Enter in "Add user to the blacklist" field name of user </li>
 <li>Click on add button</li>
 <td>User added to blacklist</td> 
-   </tr>
-
+</tr>
 <tr>
 <td>25</td>
     <td></td>
@@ -479,12 +443,11 @@
     <td> <ol>
 <li>My Feed page opened</li>
 <li>User authorized</li>
-
 </ol> </td>
-    <td><ol>
+<td><ol>
 <li>Click on Trending tab  </li>
 <li>Clisk on "ellipsis" button</li>
 <li>Click add to bookmarks</li>
 <td>Post is added to bookmarks</td> 
-   </tr>
+</tr>
 </table>
