@@ -13,13 +13,13 @@
     <td>Check that user can log in as a hive user</td>
     <td> <ol>
 <li>Hive autorization page opened</li>
-<li>User waiviotest registered </li>
+<li>User {user} registered </li>
 
 </ol> </td>
     <td><ol>
-<li>Fill every fields with waiviotest credentials </li>
+<li>Fill every fields with {user} credentials </li>
 <li>Click button "login"</li>
-    <td>User authorized, opened MY FEED page</td>
+    <td>{user} authorized, opened MY FEED page</td>
    </tr>
 
 <tr>
