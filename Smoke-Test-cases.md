@@ -475,7 +475,7 @@
 <tr>
 <td>25</td>
     <td></td>
-    <td>Check that hive user can add review post to bookmarks from feed list</td>
+    <td>Check that hive user can add review post to bookmarks from feed</td>
     <td> <ol>
 <li>My Feed page opened</li>
 <li>User authorized</li>
