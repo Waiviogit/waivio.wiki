@@ -152,6 +152,7 @@
     <td> <ol>
 <li>User authorized</li>
 <li>MY FEED page opened</li>
+<li>There are posts on a page</li>
 <li>User has hive power in wallet</li>
 </ol> </td>
     <td><ol>
