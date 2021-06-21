@@ -84,7 +84,7 @@
     <td>Check that user can log in as a facebook guest</td>
     <td> <ol>
 <li>MY FEED page opened</li>
-<li>User registered in twitter</li>
+<li>User registered in facebook</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header</li>
