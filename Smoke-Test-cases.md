@@ -218,6 +218,7 @@
     <td><ol>
 <li>Open user page</li>
 <li>Click "Follow" button</li>
+<li>Refresh page</li>
 <td>User following</td>
 </tr>
 <tr>
@@ -232,6 +233,7 @@
     <td><ol>
 <li>Open followed user`s page</li>
 <li>Click "Following" button</li>
+<li>Refresh page</li>
 <td>User unfollowed</td>
 </tr>
 <tr>
