@@ -186,9 +186,9 @@
 </ol> </td>
     <td><ol>
 <li>Click on search field in header</li>
-<li>Enter text in search field </li>
+<li>Enter {objectName} in search field </li>
 </ol></td>
-<td>Appeared dropdown with results of search</td>
+<td>Appeared dropdown with results of search with {objectName}</td>
 </tr>
 <tr>
 <td>11</td>
