@@ -19,20 +19,14 @@
 
 </tr>
 <tr>
-    <td>Check that google guest user can log out</td>
-    <td>2.1</td>
-    <td></td>
-
-</tr>
-<tr>
-    <td>Check that facebook guest user can log out</td>
-    <td>2.2</td>
-    <td></td>
-
-</tr>
-<tr>
     <td>Check that user can log in as a google guest</td>
     <td>3</td>
+    <td></td>
+
+</tr>
+<tr>
+    <td>Check that google guest user can log out</td>
+    <td>2.1</td>
     <td></td>
 
 </tr>
@@ -40,8 +34,15 @@
     <td>Check that user can log in as a facebook guest</td>
     <td>3.1</td>
     <td></td>
+</tr>
+<tr>
+    <td>Check that facebook guest user can log out</td>
+    <td>2.2</td>
+    <td></td>
 
 </tr>
+
+
 <tr>
     <td>Check that hive user can see feeds on my feeds page </td>
     <td>4</td>
@@ -158,23 +159,8 @@
 
 </tr>
 <tr>
-    <td>Check that hive user can add review post  to bookmarks from feed list</td>
+    <td>Check that hive user can add review post  to bookmarks from feed </td>
     <td>25</td>     <td></td>
 
 </tr>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </table>
