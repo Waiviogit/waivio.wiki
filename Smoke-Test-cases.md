@@ -110,7 +110,7 @@
 <li>Click on create tab</li>
 <li>Fill every required field and click "Create"</li>
 </ol></td>
-<td>Campaign created with status pending, opened "Manage" tab </td>
+<td>Campaign created with status "pending", opened "Manage" tab </td>
    </tr>
 <tr>
 <td>6</td>
@@ -124,7 +124,7 @@
 <li>Click on create tab</li>
 <li>Fill every required field and click "Create new website"</li>
 </ol></td>
-<td>Website created with status "pending, opened configuration tab" </td>
+<td>Website created with status "pending", opened configuration tab" </td>
 </tr>
 <tr>
 <td>7</td>
@@ -246,6 +246,7 @@
 <li>Open hive user`s page</li>
 <li>Enter some text into comment field</li>
 <li>Click on send button</li>
+<li>Refresh the page</li>
 <td>Sent comment appear under post</td>
 </tr>
 <tr>
