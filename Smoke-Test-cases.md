@@ -403,9 +403,10 @@
     <td><ol>
 <li>Click on dropdown in header </li>
 <li>Choose Setting</li>
-<li>Enter in field "Content language preferences" needed language</li>
+<li>Click on Interface language dropdown</li>
+<li>Click on needed language</li>
 <li>Click "save" button</li>
-<td>language appear in a field</td> 
+<td>language appear in a field, interface translated</td> 
 </tr>
 <tr>
 <td>23</td>
@@ -418,15 +419,15 @@
     <td><ol>
 <li>Click on dropdown in header </li>
 <li>Choose Setting</li>
-<li>Click on Interface language dropdown</li>
-<li>Click on needed language</li>
+<li>Enter in field "Content language preferences" needed language</li>
 <li>Click "save" button</li>
-<td>language appear in a field, interface translated</td> 
+<td>language appear in a field</td> 
+
 </tr>
 <tr>
 <td>24</td>
     <td></td>
-    <td>Check that hive user can add another hive user to blacklist in settings</td>
+    <td>Check that hive user can add another hive user to blacklist</td>
     <td> <ol>
 <li>User authorized</li>
 <li>Rewards page opened</li>
