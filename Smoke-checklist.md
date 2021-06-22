@@ -141,7 +141,7 @@
 </tr>
 <tr>
     <td>24</td> 
-    <td>Check that hive user can add another hive user to blacklist in settings</td>
+    <td>Check that hive user can add another hive user to blacklist</td>
     <td></td>
 </tr>
 <tr>
