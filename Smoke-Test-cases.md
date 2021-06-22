@@ -135,7 +135,7 @@
 <li>Profile page opened</li>
 </ol> </td>
     <td><ol>
-<li>Click on wallet tab</li>
+<li>Click on "wallet" tab</li>
 <li>Click on "transfer" button</li>
 <li>Fill the form in opened modal window</li>
 <li>Click "continue button"</li>
@@ -173,8 +173,8 @@
 <li>User has liked post</li>
 </ol> </td>
     <td><ol>
-<li>Click on ellipsis</li>
-</o>Choose flag</td>
+<li>Click on "3 dots"</li>
+</o>Click "Flag post"</td>
 <td>Post disliked and appear unflag button</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <tr>
 <td>11</td>
     <td></td>
-    <td>Check that user can filter feeds	</td>
+    <td>Check that user can filter feeds by "Trending"/"Hot"/"New"</td>
     <td> <ol>
 <li>MY FEED page opened</li>
 </ol> </td>
@@ -255,7 +255,7 @@
 <tr>
 <td>15</td>
     <td></td>
-    <td>Check that user can reblog content on facebook</td>
+    <td>Check that user can share content on facebook</td>
     <td> <ol>
 <li>User registered in facebook</li>
 <li>MY FEED page opened</li>
@@ -263,10 +263,10 @@
     <td><ol>
 <li>Click on trending tab</li>
 <li>Find review post </li>
-<li>Click on "ellipsis" button</li>
+<li>Click on "3 dots" button</li>
 <li>Click on "Share to Facebook"</li>
 <li>Click on Send button</li>
-<td>Shared post appear on user page</td>
+<td>Shared post appear on user page on facebook</td>
 </tr>
 <tr>
 <td>16</td>
@@ -279,10 +279,10 @@
     <td><ol>
 <li>Click on trending tab</li>
 <li>Find review post </li>
-<li>Click on "ellipsis" button</li>
+<li>Click on "3 dots" button</li>
 <li>Click on "Share to twiter"</li>
 <li>Click on Send button</li>
-<td>Shared post appear on user page</td>
+<td>Shared post appear on user page on twitter</td>
 </tr>
 <tr>
 <td>17</td>
@@ -300,7 +300,7 @@
 <li>Click on "Write review" button</li>
 <li>Repeat step 6</li>
 <li>Write text of review</li>
-<li>Clock on button"Ready to publish"</li>
+<li>Click on button"Ready to publish"</li>
 <li>Add Hashtag and click on checkbox</li>
 <li>Click on button publish</li>
 <li>Click on submit button</li>
@@ -322,11 +322,10 @@
 <li>Click on "Write review" button</li>
 <li>Repeat step 6</li>
 <li>Write text of review</li>
-<li>Clock on button"Ready to publish"</li>
-<li>Add Hashtag and click on checkbox</li>
+<li>Click on button"Ready to publish"</li>
 <li>Click on button publish</li>
 <li>Click on submit button</li>
-<td>Review appear on object page</td>
+<td>User wrote review for a company</td>
 </tr>
 <tr>
 <td>18.1</td>
@@ -344,11 +343,10 @@
 <li>Click on "Write review" button</li>
 <li>Repeat step 6</li>
 <li>Write text of review</li>
-<li>Clock on button"Ready to publish"</li>
-<li>Add Hashtag and click on checkbox</li>
+<li>Click on button"Ready to publish"</li>
 <li>Click on button publish</li>
 <li>Click on submit button</li>
-<td>Review appear on object page</td>
+<td>User wrote review for a company</td>
 </tr>
 <tr>
 <td>19</td>
@@ -449,7 +447,7 @@
 </ol> </td>
 <td><ol>
 <li>Click on Trending tab  </li>
-<li>Clisk on "ellipsis" button</li>
+<li>Clisk on "3 dots" button</li>
 <li>Click add to bookmarks</li>
 <td>Post is added to bookmarks</td> 
 </tr>
