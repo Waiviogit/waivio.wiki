@@ -18,7 +18,7 @@
 <td><ol>
 <li>Fill every fields with {user} credentials </li>
 <li>Click button "login"</li>
-    <td>{user} authorized, opened MY FEED page</td>
+    <td>{user} authorized, opened "MY FEED" page</td>
 </tr>
 <tr>
 <td>2</td>
@@ -30,7 +30,7 @@
     <td><ol>
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
-    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+    <td>User unauthorized,appear "MY FEED" page(unauthorized view)</td>
 </tr>
 <td>2.1</td>
     <td></td>
@@ -41,7 +41,7 @@
     <td><ol>
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
-    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+    <td>User unauthorized,appear "MY FEED" page(unauthorized view)</td>
 </tr>
 <tr >
 <td>2.2</td>
@@ -53,7 +53,7 @@
     <td><ol>
 <li>Click on dropdown in header</li>
 <li>Click on button logout</li>
-    <td>User unauthorized,appear MY FEED page(unauthorized view)</td>
+    <td>User unauthorized,appear "MY FEED" page(unauthorized view)</td>
 </tr>
 <tr>
 <td>3</td>
@@ -68,7 +68,7 @@
 <li>Choose google</li>
 <li>Enter registered credentials</li>
 </ol></td>
-<td>User authorized, opened MY FEED page</td>
+<td>User authorized, opened "MY FEED" page</td>
 </tr>
 <tr>
 <td>3.1</td>
@@ -76,25 +76,25 @@
     <td>Check that user can log in as a facebook guest</td>
     <td> <ol>
 <li>User registered in facebook</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header</li>
 <li>Choose facebook</li>
 <li>Enter registered credentials</li>
 </ol></td>
-<td>User authorized, opened MY FEED page</td>
+<td>User authorized, opened "MY FEED" page</td>
 </tr>
 <tr>
 <td>4</td>
     <td></td>
-    <td>Check that user can see feeds on my feeds page</td>
+    <td>Check that user can see feeds on "MY FEED" page</td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
-<li>Pay attention on MY FEED page</li>
+<li>Pay attention on "MY FEED" page</li>
 </ol></td>
 <td>The are feeds list on a page, with posts and reviews</td>
 </tr>
@@ -151,7 +151,7 @@
     <td>Check that hive user can like post of another hive user from its user`s page</td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 <li>There are posts on a page</li>
 <li>User has hive power in wallet</li>
 </ol> </td>
@@ -169,7 +169,7 @@
     <td>Check that hive user can flag another hive user's post from its user`s page</td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 <li>User has liked post</li>
 </ol> </td>
     <td><ol>
@@ -183,7 +183,7 @@
     <td>Check that user can find objects in search field in header</td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on search field in header</li>
@@ -196,7 +196,7 @@
     <td></td>
     <td>Check that user can filter feeds by "Trending"/"Hot"/"New"</td>
     <td> <ol>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on "Trending" tab </li>
@@ -214,7 +214,7 @@
     <td>Check that hive user can follow another hive user from it's user page </td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Open user page</li>
@@ -228,7 +228,7 @@
     <td>Check that hive user can unfollow another hive user from it's user page </td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 <li>User followed another user</li>
 </ol> </td>
     <td><ol>
@@ -243,7 +243,7 @@
     <td>Check that hive user can write comments on review posts on author page </td>
     <td> <ol>
 <li>User authorized</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Open hive user`s page</li>
@@ -258,7 +258,7 @@
     <td>Check that user can share content on facebook</td>
     <td> <ol>
 <li>User registered in facebook</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on trending tab</li>
@@ -274,7 +274,7 @@
     <td>Check that user can reblog content on twitter</td>
     <td> <ol>
 <li>User registered in twitter</li>
-<li>MY FEED page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on trending tab</li>
@@ -398,7 +398,7 @@
     <td>Check that hive user can change interface language in settings</td>
     <td> <ol>
 <li>Hive user authorized</li>
-<li>My Feed page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header </li>
@@ -413,7 +413,7 @@
     <td>Check that hive user can change content language</td>
     <td> <ol>
 <li>Hive user authorized</li>
-<li>My Feed page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header </li>
@@ -443,7 +443,7 @@
     <td>Check that hive user can add review post to bookmarks from feed</td>
     <td> <ol>
 <li>User authorized</li>
-<li>My Feed page opened</li>
+<li>"MY FEED" page opened</li>
 </ol> </td>
 <td><ol>
 <li>Click on Trending tab  </li>
