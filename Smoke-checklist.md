@@ -9,7 +9,7 @@
 <tr>
     <td>Check that hive user can log in as a hive user</td>
     <td>1</td>
-    <td></td>
+    <td> </td>
 
 </tr>
 <tr>
