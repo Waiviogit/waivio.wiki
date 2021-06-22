@@ -175,7 +175,7 @@
     <td><ol>
 <li>Click on "3 dots"</li>
 </o>Click "Flag post"</td>
-<td>Post disliked and appear unflag button</td>
+<td>Post flaged and appear unflag button</td>
 </tr>
 <tr>
 <td>10</td>
