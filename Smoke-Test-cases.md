@@ -354,7 +354,8 @@
     <td>Check that sponsor can pay for review</td>
     <td> <ol>
 <li>User authorized</li>
-<li>REWARDS page opened</li>
+<li>Sponsor created campaign</li>
+<li>Sponsor received review</li>
 </ol> </td>
     <td><ol>
 <li>Click on payables tab</li>
