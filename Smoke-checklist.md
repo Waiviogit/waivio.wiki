@@ -141,7 +141,7 @@
 </tr>
 <tr>
     <td>28</td> 
-    <td>Check that hive user can add another hive user to blacklist</td>
+    <td>Check that hive user can add another hive user to blacklist in rewards tab</td>
     <td></td>
 </tr>
 <tr>
