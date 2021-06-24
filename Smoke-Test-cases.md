@@ -194,17 +194,20 @@
 <tr>
 <td>14</td>
     <td></td>
-    <td>Check that user can filter feeds by "Trending"/"Hot"/"New"</td>
+    <td>Check that user can see content in "Trending"/"Hot"/"New"</td>
     <td> <ol>
 <li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on "Trending" tab </li>
 <li>Look through on the page</li>
+<li>The posts filtered by amount of payout</li>
 <li>Repeat step 1 with "Hot" tab</li>
 <li>Look through on the page</li>
+<li>The posts filtered by amount of comments</li>
 <li>Repeat step 1 with "New" tab</li>
 <li>Look through on the page</li>
+<li>The posts filtered by time of adding</li>
 </ol></td>
 <td>Content on a page depend on kind of selected filter</td>
 </tr>
