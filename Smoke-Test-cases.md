@@ -192,27 +192,49 @@
 <td>Appeared dropdown with results of search with {objectName}</td>
 </tr>
 <tr>
+
+
+
 <td>14</td>
     <td></td>
-    <td>Check that user can see content in "Trending"/"Hot"/"New"</td>
+    <td>Check that user can see content in "Trending" tab</td>
     <td> <ol>
 <li>"MY FEED" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on "Trending" tab </li>
 <li>Look through on the page</li>
-<li>The posts filtered by amount of payout</li>
-<li>Repeat step 1 with "Hot" tab</li>
-<li>Look through on the page</li>
-<li>The posts filtered by amount of comments</li>
-<li>Repeat step 1 with "New" tab</li>
-<li>Look through on the page</li>
-<li>The posts filtered by time of adding</li>
-</ol></td>
-<td>Content on a page depend on kind of selected filter</td>
+<td>The posts filtered by amount of payout</td>
 </tr>
-<tr>
+
+
 <td>15</td>
+    <td></td>
+    <td>Check that user can see content in "Hot" tab</td>
+    <td> <ol>
+<li>"MY FEED" page opened</li>
+</ol> </td>
+    <td><ol>
+<li>Click on "Hot" tab </li>
+<li>Look through on the page</li>
+<td>The posts filtered by amount of comments</td>
+</tr>
+
+<tr>
+<td>16</td>
+    <td></td>
+    <td>Check that user can see content in "New" tab</td>
+    <td> <ol>
+<li>"MY FEED" page opened</li>
+</ol> </td>
+    <td><ol>
+<li>Click on "New" tab </li>
+<li>Look through on the page</li>
+<td>The posts filtered by time of adding</td>
+</tr>
+
+<tr>
+<td>17</td>
     <td></td>
     <td>Check that hive user can follow another hive user from it's user page </td>
     <td> <ol>
@@ -226,7 +248,7 @@
 <td>User following</td>
 </tr>
 <tr>
-<td>16</td>
+<td>18</td>
     <td></td>
     <td>Check that hive user can unfollow another hive user from it's user page </td>
     <td> <ol>
@@ -241,7 +263,7 @@
 <td>User unfollowed</td>
 </tr>
 <tr>
-<td>17</td>
+<td>19</td>
     <td></td>
     <td>Check that hive user can write comments on review posts on author page </td>
     <td> <ol>
@@ -256,7 +278,7 @@
 <td>Sent comment appear under post</td>
 </tr>
 <tr>
-<td>18</td>
+<td>20</td>
     <td></td>
     <td>Check that user can share content on facebook</td>
     <td> <ol>
@@ -272,7 +294,7 @@
 <td>Shared post appear on user page on facebook</td>
 </tr>
 <tr>
-<td>19</td>
+<td>21</td>
     <td></td>
     <td>Check that user can reblog content on twitter</td>
     <td> <ol>
@@ -288,7 +310,7 @@
 <td>Shared post appear on user page on twitter</td>
 </tr>
 <tr>
-<td>20</td>
+<td>22</td>
     <td></td>
     <td>Check that hive user can reblog review posts from object's pages</td>
     <td> <ol>
@@ -310,7 +332,7 @@
 <td>Review appear on object page</td>
 </tr>
 <tr>
-<td>21</td>
+<td>23</td>
     <td></td>
     <td>Check that hive user who reserved company and fit the requirements can write review</td>
     <td> <ol>
@@ -331,7 +353,7 @@
 <td>User wrote review for a company</td>
 </tr>
 <tr>
-<td>22</td>
+<td>24</td>
     <td></td>
     <td>Check that guest user who reserved company and fit the requirements can write review</td>
     <td> <ol>
@@ -352,7 +374,7 @@
 <td>User wrote review for a company</td>
 </tr>
 <tr>
-<td>23</td>
+<td>25</td>
     <td></td>
     <td>Check that sponsor can pay for review</td>
     <td> <ol>
@@ -369,7 +391,7 @@
 <td>Author of review received HIVE</td>
    </tr>
 <tr>
-<td>24</td>
+<td>26</td>
     <td></td>
     <td>Check that user can create report in reports - rewards tab  </td>
     <td> <ol>
@@ -383,7 +405,7 @@
 <td>Appear list of sponsors transactions</td>
 </tr>
 <tr>  
-<td>25</td>
+<td>27</td>
     <td></td>
     <td>Check that hive user can see all objects on a map on reward page, all tab</td>
     <td> <ol>
@@ -396,7 +418,7 @@
 <td>There are objects on a map</td>
 </tr>
 <tr>
-<td>26</td>
+<td>28</td>
     <td></td>
     <td>Check that hive user can change interface language in settings</td>
     <td> <ol>
@@ -412,7 +434,7 @@
 <td>language appear in a field, interface translated</td> 
 </tr>
 <tr>
-<td>27</td>
+<td>29</td>
     <td></td>
     <td>Check that hive user can change content language</td>
     <td> <ol>
@@ -427,7 +449,7 @@
 <td>language appear in a field</td> 
 </tr>
 <tr>
-<td>28</td>
+<td>30</td>
     <td></td>
     <td>Check that hive user can add another hive user to blacklist in rewards tab</td>
     <td> <ol>
@@ -441,7 +463,7 @@
 <td>User added to blacklist</td> 
 </tr>
 <tr>
-<td>29</td>
+<td>31</td>
     <td></td>
     <td>Check that hive user can add review post to bookmarks from feed</td>
     <td> <ol>
