@@ -71,81 +71,92 @@
 </tr>
 <tr> 
    <td>14</td>  
-   <td>Check that user can filter feeds</td>
+   <td>Check that user can see content in "Trending" tab</td>
+   <td></td>
+</tr>
+<tr> 
+   <td>15</td>  
+   <td>Check that user can see content in "Hot" tab</td>
+   <td></td>
+</tr>
+
+<tr> 
+   <td>16</td>  
+   <td>Check that user can see content in "New" tab</td>
    <td></td>
 </tr>
 <tr>
-    <td>15</td>   
+    <td>17</td>   
     <td>Check that hive user can follow another hive user from it's user page </td>
     <td></td>
 </tr>
 <tr>
-    <td>16</td>
+    <td>18</td>
     <td>Check that hive user can unfollow another hive user from it's user page  </td>
     <td></td>
 </tr>
 <tr>
-    <td>17</td>  
+    <td>19</td>  
     <td>Check that hive user can write comments on review posts on author page </td>
     <td></td>
 </tr>
 <tr>
-    <td>18</td>  
+    <td>20</td>  
     <td>Check that user can share content on facebook </td>
     <td></td>
 </tr>
 <tr>
-    <td>19</td> 
+    <td>21</td> 
     <td>Check that user can share content on twitter </td>
     <td></td>
 </tr>
 <tr>
-    <td>20</td>  
+    <td>22</td>  
     <td>Check that hive user can reblog review posts from object's pages</td>
     <td></td>
 </tr>
 <tr>
-    <td>21</td>  
+    <td>23</td>  
     <td>Check that guest user who reserved company and fit the requirements can write review</td>
     <td></td>
 </tr>
 <tr>
-    <td>22</td>  
+    <td>24</td>  
     <td>Check that hive user who reserved company and fit the requirements can write review</td>
     <td></td>
 </tr>
 <tr>
-    <td>23</td> 
+    <td>25</td> 
     <td>Check that sponsor can pay for review</td>
     <td></td>
 </tr>
 <tr>
-    <td>24</td>  
+    <td>26</td>  
     <td>Check that user can create report in reports - rewards tab </td>
     <td></td>
 </tr>
 <tr>
-    <td>25</td> 
+    <td>27</td> 
     <td>Check that hive user can see all objects on a map on reward page, all tab</td>
     <td></td>
 </tr>
 <tr>
-    <td>26</td> 
+    <td>28</td> 
     <td>Check that hive user can change interface language in settings </td>
     <td></td>
 </tr>
 <tr>
-    <td>27</td>
+    <td>29</td>
     <td>Check that hive user can change content language</td>
     <td></td>
 </tr>
 <tr>
-    <td>28</td> 
+    <td>30</td> 
     <td>Check that hive user can add another hive user to blacklist in rewards tab</td>
     <td></td>
 </tr>
 <tr>
-    <td>29</td>     
+    <td>31</td>     
     <td>Check that hive user can add review post  to bookmarks from feed </td>
     <td></td>
 </tr>
