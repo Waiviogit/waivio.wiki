@@ -20,6 +20,13 @@
 
 ![](https://i.imgur.com/BdsBFBF.png)
 
+<p><b>Prompts:</b><ul>
+<li><p>"If multiple accounts are included in the report, transactions between the specified accounts are excluded from the totals calculations for withdrawals and deposits."</li>
+<li><p>"X) - Use this field to exclude an entry from the totals calculation."</li>
+<li><p>"Disclaimer: The information provided by this site, including financial reports, is provided on an ""as is"" basis with no guarantees of completeness, accuracy, usefulness or timeliness. Waivio Technologies Inc. assumes no responsibility or liability for any errors or omissions in the content of this site."</li>
+
+
+
 <p>"Calendar" button - open modal window  
 
 ![](https://i.imgur.com/GcawDE2.png)
@@ -88,7 +95,7 @@ Summary string - describe total amount of withdrew and deposit HIVe
 </tr>
 <tr>
 <td>+/-</td>
-<td><b>Type of transaction:</b> <p>W-withdraw; D-deposit</td>
+<td><b>Type of transaction:</b> <p>W-withdraw; D-deposit; Empty-inner transaction</td>
 </tr>
 <tr>
 <td>Account</td>
