@@ -353,7 +353,7 @@
 </ol> </td>
     <td><ol>
 <li>Click on All tab</li>
-<li>Click on Earn "price" USD button </li>
+<li>Click on Earn {price} USD button </li>
 <li>Click on "Reserve" button </li>
 <li>Repeat step 3</li>
 <li>Click on "Write review" button</li>
