@@ -16,27 +16,27 @@
 </tr>
 <tr>
     <td>3</td>
-    <td>Check that google guest user can log out</td>
-    <td></td>
-</tr>
-<tr>  
-    <td>4</td>
-    <td>Check that facebook guest user can log out</td>
-    <td></td>
-</tr>
-<tr>
-    <td>5</td>
     <td>Check that user can log in as a google guest</td>
     <td></td>
 </tr>
 <tr>
-    <td>6</td>
+    <td>4</td>
+    <td>Check that google guest user can log out</td>
+    <td></td>
+</tr>
+<tr>
+    <td>5</td>
     <td>Check that user can log in as a facebook guest</td>
+    <td></td>
+</tr>
+<tr>  
+    <td>6</td>
+    <td>Check that facebook guest user can log out</td>
     <td></td>
 </tr>
 <tr>
     <td>7</td>
-    <td>Check that hive user can see feeds on my feeds page </td>
+    <td>Check that user can see feeds on "MY FEED" page</td>
     <td></td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 </tr>
 <tr>    
     <td>9</td>
-    <td>Check that hive user can create site</td>
+    <td>Check that hive user can create website</td>
     <td></td>
 </tr>
 <tr>
@@ -102,17 +102,17 @@
 </tr>
 <tr>
     <td>20</td>  
-    <td>Check that user can share content on facebook </td>
+    <td>Check that user can share review posts on facebook </td>
     <td></td>
 </tr>
 <tr>
     <td>21</td> 
-    <td>Check that user can share content on twitter </td>
+    <td>Check that user can share review posts on twitter </td>
     <td></td>
 </tr>
 <tr>
     <td>22</td>  
-    <td>Check that hive user can reblog review posts from object's pages</td>
+    <td>Check that hive user can reblog review posts from object's page</td>
     <td></td>
 </tr>
 <tr>
@@ -132,7 +132,7 @@
 </tr>
 <tr>
     <td>26</td>  
-    <td>Check that user can create report in reports - rewards tab </td>
+    <td>Check that user can create report in rewards tab</td>
     <td></td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 </tr>
 <tr>
     <td>31</td>     
-    <td>Check that hive user can add review post  to bookmarks from feed </td>
+    <td>Check that hive user can add review post  to bookmarks from author page</td>
     <td></td>
 </tr>
 </table>
