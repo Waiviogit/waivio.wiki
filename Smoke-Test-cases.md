@@ -427,7 +427,7 @@
 <tr>
 <td>29</td>
     <td></td>
-    <td>Check that hive user can change content {language}</td>
+    <td>Check that hive user can change content language</td>
     <td> <ol>
 <li>Hive user authorized</li>
 <li>"MY FEED" page opened</li>
@@ -456,7 +456,7 @@
 <tr>
 <td>31</td>
     <td></td>
-    <td>Check that hive user can add review post to bookmarks from feed</td>
+    <td>Check that hive user can add review post  to bookmarks from author page</td>
     <td> <ol>
 <li>User authorized</li>
 <li>"HiveUser" page opened</li>
