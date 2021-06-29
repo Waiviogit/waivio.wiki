@@ -110,6 +110,6 @@ Summary string - describe total amount of withdrew and deposit HIVe
 </tr>
 <tr>
 <td>Memo</td>
-<td>Comments to action</td>
+<td>Comments to transaction</td>
 </tr>
     
