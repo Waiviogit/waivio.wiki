@@ -35,7 +35,7 @@
 <tr>
 <td>3</td>
     <td></td>
-    <td>Check that user can log in as a google guest</td>
+    <td>Check that the user can log in as a guest account via google</td>
     <td> <ol>
 <li>{User} registered in google</li>
 <li>MY FEED page opened</li>
@@ -49,7 +49,7 @@
 </tr>
 <td>4</td>
     <td></td>
-    <td>Check that google guest user can log out</td>
+    <td>Guest user authenticated via google can log out</td>
     <td> <ol>
 <li>Google user authorized</li>
 </ol> </td>
@@ -61,7 +61,7 @@
 <tr>
 <td>5</td>
     <td></td>
-    <td>Check that user can log in as a facebook guest</td>
+    <td>Check that the user can log in as a guest account via facebook</td>
     <td> <ol>
 <li>{User} registered in facebook</li>
 <li>"MY FEED" page opened</li>
@@ -76,7 +76,7 @@
 <tr >
 <td>6</td>
     <td></td>
-    <td>Check that facebook guest user can log out</td>
+    <td>Guest user authenticated via facebook can log out</td>
     <td> <ol>
 <li>Facebook user authorized</li>
 </ol> </td>
