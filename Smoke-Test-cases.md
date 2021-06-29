@@ -132,7 +132,7 @@
     <td>Check that hive user can transfer HIVE to another hive user</td>
     <td> <ol>
 <li>Hive user authorized</li>
-<li>Profile page opened</li>
+<li>"Profile" page opened</li>
 </ol> </td>
     <td><ol>
 <li>Click on "wallet" tab</li>
