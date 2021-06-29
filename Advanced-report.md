@@ -1,41 +1,115 @@
-Advanced reports - page where user can get extra information about it's own or anyone else account 
-Link "Back"- redirect to "Wallet" tab
-Required fields:
-Place holder - "Find users" 
-Accounts: - chose one or multiple accounts 
-Place holder - "select start date" 
-From: First date of report 
-Place holder - "select end date" 
-To: Last date of report
-Submit button 
+<p><b>Advanced reports - page where user can get extra information about it's own or anyone else account transactions</p></b>
+<p>Link "Back"- redirect to "Wallet" tab
+
+![](https://i.imgur.com/BY9g3pS.png)
+
+<p><b>Required fields:</b>
+
+![](https://i.imgur.com/Vbltq6X.png)
+
+<ul>
+<li>Accounts: - chose one or multiple accounts</li>
+<li>From: - First date of report</li>
+<li>To: - Last date of report</li></ul>
+<b>Placeholders:</b><ul>
+<li>"Accounts" filed - "Find users"</li>
+<li>"From" filed - "Select start date"</li> 
+<li>"To" filed - "Select end date"</li> </ul>
+
+<p>"X" button - cancel chosen users 
+
+![](https://i.imgur.com/BdsBFBF.png)
+
+<p>"Calendar" button - open modal window  
+
+![](https://i.imgur.com/GcawDE2.png)
+
+<p>"Account creation" button - Chose date when account was created 
+
+![](https://i.imgur.com/soD5agX.png)
+
+<p>"Today" button - Chose today's date
+
+![](https://i.imgur.com/r1leJTA.png)
 
 
+<p>"X" button in From/To field - clean a field 
 
-TABLE
-X) - Use this field to exclude an entry from the totals calculation.
-date - date of transaction 
-HIVE - amount of withdrew/deposited hive     
-HP- amount of hive power received after transaction 
-HBD- amount of transferred hive dollars from account 
-HIVE/USD - КУРС ХАЙВА?
-HBD/USD - ?
-+- Windrow-/Deposit+/empty-inner transaction(power up from HIVE to HP) 
-Account - which account makes some actions
-Description - Transfered to{Username}
-- Received from{Username}
-- Claim rewards	
-- Powered up (from acct this to the same acct)
-- Powered up from{Username} (it came from another account)
-- Powered up to{Username} (to another account/not in waivio)
-- Power down (from acct this to the same acct)
-- Powered down to{Username} (to another account)
-- Powered down from{Username} (it came from another account)
-Memo - comments to action 
+![](https://i.imgur.com/Hn6GQgR.png)
 
+<p>"Navigation" buttons - change month in the calendar
 
+![](https://i.imgur.com/YbOWdEc.png)
 
-От отправителя цифры должны быть красным цветом с минусом
-И текстом
-Withdraw from vesting на Power down
-Withdraw from vesting from... - Power down to user
-remove transactions for initiating an exchange on the exchange from the table, since we then enter a successful transaction into the report
+ 
+"Submit" button - confirm chosen data 
+
+![](https://i.imgur.com/kHlbonF.png)
+
+Summary string - describe total amount of withdrew and deposit HIVe
+
+![](https://i.imgur.com/kss0s1d.png)
+
+<p>1-Deposit sum
+<p>2-Withdraw sum
+<p>TABLE
+<table> 
+<tr>
+<th>Name of row</th>
+<th>Description of row</th></tr>
+</tr>
+<tr>
+<td>X</td>
+<td>Exclude an entry from the totals calculation</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>Date of transaction</td>
+</tr>
+<tr>
+<td>HIVE</td>
+<td>Amount of withdrew/deposited hive</td>
+</tr>
+<tr>
+<td>HP</td>
+<td>Amount of hive power received after transaction</td>
+</tr>
+<tr>
+<td>HBD</td>
+<td>Amount of transferred hive dollars from account</td>
+</tr>
+<tr>
+<td>HIVE/USD</td>
+<td>Rate of HIVE to dollar</td>
+</tr>
+<tr>
+<td>HBD/USD</td>
+<td>Rate of HIVE dollar to dollar</td>
+</tr>
+<tr>
+<td>+/-</td>
+<td><b>Type of transaction:</b> <p>W-withdraw; D-deposit</td>
+</tr>
+<tr>
+<td>Account</td>
+<td>Which account makes some actions</td>
+</tr>
+<tr>
+<td>Description</td>
+<td><b>Describe type of transaction</b> 
+<ul>
+<li>Received from{Username}</li>
+<li>Claim rewards</li>
+<li>Powered up (from acct this to the same acct)</li>
+<li>Powered up from{Username} (it came from another account)</li>
+<li>Powered up to{Username} (to another account/not in waivio)</li>
+<li>Power down (from acct this to the same acct)</li>
+<li>Powered down to{Username} (to another account)</li>
+<li>Powered down from{Username} (it came from another account)</li>
+</ul></td>
+</tr>
+<tr>
+<td>Memo</td>
+<td>Comments to action</td>
+</tr>
+    
