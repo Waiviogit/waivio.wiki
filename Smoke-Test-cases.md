@@ -135,6 +135,7 @@
     <td> <ol>
 <li>Hive user authorized</li>
 <li>"Profile" page opened</li>
+<li>User has {Amount} in wallet</li>
 </ol> </td>
     <td><ol>
 <li>Click on "Wllet" tab</li>
@@ -144,8 +145,10 @@
 <li>Click "continue button" on Confirm transaction page</li>
 <li>Fill form of authorization click login</li>
 <li>Click "approve" on confirm transaction page</li>
+<li>Open "Wallet" tab</li>
+<li>look at {Amount} of HIVE</li>
 </ol></td>
-<td>Appear notification "Your transaction is on the way! Here is the ID of the transaction:{ID}" </td>
+<td>The {Amount} of HIVE decreased by amount of transferred HIVE during transaction</td>
 </tr>
 <tr>
 <td>11</td>
@@ -158,8 +161,8 @@
 </ol> </td>
     <td><ol>
 <li>Click on like button</li>
-<li>Choose worth of vote</li>
-<li>Click confirm</li>
+<li>Choose "Worth of vote"</li>
+<li>Click "Confirm"</li>
 </ol></td>
 <td>Post liked</td>
 </tr>
@@ -289,7 +292,7 @@
 <li>Find review post</li>
 <li>Click on "3 dots" button</li>
 <li>Click on "Share to Facebook"</li>
-<li>Click on Send button</li>
+<li>Click on "Send" button</li>
 </ol></td>
 <td>Shared post appear on user page on facebook</td>
 </tr>
@@ -306,7 +309,7 @@
 <li>Find review post </li>
 <li>Click on "3 dots" button</li>
 <li>Click on "Share to twiter"</li>
-<li>Click on Send button</li>
+<li>Click on "Send" button</li>
 <td>Shared post appear on user page on twitter</td>
 </tr>
 <tr>
@@ -413,7 +416,7 @@
 <tr>
 <td>28</td>
     <td></td>
-    <td>Check that hive user can change interface language in settings</td>
+    <td>Check that hive user can change interface language in "Settings" tab</td>
     <td> <ol>
 <li>Hive user authorized</li>
 <li>"My feed" page opened</li>
@@ -458,7 +461,7 @@
 <tr>
 <td>31</td>
     <td></td>
-    <td>Check that hive user can add review post  to Bookmarks from author page</td>
+    <td>Check that hive user can add review post to bookmarks from author page</td>
     <td> <ol>
 <li>User authorized</li>
 <li>"HiveUser" page opened</li>
