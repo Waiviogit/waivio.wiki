@@ -336,7 +336,7 @@
 </ol> </td>
     <td><ol>
 <li>Click on "All" tab</li>
-<li>Click on Earn "price" USD button </li>
+<li>Click on Earn {Price} USD button </li>
 <li>Click on "Reserve" button </li>
 <li>Repeat step 3</li>
 <li>Click on "Write review" button</li>
@@ -365,8 +365,8 @@
 <li>Repeat step 6</li>
 <li>Write text of review</li>
 <li>Click on button"Ready to publish"</li>
-<li>Click on button publish</li>
-<li>Click on submit button</li>
+<li>Click on button "Publish"</li>
+<li>Click on "Submit" button</li>
 <td>Guest user wrote review for a company</td>
 </tr>
 <tr>
@@ -379,11 +379,11 @@
 <li>Sponsor received review</li>
 </ol> </td>
     <td><ol>
-<li>Click on payables tab</li>
-<li>Click on pay "price" HIVE button </li>
-<li>Click "continue button" on Confirm transaction page</li>
+<li>Click on "Payables" tab</li>
+<li>Click on pay {Price} HIVE button </li>
+<li>Click "Continue" button on "Confirm transaction" page</li>
 <li>Fill form of authorization click login</li>
-<li>Click "approve" on confirm transaction page</li>
+<li>Click "Approve" on confirm transaction page</li>
 <td>Author of review received HIVE</td>
    </tr>
 <tr>
@@ -395,7 +395,7 @@
 <li>"Rewards" page opened</li>
 </ol> </td>
     <td><ol>
-<li>Click on reports tab</li>
+<li>Click on "Reports" tab</li>
 <li>Fill Sponsor field </li>
 <li>Click "Submit" button</li>
 <td>Appear list of sponsors transactions</td>
@@ -422,12 +422,12 @@
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
-<li>Click on dropdown in header </li>
-<li>Choose Setting</li>
-<li>Click on Interface language dropdown</li>
+<li>Click on dropdown in header</li>
+<li>Choose "Setting"</li>
+<li>Click on "Interface language" dropdown</li>
 <li>Click on needed {language}</li>
-<li>Click "save" button</li>
-<td>{language} appear in a field, interface translated according to chosen language</td> 
+<li>Click "Save" button</li>
+<td>{language} appear in a field, interface translated according to chosen {language}</td> 
 </tr>
 <tr>
 <td>29</td>
@@ -439,9 +439,9 @@
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header </li>
-<li>Choose Setting</li>
+<li>Choose "Setting"</li>
 <li>Enter in field "Content language preferences" {language}</li>
-<li>Click "save" button</li>
+<li>Click "Save" button</li>
 <td>language appear in a field, content depends on chosen {language}</td> 
 </tr>
 <tr>
@@ -453,9 +453,9 @@
 <li>"Rewards" page opened</li>
 </ol> </td>
 <td><ol>
-<li>Click on Blacklist tab </li>
+<li>Click on "Blacklist" tab </li>
 <li>Enter in "Add user to the blacklist" field {HiveUser} name</li>
-<li>Click on add button</li>
+<li>Click on "Add button"</li>
 <td>{HiveUser} added to blacklist</td> 
 </tr>
 <tr>
@@ -469,7 +469,9 @@
 <td><ol>
 <li>Find review post on a psge</li>
 <li>Click on "3 dots" button</li>
-<li>Click add to Bookmarks</li>
-<td>Post is added to Bookmarks</td> 
+<li>Click on "Add to Bookmarks"</li>
+<li>Open "Bookmarks"</li>
+<li>look through the "Bookmarks" tab</li>
+<td>Post is added to "Bookmarks"</td> 
 </tr>
 </table>
