@@ -54,17 +54,17 @@ The calendar close after clicking on the button "Account creation"
 
 ![](https://i.imgur.com/kHlbonF.png)
 
-Summary string - describe total amount of withdrew and deposit HIVe
+<p>"Summary string" - describe total amount of withdrew and deposit HIVE
 
 ![](https://i.imgur.com/kss0s1d.png)
 
 <p>1-Deposit sum
-<p>2-Withdraw sum
-Summary string view while the data is being loaded and the TOTALS are changing
+<p>2-Withdrawal sum
+<p>"Summary string" view while the data is being loaded and the TOTALS are changing
 
 ![](https://i.imgur.com/STChlZB.png)
 
-Summary string view hen the data is finalized, report
+<p>"Summary string" view hen the data is finalized, report
 
 ![](https://i.imgur.com/zyHAWEc.png)
 
@@ -83,7 +83,7 @@ Summary string view hen the data is finalized, report
 </tr>
 <tr>
 <td>HIVE</td>
-<td>Amount of withdrew/deposited hive</td>
+<td>Amount of withdrawal/deposit hive</td>
 </tr>
 <tr>
 <td>HP</td>
@@ -103,11 +103,13 @@ Summary string view hen the data is finalized, report
 </tr>
 <tr>
 <td>+/-</td>
-<td><b>Type of transaction:</b> <p>W-withdraw; D-deposit; Empty-inner transaction</td>
+<td><p>Indicate deposit or withdrawal transactions. Above the table, show the grand total of Deposits / Withdrawals (total includes both HIVE and HBD)
+<b>Type of transaction:</b> <p>W-withdraw; D-deposit; Empty-inner transaction</td>
 </tr>
 <tr>
 <td>Account</td>
-<td>Which account makes some actions</td>
+<td>Which account makes some transactions
+<p>For a subset of accounts - the main point is to exclude transactions between these accounts from Total deposits / withdrawals.</td>
 </tr>
 <tr>
 <td>Description</td>
