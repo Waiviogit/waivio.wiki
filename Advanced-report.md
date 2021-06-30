@@ -32,7 +32,8 @@
 ![](https://i.imgur.com/GcawDE2.png)
 
 <p>"Account creation" button - Chose date when account was created 
-
+In case of there are several accounts, the earliest date will be chosen
+The calendar close after clicking on the button "Account creation"
 ![](https://i.imgur.com/soD5agX.png)
 
 <p>"Today" button - Chose today's date
@@ -59,7 +60,14 @@ Summary string - describe total amount of withdrew and deposit HIVe
 
 <p>1-Deposit sum
 <p>2-Withdraw sum
-<p>TABLE
+Summary string view while the data is being loaded and the TOTALS are changing
+
+![](https://i.imgur.com/STChlZB.png)
+
+Summary string view hen the data is finalized, report
+
+![](https://i.imgur.com/zyHAWEc.png)
+
 <table> 
 <tr>
 <th>Name of row</th>
@@ -119,4 +127,10 @@ Summary string - describe total amount of withdrew and deposit HIVe
 <td>Memo</td>
 <td>Comments to transaction</td>
 </tr>
-    
+<ul>
+<li>The amounts in colon,do not display if these transfers do not affect the balance</li>
+<li>Power Up transactions register the value twice: minus liquid HIVE, plus Hive Power</li>   
+
+![](https://i.imgur.com/IYgud0I.png)
+
+</ul>
