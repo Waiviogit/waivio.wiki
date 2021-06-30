@@ -1,4 +1,4 @@
-<p><b>Advanced reports - page where user can get extra information about it's own or anyone else account transactions</p></b>
+<p><b>Advanced reports - page where user can get extra information about it's own or anyone else`s account transactions</p></b>
 <p>Link "Back"- redirect to "Wallet" tab
 
 ![](https://i.imgur.com/BY9g3pS.png)
