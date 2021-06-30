@@ -95,11 +95,11 @@ Summary string view hen the data is finalized, report
 </tr>
 <tr>
 <td>HIVE/USD</td>
-<td>Rate of HIVE to dollar</td>
+<td>Rate of HIVE to dollar at the time of transactions in the wallet</td>
 </tr>
 <tr>
 <td>HBD/USD</td>
-<td>Rate of HIVE dollar to dollar</td>
+<td>Rate of HIVE dollar to dollar at the time of transactions in the wallet</td>
 </tr>
 <tr>
 <td>+/-</td>
