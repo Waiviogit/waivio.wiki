@@ -5,7 +5,7 @@
 
 <p><b>Required fields:</b>
 
-![](https://i.imgur.com/Vbltq6X.png)
+![](https://i.imgur.com/uxZHzJg.png)
 
 <ul>
 <li>Accounts: - chose one or multiple accounts</li>
@@ -20,6 +20,8 @@
 
 ![](https://i.imgur.com/BdsBFBF.png)
 
+
+
 <p><b>Prompts:</b><ul>
 <li><p>"If multiple accounts are included in the report, transactions between the specified accounts are excluded from the totals calculations for withdrawals and deposits."</li>
 <li><p>"X) - Use this field to exclude an entry from the totals calculation."</li>
@@ -30,6 +32,11 @@
 <p>"Calendar" button - open modal window  
 
 ![](https://i.imgur.com/GcawDE2.png)
+
+Base currency - dropdown where user can choose which kind of currency should be counted 
+<p>USD or CAD
+
+![](https://i.imgur.com/aqoP6Ae.png)
 
 <p>"Account creation" button - Chose date when account was created 
 In case of there are several accounts, the earliest date will be chosen
