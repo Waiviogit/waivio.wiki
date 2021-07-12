@@ -216,7 +216,6 @@
 <li>{HiveUser} page opened</li>
 </ol> </td>
     <td><ol>
-<li>Click on comment button</li>
 <li>Enter some text into comment field</li>
 <li>Click on send button</li>
 <li>Refresh the page</li>
