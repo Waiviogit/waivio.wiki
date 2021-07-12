@@ -13,21 +13,21 @@
     <td>Check that user can log in as a hive user</td>
     <td> <ol>
 <li>Hive application opened</li>
-<li>{User} registered </li>
+<li>Hive user is registered </li>
 </ol> </td>
 <td><ol>
 <li>Click on the "Sign in" button</li>
 <li>Open hive autorization page</li>
 <li>Fill every fields with {User} credentials </li>
 <li>Click button "login"</li>
-    <td>{User} authorized, opened "My feed" page</td>
+    <td>Hive user is authorized, opened "My feed" page</td>
 </tr>
 <tr>
 <td>2</td>
     <td></td>
     <td>Check that hive user can log out</td>
     <td> <ol>
-<li>{User} authorized</li>
+<li>Hive user is authorized</li>
 </ol> </td>
     <td><ol>
 <li>Click on dropdown in header</li>
@@ -37,62 +37,9 @@
 <tr>
 <td>3</td>
     <td></td>
-    <td>Check that the user can log in as a guest account via google</td>
+    <td>Check that hive user can see feeds on "My feed" page</td>
     <td> <ol>
-<li>{User} registered in google</li>
-<li>:"My feed" page opened</li>
-</ol> </td>
-    <td><ol>
-<li>Click on the "Sign in" button</li>
-<li>Choose google</li>
-<li>Enter registered credentials</li>
-</ol></td>
-<td>User authorized, opened "My feed" page</td>
-</tr>
-<td>4</td>
-    <td></td>
-    <td>Guest user authenticated via google can log out</td>
-    <td> <ol>
-<li>Google user authorized</li>
-</ol> </td>
-    <td><ol>
-<li>Click on dropdown in header</li>
-<li>Click on the "Logout" button</li>
-<td>User unauthorized, appear "My feed" page(unauthorized view)</td>
-</tr>
-<tr>
-<td>5</td>
-    <td></td>
-    <td>Check that the user can log in as a guest account via facebook</td>
-    <td> <ol>
-<li>{User} registered in facebook</li>
-<li>"My feed" page opened</li>
-</ol> </td>
-    <td><ol>
-<li>Click on the "Sign in" button</li>
-<li>Choose facebook</li>
-<li>Enter registered credentials</li>
-</ol></td>
-<td>User authorized, opened "My feed" page</td>
-</tr>
-<tr >
-<td>6</td>
-    <td></td>
-    <td>Guest user authenticated via facebook can log out</td>
-    <td> <ol>
-<li>Facebook user authorized</li>
-</ol> </td>
-    <td><ol>
-<li>Click on dropdown in header</li>
-<li>Click on the "Logout" button</li>
-<td>User unauthorized,appear "My feed" page(unauthorized view)</td>
-</tr>
-<tr>
-<td>7</td>
-    <td></td>
-    <td>Check that user can see feeds on "My feed" page</td>
-    <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
@@ -101,7 +48,7 @@
 <td>The are feeds list on a page, with posts and reviews</td>
 </tr>
 <tr>
-<td>8</td>
+<td>4</td>
     <td></td>
     <td>Check that hive user can create campaign</td>
     <td> <ol>
@@ -115,7 +62,7 @@
 <td>Campaign created with status "pending", opened "Manage" tab </td>
    </tr>
 <tr>
-<td>9</td>
+<td>5</td>
     <td></td>
     <td>Check that hive user can create website</td>
     <td> <ol>
@@ -129,7 +76,7 @@
 <td>Website created with status "pending", opened "Configuration" tab </td>
 </tr>
 <tr>
-<td>10</td>
+<td>6</td>
     <td></td>
     <td>Check that hive user can transfer HIVE to another hive user</td>
     <td> <ol>
@@ -151,11 +98,11 @@
 <td>The {Amount} of HIVE decreased by amount of transferred HIVE during transaction</td>
 </tr>
 <tr>
-<td>11</td>
+<td>7</td>
     <td></td>
     <td>Check that hive user can like post of another hive user from its user`s page</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{HiveUser} page opened</li>
 <li>User has hive power in wallet</li>
 </ol> </td>
@@ -167,11 +114,11 @@
 <td>Post liked</td>
 </tr>
 <tr>
-<td>12</td>
+<td>8</td>
     <td></td>
     <td>Check that hive user can flag another hive user's post from its user`s page</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{HiveUser} page opened</li>
 </ol></td>
 <td><ol>
@@ -182,11 +129,11 @@
 <td>Post flaged and appear unflag button</td>
 </tr>
 <tr>
-<td>13</td>
+<td>9</td>
     <td></td>
-    <td>Check that user can find objects in search field in header</td>
+    <td>Check that Hive user can find objects in search field in header</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
@@ -196,13 +143,11 @@
 <td>Appeared dropdown with results of search with {objectName}</td>
 </tr>
 <tr>
-
-
-
-<td>14</td>
+<td>10</td>
     <td></td>
-    <td>Check that user can see content in "Trending" tab</td>
+    <td>Check that Hive user can see content in "Trending" tab</td>
     <td> <ol>
+<li>Hive user authorized</li>
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
@@ -210,12 +155,11 @@
 <li>Look through on the page</li>
 <td>The posts filtered by amount of payout</td>
 </tr>
-
-
-<td>15</td>
+<td>11</td>
     <td></td>
-    <td>Check that user can see content in "Hot" tab</td>
+    <td>Check that Hive user can see content in "Hot" tab</td>
     <td> <ol>
+<li>Hive user authorized</li>
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
@@ -223,12 +167,12 @@
 <li>Look through on the page</li>
 <td>The posts filtered by amount of comments</td>
 </tr>
-
 <tr>
-<td>16</td>
+<td>12</td>
     <td></td>
-    <td>Check that user can see content in "New" tab</td>
+    <td>Check that Hive user can see content in "New" tab</td>
     <td> <ol>
+<li>Hive user authorized</li>
 <li>"My feed" page opened</li>
 </ol> </td>
     <td><ol>
@@ -236,13 +180,12 @@
 <li>Look through on the page</li>
 <td>The posts filtered by time of adding</td>
 </tr>
-
 <tr>
-<td>17</td>
+<td>13</td>
     <td></td>
-    <td>Check that hive user can follow another hive user from it's user page </td>
+    <td>Check that Hive user can follow another hive user from it's user page </td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{HiveUser} page opened</li>
 </ol></td>
     <td><ol>
@@ -251,11 +194,11 @@
 <td>User following</td>
 </tr>
 <tr>
-<td>18</td>
+<td>14</td>
     <td></td>
-    <td>Check that hive user can unfollow another hive user from it's user page </td>
+    <td>Check that Hive user can unfollow another hive user from it's user page </td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{HiveUser} page opened</li>
 <li>User followed {HiveUser}</li>
 </ol> </td>
@@ -265,11 +208,11 @@
 <td>User unfollowed</td>
 </tr>
 <tr>
-<td>19</td>
+<td>15</td>
     <td></td>
-    <td>Check that hive user can write comments on review posts on author page</td>
+    <td>Check that Hive user can write comments on review posts on author page</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{HiveUser} page opened</li>
 </ol> </td>
     <td><ol>
@@ -280,9 +223,9 @@
 <td>Sent comment appear under post</td>
 </tr>
 <tr>
-<td>20</td>
+<td>16</td>
     <td></td>
-    <td>Check that user can share review posts on facebook</td>
+    <td>Check that Hive user can share review posts on facebook</td>
     <td> <ol>
 <li>{User} registered in facebook</li>
 <li>"My feed" page opened</li>
@@ -294,12 +237,12 @@
 <li>Click on "Share to Facebook"</li>
 <li>Click on "Send" button</li>
 </ol></td>
-<td>Shared post appear on user page on facebook</td>
+<td>Shared post appear on Hive user page on facebook</td>
 </tr>
 <tr>
-<td>21</td>
+<td>17</td>
     <td></td>
-    <td>Check that user can share review post on twitter</td>
+    <td>Check that Hive user can share review post on twitter</td>
     <td> <ol>
 <li>{User} registered in twitter</li>
 <li>"My feed" page opened</li>
@@ -310,27 +253,27 @@
 <li>Click on "3 dots" button</li>
 <li>Click on "Share to twiter"</li>
 <li>Click on "Send" button</li>
-<td>Shared post appear on user page on twitter</td>
+<td>Shared post appear on Hive user page on twitter</td>
 </tr>
 <tr>
-<td>22</td>
+<td>18</td>
     <td></td>
-    <td>Check that hive user can reblog review posts from object's page</td>
+    <td>Check that Hive user can reblog review posts from object's page</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>{Object} page opened</li>
 </ol> </td>
     <td><ol>
 <li>Find review post on a page</li>
 <li>Click on reblog button</li>
-<td>Review post appear on {User} page</td>
+<td>Review post appear on Hive user page</td>
 </tr>
 <tr>
-<td>23</td>
+<td>19</td>
     <td></td>
     <td>Check that hive user who reserved company and fit the requirements can write review</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>Company reserved</li>
 <li>"Rewards" page opened</li>
 </ol> </td>
@@ -348,29 +291,7 @@
 <td>Hive user wrote review for a company</td>
 </tr>
 <tr>
-<td>24</td>
-    <td></td>
-    <td>Check that guest user who reserved company and fit the requirements can write review</td>
-    <td> <ol>
-<li>User authorized through google/twitter</li>
-<li>Company reserved</li>
-<li>"Rewards" page opened</li>
-</ol> </td>
-    <td><ol>
-<li>Click on "All" tab</li>
-<li>Click on Earn {price} USD button </li>
-<li>Click on "Reserve" button </li>
-<li>Repeat step 3</li>
-<li>Click on "Write review" button</li>
-<li>Repeat step 6</li>
-<li>Write text of review</li>
-<li>Click on button"Ready to publish"</li>
-<li>Click on button "Publish"</li>
-<li>Click on "Submit" button</li>
-<td>Guest user wrote review for a company</td>
-</tr>
-<tr>
-<td>25</td>
+<td>20</td>
     <td></td>
     <td>Check that sponsor can pay for review</td>
     <td> <ol>
@@ -387,11 +308,11 @@
 <td>Author of review received HIVE</td>
    </tr>
 <tr>
-<td>26</td>
+<td>21</td>
     <td></td>
-    <td>Check that user can create report in "Rewards" page</td>
+    <td>Check that Hive user can create report in "Rewards" page</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>"Rewards" page opened</li>
 </ol> </td>
     <td><ol>
@@ -401,11 +322,11 @@
 <td>Appear list of sponsors transactions</td>
 </tr>
 <tr>  
-<td>27</td>
+<td>22</td>
     <td></td>
-    <td>Check that hive user can see all objects on a map on "Rewards" page, "All" tab</td>
+    <td>Check that Hive user can see all objects on a map on "Rewards" page, "All" tab</td>
     <td> <ol>
-<li>User authorized</li>
+<li>Hive user authorized</li>
 <li>"Rewards" page opened</li>
 </ol> </td>
     <td><ol>
@@ -414,9 +335,9 @@
 <td>There are objects on a map</td>
 </tr>
 <tr>
-<td>28</td>
+<td>23</td>
     <td></td>
-    <td>Check that hive user can change interface language in "Settings" tab</td>
+    <td>Check that Hive user can change interface language in "Settings" tab</td>
     <td> <ol>
 <li>Hive user authorized</li>
 <li>"My feed" page opened</li>
@@ -430,9 +351,9 @@
 <td>{language} appear in a field, interface translated according to chosen {language}</td> 
 </tr>
 <tr>
-<td>29</td>
+<td>24</td>
     <td></td>
-    <td>Check that hive user can change content language</td>
+    <td>Check that Hive user can change content language</td>
     <td> <ol>
 <li>Hive user authorized</li>
 <li>"My feed" page opened</li>
@@ -445,11 +366,11 @@
 <td>language appear in a field, content depends on chosen {language}</td> 
 </tr>
 <tr>
-<td>30</td>
+<td>25</td>
     <td></td>
-    <td>Check that hive user can add another hive user to blacklist in "Rewards" page</td>
+    <td>Check that Hive user can add another hive user to blacklist in "Rewards" page</td>
     <td> <ol>
-<li>{User} authorized</li>
+<li>Hive user authorized</li>
 <li>"Rewards" page opened</li>
 </ol> </td>
 <td><ol>
@@ -459,19 +380,19 @@
 <td>{HiveUser} added to blacklist</td> 
 </tr>
 <tr>
-<td>31</td>
+<td>26</td>
     <td></td>
-    <td>Check that hive user can add review post to bookmarks from author page</td>
+    <td>Check that Hive user can add review post to bookmarks from author page</td>
     <td> <ol>
-<li>User authorized</li>
-<li>"HiveUser" page opened</li>
+<li>Hive user authorized</li>
+<li>{HiveUser} page opened</li>
 </ol> </td>
 <td><ol>
-<li>Find review post on a psge</li>
+<li>Find review post on a page</li>
 <li>Click on "3 dots" button</li>
 <li>Click on "Add to Bookmarks"</li>
 <li>Open "Bookmarks"</li>
-<li>look through the "Bookmarks" tab</li>
+<li>Look through the "Bookmarks" tab</li>
 <td>Post is added to "Bookmarks"</td> 
 </tr>
 </table>
