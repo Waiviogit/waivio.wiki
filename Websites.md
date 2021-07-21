@@ -39,3 +39,8 @@ The same window can be used to explain how to get restaurant rebates.
 ![2021-06-11_17-53](https://user-images.githubusercontent.com/67378322/121706136-01ff6f80-cade-11eb-82d5-8b1cdf918d0b.png)
 ![2021-06-11_17-53_1](https://user-images.githubusercontent.com/67378322/121706141-03c93300-cade-11eb-9b55-891f01191dd0.png)
 ![2021-06-11_17-53_2](https://user-images.githubusercontent.com/67378322/121706151-0592f680-cade-11eb-9c44-7861211b4f4a.png)
+
+# Sign in modal window
+https://github.com/Waiviogit/waivio/issues/2715
+
+![2021-07-21_10-54](https://user-images.githubusercontent.com/67378322/126452713-44068afe-9dd3-4000-867a-72851f9b4f5e.png)
