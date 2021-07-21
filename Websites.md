@@ -7,7 +7,7 @@ https://github.com/Waiviogit/waivio/issues/1507
 |[Home page](https://github.com/Waiviogit/waivio/wiki/Home-page-(dining.gifts))
 |Website templates (dining.gifts)|
 |Create new website|
-|Manage websites|
+|[Manage websites](https://github.com/Waiviogit/waivio/wiki/Manage-websites)|
 |[Reports for websites](https://github.com/Waiviogit/waivio/wiki/Reports-for-websites)|
 |[Configuration](https://github.com/Waiviogit/waivio/wiki/Configuration)|
 |[Settings](https://github.com/Waiviogit/waivio/wiki/Settings-(websites))|
