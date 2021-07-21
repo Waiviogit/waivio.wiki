@@ -9,7 +9,7 @@ https://github.com/Waiviogit/waivio/issues/1507
 |Create new website|
 |Manage websites|
 |Reports for websites|
-|Configuration|
+|[Configuration](https://github.com/Waiviogit/waivio/wiki/Configuration)|
 |[Settings](https://github.com/Waiviogit/waivio/wiki/Settings-(websites))|
 |[Domain](https://github.com/Waiviogit/waivio/wiki/Domain)|
 |[Administrators](https://github.com/Waiviogit/waivio/wiki/Administrators)|
