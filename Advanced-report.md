@@ -1,3 +1,7 @@
+You can make a report on all transactions in which the user participates. It is possible to generate reports for several users, exclude transactions from the total withdrawal of the amount.
+
+![2021-07-21_17-16](https://user-images.githubusercontent.com/67378322/126504366-7611c22a-c45a-4f00-8503-b88bb85392c1.png)
+
 <p><b>Advanced reports - page where user can get extra information about it's own or anyone else`s account transactions</p></b>
 <p>Link "Back"- redirect to "Wallet" tab
 
