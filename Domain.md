@@ -1,0 +1,1 @@
+In the future, users will be able to set up first-level domains. This screen will be used for these settings.
