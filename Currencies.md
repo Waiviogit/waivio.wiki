@@ -12,4 +12,7 @@ Ruble | RUB | ₽
 Yuan | CNH | ¥
 Ukrainian Hryvnia | UAH | ₴
 
-By default, the user has the selected currency USD
+* By default, the user has the selected currency USD;
+* On the waivio, the user can select the currency to display this currency throughout the waivio application;
+* The site is created with a specific currency and this currency is displayed for any user; 
+* On the site (as a site user), the user cannot change the currency.
