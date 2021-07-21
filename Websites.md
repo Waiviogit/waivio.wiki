@@ -15,7 +15,7 @@ Main task with description https://github.com/Waiviogit/waivio/issues/1320
 |Authorities|
 |Area|
 |Object filters|
-|Muted users|
+|[Muted users](https://github.com/Waiviogit/waivio/wiki/Muted-users)|
 
 # Cookies modal window
 Task https://github.com/Waiviogit/waivio/issues/2396
