@@ -2,6 +2,7 @@ Main task with description https://github.com/Waiviogit/waivio/issues/1320
 
 ||
 |-|
+|[Home page](https://github.com/Waiviogit/waivio/wiki/Home-page-(dining.gifts))
 |Website templates (dining.gifts)|
 |Create new website|
 |Manage websites|
