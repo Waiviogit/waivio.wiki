@@ -11,7 +11,7 @@ https://github.com/Waiviogit/waivio/issues/1507
 |Reports for websites|
 |Configuration|
 |Settings|
-|Domain|
+|[Domain](https://github.com/Waiviogit/waivio/wiki/Domain)|
 |[Administrators](https://github.com/Waiviogit/waivio/wiki/Administrators)|
 |[Moderators](https://github.com/Waiviogit/waivio/wiki/Moderators)|
 |[Authorities](https://github.com/Waiviogit/waivio/wiki/Authorities)|
