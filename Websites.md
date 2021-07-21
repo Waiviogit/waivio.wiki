@@ -1,6 +1,10 @@
-Main tasks with description https://github.com/Waiviogit/waivio/issues/1320
+> Main tasks with description: 
+>
+> https://github.com/Waiviogit/waivio/issues/1320
+>
+> https://github.com/Waiviogit/waivio/issues/1507
 
-https://github.com/Waiviogit/waivio/issues/1507
+
 
 ||
 |-|
