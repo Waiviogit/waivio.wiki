@@ -11,22 +11,22 @@ Next, there should be fields with a choice of basic colors for the site. It is n
 
 -------
 
-> Desktop logo:
-> Change logo
+> Desktop logo: <br>
+> Change logo <br>
 > Desktop logo will appear on the home page of the desktop version of the site.
 > 
-> Mobile logo:
-> Change logo
+> Mobile logo: <br>
+> Change logo <br>
 > Mobile logo will appear on the home page of the mobile version of the site.
 > 
-> About object:
+> About object: <br>
 > About object will be opened when visitors click on the logo on the home page.
 > 
-> Desktop map - default view:
+> Desktop map - default view: <br>
 > Select the initial map focus for the desktop site.
 > 
-> Mobile map - default view:
+> Mobile map - default view: <br>
 > Select the initial map focus for the mobile site.
 > 
-> Website colors:
+> Website colors: <br>
 > Base text | Selected text | Background | Highlights 
