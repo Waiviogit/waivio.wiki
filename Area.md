@@ -1,5 +1,3 @@
-### 11. Objects
-
 In this mode, the site owner can define up to 30 rectangular zones on the map. All objects (restaurant, dish, drink) that fall into any of the specified zones will be shown on the website (on the map and in the search).
 
 ![image](https://user-images.githubusercontent.com/42100432/94100923-a83a0680-fde3-11ea-85c4-7c336543786e.png)
