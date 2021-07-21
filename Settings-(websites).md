@@ -23,3 +23,5 @@ The Settings section for all sites is the same and contains general parameters: 
 > Account for referral payments:
 > The terms for referral commissions are defined by the Campaign Management Services used by sponsors to launch their campaigns.
 > Save
+
+* _About base currency_ https://github.com/Waiviogit/waivio/wiki/Currencies
