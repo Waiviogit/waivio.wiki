@@ -14,7 +14,7 @@ https://github.com/Waiviogit/waivio/issues/1507
 |Domain|
 |Administrators|
 |Moderators|
-|Authorities|
+|[Authorities](https://github.com/Waiviogit/waivio/wiki/Authorities)|
 |[Area](https://github.com/Waiviogit/waivio/wiki/Area)|
 |[Object filters](https://github.com/Waiviogit/waivio/wiki/Object-filters)|
 |[Muted users](https://github.com/Waiviogit/waivio/wiki/Muted-users)|
