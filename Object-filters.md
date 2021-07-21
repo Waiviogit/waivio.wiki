@@ -20,8 +20,7 @@ If you want to display all available objects, leave the filters empty.<br><br> R
 |Element|Description|
 |---|---|
 |`TITLE`|Object filters|
-|`DESCRIPTION`|The objects matching any of the specified filter tags will appear on the website. For example, if you want to display only vegetarian and vegan dishes on the site, you can specify the filter for the dish category: vegetarian, vegan.
-If you want to display all available objects, leave the filters empty.|
+|`DESCRIPTION`|The objects matching any of the specified filter tags will appear on the website. For example, if you want to display only vegetarian and vegan dishes on the site, you can specify the filter for the dish category: vegetarian, vegan.<br>If you want to display all available objects, leave the filters empty.|
 |`OBJECT_TYPE`|The name of the types of objects that can be on the site|
 |`ENTER TAG`|A field for entering and searching for a hashtag with the same name. After entering a letter, the options are immediately displayed. After clicking on one of the items in the list, the hashtag is added to the field|
 
