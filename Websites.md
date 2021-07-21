@@ -9,7 +9,7 @@
 ||
 |-|
 |[Home page](https://github.com/Waiviogit/waivio/wiki/Home-page-(dining.gifts))
-|Website templates (dining.gifts)|
+|[Website templates (dining.gifts)](https://github.com/Waiviogit/waivio/wiki/Website-templates-(dining.gifts))|
 |[Create new website](https://github.com/Waiviogit/waivio/wiki/Create-new-website)|
 |[Manage websites](https://github.com/Waiviogit/waivio/wiki/Manage-websites)|
 |[Reports for websites](https://github.com/Waiviogit/waivio/wiki/Reports-for-websites)|
