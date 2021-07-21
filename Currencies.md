@@ -1,3 +1,5 @@
+* United States dollar - USD
+* Canadian dollar - CAD
 * Euro - EUR
 * Australian dollar - AUD
 * Mexican peso - MXN
