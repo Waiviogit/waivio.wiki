@@ -13,7 +13,7 @@ https://github.com/Waiviogit/waivio/issues/1507
 |Settings|
 |Domain|
 |Administrators|
-|Moderators|
+|[Moderators](https://github.com/Waiviogit/waivio/wiki/Moderators)|
 |[Authorities](https://github.com/Waiviogit/waivio/wiki/Authorities)|
 |[Area](https://github.com/Waiviogit/waivio/wiki/Area)|
 |[Object filters](https://github.com/Waiviogit/waivio/wiki/Object-filters)|
