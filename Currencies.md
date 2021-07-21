@@ -11,4 +11,5 @@ Mexican Peso | MXN | MX$
 Ruble | RUB | ₽
 Yuan | CNH | ¥
 Ukrainian Hryvnia | UAH | ₴
-  |   |  
+
+By default, the user has the selected currency USD
