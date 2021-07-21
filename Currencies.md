@@ -1,10 +1,14 @@
-* United States dollar - USD
-* Canadian dollar - CAD
-* Euro - EUR
-* Australian dollar - AUD
-* Mexican peso - MXN
-* Pound - GBP
-* Japanese yen - JPY
-* Renminbi (Китайский юань) - CNY
-* Ukrainian hryvnia - UAN
-* Ruble - RUB
+https://github.com/Waiviogit/waivio/issues/2833
+
+American dollar | USD | $
+-- | -- | --
+Australian dollar | AUD | A$
+Canadian dollar | CAD | C$
+Japanese Yen | JPY | ¥
+Euro | EUR | €
+Pound | GBP | £
+Mexican Peso | MXN | MX$
+Ruble | RUB | ₽
+Yuan | CNH | ¥
+Ukrainian Hryvnia | UAH | ₴
+  |   |  
