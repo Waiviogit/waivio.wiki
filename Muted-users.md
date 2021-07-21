@@ -1,6 +1,6 @@
 Moderators can mute users and admins can add them to blacklists and even link to other users and their blacklists. In such a situation, it is important for the site owner to understand why the privileges of a particular user are suspended and by whom. In the case of blacklists, the site owner can restore the user's privileges to edit objects by adding him to his whitelist.
 
-In the Muted section, all users who are muted by any moderator are collected in one list. The site owner can also mute users and on such users he sees the Unmute button. For everyone else - just a link to the moderator / s who / e muted this user.
+In the Muted section, all users who are muted by any moderator are collected in one list. The site owner can also mute users and on such users he sees the Unmute button. For everyone else - just a link to the moderator/ s who muted this user.
 
 If the user is muted, then his posts and comments are not shown, and only his username is shown on the profile page. This mode can be used to partially satisfy the "right to be forgotten" when the user requires the site owner to keep information about him unavailable.
 
