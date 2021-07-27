@@ -27,7 +27,8 @@ At the first access to the report:
 * the base currency selected is the one selected on the waivio website;
 * the table displays records from the newest;
 * the table displays the last 10 records of the user and the show more button;
-* by clicking on the show moron button, 10 records are loaded
+* by clicking on the show more button, 10 records are loaded;
+* when you hover over the show button, the button is highlighted in orange, and the cursor pointer.
 
 
 <p><b> To generate a report for specific dates and users, you need to fill in all the required fields:</b>
@@ -39,21 +40,16 @@ At the first access to the report:
 <li>Base currency: - currency in which the report will be generated</li></ul>
 
 
-<p>"Calendar" button - open modal window  
+<p>"Calendar" button - open calendar
 
 ![](https://i.imgur.com/GcawDE2.png)
 
-Base currency - dropdown where user can choose which kind of currency should be counted 
-<p>USD or CAD
-
-![](https://i.imgur.com/aqoP6Ae.png)
-
-<p>"Account creation" button - Chose date when account was created 
+<p>"Account creation" button - chose date when account was created 
 In case of there are several accounts, the earliest date will be chosen
 The calendar close after clicking on the button "Account creation"
 ![](https://i.imgur.com/soD5agX.png)
 
-<p>"Today" button - Chose today's date
+<p>"Today" button - сhose today's date
 
 ![](https://i.imgur.com/r1leJTA.png)
 
