@@ -30,35 +30,13 @@ At the first access to the report:
 * by clicking on the show moron button, 10 records are loaded
 
 
-
-
-<p><b>Advanced reports - page where user can get extra information about it's own or anyone else`s account transactions</p></b>
-
-
-<p><b>Required fields:</b>
-
-![](https://i.imgur.com/uxZHzJg.png)
+<p><b> To generate a report for specific dates and users, you need to fill in all the required fields:</b>
 
 <ul>
 <li>Accounts: - chose one or multiple accounts</li>
-<li>From: - First date of report</li>
-<li>To: - Last date of report</li></ul>
-<b>Placeholders:</b><ul>
-<li>"Accounts" filed - "Find users"</li>
-<li>"From" filed - "Select start date"</li> 
-<li>"To" filed - "Select end date"</li> </ul>
-
-<p>"X" button - cancel chosen users 
-
-![](https://i.imgur.com/BdsBFBF.png)
-
-
-
-<p><b>Prompts:</b><ul>
-<li><p>"If multiple accounts are included in the report, transactions between the specified accounts are excluded from the totals calculations for withdrawals and deposits."</li>
-<li><p>"X) - Use this field to exclude an entry from the totals calculation."</li>
-<li><p>"Disclaimer: The information provided by this site, including financial reports, is provided on an ""as is"" basis with no guarantees of completeness, accuracy, usefulness or timeliness. Waivio Technologies Inc. assumes no responsibility or liability for any errors or omissions in the content of this site."</li>
-
+<li>From: - first date of report</li>
+<li>Till: - last date of report</li></ul>
+<li>Base currency: - currency in which the report will be generated</li></ul>
 
 
 <p>"Calendar" button - open modal window  
