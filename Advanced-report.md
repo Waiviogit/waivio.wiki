@@ -2,6 +2,36 @@ You can make a report on all transactions in which the user participates. It is 
 
 ![2021-07-21_17-16](https://user-images.githubusercontent.com/67378322/126504366-7611c22a-c45a-4f00-8503-b88bb85392c1.png)
 
+> Advanced reports
+> Accounts:
+> Find users 
+> If multiple accounts are included in the report, transactions between the specified accounts are excluded from the totals calculations for withdrawals and deposits.
+>
+> From:
+> To:
+> Select start date
+> Select end date
+>
+> Base currency:
+> Submit
+>
+> TOTAL: Deposits: -. Withdrawals: -. (Totals can be calculated only for a defined from-till period.)
+> X) - Use this field to exclude an entry from the totals calculation.
+>
+> Disclaimer: The information provided by this site, including financial reports, is provided on an ""as is"" basis with no guarantees of completeness, accuracy, usefulness or timeliness. Waivio Technologies Inc. assumes no responsibility or liability for any errors or omissions in the content of this site.
+
+
+At the first access to the report:
+* the account of this user is selected, from the tab of the wallet of which the transition was made;
+* date fields are empty;
+* the base currency selected is the one selected on the waivio website;
+* the table displays records from the newest;
+* the table displays the last 10 records of the user and the show more button;
+* by clicking on the show moron button, 10 records are loaded
+
+
+
+
 <p><b>Advanced reports - page where user can get extra information about it's own or anyone else`s account transactions</p></b>
 
 
