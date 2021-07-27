@@ -40,6 +40,8 @@ At the first access to the report:
 <li>Base currency: - currency in which the report will be generated</li></ul>
 
 
+***
+
 <p>"Calendar" button - open calendar
 
 ![](https://i.imgur.com/GcawDE2.png)
@@ -47,29 +49,25 @@ At the first access to the report:
 <p>"Account creation" button - chose date when account was created 
 In case of there are several accounts, the earliest date will be chosen
 The calendar close after clicking on the button "Account creation"
+
 ![](https://i.imgur.com/soD5agX.png)
 
-<p>"Today" button - сhose today's date
+<p>"Today" button - chose today's date
 
 ![](https://i.imgur.com/r1leJTA.png)
 
-
-<p>"X" button in From/To field - clean a field 
-
-![](https://i.imgur.com/Hn6GQgR.png)
-
-<p>"Navigation" buttons - change month in the calendar
-
-![](https://i.imgur.com/YbOWdEc.png)
-
  
-"Submit" button - confirm chosen data 
+"Submit" button - confirm action to generate a report.
 
-![](https://i.imgur.com/kHlbonF.png)
+***
 
-<p>"Summary string" - describe total amount of withdrew and deposit HIVE
 
-![](https://i.imgur.com/kss0s1d.png)
+"TOTAL" - describe total amount of withdraw and deposit.
+<br>Default view: `TOTAL: Deposits: -. Withdrawals: -. (Totals can be calculated only for a defined from-till period.)`
+<br>After click submit:
+<br>1 state - when loading a report- `TOTAL: Deposits: {currencyPrefix}{number}. Withdrawals: {currencyPrefix}{number}. (Loading...)`
+<br>2 state - report generation has ended - `TOTAL: Deposits: {currencyPrefix}{number}. Withdrawals: {currencyPrefix}{number}. (Completed)`
+
 
 <p>1-Deposit sum
 <p>2-Withdrawal sum
