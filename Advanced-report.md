@@ -36,7 +36,7 @@ At the first access to the report:
 <ul>
 <li>Accounts: - chose one or multiple accounts</li>
 <li>From: - first date of report</li>
-<li>Till: - last date of report</li></ul>
+<li>Till: - last date of report</li>
 <li>Base currency: - currency in which the report will be generated</li></ul>
 
 
