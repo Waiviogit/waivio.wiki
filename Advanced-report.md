@@ -132,7 +132,7 @@ Designation D/W in the table:
 * while the data is being loaded and the TOTALS are changing, you need to write 1 "(Loading ...)", and when the data is finalized, report "(Completed)"
 * add a column ± with the values D (deposit) or W (withdrawal) to indicate deposit or withdrawal transactions. Above the table, show the grand total of Deposits / Withdrawals (total includes both HIVE and HBD)
 * correct the text in transactions for the transfer to Savings (1), and in the Advanced view remove the amounts from columns (2), since these transfers do not affect the balance
-
+* payments to yourself should not be included in deposits (such payments do not change the balance) [#2954](https://github.com/Waiviogit/waivio/issues/2954)
 
 
 <p>Link "Back"- redirect to Wallet tab
