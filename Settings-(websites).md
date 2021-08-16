@@ -6,7 +6,7 @@ The Settings section for all sites is the same and contains general parameters: 
 
 > Settings <br> 
 >
-> Default language:
+> Default language:<br> 
 > Users can select another language for the interface in the user settings.
 >
 > Base currency:<br> 
