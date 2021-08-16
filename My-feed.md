@@ -1,0 +1,2 @@
+# Right sidebar "Interesting Objects"
+* when forming the Interesting objects block, you must exclude object types: list, crypto, indecies, stocks, currencies, commodities, car, test, page [#2961](https://github.com/Waiviogit/waivio/issues/2961)
