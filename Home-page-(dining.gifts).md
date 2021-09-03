@@ -56,12 +56,12 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 
 |Area|Link|
 |--|--|
-|Vancouver|https://dining.gifts/?center=49.25997734756513%2C-123.16840544074762&zoom=13|
-|West Vancouver|https://dining.gifts/?center=49.33061827957905%2C-123.18634405463922&zoom=14|
-|North Vancouver|https://dining.gifts/?center=49.31637722345304%2C-123.0999432123893&zoom=14|
-|Richmond|https://dining.gifts/?center=49.15654895003815%2C-123.18692234433014&zoom=13|
-|Coquitlam|https://dining.gifts/?center=49.27851295365915%2C-122.83756272769995&zoom=13|
-|Burnaby|https://dining.gifts/?center=49.26696%2C-123.00594&zoom=12.211063673604194|
+|`Vancouver`|https://dining.gifts/?center=49.25997734756513%2C-123.16840544074762&zoom=13|
+|`West Vancouver`|https://dining.gifts/?center=49.33061827957905%2C-123.18634405463922&zoom=14|
+|`North Vancouver`|https://dining.gifts/?center=49.31637722345304%2C-123.0999432123893&zoom=14|
+|`Richmond`|https://dining.gifts/?center=49.15654895003815%2C-123.18692234433014&zoom=13|
+|`Coquitlam`|https://dining.gifts/?center=49.27851295365915%2C-122.83756272769995&zoom=13|
+|`Burnaby`|https://dining.gifts/?center=49.26696%2C-123.00594&zoom=12.211063673604194|
 
 * All city links should open with the left panel open
 
