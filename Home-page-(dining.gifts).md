@@ -3,97 +3,51 @@ https://github.com/Waiviogit/waivio/issues/2850 (Phase 1)
 
 https://github.com/Waiviogit/waivio/issues/2876 (Phase 2)
 
-
-Dining.Gifts offers an innovative concept that site visitors do not know or understand yet. In order to help users quickly grasp the dining.gifts offer, it is necessary to add a home page.
-
-Adding a home page to dining.gifts will take place in three steps
-
-1. The smallest option for dining.gifts
-2. Advanced option for dining.gifts
-3. Customizable option for branded * .dining.gifts sites
-
-![image](https://user-images.githubusercontent.com/42100432/125362835-6c494100-e324-11eb-99db-8163a68e708b.png)
-
-Page view on mobile phones:
-
-![image](https://user-images.githubusercontent.com/42100432/125362899-871bb580-e324-11eb-832a-3d298c3ea9a7.png)
-
-Text for page and link:
-
-Dining.Gifts (link to dining.gifts homepage) <br>
-Eat out, earn crypto.<br>
-Reviews (https://dining.gifts/object/mds-dining-gifts/newsFilter/dininggifts-dw09owbl6bh)| Map (link to the map view)| Partners (https://dining.gifts/object/mds-dining-gifts/page#voy-business-3-0) | Sign In (link to sign in)
-
-Earn rewards by photographing your meal at our restaurants.<br>
-You deserve to get more out of your meals.<br>
-Sign Up (link to sign in)<br>
-Find restaurants (link to the map with open left bar on desktop)<br>
-It’s as easy as one, two, three.<br>
-1.	Find the restaurant, choose your dish
-2.	Reserve your reward
-3.	Share two photos of your dish & earn!
-Learn more (https://dining.gifts/object/mds-dining-gifts/page#wdh-about)
-
-USERS<br>
-About (https://dining.gifts/object/mds-dining-gifts/page#dpg-tutorials/cwo-users/wdh-about)<br>
-FAQ (https://dining.gifts/object/mds-dining-gifts/page#dpg-tutorials/cwo-users/dyq-faq)<br>
-Free Cards (https://dining.gifts/object/mds-dining-gifts/form/diningguide-n7qpvl8bgie)<br>
-
-PARTNERS<br>
-Restaurants (https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/qsa-restaurants)<br>
-Guides (https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/ebq-guides)<br>
-Influencers (https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/lgl-influencers)<br>
-
-LEGAL<br>
-Terms & Conditions (https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/xrj-terms-and-conditions)<br>
-Privacy Policy (https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/poi-privacy-policy)<br>
-Cookies Policy (https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/uid-cookies-policy)<br>
-
-CONTACT<br>
-Discord (https://discord.gg/Rr9zG7fH)<br>
-Github (https://www.waivio.com/@waiviolabs)<br>
-Twitter (https://twitter.com/WaivioLabs)<br>
-Waivio (https://waivio.com/@waiviolabs)<br>
-
----------
-Картинки для 1-2-3:
-
-![image](https://user-images.githubusercontent.com/42100432/125363038-c518d980-e324-11eb-9695-d507fd517b2e.png)
-
-![image](https://user-images.githubusercontent.com/42100432/125363053-cd711480-e324-11eb-992b-43954ac5364b.png)
-
-![image](https://user-images.githubusercontent.com/42100432/125363074-d5c94f80-e324-11eb-845e-5134929b1f51.png)
+***
 
 
-And here is the banner:
-
-![image](https://user-images.githubusercontent.com/42100432/125540663-b5ecdceb-fa69-4f33-a16a-c345bc4396ca.png)
-
-The original is copyright/royalty free, high-res version available here: https://unsplash.com/photos/daX3ltHx1mw
-
-Other food related images:
- https://unsplash.com/s/photos/food 
 
 
-Block explaining how easy it is to convert received rewards to other crypto or cash out via Bitcoin ATMs.
 
-![image](https://user-images.githubusercontent.com/42100432/125681070-93d503dc-9227-49b3-b5e0-76cc120c93c4.png)
+# Header
+![2021-09-03_11-22](https://user-images.githubusercontent.com/67378322/131974464-f71d95e5-865a-4d8e-913f-f7460b29fb48.png)
+|Element|Description|
+|----|-----|
+|`LOGO`| site logo for dining.gifts|
+|`TITLE`| "Eat out, earn crypto."|
+|`REVIEWS_LINK`| link "REVIEW" to https://dining.gifts/object/mds-dining-gifts/newsFilter/dininggifts-dw09owbl6bh|
+|`MAP_LINK`| link "MAP" to https://dining.gifts/map?showPanel=true&center=49.2268638%2C-123.1288576&zoom=12 with open search panel|
+|`PARTNERS_LINK`| link "PARTNERS" to https://dining.gifts/object/mds-dining-gifts/page#voy-business-3-0|
+|`SIGN_IN`| button "Sign in", after clicking, a modal window for authorization opens (with new design)|
+
+For links and authorization buttons to hover, the cursor becomes a pointer.
+
+# Banner
+![2021-09-03_11-27](https://user-images.githubusercontent.com/67378322/131975161-41a455ef-4f24-46ac-bc0e-d7f4ef051c0b.png)
+|Element|Description|
+|----|-----|
+|`TITLE_1`| "Earn rewards by photographing your meal at our restaurants."|
+|`TITLE_2`| "You deserve to get more out of your meals."|
+|`SIGN_UP`| button "Sign Up", after clicking, a modal window for authorization opens (with new design)|
+|`FIND_REWARDS`| button "Find Rewards" to https://dining.gifts/map?showPanel=true&center=49.2268638%2C-123.1288576&zoom=12 with open search panel|
+
+# Steps
+![2021-09-03_11-35](https://user-images.githubusercontent.com/67378322/131976156-581b4860-95ed-4a79-90b6-d4999e0eacbd.png)
+|Element|Description|
+|----|-----|
+|`TITLE`| "It’s as easy as one, two, three."|
+|`STEP_TITLE_1`| "1. Find the restaurant, choose your dish"|
+|`STEP_TITLE_2`| "2. Reserve your reward"|
+|`STEP_TITLE_3`| "3. Share two photos of your dish & earn!"|
+|`STEP_CARD_1`| ![2021-09-03_11-53](https://user-images.githubusercontent.com/67378322/131978552-c4f79cdb-f491-40cb-a4d2-78681d320d53.png)|
+|`STEP_CARD_2`| ![2021-09-03_11-54](https://user-images.githubusercontent.com/67378322/131978746-c92cab5a-28e9-4cb5-a375-3acfb52a10e6.png)|
+|`STEP_CARD_3`| ![2021-09-03_11-54_1](https://user-images.githubusercontent.com/67378322/131978757-bcbab66f-0f5c-4e3a-9f4b-d10fdad66324.png)|
+|`MORE_BUTTON`| button "Learn More" to https://dining.gifts/object/mds-dining-gifts/page#wdh-about|
 
 
------
-Text:
-
-Withdrawing your rewards is easy too.
-
-Other services make withdrawing rewards a headache, so we’ve done better.
-
-They offer rewards that are practically meaningless. Or they’re rewards can only be used on a set list of items. Or their rewards require you to jump through hoops to withdraw.
-
-Dining.Gifts makes rewards fun, like they’re meant to be.
-
-We help you instantly convert rewards you earn into major cryptos, such as Bitcoin, Ethereum, Litecoin or directly into cash using any Bitcoin ATM.
-
-It’s 2021. Rewards should be easy!
-
-Learn More (https://dining.gifts/object/mds-dining-gifts/page#dyq-faq)
+# Footer
+![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
+|Element|Description|
+|----|-----|
+|`TITLE`| "It’s as easy as one, two, three."|
 
