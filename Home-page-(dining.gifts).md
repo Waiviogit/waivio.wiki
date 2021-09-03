@@ -98,6 +98,7 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 |Wine Bars|wine|https://unsplash.com/photos/CPMZguYURMw|
 |Seafood Restaurants|seafood|https://unsplash.com/photos/tQWvZi0Fh48|
 
+
 |Element|Description|
 |--|--|
 |`SLIDER_BUTTONS`|the cards are in the carousel, that is, the buttons on the right and left to switch the picture to one|
@@ -106,9 +107,12 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 
 # Dish block
 ![2021-09-03_15-40](https://user-images.githubusercontent.com/67378322/132006745-9a67cdeb-1b0b-464c-b0b3-fc38b8a8323a.png)
+
 |Element|Description|
+|--|--|
 |`TITLE`|"Nearby Food & Drink"|
 |`CARD`|the card consists of a category name and a picture|
+|`MORE_BUTTON`|button "See All Nearby" - open map with left panel on dishes|
 
 |Category|Tag|Link to image|
 |----|-----|--|
