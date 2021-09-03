@@ -97,8 +97,41 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 |Steakhouses|steakhouse|https://unsplash.com/photos/oSZ8WBaCbcg|
 |Wine Bars|wine|https://unsplash.com/photos/CPMZguYURMw|
 |Seafood Restaurants|seafood|https://unsplash.com/photos/tQWvZi0Fh48|
-|--|--|--|
+
+|Element|Description|
+|--|--|
+|`SLIDER_BUTTONS`|the cards are in the carousel, that is, the buttons on the right and left to switch the picture to one|
 |`MORE_BUTTON`|button "See All Restaurants" - opens the map in standard focus with the left panel open in the restaurant search mode|
+
+
+# Dish block
+![2021-09-03_15-40](https://user-images.githubusercontent.com/67378322/132006745-9a67cdeb-1b0b-464c-b0b3-fc38b8a8323a.png)
+|Element|Description|
+|`TITLE`|"Nearby Food & Drink"|
+|`CARD`|the card consists of a category name and a picture|
+
+|Category|Tag|Link to image|
+|----|-----|--|
+|Vegan|vegan|https://unsplash.com/photos/4MEL9XS-3JQ|
+|Vegetarian|vegetarian|https://unsplash.com/photos/IGfIGP5ONV0|
+|Gluten Free|gluten-free|https://unsplash.com/photos/-DsFf2weXHc|
+|Steak|steak|https://unsplash.com/photos/fimM6mgqv6M|
+|Chicken Wings|wings|https://unsplash.com/photos/Yh9Ut4d3K0A|
+|Sushi|sushi|https://unsplash.com/photos/iy_MT2ifklc|
+|BBQ|bbq|https://unsplash.com/photos/vNk1zc3tjVA|
+|Dim Sum|dim-sum|https://unsplash.com/photos/7CutZw_Td2s|
+|Pizza|pizza|https://unsplash.com/photos/MQUqbmszGGM|
+|Beef|beef|https://unsplash.com/photos/s-Z-h0fEiBM|
+|Lamb|lamb|https://unsplash.com/photos/lOaXEG1tVUM|
+|Pork|pork|https://unsplash.com/photos/Yr4n8O_3UPc|
+|Duck|duck|https://unsplash.com/photos/kFJ8tL53qcg|
+|Tuna|tuna|https://unsplash.com/photos/UxhIU5f5GN4|
+|Poke Bowls|poke|https://unsplash.com/photos/AyAixHGD-WY|
+|Salmon|salmon|https://unsplash.com/photos/ThSVrbpi2kc|
+|Cod|cod|https://unsplash.com/photos/A_tPBct4tz8|
+|Oysters|oysters|https://unsplash.com/photos/M4unRvvUmTE|
+|Halibut|halibut|https://unsplash.com/photos/3kINsXyellA|
+|Black cod|black cod|https://unsplash.com/photos/UnjSrcuf8aE|
 
 # Footer
 ![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
