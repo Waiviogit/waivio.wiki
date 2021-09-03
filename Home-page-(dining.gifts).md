@@ -49,5 +49,24 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 ![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
 |Element|Description|
 |----|-----|
-|`TITLE`| "It’s as easy as one, two, three."|
+|`Block`| "**USERS**"|
+|`ABOUT`| link "About" to https://dining.gifts/object/mds-dining-gifts/page#dpg-tutorials/cwo-users/wdh-about|
+|`FAQ`| link "FAQ" to https://dining.gifts/object/mds-dining-gifts/page#dpg-tutorials/cwo-users/dyq-faq|
+|`CARDS`| link "Free Cards" to https://dining.gifts/object/mds-dining-gifts/form/diningguide-n7qpvl8bgie|
+|--|--|
+|`Block`| "**PARTNERS**"|
+|`RESTAURANTS`| link "Restaurants" to https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/qsa-restaurants|
+|`GUIDES`| link "Guides" to https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/ebq-guides|
+|`INFLUENCERS`| link "Influencers" to https://dining.gifts/object/mds-dining-gifts/menu#dpg-tutorials/lgl-influencers|
+|--|--|
+|`Block`| "**LEGAL**"|
+|`CONDITIONS`| link "Terms & Conditions" to https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/xrj-terms-and-conditions|
+|`PRIVACY`| link "Privacy Policy" to https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/poi-privacy-policy|
+|`COOKIES`| link "Cookies Policy" to https://dining.gifts/object/mds-dining-gifts/page#ljc-legal/uid-cookies-policy|
+|--|--|
+|`Block`| "**CONTACT**"|
+|`DISCORD`| link "Discord" to https://discord.com/invite/Rr9zG7fH|
+|`GIT`| link "Github" to https://github.com/Waiviogit/waivio|
+|`TWITTER`| link "Twitter" to https://twitter.com/WaivioLabs|
+|`WAIVIO`| link "Waivio" to https://www.waivio.com/@waiviolabs|
 
