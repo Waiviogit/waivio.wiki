@@ -42,7 +42,7 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 |`STEP_CARD_1`| ![2021-09-03_11-53](https://user-images.githubusercontent.com/67378322/131978552-c4f79cdb-f491-40cb-a4d2-78681d320d53.png)|
 |`STEP_CARD_2`| ![2021-09-03_11-54](https://user-images.githubusercontent.com/67378322/131978746-c92cab5a-28e9-4cb5-a375-3acfb52a10e6.png)|
 |`STEP_CARD_3`| ![2021-09-03_11-54_1](https://user-images.githubusercontent.com/67378322/131978757-bcbab66f-0f5c-4e3a-9f4b-d10fdad66324.png)|
-|`MORE_BUTTON`| button "Learn More" to https://dining.gifts/object/mds-dining-gifts/page#wdh-about|
+|`MORE_BUTTON`| button "Learn More" to <br>https://dining.gifts/object/mds-dining-gifts/page#wdh-about|
 
 
 # Geography block
