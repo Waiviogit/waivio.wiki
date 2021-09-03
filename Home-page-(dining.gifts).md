@@ -68,6 +68,37 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 
 # Restaurants block
 ![2021-09-03_13-37](https://user-images.githubusercontent.com/67378322/131992472-ae1c615f-c1da-4a14-bf18-65370e5f79f5.png)
+|Restaurant|Tag|Link to image|
+|----|-----|--|
+|Italian Restaurants|italian|https://dining.gifts/?searchString=italian|
+|Vegetarian Options|vegetarian|https://dining.gifts/?searchString=vegetarian|
+|Breakfast Places|breakfast|https://unsplash.com/photos/rqzp0h6gsSc|
+|Japanese Restaurants|japanese|https://unsplash.com/photos/FBgCgJhPO2I|
+|Chinese Restaurants|chinese|https://unsplash.com/photos/LO7rNP0LRro|
+|French Cuisine|french|https://unsplash.com/photos/ZW9CSUdANqw|
+|Serves Burgers|burger|https://unsplash.com/photos/hyIE90CN6b0|
+|Casual Dining|casual|https://unsplash.com/photos/Nwehjd9vp-8|
+|Vegan Options|vegan|https://unsplash.com/photos/zTap5OUPDAE|
+|Gluten Free Options|gluten-free|https://unsplash.com/photos/M-tzZD5z720|
+|Canadian Cuisine|canadian|https://unsplash.com/photos/3QhL0a2xC7M|
+|Western Cuisine|western|https://unsplash.com/photos/eEChjNHWRuc|
+|Indian Restaurants|indian|https://unsplash.com/photos/Qa29U4Crvn4|
+|Korean Restaurants|korean|https://unsplash.com/photos/diDja86YL_M|
+|BBQ & Grill|bbq|https://unsplash.com/photos/jeiqzOgwwKU|
+|Pizzerias|pizza|https://unsplash.com/photos/MqT0asuoIcU|
+|Pub Restaurants|pub|https://unsplash.com/photos/vm4g1MBZUv4|
+|Bakeries|bakery|https://unsplash.com/photos/gvWGbG4uiKI|
+|Night Club|club|https://unsplash.com/photos/jfoIIFLw3_Y|
+|Breweries|brewery|https://unsplash.com/photos/flENqflm6xU|
+|Fast Food|fast-food|https://unsplash.com/photos/gm2zwTb0s9c|
+|Cocktail Bars|cocktail|https://unsplash.com/photos/zt0p3BYtDfM|
+|Fine Dining|fine-dining|https://unsplash.com/photos/VIzX8S54qxU|
+|Noodle Shops|noodles|https://unsplash.com/photos/H5Hj8QV2Tx4|
+|Steakhouses|steakhouse|https://unsplash.com/photos/oSZ8WBaCbcg|
+|Wine Bars|wine|https://unsplash.com/photos/CPMZguYURMw|
+|Seafood Restaurants|seafood|https://unsplash.com/photos/tQWvZi0Fh48|
+|--|--|--|
+|`MORE_BUTTON`|button "See All Restaurants" - opens the map in standard focus with the left panel open in the restaurant search mode|
 
 # Footer
 ![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
