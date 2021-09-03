@@ -45,6 +45,27 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 |`MORE_BUTTON`| button "Learn More" to https://dining.gifts/object/mds-dining-gifts/page#wdh-about|
 
 
+# Geography block
+![2021-09-03_13-16](https://user-images.githubusercontent.com/67378322/131989892-147abea9-1d96-4040-ac90-15d97caa1cda.png)
+|Element|Description|
+|----|-----|
+|`TITLE`| "Find Rewards In Your Area Now!"|
+|`NOTE`| "Dining.Gifts is available in Greater Vancouver ONLY during the initial launch."|
+|`CARD`| the city card consists of two parts: the name of the city, the area and the number of restaurants|
+|`MORE_BUTTON`| button "See All Rewards" > go to map, no left panel|
+
+|Area|Link|
+|--|--|
+|Vancouver|https://dining.gifts/?center=49.25997734756513%2C-123.16840544074762&zoom=13|
+|West Vancouver|https://dining.gifts/?center=49.33061827957905%2C-123.18634405463922&zoom=14|
+|North Vancouver|https://dining.gifts/?center=49.31637722345304%2C-123.0999432123893&zoom=14|
+|Richmond|https://dining.gifts/?center=49.15654895003815%2C-123.18692234433014&zoom=13|
+|Coquitlam|https://dining.gifts/?center=49.27851295365915%2C-122.83756272769995&zoom=13|
+|Burnaby|https://dining.gifts/?center=49.26696%2C-123.00594&zoom=12.211063673604194|
+
+* All city links should open with the left panel open
+
+
 # Footer
 ![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
 |Element|Description|
