@@ -51,7 +51,7 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 |----|-----|
 |`TITLE`| "Find Rewards In Your Area Now!"|
 |`NOTE`| "Dining.Gifts is available in Greater Vancouver ONLY during the initial launch."|
-|`CARD`| the city card consists of two parts: the name of the city, the area and the number of restaurants|
+|`CARD`| the city card consists of two parts: the name of the city or the area, and the number of restaurants|
 |`MORE_BUTTON`| button "See All Rewards" > go to map, no left panel|
 
 |Area|Link|
@@ -65,6 +65,9 @@ For links and authorization buttons to hover, the cursor becomes a pointer.
 
 * All city links should open with the left panel open
 
+
+# Restaurants block
+![2021-09-03_13-37](https://user-images.githubusercontent.com/67378322/131992472-ae1c615f-c1da-4a14-bf18-65370e5f79f5.png)
 
 # Footer
 ![2021-09-03_11-58](https://user-images.githubusercontent.com/67378322/131979284-c344323a-e1dc-4827-96cf-d51f10998ecf.png)
