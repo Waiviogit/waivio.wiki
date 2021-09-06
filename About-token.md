@@ -1,3 +1,5 @@
+# Tokenfunds contract
+
 **RU** <br>
 Логика выплат по proposals:
 выбираются записи proposals и сортируем по 2 критериям: <br>1) weight <br>2) creation time<br>
