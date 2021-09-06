@@ -4,7 +4,7 @@
 |---|---|
 |https://waivio.com/| production|
 |https://waiviodev.com/|staging|
-|https://peakd.com/ <br> https://hive.blog/|comparison sites|
+|https://peakd.com/ <br> https://hive.blog/ <br> https://hiveblocks.com/|comparison sites|
 |https://signup.hive.io/|website for registering a hive account|
 |WaivioNotifications|(telefram)notifications of users and all activities for which there are notifications|
 |Waivio Notifier|(telefram) notifications about problems on the back|
