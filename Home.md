@@ -6,6 +6,6 @@
 |https://waiviodev.com/|staging|
 |https://peakd.com/ <br> https://hive.blog/|comparison sites|
 |https://signup.hive.io/|website for registering a hive account|
-|WaivioNotifications|notifications of users and all activities for which there are notifications|
-|Waivio Notifier|notifications about problems on the back|
-|Waivio Notify Chat(ik)|notifications for staging and production about builds|
+|WaivioNotifications|(telefram)notifications of users and all activities for which there are notifications|
+|Waivio Notifier|(telefram) notifications about problems on the back|
+|Waivio Notify Chat(ik)|(telefram) notifications for staging and production about builds|
