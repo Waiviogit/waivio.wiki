@@ -45,12 +45,31 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
 |`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|'MANA_SLIDER'|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|'MANA_NOTE'|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
+|`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
 |`NOTES`|textarea for comments, maxlength="255"|
 |`CANCEL`|"Cancel" button to cancel the action and close the modal window|
 |`CONFIRM`|"Add author" button to confirm the action|
+
+
+## Edit
+|Element|Description|
+|---|--|
+|`TITLE`|Edit match bot rules for author {@username}|
+|`CLOSE`|button to close the modal window|
+|`VALUE_TEXT`|Specify the value for the vote:|
+|`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
+|`MANA_TEXT`|Min. Voting Power (mana):|
+|`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
+|`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`DATE`|"Expiry date:" the date until which the likes will be put|
+|`NOTES`|textarea for comments, maxlength="255"|
+|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
+|`SAVE`|"Save changes" button to confirm the action|
+|`DELETE_TEXT`|To remove the match bot rule, click the delete button:|
+|`DELETE_BUTTON`| "Delete rule" delete button, after clicking, a modal window opens to confirm the action "Delete confirmation" |
 
 * after adding an author, a notification of success appears ("Author was successfully added"), and the author appears in the list without reloading the page
 * immediately after adding an author, the checkbox is active, the rule is activated
