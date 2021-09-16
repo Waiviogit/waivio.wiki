@@ -23,7 +23,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`LINK`| link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`ADD`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
 
-* "Authorize now" changes to "Remove authorization" if bot is active.
+* "Authorize now" changes to "Remove authorization" in `AUTH_BLOCK`, if bot is active.
 
 ### Table
 |Column|Description|
