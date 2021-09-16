@@ -29,7 +29,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`CHECKBOX`|"Active" checkbox for activating and deactivating authors for which the bot will like|
 |`AUTHOR`|"Author" the name of the author who will receive likes|
 |`UPVOTE`|"Upvote" the strength of bot's like|
-|`MANA`|minimum mana value the bot will like|
+|`MANA`|"Min VP" minimum mana value the bot will like|
 |`ACTION`|"Edit" link for opening a modal window for editing a rule|
 |`DATE`|the date until which the likes will be put. If no date has been selected, "termless" is displayed|
 |`NOTES`|comments|
