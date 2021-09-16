@@ -67,9 +67,32 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`DATE`|"Expiry date:" the date until which the likes will be put|
 |`NOTES`|textarea for comments, maxlength="255"|
 |`CANCEL`|"Cancel" button to cancel the action and close the modal window|
-|`SAVE`|"Save changes" button to confirm the action|
+|`SAVE`|"Save changes" button to confirm the action, after clicking, a modal window opens to confirm the action "Confirm changes" |
 |`DELETE_TEXT`|To remove the match bot rule, click the delete button:|
 |`DELETE_BUTTON`| "Delete rule" delete button, after clicking, a modal window opens to confirm the action "Delete confirmation" |
 
+
+
+## Delete confirmation
+|Element|Description|
+|---|--|
+|`TITLE`|Delete confirmation|
+|`CLOSE`|button to close the modal window|
+|`TEXT`|Do you want to delete author match bot rule for @{username}?|
+|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
+|`DELETE`|"Delete" button to confirm the delete action|
+
+## Confirm changes
+|Element|Description|
+|---|--|
+|`TITLE`|Confirm changes|
+|`CLOSE`|button to close the modal window|
+|`TEXT`|Do you want to save the changes for @{username}?|
+|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
+|`OK`|"OK" button to confirm the save action|
+
+
+
 * after adding an author, a notification of success appears ("Author was successfully added"), and the author appears in the list without reloading the page
+* after update a rule, a notification of success appears ("Author was successfully updated"), and the author appears in the list without reloading the page
 * immediately after adding an author, the checkbox is active, the rule is activated
