@@ -1,4 +1,4 @@
-Main task - [#2197](https://github.com/Waiviogit/waivio/issues/2197)
+Main task [#2197](https://github.com/Waiviogit/waivio/issues/2197)
 
 > Authors match bot monitors the publication of new posts by the specified authors and, after 5 minutes, votes for them if the Voting Power at that moment is not less than the specified one (upvote mana). This parameter is different for each author.
 
