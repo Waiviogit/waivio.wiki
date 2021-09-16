@@ -1,4 +1,4 @@
-Main task - https://github.com/Waiviogit/waivio/issues/2197
+Main task - [#2197](https://github.com/Waiviogit/waivio/issues/2197)
 
 > Authors match bot monitors the publication of new posts by the specified authors and, after 5 minutes, votes for them if the Voting Power at that moment is not less than the specified one (upvote mana). This parameter is different for each author.
 
@@ -23,3 +23,34 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`LINK`| link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`ADD`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
 
+### Table
+|Column|Description|
+|----|------|
+|`CHECKBOX`|"Active" checkbox for activating and deactivating authors for which the bot will like|
+|`AUTHOR`|"Author" the name of the author who will receive likes|
+|`UPVOTE`|"Upvote" the strength of bot's like|
+|`MANA`|minimum mana value the bot will like|
+|`ACTION`|"Edit" link for opening a modal window for editing a rule|
+|`DATE`|the date until which the likes will be put. If no date has been selected, "termless" is displayed|
+|`NOTES`|comments|
+
+
+## Add new author
+|Element|Description|
+|---|--|
+|`TITLE`|Add new author|
+|`CLOSE`|button to close the modal window|
+|`AUTHOR`| "Author" user search field. Placeholder - "Find author". Starred as a required field|
+|`VALUE_TEXT`|Specify the value for the vote:|
+|`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
+|`MANA_TEXT`|Min. Voting Power (mana):|
+|'MANA_SLIDER'|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
+|'MANA_NOTE'|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`DATE`|"Expiry date:" the date until which the likes will be put|
+|`NOTES`|textarea for comments, maxlength="255"|
+|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
+|`CONFIRM`|"Add author" button to confirm the action|
+
+* after adding an author, a notification of success appears ("Author was successfully added"), and the author appears in the list without reloading the page
+* immediately after adding an author, the checkbox is active, the rule is activated
