@@ -1,13 +1,13 @@
 Tabs on My Feed:
 ||**Hive**|
 |-|-|
-|Trending|feed with posts sorted by payouts<br>![2021-09-17_14-28](https://user-images.githubusercontent.com/67378322/133775260-6248789c-dc17-4ffa-bd8c-e58547cbe215.png)|
-|Hot|feed with posts sorted by comments|
-|New|feed with posts sorted by time (the newest on top)|
+|**Trending**|feed with posts sorted by payouts<br>![2021-09-17_14-28](https://user-images.githubusercontent.com/67378322/133775260-6248789c-dc17-4ffa-bd8c-e58547cbe215.png)|
+|**Hot**|feed with posts sorted by comments|
+|**New**|feed with posts sorted by time (the newest on top)|
 ||**Personal**|
-|My feed|feed with posts from authors and objects to which the user is subscribed|
-|Rewards|cards with rewards from those sponsors to which the user is subscribed are displayed|
-|Notification|tabs about notifications|
+|**My feed**|feed with posts from authors and objects to which the user is subscribed|
+|`Rewards`|cards with rewards from those sponsors to which the user is subscribed are displayed|
+|`Notification`|tabs about notifications|
 
 Other news feeds are formed depending on the object and its type to which the user is subscribed.
 The name of the object with a counter of new posts for the last day is displayed in the left sidebar.
