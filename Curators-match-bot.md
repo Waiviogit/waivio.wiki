@@ -97,11 +97,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 * immediately after adding an author, the checkbox is active, the rule is activated
 
 ![2021-09-17_09-23](https://user-images.githubusercontent.com/67378322/133734494-89c9da56-d140-458a-b43d-950566f8ab03.png)
-
 ![2021-09-17_09-23_1](https://user-images.githubusercontent.com/67378322/133734552-e67c0c45-5447-4ddb-ae0b-37b08d4ee144.png)
-
 ![2021-09-17_09-24](https://user-images.githubusercontent.com/67378322/133734626-63c3c9fa-c7ec-47e0-99d4-1e8f2ef0a6c6.png)
-
 ![2021-09-17_09-24_1](https://user-images.githubusercontent.com/67378322/133734698-a6b12efa-df10-447c-bbbe-4b9bd00b5af6.png)
-
 ![2021-09-17_09-25](https://user-images.githubusercontent.com/67378322/133734707-262d5470-5542-4b9f-b736-5db20c57d664.png)
