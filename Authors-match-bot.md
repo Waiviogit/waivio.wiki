@@ -103,6 +103,6 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 
 ***
 ## How it works (simplified version)
-1. You add an author
+1. User adds an author
 2. An author writes a post
-3. Your like has appeared in the post automatically after 5 minutes
+3. User's like has appeared in the post automatically after 5 minutes
