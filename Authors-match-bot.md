@@ -106,3 +106,14 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 1. User adds an author
 2. An author writes a post
 3. User's like has appeared in the post automatically after 5 minutes
+
+![2021-09-17_09-18](https://user-images.githubusercontent.com/67378322/133734044-8b1f1794-cd4f-4f4b-809e-e0909dffe8bc.png)
+
+![2021-09-17_09-15](https://user-images.githubusercontent.com/67378322/133733682-05fcac28-13d4-44f1-8e15-0319026f2ffc.png)
+
+![2021-09-17_09-16](https://user-images.githubusercontent.com/67378322/133733756-19acee3f-f902-44b1-8291-e9da7e5da621.png)
+
+![2021-09-17_09-17_1](https://user-images.githubusercontent.com/67378322/133733896-adc20d8b-a706-4964-8b4b-7c063ecc0182.png)
+
+![2021-09-17_09-17](https://user-images.githubusercontent.com/67378322/133733841-007dc150-3ba2-48c1-acde-bc7db4482923.png)
+
