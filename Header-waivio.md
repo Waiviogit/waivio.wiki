@@ -19,4 +19,3 @@
 |`NOTIFICATION`|link to open notification window|
 |`AVATAR`|user avatar, link to user page|
 |`MENU`|triangle button that opens a menu with items: <ul><li>My Feed</li><li>Rewards</li><li>Discover</li><li>Tools</li><li>Drafts</li><li>Profile</li><li>Wallet</li><li>Settings</li><li>Logout</li></ul>|
-|`LANGUAGE`|popover menu with 24 [languages](https://github.com/Waiviogit/waivio/wiki/Languages). |
