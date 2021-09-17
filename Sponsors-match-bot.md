@@ -1,15 +1,12 @@
-> **Match bot** (sponsor) - is an account for paying part of the reward for reviews in the form of votes, thereby reducing the amount of direct payment.
+> **Sponsors match bot** - is an account for paying part of the reward for reviews in the form of votes, thereby reducing the amount of direct payment.
 If a user wants to become a Match bot, he needs to activate the toggle on the "Rewards" page in the "Match bot" tab.
 
 For example the user has posted a review that is eligible to receive a direct reward of 5.00 HIVE. Match bot can upvote that post for a specified value of, say, 10% of the reward (assuming Match bot has enough voting value). This way, the user will receive 0.50 HIVE in author's rewards and the direct payment can be reduced to 4.50 HIVE.
 
 
-
-## Campaign sponsor and match bot
-
 In order for the sponsor to add a match bot to the campaign. The Match bot should in turn add a sponsor. To do this, in the "Match bot" tab, click on the "Add sponsor" button.
 
-![2021-02-23_10-58](https://user-images.githubusercontent.com/67378322/108821377-2cc4c700-75c6-11eb-8329-f8e796a6aea2.png)
+![2021-09-17_09-29](https://user-images.githubusercontent.com/67378322/133735116-92fc110f-a4b0-4d8b-a17e-69324b40ebe6.png)
 
 In the modal window, you need to fill in the fields:
 * choose a sponsor
@@ -19,7 +16,7 @@ In the modal window, you need to fill in the fields:
 
 And click "Add sponsor" with further confirmation of the action in the modal window "Rule creation confirmation".
 
-![2021-02-23_11-01](https://user-images.githubusercontent.com/67378322/108821921-02273e00-75c7-11eb-8834-393deb4e197a.png)
+![2021-09-17_09-29_1](https://user-images.githubusercontent.com/67378322/133735200-fa8a9c5e-8f4c-40d9-846d-b7ef9f5ae8da.png)
 
 ![2021-02-23_11-05](https://user-images.githubusercontent.com/67378322/108822129-503c4180-75c7-11eb-85e6-b9726c8df35f.png)
 
