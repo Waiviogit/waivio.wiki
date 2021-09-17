@@ -9,7 +9,8 @@ Tabs on My Feed:
 |Rewards|cards with rewards from those sponsors to which the user is subscribed are displayed|
 |Notification|tabs about notifications|
 
-
+Other news feeds are formed depending on the object and its type to which the user is subscribed.
+The name of the object with a counter of new posts for the last day is displayed in the left sidebar.
 
 
 
