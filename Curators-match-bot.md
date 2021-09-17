@@ -34,7 +34,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`NOTES`|"Notes" comments|
 
 
-## Add new curator
+## Add new curator (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Add new curator|
@@ -53,7 +53,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`CONFIRM`|"Add curator" button to confirm the action|
 
 
-## Edit
+## Edit (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Edit match bot rules for curator {@username}|
@@ -72,7 +72,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 
 
 
-## Delete confirmation
+## Delete confirmation (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Delete confirmation|
@@ -81,7 +81,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`CANCEL`|"Cancel" button to cancel the action and close the modal window|
 |`DELETE`|"Delete" button to confirm the delete action|
 
-## Confirm changes
+## Confirm changes (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Confirm changes|
