@@ -11,7 +11,7 @@ Authors match bot has its own authorization (so as not to conflict with Sponsors
 
 So far, the bot is limited to only positive votes. In order not to publish votes with a small value, it makes sense to estimate the weight of the vote and if it is less than 0.01 HBD (1 cent), then ignore it.
 
-Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot
+[Authorization](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN)#how-to-become-a-match-bot)
 
 ## Page
 |Element|Description|
