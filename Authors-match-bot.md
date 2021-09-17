@@ -37,7 +37,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`NOTES`|"Notes" comments|
 
 
-## Add new author
+## Add new author (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Add new author|
@@ -55,7 +55,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`CONFIRM`|"Add author" button to confirm the action|
 
 
-## Edit
+## Edit (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Edit match bot rules for author {@username}|
@@ -75,7 +75,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 
 
 
-## Delete confirmation
+## Delete confirmation (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Delete confirmation|
@@ -84,7 +84,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`CANCEL`|"Cancel" button to cancel the action and close the modal window|
 |`DELETE`|"Delete" button to confirm the delete action|
 
-## Confirm changes
+## Confirm changes (modal window)
 |Element|Description|
 |---|--|
 |`TITLE`|Confirm changes|
