@@ -98,3 +98,11 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 * after adding an author, a notification of success appears ("Author was successfully added"), and the author appears in the list without reloading the page
 * after update a rule, a notification of success appears ("Author was successfully updated"), and the author appears in the list without reloading the page
 * immediately after adding an author, the checkbox is active, the rule is activated
+
+
+
+***
+## How it works (simplified version)
+1. You add an author
+2. An author writes a post
+3. Your like has appeared in the post automatically after 5 minutes
