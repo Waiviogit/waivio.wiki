@@ -5,6 +5,7 @@
 
 # Search
 - If there is no search string, then 1 dish from one restaurant should be displayed, but if a search or filter is set, then display 3 dishes (with maximum weight) [#3053](https://github.com/Waiviogit/waivio/issues/3053)
+- in the map call line, add a parameter that indicates that the left panel should be opened immediately (in this case, the center of the map - taking into account the shift) [#2861](https://github.com/Waiviogit/waivio/issues/2861)
 
 #Filters
 -if the filter is enabled, it is important to highlight it in color to remind the user that the results are limited [#3022](https://github.com/Waiviogit/waivio/issues/3022)
