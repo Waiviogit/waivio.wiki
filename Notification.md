@@ -9,7 +9,7 @@
 ![2021-09-17_16-20](https://user-images.githubusercontent.com/67378322/133789645-ab350b87-bda6-4725-b0bd-f1e37849bf86.png)
 
 # Notification_types
-Notification types - notifications that are displayed. They come from the back. Both the back and the front are responsible for notifications. Expected Result: The notification came in a bell.
+Notification types - notifications that are displayed. They come from the back. Both the back (telegram) and the front (bell) are responsible for notifications. Expected Result: The notification came in a bell.
 
 |||
 |--|---|
