@@ -61,3 +61,9 @@ When switching to objects, while the standard Waivio pages are opened and the "<
 The dining.gifts home page is the same as for the secondary domains, but it is global. The base object is dining.gifts (you still need to create it). While it is not there, the logo is not shown on the map and, accordingly, there is no link to it.
 
 
+
+***
+
+***
+# Search
+* [#3058](https://github.com/Waiviogit/waivio/issues/3058) -if multiple filters are selected, they must be AND-added, narrowing the results rather than expanding them
