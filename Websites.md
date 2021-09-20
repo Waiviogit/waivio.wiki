@@ -26,4 +26,4 @@
 
 * [Cookies modal window](https://github.com/Waiviogit/waivio/wiki/Cookies-modal-window)
 * [Sign in](https://github.com/Waiviogit/waivio/wiki/Sign-in-modal-window)
-* [Map]()
+* [Map](https://github.com/Waiviogit/waivio/wiki/Map-(dining.gifts))
