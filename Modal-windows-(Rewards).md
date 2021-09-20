@@ -64,3 +64,7 @@ The modal window to confirm the action of canceling the reservation. After cance
 |`OK`|button to confirm the action|
 
 ![2021-06-03_13-43](https://user-images.githubusercontent.com/67378322/120632510-b7447e80-c471-11eb-82c9-b0f8f9fd6eb8.png)
+
+
+***
+- if the user does not meet some of the reward reservation requirements, then the entire condition must be highlighted in a bright color to attract attention (people do not notice the checkbox status). [#2872](https://github.com/Waiviogit/waivio/issues/2872)
