@@ -1,0 +1,1 @@
+-  the post was linked to another object via a comment. The author hide this comment, however, the linking hasn't been lost [#2864](https://github.com/Waiviogit/waivio/issues/2864)
