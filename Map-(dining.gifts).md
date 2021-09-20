@@ -6,6 +6,8 @@
 # Search
 - If there is no search string, then 1 dish from one restaurant should be displayed, but if a search or filter is set, then display 3 dishes (with maximum weight) [#3053](https://github.com/Waiviogit/waivio/issues/3053)
 
+#Filters
+-if the filter is enabled, it is important to highlight it in color to remind the user that the results are limited [#3022](https://github.com/Waiviogit/waivio/issues/3022)
 
 # Quick review submit
 [#3047](https://github.com/Waiviogit/waivio/issues/3047)
