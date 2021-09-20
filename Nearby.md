@@ -1,0 +1,3 @@
+- or objects that have GPS, add a Nearby section, in which to show 5 objects of the same type that are nearby (the More link can be sent to the Discover / Search area (zoom - 20 km) [#2576](https://github.com/Waiviogit/waivio/issues/2576)
+- on the pages of restaurants in the nearby block 1. no need to repeat the object itself 2. show more link does not work [#2922](https://github.com/Waiviogit/waivio/issues/2922)
+- The link show more opens **map** page in block Nearby, on dining.gifts
