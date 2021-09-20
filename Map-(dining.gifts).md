@@ -3,6 +3,10 @@
 
 ![2021-09-20_16-35](https://user-images.githubusercontent.com/67378322/134011502-abc514a0-cdb4-4934-ac5f-0b64fde4a857.png)
 
+# Search
+- If there is no search string, then 1 dish from one restaurant should be displayed, but if a search or filter is set, then display 3 dishes (with maximum weight) [#3053](https://github.com/Waiviogit/waivio/issues/3053)
+
+
 # Quick review submit
 [#3047](https://github.com/Waiviogit/waivio/issues/3047)
 
