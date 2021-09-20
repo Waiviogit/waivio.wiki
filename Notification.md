@@ -43,4 +43,5 @@ Notification types - notifications that are displayed. They come from the back. 
 
 To make sure that notifications come from the backend. You need to open Network in the developer console → select WS (since notifications come via socket) → request → Messages 
 ![2020-09-07_10-43](https://user-images.githubusercontent.com/67378322/134006125-d276256d-0e4e-449c-af27-11931bb6ae9f.png)
+
 Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
