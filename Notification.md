@@ -39,7 +39,7 @@ Notification types - notifications that are displayed. They come from the back. 
 ||`BELL_NOTIFICATIONS`|
 |BELL_REBLOG: <br>'bellReblog'|After clicking the "Follow" button on another user's page. There is a bell![2020-09-05_12-23](https://user-images.githubusercontent.com/67378322/134005738-fbd0b25e-76cc-4edf-ae98-070eeb919991.png) <br>After clicking on it, you will receive a notification that the user has made a re-blog post|
 |BELL_FOLLOW: <br>'bellFollow'|After clicking the "Follow" button on another user's page. There is a bell. After clicking on it, you will receive a notification that the user has subscribed to another user|
-|BELL_POST: <br>'bellPost'|After clicking the "Follow" button on another user's page. There is a bell. After clicking on it, you will receive a notification that the user wrote a post <br>_________<br>Bell notifications / Postsif bell is selected, then we report only about new posts of this user (no comments), text: "New post by [username]: [postTitle]", for example: New post by grampo: Ichiro Restaurant Review|
+|BELL_POST: <br>'bellPost'|After clicking the "Follow" button on another user's page. There is a bell. After clicking on it, you will receive a notification that the user wrote a post <br>_________<br>Bell notifications / Posts if bell is selected, then we report only about new posts of this user (no comments), text: "New post by [username]: [postTitle]", for example: New post by grampo: Ichiro Restaurant Review|
 
 To make sure that notifications come from the backend. You need to open Network in the developer console → select WS (since notifications come via socket) → request → Messages 
 ![2020-09-07_10-43](https://user-images.githubusercontent.com/67378322/134006125-d276256d-0e4e-449c-af27-11931bb6ae9f.png)
