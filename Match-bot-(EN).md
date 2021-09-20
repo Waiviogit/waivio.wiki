@@ -22,3 +22,12 @@ There are three types of match bots:
 
 
 After completing these steps, the user became a match bot.
+
+
+***
+
+**Matchbot likes should be prioritized:**
+
+1. sponsor
+2. author
+3. curator
