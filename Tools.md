@@ -5,7 +5,7 @@
 | [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts) | [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts)|
 | [Bookmarks]() | [Bookmarks]()|
 | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile) | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile)|
-| [Settings]() | [Settings]()|
+| [Settings](https://github.com/Waiviogit/waivio/wiki/Settings) | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings)|
 ||[Guest settings]()|
 | [New accounts]() | [New accounts]()|
 | [Invite]() | [Invite]()|
