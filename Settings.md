@@ -16,3 +16,4 @@ Settings - page to set up user setting.
 |`TITLE`|Interface language|
 |`DESCRIPTION`|Select the preferred language of the website and objects|
 |`DROPDOWN`|Placeholder "Select your language" or language which you choose, dropdown with [languages](https://github.com/Waiviogit/waivio/wiki/Languages)|
+|||
