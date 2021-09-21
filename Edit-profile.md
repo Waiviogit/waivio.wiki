@@ -1,1 +1,15 @@
-d
+Edit profile - page for editing information about a user.
+
+|||
+|-|-|
+|`TITLE`|Edit profile|
+|`NAME`|"Name" - field to add name. Placeholder: "Name to display on your profile"|
+|`ABOUT`|"About me" - field to add description about a user. Placeholder: "Few words about you"|
+|`LOCATION`|"Location (public)" - field to add test information about user location. Placeholder: "Your location"|
+|`EMAIL`|"Email (public)" - field to add user email. Placeholder: "Your email"|
+|`WEBSITE`|"Website (public)" - field to add user website. Placeholder: "Your website URL"|
+|`AVATAR`| block "Profile picture" to add an avatar for user profile. Consist of: <ol><li>icon - like preview for avatar, after adding a picture, it is displayed in the icon</li><li>button "Change avatar" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
+|`COVER`|block "Cover picture" to add an cover for user profile. Consist of: <ol><li>icon - like preview for cover, after adding a picture, it is displayed in the icon</li><li>button "Change cover" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
+|`SOCIAL`|fields for entering links to social profiles, such as: <ol><li>Facebook</li><li>Twitter</li><li>LinkedIn</li><li>YouTube</li><li>Instagram</li><li>GitHub</li><li>Bitcoin</li><li>Ethereum</li></ol>|
+|`SIGNATURE`|field for adding signature|
+|`SAVE`|button to save, if there is no change, the button is blocked|
