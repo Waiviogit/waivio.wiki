@@ -1,0 +1,31 @@
+Notification Settings - page for setting up notifications that will be sent to the user.
+
+|||
+|--|---|
+|`TITLE`|Notification Settings|
+|`BLOCK_TITLE`|Instant mobile notifications:|
+|`DESCRIPTION`|You can now receive instant mobile notifications via the Telegram app when someone replies to or re-blogs your post on Hive, mentions you, follows you, transfers funds to you, and so on.<br><br>Open the Telegram chart with @WaivioNotificationsBot and enter the Hive usernames to subscribe.|
+
+||**CHECKBOXES**|
+|-|-|
+|`COM_ACTION`|**Community actions:**<ul><li>Likes</li><li>Re-blogs</li><li>Replies</li><li>Mentions</li><li>Downvotes</li><li>Follow</li><li>Status changed</li><li>Activation campaign</li></ul>|
+|`WALLET`|**Wallet transactions:** <ul><li>Incoming transfers (min. amount: {number} USD)</li><li>Internal market (HIVE/HBD conversions)</li><li>Power ups</li><li>Claimed rewards</li></ul>|
+|`MY_ACTIONS`|My actions: <ul><li>My posts</li><li>My comments</li><li>My likes</li></ul>|
+|`SECURITY`|**Security alerts (always on):** <ul><li>Outgoing transfers, power downs, withdrawals from savings, delegations, password recovery requests, recovery address changes, app authorizations</li></ul>|
+
+Where {number} - input field. 
+And `SECURITY` - blocked.
+
+By default active checkboxes:
+* Likes
+* Re-blogs
+* Replies
+* Mentions
+* Follow
+* Status changed
+* Activation campaign
+* Incoming transfer
+* Internal market
+* Power ups
+And `SECURITY`
+
