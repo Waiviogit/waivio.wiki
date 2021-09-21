@@ -29,3 +29,4 @@ By default, active checkboxes:
 * Power ups
 * `SECURITY`
 
+![2021-09-21_15-51](https://user-images.githubusercontent.com/67378322/134173694-a37a0db7-c7d2-473f-9e5c-6958872324db.png)
