@@ -4,7 +4,7 @@
 | [Notifications](https://github.com/Waiviogit/waivio/wiki/Notification-Settings)  | [Notifications](https://github.com/Waiviogit/waivio/wiki/Notification-Settings)|
 | [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts) | [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts)|
 | [Bookmarks]() | [Bookmarks]()|
-| [Edit profile]() | [Edit profile]()|
+| [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile) | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile)|
 | [Settings]() | [Settings]()|
 ||[Guest settings]()|
 | [New accounts]() | [New accounts]()|
