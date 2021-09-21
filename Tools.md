@@ -2,7 +2,7 @@
 |-----------|---------|
 | **Personal:**_______________ | _______________|
 | [Notifications](https://github.com/Waiviogit/waivio/wiki/Notification-Settings)  | [Notifications](https://github.com/Waiviogit/waivio/wiki/Notification-Settings)|
-| [Drafts]() | [Drafts]()|
+| [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts) | [Drafts](https://github.com/Waiviogit/waivio/wiki/Drafts)|
 | [Bookmarks]() | [Bookmarks]()|
 | [Edit profile]() | [Edit profile]()|
 | [Settings]() | [Settings]()|
