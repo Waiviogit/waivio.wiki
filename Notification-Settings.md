@@ -27,5 +27,5 @@ By default active checkboxes:
 * Incoming transfer
 * Internal market
 * Power ups
-And `SECURITY`
+* `SECURITY`
 
