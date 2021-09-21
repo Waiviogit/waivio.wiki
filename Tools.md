@@ -1,7 +1,7 @@
 | Hive-user | Guest-user | 
 |-----------|---------|
 | **Personal:**_______________ | _______________|
-| [Notifications]()  |
+| [Notifications](https://github.com/Waiviogit/waivio/wiki/Notification-Setting)  |
 | [Drafts]() |
 | [Bookmarks]() |
 | [Edit profile]() |
