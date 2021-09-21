@@ -13,3 +13,7 @@ Edit profile - page for editing information about a user.
 |`SOCIAL`|fields for entering links to social profiles, such as: <ol><li>Facebook</li><li>Twitter</li><li>LinkedIn</li><li>YouTube</li><li>Instagram</li><li>GitHub</li><li>Bitcoin</li><li>Ethereum</li></ol>|
 |`SIGNATURE`|field for adding signature|
 |`SAVE`|button to save, if there is no change, the button is blocked|
+
+![2021-09-21_18-35](https://user-images.githubusercontent.com/67378322/134201641-24b8ff8e-23ef-49e8-ba3f-c61e7ca19c7e.png)
+
+![2021-09-21_18-35_1](https://user-images.githubusercontent.com/67378322/134201698-9f8e66a5-1a4f-4194-bb56-07a43330365c.png)
