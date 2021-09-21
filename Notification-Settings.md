@@ -1,4 +1,4 @@
-Notification Settings - page for setting up notifications that will be sent to the user.
+Notification Settings - page for setting up notifications that will be sent to the user. Notifications from active checkboxes will be sent to the bell and telegram of the bot.
 
 |||
 |--|---|
@@ -16,7 +16,7 @@ Notification Settings - page for setting up notifications that will be sent to t
 Where {number} - input field. 
 And `SECURITY` - blocked.
 
-By default active checkboxes:
+By default, active checkboxes:
 * Likes
 * Re-blogs
 * Replies
