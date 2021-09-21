@@ -2,7 +2,7 @@ Settings - page to set up user setting.
 
 |||
 |-|-|
-|`TITLE`||
+|`TITLE`|Settings|
 ||Block **VOTING_POWER** - responsible for displaying the voting power slider.|
 |`TITLE`|Voting Power|
 |`DESCRIPTION`|You can enable Voting Power slider to specify exact percentage of your Voting Power to use for like.|
