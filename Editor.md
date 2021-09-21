@@ -129,3 +129,9 @@ Modal window to display the post in the final result. The modal window opens aft
 |`BENEFICIARIES`| field for user search. You can add a user who will receive a certain percentage of the post reward. Below is a conditional list of users with a progress bar that receive rewards for the post: <ul><li>the author himself - his progress bar cannot be changed manually, it depends on the percentage of others</li><li>waivio - by default 3%, can be changed</li><li>and other users if they were added</li></ul> |
 |`OBJECT WEIGHTS`|if there are no attached objects in the post, then nothing is displayed. If there are objects in the post, then the overall progress bar is displayed - 100%, it cannot be changed. And below there is a conditional list with the name of the object and the progress bar, the percentage of the total. By default, percentages are distributed evenly, that is, 1 object - 100%, 2 objects - 50% each, etc. The percentage of objects can be changed. If there is only one object, then one general progress bar is displayed|
 ***
+
+
+
+***
+
+- if the user typed the # symbol, then a dropdown opens immediately with a search for hashtags & objects (like in Discord); if the user selects an object, then it is inserted in the usual way, if there are no more entries, then we simply highlight the first word (up to the first space) as hashtag and continue typing [#2165](https://github.com/Waiviogit/waivio/issues/2165)
