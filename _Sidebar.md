@@ -8,6 +8,7 @@
 * [My feed](https://github.com/Waiviogit/waivio/wiki/My-feed)
 * [Notification](https://github.com/Waiviogit/waivio/wiki/Notification)
 * [Rewards](https://github.com/Waiviogit/waivio/wiki/Rewards)
+* [Discover](https://github.com/Waiviogit/waivio/wiki/Discover)
 * [Tools](https://github.com/Waiviogit/waivio/wiki/Tools)
 * [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN))
 * [Editor](https://github.com/Waiviogit/waivio/wiki/Editor)
