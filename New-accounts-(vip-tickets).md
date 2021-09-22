@@ -29,6 +29,7 @@ New accounts - in order for users to easily create new accounts, as well as invi
 |`TICKET`|"VIP ticket" column includes unique id ticket and link to "(add note)". If the note is already there, then the word "edit" is displayed instead of add. After clicking "Share VIP ticket" modal window is opened.|
 
 ![2021-09-22_15-26](https://user-images.githubusercontent.com/67378322/134343261-84481917-9024-46c2-b0de-2f2957aa306e.png)
+![2021-09-22_15-47](https://user-images.githubusercontent.com/67378322/134346203-e43276cc-622a-4f48-8191-4ddb25d74f0a.png)
 
 
 # "Share VIP ticket" modal window
