@@ -6,7 +6,7 @@
 | [Bookmarks]() | [Bookmarks]()|
 | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile) | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile)|
 | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings) | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings)|
-||[Guest settings]()|
+||[Guest settings](https://github.com/Waiviogit/waivio/wiki/Guest-settings)|
 | [New accounts]() | [New accounts]()|
 | [Invite]() | [Invite]()|
 | **Websites:** _____________| _______________|
