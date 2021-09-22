@@ -7,7 +7,7 @@
 | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile) | [Edit profile](https://github.com/Waiviogit/waivio/wiki/Edit-profile)|
 | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings) | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings)|
 ||[Guest settings](https://github.com/Waiviogit/waivio/wiki/Guest-settings)|
-| [New accounts]() | [New accounts]()|
+| [New accounts](https://github.com/Waiviogit/waivio/wiki/New-accounts-(vip-tickets)) | [New accounts](https://github.com/Waiviogit/waivio/wiki/New-accounts-(vip-tickets))|
 | [Invite]() | [Invite]()|
 | **Websites:** _____________| _______________|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-new-website) |
