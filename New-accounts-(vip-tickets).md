@@ -53,3 +53,5 @@ Like a normal modal for transactions but:
 - by default, the hive is selected and blocked
 - "Your balance: {balance} HIVE" blocked too
 - "Memo" also blocked
+
+![2021-09-22_15-38](https://user-images.githubusercontent.com/67378322/134345526-b148eb92-cae7-4e69-a2df-3057d1f30025.png)
