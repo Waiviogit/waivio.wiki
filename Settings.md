@@ -16,7 +16,7 @@ Settings - page to set up user setting.
 |`TITLE`|Interface language|
 |`DESCRIPTION`|Select the preferred language of the website and objects|
 |`DROPDOWN`|Placeholder "Select your language" or language which you choose, dropdown with [languages](https://github.com/Waiviogit/waivio/wiki/Languages)|
-|**CONTENT_LANGUAGE_PREFERENCES**| |
+|**CONTENT_LANG**| |
 |`TITLE`|Content language preferences|
 |`DESCRIPTION`|Content from the blockchain (posts, comments) will be filtered according to these preferences|
 |`FIELD`|filed to select languages|
@@ -40,7 +40,7 @@ Settings - page to set up user setting.
 |`TITLE`|Enable exit page|
 |`DESCRIPTION`|Enable this option to use the exit page when clicking on an external link.|
 |`CHECKBOX`| checkbox "Enable exit page" be default inactive|
-|||
+|_________|_________|
 |`SAVE`|"Save" button to save changes, after clicking the profile page opens|
 
 ![2021-09-22_13-24](https://user-images.githubusercontent.com/67378322/134327309-df85df25-5f8a-4c73-81ab-ac005ed92321.png)
