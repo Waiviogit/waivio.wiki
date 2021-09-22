@@ -40,6 +40,8 @@ Settings - page to set up user setting.
 |`TITLE`|Enable exit page|
 |`DESCRIPTION`|Enable this option to use the exit page when clicking on an external link.|
 |`CHECKBOX`| checkbox "Enable exit page" be default inactive|
+|||
+|`SAVE`|"Save" button to save changes, after clicking the profile page opens|
 
 ![2021-09-22_13-24](https://user-images.githubusercontent.com/67378322/134327309-df85df25-5f8a-4c73-81ab-ac005ed92321.png)
 
