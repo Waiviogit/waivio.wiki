@@ -45,3 +45,11 @@ New accounts - in order for users to easily create new accounts, as well as invi
 |`CANCEL`|"Cancel" button to cancel action and close modal window|
 
 ![2021-09-22_15-36](https://user-images.githubusercontent.com/67378322/134344696-cdce56f6-4963-4068-97d9-f3395ffb8ffb.png)
+
+# "Transfer funds" modal window
+Like a normal modal for transactions but:
+- recipient has already been selected -> waivio.vip
+- the quantity is automatically adjusted depending on the quantity selected for the purchase
+- by default, the hive is selected and blocked
+- "Your balance: {balance} HIVE" blocked too
+- "Memo" also blocked
