@@ -16,4 +16,31 @@ Settings - page to set up user setting.
 |`TITLE`|Interface language|
 |`DESCRIPTION`|Select the preferred language of the website and objects|
 |`DROPDOWN`|Placeholder "Select your language" or language which you choose, dropdown with [languages](https://github.com/Waiviogit/waivio/wiki/Languages)|
-|||
+||Block **CONTENT LANGUAGE PREFERENCES**|
+|`TITLE`|Content language preferences|
+|`DESCRIPTION`|Content from the blockchain (posts, comments) will be filtered according to these preferences|
+|`FIELD`|filed to select languages|
+||Block **BASE CURRENCY** - selection of the currency in which the content will be displayed|
+|`TITLE`|Base currency:|
+|`DROPDOWN`|dropdown with [currency](https://github.com/Waiviogit/waivio/wiki/Currencies) |
+|`DESCRIPTION`|Base currency is used for displaying rewards, vote value and post earnings.|
+||Block **NSFW** - if the content is marked as not safe, then it will be displayed minimized, where the link will say that the content is not safe|
+|`TITLE`|NSFW Posts|
+|`DESCRIPTION`|You can enable all posts tagged with NSFW to be shown as default.|
+|`CHECKBOX`| checkbox "Display NSFW Posts" be default inactive|
+||Block **NIGHTMODE** - dark version of the app|
+|`TITLE`|Nightmode|
+|`DESCRIPTION`|You can enable this option for a more eye-friendly experience at night.|
+|`CHECKBOX`| checkbox "Use Nightmode" be default inactive|
+||Block **LIKE** - automatically add your like to your post|
+|`TITLE`|Like my posts|
+|`DESCRIPTION`|Enable this option to automatically like your own posts.|
+|`CHECKBOX`| checkbox "Like my posts" be default inactive|
+||Block **EXIT PAGE** - automatically add your like to your post|
+|`TITLE`|Enable exit page|
+|`DESCRIPTION`|Enable this option to use the exit page when clicking on an external link.|
+|`CHECKBOX`| checkbox "Enable exit page" be default inactive|
+
+![2021-09-22_13-24](https://user-images.githubusercontent.com/67378322/134327309-df85df25-5f8a-4c73-81ab-ac005ed92321.png)
+
+![2021-09-22_13-24_1](https://user-images.githubusercontent.com/67378322/134327323-0e3013ff-bd30-4207-b509-5d6331326036.png)
