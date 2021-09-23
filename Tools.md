@@ -8,7 +8,7 @@
 | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings) | [Settings](https://github.com/Waiviogit/waivio/wiki/Settings)|
 |[New accounts](https://github.com/Waiviogit/waivio/wiki/New-accounts-(vip-tickets))|[Guest settings](https://github.com/Waiviogit/waivio/wiki/Guest-settings)|
 |[Invite](https://github.com/Waiviogit/waivio/wiki/Invite) | [New accounts](https://github.com/Waiviogit/waivio/wiki/New-accounts-(vip-tickets))|
-| [**Websites:**](https://github.com/Waiviogit/waivio/wiki/Websites) _________ | [Invite](https://github.com/Waiviogit/waivio/wiki/Invite)|
+| [**Websites:**](https://github.com/Waiviogit/waivio/wiki/Websites) _________ | [Invite](https://github.com/Waiviogit/waivio/wiki/Invite#guest-user)|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-new-website) |
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-websites) |
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports-for-websites) |
