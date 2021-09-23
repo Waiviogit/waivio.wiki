@@ -37,7 +37,6 @@ Object - it is a special construction, as tag but with different types
 
 ![2021-09-23_13-31](https://user-images.githubusercontent.com/67378322/134492514-87a1a52b-cac5-409d-ba1f-435359748df1.png)
 
-# Object page
 
 # "Create new object" modal window
 |||
@@ -57,3 +56,14 @@ Object - it is a special construction, as tag but with different types
 
 ![2021-09-23_13-55](https://user-images.githubusercontent.com/67378322/134495421-4b35cb0b-8982-4894-9741-2c3cf5d13506.png)
 
+
+## After an object was created 
+- Object card is displayed in editor 
+- Object name is displayed in content field
+- Notification about success "Object has been created and saved to HIVE blockchain, in a few minutes it will be available in search." 
+
+![2021-09-23_14-10](https://user-images.githubusercontent.com/67378322/134497596-2ef798e8-fc15-4e72-921e-299b6915eb78.png)
+
+
+
+# Object page
