@@ -1,3 +1,17 @@
+**Content:**
+- [Object types](https://github.com/Waiviogit/waivio/wiki/Object#object-types)
+- [How to create an object?](https://github.com/Waiviogit/waivio/wiki/Object#how-to-create-an-object)
+- ["Create new object" modal window](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window)
+  - [After an object was created](https://github.com/Waiviogit/waivio/wiki/Object#after-an-object-was-created)
+- [Object page](https://github.com/Waiviogit/waivio/wiki/Object#object-page)
+  - [Reviews](https://github.com/Waiviogit/waivio/wiki/Object#reviews)
+  - [Gallery](https://github.com/Waiviogit/waivio/wiki/Object#gallery)
+  - [Updates](https://github.com/Waiviogit/waivio/wiki/Object#updates)
+  - [Followers](https://github.com/Waiviogit/waivio/wiki/Object#followers)
+  - [Experts](https://github.com/Waiviogit/waivio/wiki/Object#experts)
+
+
+***
 -  the post was linked to another object via a comment. The author hides this comment, however, the linking hasn't been lost [#2864](https://github.com/Waiviogit/waivio/issues/2864)
 
 Object - it is a special construction, as tag but with different types 
@@ -64,11 +78,25 @@ Object - it is a special construction, as tag but with different types
 
 ![2021-09-23_14-10](https://user-images.githubusercontent.com/67378322/134497596-2ef798e8-fc15-4e72-921e-299b6915eb78.png)
 
-- after creating an object, automatic updates are added to the object. For a restaurant, it's 9: tag categories - Good For, Feature, Cuisine; ratings - Food, Ambience, Value, Service; gallery album - Photos;
+- after creating an object, automatic updates are added to the object. For a restaurant, it's 9: tag categories - Good For, Feature, Cuisine; ratings - Food, Ambience, Value, Service; gallery album - Photos; (+ album Related - in this album, pictures are pulled from posts where there is this object)
 
 
 
 # Object page
+|||
+|---|--|
+||**HEADER**|
+|`AVATAR`|object avatar. <=15 mb (JPG, GIF or PNG), in playback mode, the image can be enlarged / reduced. When you click on `AVATAR`, the image view mode opens. By default, standard picture <br>![2021-09-23_15-24](https://user-images.githubusercontent.com/67378322/134506112-d78a17b6-d144-4bd1-9e61-0dc35825a538.png)|
+|`BACKGROUND`|object background|
+|`NAME`|object name|
+|`TITLE`|object title|
+|`TYPE`||
+|`EXPERTISE`||
+|`FOLLOW`||
+|`EDIT`||
+|||
+
+
 ## Reviews
 ## Gallery
 ## Updates
