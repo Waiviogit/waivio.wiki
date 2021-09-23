@@ -46,7 +46,7 @@ Object - it is a special construction, as tag but with different types
 |`CLOSE`|button to close window|
 |`NAME`|input field for object name. Placeholder "Object name"|
 |`LANG`|dropdown for selecting [language](https://github.com/Waiviogit/waivio/wiki/Languages)|
-|`TYPE`|dropdown for selection [object type]()|
-|`LIKE`||
-|`SLIDER`||
+|`TYPE`|dropdown for selection [object type](https://github.com/Waiviogit/waivio/wiki/Object#object-types)|
+|`LIKE`|checkbox with user-like, by default active. Without like, you can create an object. If the checkbox is inactive, an error under the checkbox appears "You need to like these updates to take effect"|
+|`SLIDER`|slider for choosing the strength of the voice. By default, it is pulled up from the default settings of the user's [voting power](https://github.com/Waiviogit/waivio/wiki/Settings)|
 |`PRICE`||
