@@ -9,6 +9,7 @@
 
 # Filters
 - if the filter is enabled, it is important to highlight it in color to remind the user that the results are limited [#3022](https://github.com/Waiviogit/waivio/issues/3022)
+- filters are formed from a selection of those objects that fall into the left panel (about 15 objects)
 
 # Quick review submit
 [#3047](https://github.com/Waiviogit/waivio/issues/3047)
