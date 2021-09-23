@@ -64,6 +64,8 @@ Object - it is a special construction, as tag but with different types
 
 ![2021-09-23_14-10](https://user-images.githubusercontent.com/67378322/134497596-2ef798e8-fc15-4e72-921e-299b6915eb78.png)
 
+- after creating an object, automatic updates are added to the object. For a restaurant, it's 9: tag categories - Good For, Feature, Cuisine; ratings - Food, Ambience, Value, Service; gallery album - Photos;
+
 
 
 # Object page
