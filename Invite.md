@@ -10,3 +10,6 @@ Invite - page with a user's referral link, which he can distribute and invite ne
 |`SOCIAL`|buttons with links to social platform with invite link:<ul><li>Facebook</li><li>Twitter</li><li>Mail</li></ul>|
 
 ![2021-09-23_09-41](https://user-images.githubusercontent.com/67378322/134464423-4f124789-9877-4012-add0-b135f401e155.png)
+
+![2021-09-23_09-41_1](https://user-images.githubusercontent.com/67378322/134464496-d1b1c6b0-4152-4258-8261-dfa014c3c6ed.png)
+![2021-09-23_09-42](https://user-images.githubusercontent.com/67378322/134464533-dfbc543d-3e9e-4061-810e-b24a138d2add.png)
