@@ -69,3 +69,8 @@ Object - it is a special construction, as tag but with different types
 
 
 # Object page
+## Reviews
+## Gallery
+## Updates
+## Followers
+## Experts
