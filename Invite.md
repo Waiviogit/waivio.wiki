@@ -1,4 +1,4 @@
-Invite - page with a user's referral link, which he can distribute and invite new users
+Invite - page with a user's referral link, which he can distribute and invite new users.
 
 |||
 |---|---|
