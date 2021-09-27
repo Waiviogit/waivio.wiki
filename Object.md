@@ -157,4 +157,8 @@ A place where posts are displayed, and you can add updates.
 
 
 ## Followers
+A place to display the subscribers of the object
+|||
+|---|--|
+|`SORTS`|Sort by: <ul><li>Recency</li><li>Rank</li><li>A..Z</li><li>Followers</li></ul> <br> Recency - by default. <br> If the object doesn't have followers, "This list is empty" is displayed |
 ## Experts
