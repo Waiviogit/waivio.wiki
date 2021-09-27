@@ -160,5 +160,5 @@ A place where posts are displayed, and you can add updates.
 A place to display the subscribers of the object
 |||
 |---|--|
-|`SORTS`|Sort by: <ul><li>Recency</li><li>Rank</li><li>A..Z</li><li>Followers</li></ul> <br> Recency - by default. <br> If the object doesn't have followers, "This list is empty" is displayed |
+|`SORTS`|Sort by: <ul><li>Recency - the most recent subscriber is displayed at the top</li><li>Rank - by expertise, by default (weight)</li><li>A..Z - alphabetically</li><li>Followers - by the number of subscribers</li></ul> <br> If the object doesn't have followers, "This list is empty" is displayed <br>![2021-09-27_15-32_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134908748-fa63bbc8-c5c3-4bcc-81aa-f9b1fb50b45c.png) |
 ## Experts
