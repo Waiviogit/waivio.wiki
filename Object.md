@@ -137,7 +137,7 @@ A place where posts are displayed, and you can add updates.
 |`ADD_BUTTON`|"Add" button to create updates for the object. After clicking, a modal window opens to add updates.|
 ||**FEED**|
 |`SORTS`|Sort by: <ul><li>RECENCY</li><li>VOTE COUNT</li><li>APPROVAL</li></ul>|
-|POSTS|posts are displayed as usual|
+|`POSTS`|posts are displayed as usual|
 ||**POST**|
 |`AVATAR`|avatar of the user who added the update|
 |`NAME`|name of the user who added the update|
