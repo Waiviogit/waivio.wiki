@@ -90,15 +90,68 @@ Object - it is a special construction, as tag but with different types
 |`BACKGROUND`|object background|
 |`NAME`|object name|
 |`TITLE`|object title|
-|`TYPE`||
-|`EXPERTISE`||
-|`FOLLOW`||
-|`EDIT`||
+|`TYPE`|object type|
+|`EXPERTISE`|object expertise|
+|`FOLLOW`|"Follow" button to subscribe to an object|
+|`EDIT`|button to edit the object. After clicking, fields for editing and adding open, the button changes to "View"|
 |||
 
 
 ## Reviews
+A place to display posts associated with this object.
+|||
+|--|--|
+|`LINK_ADD`|"Write a new review" link to editor with title "Review: {objectName}, link in the post body and active object card![2021-09-27_13-34_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134892953-a4e841b4-2973-4f87-93a3-deadafd4f27d.png)|
+|`LINK_BE_THE_FIRST`|"Be the first to write a review" the same as `LINK_ADD`|
+|`POSTS`|regular news feed with posts where this object is linked|
+
+
 ## Gallery
+A place to display all images and albums associated with the object.
+|||
+|---|---|
+|`LINK_ADD`|"Add new album" link to modal window "Add new album"|
+|`PHOTOS`|"Photos" default album|
+|`RELATED`|"Related" default album for images from posts where this object is. User can't add images on this album|
+|`EMPTY_TEXT`|User can't add images on this album <br>_________<br> After clicking on album, if the album is empty, the user sees this message|
+|`BACK_LINK`|"Back to albums" - link back to all albums|
+|`ADD_IMAGE`|"Add new image" link to add images in album. After clicking, "Add new image" modal window is opened|
+
+||modal window "**Add new album**"|
+|---|---|
+|`TITLE`|Add new album|
+|`CLOSE`|button to close modal window|
+|`FIELD`|field to enter album name|
+|`CREATE`|"Create" button to create an album|
+
+![2021-09-27_13-51_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134895229-c57b3815-65a9-466c-8636-9819388a14e1.png)
+
+
 ## Updates
+A place where posts are displayed, and you can add updates.
+||**TOP_MENU**|
+|---|---|
+|`UPDATE_FILTERS`|filter by update type. "All updates" - by default|
+|`LANG_FILTER`|filter by language for which the update was created|
+|`ADD_BUTTON`|"Add" button to create updates for the object. After clicking, a modal window opens to add updates.|
+||**FEED**|
+|`SORTS`|Sort by: <ul><li>RECENCY</li><li>VOTE COUNT</li><li>APPROVAL</li></ul>|
+|POSTS|posts are displayed as usual|
+||**POST**|
+|`AVATAR`|avatar of the user who added the update|
+|`NAME`|name of the user who added the update|
+|`EXPERTISE`|expertise of the user who added the update|
+|`TIME`|time when update was added|
+|`TITLE`|update category|
+|`BODY`|details about update|
+|`APPROVAL`|the percentage of approval for the update|
+|`VOTE_COUNT`|approval weight|
+|`APPROVE`|the button works as a like button. The user puts his approval on the update|
+|`REJECT`|the button works as a dislike (or flag) button. The user puts his reject on the update|
+|`PAYOUT`|the amount the post earned|
+|`COMMENT`|comments count and opens comments list|
+|`COMMENT_BLOCK`|block to write a  comment|
+
+
 ## Followers
 ## Experts
