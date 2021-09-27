@@ -153,6 +153,8 @@ A place where posts are displayed, and you can add updates.
 |`COMMENT`|comments count and opens comments list|
 |`COMMENT_BLOCK`|block to write a  comment|
 
+![2021-09-27_15-01_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134904252-d709fb95-fe95-4181-8555-8e3914892dbb.png)
+
 
 ## Followers
 ## Experts
