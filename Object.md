@@ -129,8 +129,9 @@ A place to display all images and albums associated with the object.
 
 ## Updates
 A place where posts are displayed, and you can add updates.
+|||
+|---|--|
 ||**TOP_MENU**|
-|---|---|
 |`UPDATE_FILTERS`|filter by update type. "All updates" - by default|
 |`LANG_FILTER`|filter by language for which the update was created|
 |`ADD_BUTTON`|"Add" button to create updates for the object. After clicking, a modal window opens to add updates.|
