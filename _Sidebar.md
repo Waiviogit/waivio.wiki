@@ -14,4 +14,5 @@
 * [Editor](https://github.com/Waiviogit/waivio/wiki/Editor)
 * [Updates](https://github.com/Waiviogit/waivio/wiki/Updates)
 * [Websites](https://github.com/Waiviogit/waivio/wiki/Websites)
+* [Object](https://github.com/Waiviogit/waivio/wiki/Object)
 * [Token](https://github.com/Waiviogit/waivio/wiki/About-token)
