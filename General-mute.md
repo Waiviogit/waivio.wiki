@@ -1,0 +1,2 @@
+- [comments / muted] if the author of a comment is muted a user, then that user's replies to that comment should not be shown. However, he can comment on the post itself (by another author) and comments from other users. [3093](https://github.com/Waiviogit/waivio/issues/3093)
+- [posts / muted] if the author of the post is a muted user, then the comments of this user should not be shown on the posts of the author, not only for the author himself, but also for all other users. [3092](https://github.com/Waiviogit/waivio/issues/3092)
