@@ -9,6 +9,11 @@
   - [Updates](https://github.com/Waiviogit/waivio/wiki/Object#updates)
   - [Followers](https://github.com/Waiviogit/waivio/wiki/Object#followers)
   - [Experts](https://github.com/Waiviogit/waivio/wiki/Object#experts)
+- [Add updates](https://github.com/Waiviogit/waivio/wiki/Object#object-page)
+  - [via left sidebar]()
+  - [via add button]()
+  - [updates list]()
+
 
 
 ***
@@ -169,3 +174,17 @@ A place to display the experts of the object
 |---|--|
 |`SORTS`|Sort by: <ul><li>Recency - the most recent subscriber is displayed at the top</li><li>Rank - by expertise, by default (weight)</li><li>A..Z - alphabetically</li><li>Followers - by the number of subscribers</li></ul> <br> If the object doesn't have followers, "This list is empty" is displayed|
 |`USER_CARD`|User card consist of:<ul><li>avatar</li><li>name</li><li>expertise</li><li>followers</li><li>"Follow" button</li></ul>|
+
+
+# Add updates
+After creating an object, the user can add updates. That is, choose the appearance for displaying the object such as avatar, name, description, etc.
+## via left sidebar
+To add an update you need:
+1. Log in
+2. Open an object (for example, an object with restaurant type)
+3. Click "Edit"
+
+![2021-10-12_11-00](https://user-images.githubusercontent.com/67378322/136916155-7256ae7e-d0e7-45cc-8f0b-37022c5722d6.png)
+
+**Expected result:** Fields to add are displayed
+![2021-10-12_11-01](https://user-images.githubusercontent.com/67378322/136916995-f2407b6e-284a-49e3-8735-1d5934d16a93.png)
