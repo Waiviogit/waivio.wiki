@@ -13,6 +13,7 @@
   - [via left sidebar](https://github.com/Waiviogit/waivio/wiki/Object#via-left-sidebar)
   - [via add button]()
   - [updates list]()
+- [Objects type & updated. What updates can we add to a specific type of object]()
 
 
 
@@ -198,3 +199,155 @@ To add an update, you need:
 
 Also, you can choose in drop-down and click "Add" button
 ![2021-10-29_14-46](https://user-images.githubusercontent.com/67378322/139429098-5590d899-c470-4c72-9f9a-5ad884c3ff17.png)
+
+
+# Objects type & updated. What updates can we add to a specific type of object
+## Restaurant / Business / Place / Indices / Commodity / Currency / Stocks / App / Currencies
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Dish / Drink
+* Parent
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Hashtag
+* Avatar
+* Status
+* Authority
+
+## Product
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Website
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## List
+* Parent
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+* Custom sorting
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Page
+* Content (Field where user writes a content)
+* Parent
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Crypto
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Service
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
