@@ -13,7 +13,7 @@
   - [via left sidebar](https://github.com/Waiviogit/waivio/wiki/Object#via-left-sidebar)
   - [via add button](https://github.com/Waiviogit/waivio/wiki/Object#via-add-button)
 - [Objects type & updated. What updates can we add to a specific type of object](https://github.com/Waiviogit/waivio/wiki/Object#objects-type--updated-what-updates-can-we-add-to-a-specific-type-of-object)
-
+- [Important moments]()
 
 
 ***
@@ -379,3 +379,18 @@ Also, you can choose in drop-down and click "Add" button
 * Background
 * Status
 * Authority
+
+# Important moments
+
+* yammer 1109 если в list есть ссылка на page, то эта page должна открыться внутри колонки (без перехода на новую страницу) и соотвествующий шаг должен добавиться к path (хлебным крошкам) 
+
+![2021-11-01_14-34](https://user-images.githubusercontent.com/67378322/139672229-3d06a96e-441b-4c2c-8aeb-0d5fba8d518e.png)
+
+* yammer 1108 если внутри page есть ссылки на другие pages или lists, то они должны открываться внутри (как вложенные lists) с добавлением шагов в path (хлебные крошки)
+
+![2021-11-01_14-36](https://user-images.githubusercontent.com/67378322/139672412-a5786e21-76df-44ed-978e-ef55831ac3d6.png)
+
+* yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кпопок List/Page в списках нет.
+
+![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
+
