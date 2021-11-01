@@ -12,7 +12,7 @@
 - [Add updates](https://github.com/Waiviogit/waivio/wiki/Object#add-updates)
   - [via left sidebar](https://github.com/Waiviogit/waivio/wiki/Object#via-left-sidebar)
   - [via add button](https://github.com/Waiviogit/waivio/wiki/Object#via-add-button)
-- [Objects type & updated. What updates can we add to a specific type of object](https://github.com/Waiviogit/waivio/wiki/Object#objects-type--updated-what-updates-can-we-add-to-a-specific-type-of-object)
+- [Objects type & updated. What updates can we add to a specific type of object?](https://github.com/Waiviogit/waivio/wiki/Object#objects-type--updated-what-updates-can-we-add-to-a-specific-type-of-object)
 - [Important moments](https://github.com/Waiviogit/waivio/wiki/Object#important-moments)
 
 
@@ -200,7 +200,7 @@ Also, you can choose in drop-down and click "Add" button
 ![2021-10-29_14-46](https://user-images.githubusercontent.com/67378322/139429098-5590d899-c470-4c72-9f9a-5ad884c3ff17.png)
 
 
-# Objects type & updated. What updates can we add to a specific type of object
+# Objects type & updated. What updates can we add to a specific type of object?
 ## Restaurant / Business / Place / Indices / Commodity / Currency / Stocks / App / Currencies / Company / Organization / Hotel / Motel / Resort / B&B / Car / Test
 * Parent
 * List
