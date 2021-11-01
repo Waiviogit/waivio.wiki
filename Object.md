@@ -11,9 +11,8 @@
   - [Experts](https://github.com/Waiviogit/waivio/wiki/Object#experts)
 - [Add updates](https://github.com/Waiviogit/waivio/wiki/Object#object-page)
   - [via left sidebar](https://github.com/Waiviogit/waivio/wiki/Object#via-left-sidebar)
-  - [via add button]()
-  - [updates list]()
-- [Objects type & updated. What updates can we add to a specific type of object]()
+  - [via add button](https://github.com/Waiviogit/waivio/wiki/Object#via-add-button)
+- [Objects type & updated. What updates can we add to a specific type of object](https://github.com/Waiviogit/waivio/wiki/Object#objects-type--updated-what-updates-can-we-add-to-a-specific-type-of-object)
 
 
 
@@ -202,7 +201,7 @@ Also, you can choose in drop-down and click "Add" button
 
 
 # Objects type & updated. What updates can we add to a specific type of object
-## Restaurant / Business / Place / Indices / Commodity / Currency / Stocks / App / Currencies
+## Restaurant / Business / Place / Indices / Commodity / Currency / Stocks / App / Currencies / Company / Organization / Hotel / Motel / Resort / B&B / Car / Test
 * Parent
 * List
 * Page
@@ -342,6 +341,35 @@ Also, you can choose in drop-down and click "Add" button
 * Tag
 * Gallery item
 * Price
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+
+## Person
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
 * Website
 * Phone
 * Email
