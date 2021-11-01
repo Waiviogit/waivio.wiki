@@ -9,7 +9,7 @@
   - [Updates](https://github.com/Waiviogit/waivio/wiki/Object#updates)
   - [Followers](https://github.com/Waiviogit/waivio/wiki/Object#followers)
   - [Experts](https://github.com/Waiviogit/waivio/wiki/Object#experts)
-- [Add updates](https://github.com/Waiviogit/waivio/wiki/Object#object-page)
+- [Add updates](https://github.com/Waiviogit/waivio/wiki/Object#add-updates)
   - [via left sidebar](https://github.com/Waiviogit/waivio/wiki/Object#via-left-sidebar)
   - [via add button](https://github.com/Waiviogit/waivio/wiki/Object#via-add-button)
 - [Objects type & updated. What updates can we add to a specific type of object](https://github.com/Waiviogit/waivio/wiki/Object#objects-type--updated-what-updates-can-we-add-to-a-specific-type-of-object)
