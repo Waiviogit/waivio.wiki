@@ -1,3 +1,5 @@
+58708893 - block number from which the token was launched
+
 # Tokenfunds contract
 
 **RU** <br>
