@@ -12,7 +12,7 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 * weight;
 * parent;
 * rating;
-* object type ;
+* object type;
 * price;
 * tags;
 * address;
