@@ -39,6 +39,7 @@ Proximity - closest in distance to the user (from nearest to farthest).
 The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
 
 ![2021-11-04_15-14_2](https://user-images.githubusercontent.com/67378322/140320042-ca2cbeec-16d5-4eb0-b38b-c9faa2c06ccd.png)
+
 Filters availability:
 
 * Rewards for: reviews - filter by review type
