@@ -21,7 +21,11 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 ***
 Breadcrumbs (path) + Sorted by:
 
-Default sort - proximity
+Default sort - default.
+
+Default - consists of 2 sorts: proximity + payouts.
+
+Payouts - the meaning of which is to calculate which of the Rewards brings max. profit for the index server. If campaign has completed reviews - quantity completed review * reward * processing fees (commissionAgreement). For zero - reward * processing fees (commissionAgreement).
 
 Amount - sort by amount per campaign (max to min)
 
