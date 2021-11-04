@@ -56,6 +56,19 @@ the reservation card is similar to displaying the secondary card of the object, 
 |`PICTURE` | icon for adding a picture to a comment |
 |`SEND`| an arrow icon to send a message. Also, the message is displayed after clicking on the Enter |
 
+The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
+
+![2021-11-04_16-49](https://user-images.githubusercontent.com/67378322/140335969-da1c7113-f3fa-44d3-9a42-1ab6d5403d88.png)
+
+Filters availability:
+
+* Rewards for: reviews - filter by review type
+
+* Sponsors - by sponsor
+
+![2021-03-15_16-41](https://user-images.githubusercontent.com/67378322/111171122-506ba380-85ad-11eb-9263-405aac4899f4.png)
+
+
 
 ***
 Displaying the editor after clicking on "Write review".
