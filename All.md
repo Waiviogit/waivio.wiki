@@ -47,4 +47,4 @@ Filters availability:
 
 After clicking on "Earn (price) ..." all (available) [secondary objects (details)](https://github.com/Waiviogit/waivio/wiki/Secondary-object)  associated with the primary are opened, the delay of the central feed changes, at the top is displayed breadcrumbs (path).
 
-![2021-03-15_16-43](https://user-images.githubusercontent.com/67378322/111171419-96286c00-85ad-11eb-9526-5ab5be6eb017.png)
+![2021-11-04_11-12](https://user-images.githubusercontent.com/67378322/140287655-7cee3e11-200c-4ba5-95db-381d8751ea68.png)
