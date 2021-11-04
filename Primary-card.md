@@ -1,4 +1,6 @@
 ![2021-11-04_11-14](https://user-images.githubusercontent.com/67378322/140287877-13ceed76-8fe7-4ca4-956f-c057533b5191.png)
+
+Primary card - it is the card for an object which has a campaign. And for this campaign, this object is the primary object.
 |Element|Description|
 |-------|----------|
 |`AVATAR`| object avatar, after clicking - the object page is opened |
