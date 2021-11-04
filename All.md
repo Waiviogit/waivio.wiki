@@ -13,29 +13,29 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 * tags 
 * address 
 * title or description
-* the button "Earn {price} USD" \ "Earn up to {price} USD"
+* the button "Earn {price} {currency}" \ "Earn up to {price} {currency}"
 
 ***
-![2021-03-15_16-35](https://user-images.githubusercontent.com/67378322/111170343-7d6b8680-85ac-11eb-8bbe-a0abf3774d2b.png)
+![2021-11-04_11-01](https://user-images.githubusercontent.com/67378322/140286169-98b9f8d5-4878-4693-ad61-75583875c686.png)
 
 ***
 Breadcrumbs (path) + Sorted by:
 
 Default sort - default.
 
-Default - consists of 2 sorts: proximity + payouts.
+Default - consists of 2 sorts: payouts + proximity.This means that first there is sorting by payouts, and if there are objects with the same payout, then sorting by proximity will be added (that is, the object that is closer to the user will be displayed above).
 
 Payouts - the meaning of which is to calculate which of the Rewards brings max. profit for the index server. If campaign has completed reviews - quantity completed review * reward * processing fees (commissionAgreement). For zero - reward * processing fees (commissionAgreement).
 
-Amount - sort by amount per campaign (max to min)
+Amount - sort by amount per campaign (max to min).
 
-Expiry - sort by campaign expiration date (nearest to farthest)
+Expiry - sort by campaign expiration date (nearest to farthest).
 
 Proximity - closest in distance to the user (from nearest to farthest).
 
 The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
 
-![2021-03-15_16-40](https://user-images.githubusercontent.com/67378322/111170905-19958d80-85ad-11eb-847e-145c7c39a15e.png)
+![2021-11-04_11-09](https://user-images.githubusercontent.com/67378322/140287275-8ee4cd21-5ef2-4888-bca0-ccc2845f5ea6.png)
 
 Filters availability:
 
