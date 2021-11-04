@@ -1,4 +1,6 @@
-All campaigns that have been created are shown, regardless of the possibility for a given user to reserve.
+All campaigns that have been created are shown, regardless of the possibility for a given user to reserve. This tab has 2 steps:
+1. show primary cards
+2. show secondary cards for the specific primary card (after clicking on "Earn" button)
 
 The criteria for booking a campaign are specified by the sponsor when creating it.
 
@@ -19,7 +21,7 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 ![2021-11-04_11-01](https://user-images.githubusercontent.com/67378322/140286169-98b9f8d5-4878-4693-ad61-75583875c686.png)
 
 ***
-Breadcrumbs (path) + Sorted by:
+Breadcrumbs (path, step 2 with secondary cards) + Sorted by:
 
 Default sort - default.
 
