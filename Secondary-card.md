@@ -1,4 +1,6 @@
-![2021-03-15_17-25](https://user-images.githubusercontent.com/67378322/111178196-9461a700-85b3-11eb-972e-20fa87919343.png)
+![2021-11-04_13-10](https://user-images.githubusercontent.com/67378322/140303923-1da10664-0435-4500-9c52-6a9140bc9f77.png)
+
+Secondary card - it is the card for an object which has a campaign. And for this campaign, this object is the secondary object.
 
 |Element|Description|
 |-------|----------|
