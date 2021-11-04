@@ -1,4 +1,4 @@
-![2021-03-15_16-48](https://user-images.githubusercontent.com/67378322/111172220-4dbd7e00-85ae-11eb-9e9f-d614353385b3.png)
+![2021-11-04_11-14](https://user-images.githubusercontent.com/67378322/140287877-13ceed76-8fe7-4ca4-956f-c057533b5191.png)
 |Element|Description|
 |-------|----------|
 |`AVATAR`| object avatar, after clicking - the object page is opened |
@@ -9,7 +9,7 @@
 |`OBJECT TYPE`| object type. Not clickable |
 |`PRICE`| object price. Not clickable
 |`TAGS`| object tags. Display the 2 with the highest weight. Not clickable
-|`ADDRESS`| object address. Not clickable
+|`ADDRESS`| object address without postcode and country. Not clickable. 
 |`TITLE OR DESCRIPTION`| if the object has a title, then it is displayed, if there is no title, but there is a description, the description is displayed. If there is no title and description, nothing is displayed. Not clickable
 |`EARN`| button "Earn {price} USD" to go to the list of secondaries of objects. On the same page, the content of the central feed changes to a list of secondaries by cards. If the primary object contains several secondary objects and there is a range of prices, then only the maximum value is indicated with the prefix "Earn up to {price}".
 
