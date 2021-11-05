@@ -4,6 +4,7 @@ The History tab shows not only active reservations, but also the entire history 
 * completed; 
 * rejected.
 
+The tab displays secondary cards (Secondary card).
 Cards can be filtered by status and sponsor. And sorting:
 * Reservation - by the date of reservation;  
 * Action (date) - by the date of the last action.
