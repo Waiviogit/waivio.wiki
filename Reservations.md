@@ -1,4 +1,4 @@
-TAB RESERVATION
+TAB RESERVATIONS
 
 The Reservations tab shows not only active reservations, but the entire history for this sponsor: released, expired, completed, rejected.
 
