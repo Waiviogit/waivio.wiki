@@ -1,7 +1,6 @@
 The Reservations tab shows not only active reservations, but the entire history for this sponsor: released, expired, completed, rejected.
 
 Cards can be filtered by status and campaign. And sorting - by the date of reservation or by the date of the last action.
-![2021-04-06_10-54](https://user-images.githubusercontent.com/67378322/113677715-8e4c7b00-96c6-11eb-9e28-adaecf851559.png)
 
 Filtering by status:
 
@@ -39,3 +38,5 @@ The footer of the card changes to:
 * Rejection note;
 * Reject review;
 * Reinstate reward.
+
+![2021-04-06_10-54](https://user-images.githubusercontent.com/67378322/113677715-8e4c7b00-96c6-11eb-9e28-adaecf851559.png)
