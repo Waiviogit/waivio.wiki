@@ -36,3 +36,5 @@ The page "Create" displays information about campaigns and user balance.
 |`CURRENCY`| - currency in which it is calculated|
 |`REVIEWS`| - number of reviews|
 |`PAID`| - paid (HIVE) payment for reviews|
+
+> Instead of USD can be other currency
