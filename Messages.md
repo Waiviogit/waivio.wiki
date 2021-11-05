@@ -1,5 +1,3 @@
-TAB MESSAGES
-
 The tab is intended primarily for communication between the sponsor and the campaign executor. Secondary cards are displayed only if the message was sent either by the sponsor or the campaign executor. The Messages tab shows the entire history for this sponsor: released, expired, completed, rejected.
 
 Cards can be filtered by status and campaign. And sorting - by the date of reservation or by the date of the last action.
