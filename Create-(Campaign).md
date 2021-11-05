@@ -26,3 +26,9 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 |`STAR`| - required fields are marked with a star|
 
 
+![2021-11-05_11-44](https://user-images.githubusercontent.com/67378322/140491330-121f44cf-268a-4eab-8508-4465d029364f.png)
+![2021-11-05_11-45](https://user-images.githubusercontent.com/67378322/140491331-1f30e577-a602-467f-ab2a-6fa9c63dc0ae.png)
+![2021-11-05_11-45_1](https://user-images.githubusercontent.com/67378322/140491335-082c18ff-43b7-4977-ae73-5a90a673c172.png)
+![2021-11-05_11-45_2](https://user-images.githubusercontent.com/67378322/140491336-791f36d4-a71e-4d3f-b133-a0c2a22642fa.png)
+
+
