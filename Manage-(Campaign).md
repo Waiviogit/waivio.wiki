@@ -9,7 +9,7 @@ The page "Create" displays information about campaigns and user balance.
 |`REMAINING`|- the balance of the balance is displayed (Balance - Payables - Reserved = Remaining)|
 |`NOTE UNDER TABLE`| - "* All campaigns will be suspended if accounts payable exceed 30 days"|
 
-|`CAMPAIGN`|- table with active and pending campaigns|
+|`CAMPAIGN`|table with active and pending campaigns|
 |-----|-----|
 |`TITLE`|- "Active and pending campaigns"|
 |`ACTIVE`|- checkbox for campaign activation. Inactive campaign with pending status.|
@@ -17,14 +17,14 @@ The page "Create" displays information about campaigns and user balance.
 |`STATUS`|- campaign statuses: <ul><li>Pending</li><li>Active</li><li>ReachedLimit</li><li>OnHold</li><li>Inactive (after deactivating a campaign, after reloading the campaign page with this status, move to the History table)</li></ul>|
 |`TYPE`|- Reviews|
 |`BUDGET TARGET`|- campaign costs: <ul><li>Monthly (USD) - total campaign budget</li><li>Reward (USD) - amount for 1 review</li></ul>|
-|`CURRENT MONTH`| - results of the current month:<ul><li>Reserved - the number of only reserved reviews at the moment should be displayed</li><li>Completed - the number of completed reviews should be displayed</li></ul>|
+|`CURRENT MONTH`| - results of the current month:<ul><li>Reserved - the number of only reserved reviews at the moment should be displayed</li><li>Completed - the number of completed reviews should be displayed</li>The numbers are clickable, and up-to-date information is displayed on how many are reserved and how many campaigns have been completed. After clicking, the reservation tab opens with the required campaign filtered and the corresponding status</ul>|
 |`REMAINING`| - display the remainder of unreserved and uncompleted reviews. <br>Monthly / Reward = Remaining; - as soon as the company is established. <br>Remaining - (Reserved + Completed) = Remaining - when backing up and completing a recall.|
 |`NOTE UNDER TABLE`| - "** Only pending campaigns can be edited"|
 
-|`CREATE NEW CAMPAIGN BUTTON`| - go to the page for creating a new campaign|
+|`CREATE NEW CAMPAIGN BUTTON`| go to the page for creating a new campaign|
 |------|--------|
 
-|`HISTORY`|- all user campaigns|
+|`HISTORY`| all user campaigns|
 |-----|-----|
 |`TITLE`|- "History"|
 |`FROM`|- from (campaign start date)|
@@ -40,3 +40,4 @@ The page "Create" displays information about campaigns and user balance.
 > Instead of USD can be other currency
 
 ![2021-11-05_13-59](https://user-images.githubusercontent.com/67378322/140507237-efdcf9d0-7961-4a76-a7fe-d7bf83929ec4.png)
+![2021-11-05_14-29](https://user-images.githubusercontent.com/67378322/140510330-a92cce46-2789-46a3-9180-8ed4330dffcc.png)
