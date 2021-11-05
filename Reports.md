@@ -1,4 +1,4 @@
-Page for creation of a report on people who completed the review. It Can be composed of any account to any account.
+Page for creation of a report on people who completed the review. The report can be compiled for any hive user, who has ever been a sponsor (Guest user can't be a sponsor).
 The page consists of a form for filling in with data to receive a report with exactly these criteria, and a table as a result.
 
 |`PAGE TITLE`|"Reports :"|
@@ -30,3 +30,5 @@ Information on which the report will be generated -  text block where informatio
 |`DETAILS`| links:<ul><li>Reservation - link to reservation</li><li>Report - link to report</li></ul>|
 |`AMOUNT HIVE`| the amount of remuneration for a specific review. The amount for the review, if a new one appears, then a new one is added to the old amount|
 |`BALANCE HIVE`| running total |
+
+![2021-11-05_10-24](https://user-images.githubusercontent.com/67378322/140480508-8aca67f5-69a2-460e-a550-c22dc4fe7350.png)
