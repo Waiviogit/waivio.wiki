@@ -38,3 +38,5 @@ The page "Create" displays information about campaigns and user balance.
 |`PAID`| - paid (HIVE) payment for reviews|
 
 > Instead of USD can be other currency
+
+![2021-11-05_13-59](https://user-images.githubusercontent.com/67378322/140507237-efdcf9d0-7961-4a76-a7fe-d7bf83929ec4.png)
