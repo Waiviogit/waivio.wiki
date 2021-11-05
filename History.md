@@ -1,4 +1,4 @@
-The History tab shows not only active reservations, but also the entire history for this user: 
+The History tab shows not only active reservations, but also the entire history for this user, where the user was as the campaign executor: 
 * released 
 * expired
 * completed 
