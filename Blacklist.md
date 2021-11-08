@@ -25,6 +25,8 @@ At the top of the page there is a navbar with three tabs.
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
 
 
+![2021-11-08_11-43](https://user-images.githubusercontent.com/67378322/140719564-effb99e4-e0be-4dcb-91f2-04f3a8e6c96b.png)
+
 # References
 ||User search block|
 |-----|---|
@@ -40,6 +42,8 @@ At the top of the page there is a navbar with three tabs.
 |`TITLE`|"References"|
 |`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
+
+![2021-11-08_11-43_1](https://user-images.githubusercontent.com/67378322/140719566-4fcc49af-a040-4534-8311-ec888fbca1fb.png)
 
 
 # Whitelist
@@ -59,3 +63,5 @@ At the top of the page there is a navbar with three tabs.
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
 
 <br> * Several users can be added to the lists at once
+
+![2021-11-08_11-44](https://user-images.githubusercontent.com/67378322/140719567-5a593fcd-6c78-4e3c-8288-64fd021f9f7b.png)
