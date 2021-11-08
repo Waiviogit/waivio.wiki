@@ -1,4 +1,5 @@
-58708893 - block number from which the token was launched
+58708893 - SMT contract launch;
+57,871,081 - block number when we create a token.
 
 # Tokenfunds contract
 
