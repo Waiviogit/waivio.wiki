@@ -26,23 +26,23 @@ Displays the secondaries of the card of objects with which the user came into co
 The footer of the card changes to:
 - `STATUS` - displaying campaign status:
 
-* Reserved
-* Completed
-* Released
-* Expired
-* Rejected
+  * Reserved
+  * Completed
+  * Released
+  * Expired
+  * Rejected
 
 - `THREE POINT` - the options for the following actions depend on the campaign status:
 
-* View reservation
-* Release reservation
-* Increase reward
-* Add to blacklist
-* Show report
-* Open review
-* Rejection note
-* Reject review
-* Reinstate reward
+  * View reservation
+  * Release reservation
+  * Increase reward
+  * Add to blacklist
+  * Show report
+  * Open review
+  * Rejection note
+  * Reject review
+  * Reinstate reward
 
 Sorting:
 
