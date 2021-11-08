@@ -13,7 +13,7 @@
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
 | [Messages](https://github.com/Waiviogit/waivio/wiki/Messages) |
-| [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(RU)) |
+| [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN)) |
 | [Fraud detection](https://github.com/Waiviogit/waivio/wiki/Fraud-detection) ||
 | [Blacklist](https://github.com/Waiviogit/waivio/wiki/Blacklist) |
 | **Referrals:** _____________| _______________________|
