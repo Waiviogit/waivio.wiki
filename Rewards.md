@@ -13,13 +13,16 @@
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
 | [Messages](https://github.com/Waiviogit/waivio/wiki/Messages) |
-| [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN)) |
 | [Fraud detection](https://github.com/Waiviogit/waivio/wiki/Fraud-detection) ||
 | [Blacklist](https://github.com/Waiviogit/waivio/wiki/Blacklist) |
 | **Referrals:** _____________| _______________________|
 | [Details](https://github.com/Waiviogit/waivio/wiki/Details)||
 | [Instructions](https://github.com/Waiviogit/waivio/wiki/Instructions)||
 | [Status](https://github.com/Waiviogit/waivio/wiki/Status)||
+| **Match bots:** _____________| _______________________|
+| [Authors](https://github.com/Waiviogit/waivio/wiki/Authors-match-bot)||
+| [Curators](https://github.com/Waiviogit/waivio/wiki/Curators-match-bot||
+| [Sponsors](https://github.com/Waiviogit/waivio/wiki/Sponsors-match-bot)||
 
 ![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
 ![2021-03-15_14-20](https://user-images.githubusercontent.com/67378322/111152593-8f8ff980-8599-11eb-995a-653592413f19.png)
