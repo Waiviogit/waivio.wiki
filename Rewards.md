@@ -21,7 +21,7 @@
 | [Status](https://github.com/Waiviogit/waivio/wiki/Status)||
 | **Match bots:** _____________| _______________________|
 | [Authors](https://github.com/Waiviogit/waivio/wiki/Authors-match-bot)||
-| [Curators](https://github.com/Waiviogit/waivio/wiki/Curators-match-bot||
+| [Curators](https://github.com/Waiviogit/waivio/wiki/Curators-match-bot)||
 | [Sponsors](https://github.com/Waiviogit/waivio/wiki/Sponsors-match-bot)||
 
 ![2020-09-25_11-04](https://user-images.githubusercontent.com/67378322/111151579-4e4b1a00-8598-11eb-9fc8-12f27844d59f.png)
