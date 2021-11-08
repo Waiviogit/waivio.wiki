@@ -33,3 +33,5 @@ At the moment, the check is carried out as follows:
 |`SORT`|Sort by <ul><li>Reservation</li><li>Action (date)</li></ul>|
 |`CARD`| [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card) with status "Completed" are displayed|
 |`CODES`|codes with the reason for suspicion of fraud are displayed, under the comment field|
+
+![2021-11-08_11-33](https://user-images.githubusercontent.com/67378322/140717818-f04291fc-5974-480d-9bd9-5727cc11c700.png)
