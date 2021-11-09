@@ -15,7 +15,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |---|--|
 |`TITLE`|Curators match bot|
 |`SWITCH`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
-|`DESCRIPTION`|The Curators match bot automatically repeats the upvotes and downvotes of specified users (curators) on posts and comments. <br><br>For each curator, please specify the voting ratio - the proportion of your vote to the curator's vote. For example, 100% means that you want the same vote as the curator. Sometimes, if your vote value is less than the curator's, you can amplify your vote. If you specified a 200% vote ratio and the curator voted 10%, your vote would be 20%. Please note that all votes are capped at a maximum of 100%.<br><br>Important: If the estimated value of the vote is less than 0.01 HBD, the Curator match bot will skip this vote.<br><br>If you also want to repeat curator’s downvotes, please check the corresponding box. <br><br>Votes will be processed as long as the mana (voting power) on the account remains above the threshold specified for each curator.<br><br>**Match bot service fee:** To support the community, one 100% vote per day will be used to upvote a qualifying post published via Waivio.com. One daily vote pays for both Authors and Curators match bots.|
+|`DESCRIPTION`|The Curators match bot automatically repeats the upvotes and downvotes of specified users (curators) on posts and comments. <br><br>For each curator, please specify the voting ratio - the proportion of your vote to the curator's vote. For example, 100% means that you want the same vote as the curator. Sometimes, if your vote value is less than the curator's, you can amplify your vote. If you specified a 200% vote ratio and the curator voted 10%, your vote would be 20%. Please note that all votes are capped at a maximum of 100%.<br><br>Important: If the estimated value of the vote combined is less than 0.01 HBD, the Curator match bot will skip this vote.<br><br>If you also want to repeat curator’s downvotes, please check the corresponding box. <br><br>Votes will be processed as long as the mana (voting power) on the account remains above the threshold specified for each curator.|
 |`AUTH_BLOCK`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br>The authorization is completed via HiveSigner and can be revoked at any time.**<br><br>**Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
 |`LINK`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`ADD`| button "Add curator" for adding curator, after clicking the modal window "Add new curator" opens|
@@ -45,6 +45,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`DISLIKE`|"Match downvotes" checkbox, which means that the bot will repeat dislikes |
 |`COMMENTS_LIKE`|"Match votes on comments" a checkbox that means that the bot will repeat likes on comments|
 |`MANA_TEXT`|Min. Voting Power (mana):|
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting.|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -61,6 +62,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`RATIO`|"Vote ratio (1%-1000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 1000%, which is equal to 100% of the curator's vote|
 |`RATIO_NOTE`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.
 |`MANA_TEXT`|Min. Voting Power (mana):|
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -92,12 +94,16 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 
 
 
-* after adding an curator, a notification of success appears ("Curator was successfully added"), and the author appears in the list without reloading the page
-* after update a rule, a notification of success appears ("Curator was successfully updated"), and the author appears in the list without reloading the page
-* immediately after adding an author, the checkbox is active, the rule is activated
+* after adding a curator, a notification of success appears ("Curator was successfully added"), and the author appears in the list without reloading the page;
+* after update a rule, a notification of success appears ("Curator was successfully updated"), and the author appears in the list without reloading the page;
+* immediately after adding an author, the checkbox is active, the rule is activated.
 
-![2021-09-17_09-23](https://user-images.githubusercontent.com/67378322/133734494-89c9da56-d140-458a-b43d-950566f8ab03.png)
-![2021-09-17_09-23_1](https://user-images.githubusercontent.com/67378322/133734552-e67c0c45-5447-4ddb-ae0b-37b08d4ee144.png)
-![2021-09-17_09-24](https://user-images.githubusercontent.com/67378322/133734626-63c3c9fa-c7ec-47e0-99d4-1e8f2ef0a6c6.png)
+![2021-11-09_11-42](https://user-images.githubusercontent.com/67378322/140900451-34045211-93f4-4f5b-a7d3-a486e6488682.png)
+
+![2021-11-09_11-42_1](https://user-images.githubusercontent.com/67378322/140900455-68e4a98e-f7ed-413e-9f87-f364a8e0fd14.png)
+
+![2021-11-09_11-42_2](https://user-images.githubusercontent.com/67378322/140900458-b9ba87dd-1632-4060-8723-a7f0fdb47a5a.png)
+
 ![2021-09-17_09-24_1](https://user-images.githubusercontent.com/67378322/133734698-a6b12efa-df10-447c-bbbe-4b9bd00b5af6.png)
+
 ![2021-09-17_09-25](https://user-images.githubusercontent.com/67378322/133734707-262d5470-5542-4b9f-b736-5db20c57d664.png)
