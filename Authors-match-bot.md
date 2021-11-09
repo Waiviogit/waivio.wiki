@@ -18,7 +18,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |---|--|
 |`TITLE`|Authors match bot|
 |`SWITCH`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
-|`DESCRIPTION`|The Authors match bot automatically upvotes posts published by the specified authors. It does not upvote comments or re-blogs. <br><br> For each author, please specify the upvoting power in the range from +1% to +100% (maximum upvote). Actual value of the upvote depends on the current upvoting mana on the account at the time of the action.<br><br> Important: The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.<br><br> Votes will be processed as long as the mana (voting power) on the account remains above the threshold as specified for each author.<br><br>**Match bot service fee:** To support the community, one 100% vote per day will be used to upvote a qualifying post published via Waivio.com. One daily vote pays for both Authors and Curators match bots.|
+|`DESCRIPTION`|The Authors match bot automatically upvotes posts published by the specified authors. It does not upvote comments or re-blogs. <br><br> For each author, please specify the upvoting power in the range from +1% to +100% (maximum upvote). Actual value of the upvote depends on the current upvoting mana on the account at the time of the action.<br><br> Important: The Authors match bot only publishes upvotes with estimated combined value of 0.01 HBD or more.<br><br> Votes will be processed as long as the mana (voting power) on the account remains above the threshold as specified for each author.|
 |`AUTH_BLOCK`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br> The authorization is completed via HiveSigner and can be revoked at any time.** <br> <br> **Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
 |`LINK`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`ADD`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
@@ -47,6 +47,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
 |`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`MANA_TEXT`|Min. Voting Power (mana):|
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -64,6 +65,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
 |`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`MANA_TEXT`|Min. Voting Power (mana):|
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - HIVE |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -107,11 +109,11 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 2. An author writes a post
 3. User's like has appeared in the post automatically after 5 minutes
 
-![2021-09-17_09-18](https://user-images.githubusercontent.com/67378322/133734044-8b1f1794-cd4f-4f4b-809e-e0909dffe8bc.png)
+![2021-11-09_11-17](https://user-images.githubusercontent.com/67378322/140896857-6dccc920-1425-4ca8-aca2-2caf8bad0482.png)
 
-![2021-09-17_09-15](https://user-images.githubusercontent.com/67378322/133733682-05fcac28-13d4-44f1-8e15-0319026f2ffc.png)
+![2021-11-09_11-17_1](https://user-images.githubusercontent.com/67378322/140896862-5bfe3c15-58eb-4b5e-9974-e70eadd2ec9b.png)
 
-![2021-09-17_09-16](https://user-images.githubusercontent.com/67378322/133733756-19acee3f-f902-44b1-8291-e9da7e5da621.png)
+![2021-11-09_11-18](https://user-images.githubusercontent.com/67378322/140896863-d541de7a-b240-4477-902d-4150356bc574.png)
 
 ![2021-09-17_09-17_1](https://user-images.githubusercontent.com/67378322/133733896-adc20d8b-a706-4964-8b4b-7c063ecc0182.png)
 
