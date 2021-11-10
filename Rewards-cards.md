@@ -2,15 +2,15 @@
 
 Card modes:
 
-* Reserve
-* Reserved
-* Expired
-* Released
-* Completed
-* Rejected
-* Increase rewards (sponsor)  - additional actions
-* Decrease reward (user) - additional actions
-* Mark as paid - additional actions
+* Reserve;
+* Reserved;
+* Expired;
+* Released;
+* Completed;
+* Rejected;
+* Increase rewards (sponsor)  - additional actions;
+* Decrease reward (user) - additional actions;
+* Mark as paid - additional actions;
 
 Action items in the menu are highlighted in orange.
 
