@@ -24,8 +24,7 @@
 | [Curators](https://github.com/Waiviogit/waivio/wiki/Curators-match-bot)||
 | [Sponsors](https://github.com/Waiviogit/waivio/wiki/Sponsors-match-bot)||
 
-![2021-11-10_09-37](https://user-images.githubusercontent.com/67378322/141070313-ea9f625a-7f08-4b3d-bf52-5b0b00900e43.png)
-![2021-11-10_09-39](https://user-images.githubusercontent.com/67378322/141070319-3b09d088-827a-4c2c-9cd3-c591083810c4.png)
+
 
 
 
