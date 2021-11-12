@@ -60,7 +60,42 @@ The user can stop the website at any time. All traffic is redirected to the base
 
 
 ***
+
+For documentation on waivio.
+
 Page for managing websites.
+
+In this mode, the user can activate and stop their sites, view the current statistics of daily active users (DAU) and the overall balance.
+
+One balance for all sites (similar to Rewards campaigns). If a user needs different balances for different sites, they can open additional accounts.
+
+Payment and calculations for hosting are made in HBD to the account: ** waivio.web **.
+
+The price for web hosting is calculated every day according to the number of daily active users, but not less than the set minimum price for the day. That is, a counter is kept for each site and once a day the counter value is recorded in the blockchain as a billing transaction, and the counter is updated.
+
+**Overdue:**
+
+While the balance is positive, everything is working as usual. If the balance goes negative, then all traffic is simply sent to the underlying website (e.g. dining.gifts).  
+
+
+**Notifications:**
+
+As the balance decreases, we start sending notifications: 3 months in advance, 2 months in advance, 1 month in advance, 3 weeks in advance, 2 weeks in advance, in 1 week, then every day. After the occurrence of negative debt, we send a notification about the stop of the site every day for 7 days. At this point, we will stop sending notifications.
+
+
+> Warning: website account balance may run out in 3 months 
+> 
+> Attention! All your websites are now suspended due to the negative balance on your website account.
+> 
+> (click on notifications takes user to Tools / Websites / Manage)
+
+
+**Deactivate**
+
+The user can stop the website at any time. All traffic is redirected to the base site (with standard objects). The name of the site remains with the user who created it for another 6 months. After which this name will disappear from his account and become available to others.
+
+
+***
 
 |`TITLE`|Manage websites|
 |--|--|
