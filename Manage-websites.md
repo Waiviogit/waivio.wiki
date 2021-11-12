@@ -58,3 +58,15 @@ The user can stop the website at any time. All traffic is redirected to the base
 > 
 
 
+
+***
+Page for managing websites.
+
+|`TITLE`|Manage websites|
+|--|--|
+|`PRICE`|text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 HBD per day per active user;</li><li>Minimum 1 HBD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 HBD per day;</li></ul>|
+|`EXPLANATION`|Explanation about price: <br><br>Daily active users (DAU) is the total number of website visitors that engage with the desktop or mobile version of the site from a single device or a browser. The user who visits the website using multiple devices or browsers will be counted multiple times.|
+|`PAY`||
+|`TABLE_PRICE`||
+|`NOTES`||
+|`SITES_TABLE`||
