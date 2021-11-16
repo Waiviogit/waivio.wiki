@@ -25,6 +25,15 @@ The authority of the votes of the site administrators is higher than the votes o
 > Trusted authorities
 > 
 
- 
+***
+
+|TITLE|Website authorities|
+|--|--|
+|`TEXT`|Any Hive user can declare that they are responsible for the accuracy of an object by claiming authority over it. They exercise their authority by approving or rejecting object updates. If full ownership authority has been claimed, then user assumes that only approved updates will be processed. The website owner can specify which authorities to trust (claims of other users will be ignored). This mechanism can be used to add controlled lists of objects to the website, while ensuring their accuracy.|
+|`FIND`|"Add authorities:" - field to find a user|
+|`ADD`|"Add" button to add the user. By default - disable. When a user is chosen - active.|
+|`LIST`|"Trusted authorities:" list of authorities for a site. User card has a delete button.|
 
 
+![2021-11-16_13-27](https://user-images.githubusercontent.com/67378322/141977368-42b09012-a3c2-4fcd-b037-e10c85ec0c1a.png)
+![2021-11-16_13-27_1](https://user-images.githubusercontent.com/67378322/141977369-7b88e72a-85b5-4754-a91a-a7cd4eba2544.png)
