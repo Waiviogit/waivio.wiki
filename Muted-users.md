@@ -44,7 +44,7 @@ Blacklisted users:
 |`TAB_NAME`|Blacklisted {count}|
 |`EXPLANATION`|Website administrators can add users to blacklists. All object updates and votes on updates from blacklisted users are ignored. The website owner can also add users to their blacklist. They can also add users to their whitelist to override any other blacklist.|
 |`LINK`|"Manage blacklist/whitelist" link to tab Blacklist in Rewards  |
-|`LIST`|list of users how was blacklist, pulls up from the Blacklist tab in Rewards |
+|`LIST`|list of users who were blacklist pull up from the Blacklist tab in Rewards|
 
 ![2021-11-16_14-31](https://user-images.githubusercontent.com/67378322/141988495-e4383d1e-dc60-4d02-b423-2cfdbfad3b25.png)
 ![2021-11-16_14-32_1](https://user-images.githubusercontent.com/67378322/141988499-ac1f0d58-1420-4c08-bf73-523e75b643ce.png)
