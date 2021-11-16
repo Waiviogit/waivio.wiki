@@ -20,3 +20,13 @@ Managing the list of moderators is the same as for blacklists.
 > Find users
 > 
 > Website moderators:
+
+|TITLE|Website moderators|
+|--|--|
+|`TEXT`|Some of the content on the Hive blockchain may violate local laws or company policies and it is essential that such content does not appear on the website.The website owner may grant moderator privileges to some Hive users. If a moderator flags a post or comment, that content will not appear on the website. If a moderator mute a user, none of that user's content will be displayed on the website.|
+|`FIND`|"Grant moderator privileges:" - field to find a user|
+|`ADD`|"Add" button to add the user. By default - disable. When a user is chosen - active.|
+|`LIST`|"Website moderators:" list of administrators for a site. User card has a delete button.|
+
+![2021-11-16_13-16](https://user-images.githubusercontent.com/67378322/141975953-fb4f53c6-6c48-4c1b-87b8-8f541b02857b.png)
+![2021-11-16_13-17](https://user-images.githubusercontent.com/67378322/141975956-e19c3620-4ed2-4256-b29d-cf0450c6d145.png)
