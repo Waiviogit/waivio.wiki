@@ -25,3 +25,16 @@ If you want to display all available objects, leave the filters empty.<br><br> R
 |`ENTER TAG`|A field for entering and searching for a hashtag with the same name. After entering a letter, the options are immediately displayed. After clicking on one of the items in the list, the hashtag is added to the field|
 
 
+
+
+***
+|TITLE|Object filters|
+|---|---|
+|`EXPLANATION`|The objects matching any of the specified filter tags will appear on the website. For example, if you want to display only vegetarian and vegan dishes on the site, you can specify the filter for the dish category: vegetarian, vegan. If you want to display all available objects, leave the filters empty.|
+|`RESTAURANT`| Restaurant has 3 tag categories: <ul><li>Cuisine</li><li>Features</li><li>Good For</li></ul> |
+|`DISH`|Dish has 2 tag categories: <ul><li>Category</li><li>Ingredients</li></ul>|
+|`DRINK`|Drink has 2 tag categories: <ul><li>Category</li><li>Ingredients</li></ul>|
+
+If an object needs to be displayed on the site with objects filters, then the object needs to have a tag in appropriate category, and this tag has to be in objects filters.
+
+![2021-11-16_14-17](https://user-images.githubusercontent.com/67378322/141983940-65a07f69-fbf0-4e88-9617-60b0a2794f20.png)
