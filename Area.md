@@ -18,3 +18,19 @@ When the map is zoomed out (Zoom out) at a certain level, it will become difficu
 > map
 > 
 > Press + to add a new area. Click & drag corners to resize. Click X to remove the area. Zoom in for controls.
+
+
+
+
+***
+Page to choose an area with objects which will be shown on the map
+
+|TITLE|Specify areas|
+|--|--|
+|`EXPLANATION`|All objects (restaurants, dishes, drinks) located in the areas specified on the map will appear on the website. If you want to have more control over the list of objects, you can use the Authorities to do so.|
+|`MAP`|by default - almost all world map is displayed.<br> Map has buttons:<ul><li>`Add` - add area, after clicking the chosen area is appeared with button X - to delete;</li><li>`MyLocation` - button user's location;</li><li>`Zoom` - zoom + and - .</li></ul>|
+|`RULE`|Press + to add a new area. Click X to remove the area. Zoom in for controls.|
+
+
+![2021-11-16_13-41](https://user-images.githubusercontent.com/67378322/141980099-83b2b5f7-c216-4f1a-aaaa-7f60ddf434e4.png)
+![2021-11-16_13-48](https://user-images.githubusercontent.com/67378322/141980102-d60f88ca-3c50-4d23-93e8-d0afeef1dbf7.png)
