@@ -36,24 +36,24 @@ Page for inside setting up for a site
 
 |TITLE|Settings|
 |--|--|
-|`BLOCK`|"Language"|
+||**Language**|
 |`TITLE`|Default language:|
 |`DROP_DOWN`|drop-down with languages supported by platform. By default - English|
 |`EXPLANATION`|Users can select another language for the interface in the user settings.|
-|`BLOCK`|"Currency"|
+||**Currency**|
 |`TITLE`|Base currency:|
 |`DROP_DOWN`|drop-down with currencies supported by platform. By default - USD|
 |`EXPLANATION`|Disclaimer: Exchange rates are provided by third parties and may not always be accurate.|
-|`BLOCK`|"Tag"|
+||**Tag**|
 |`TITLE`|Google Analytics 4 property ID:|
 |`INPUT`|input for Google Analytic tag. Placeholder - "Paste Measurement ID here"|
 |`EXPLANATION`|You can monitor website performance using Google Analytics. Please note, that Google Measurement ID should look like G-XXXXXXX.|
-|`BLOCK`|"Beneficiary"|
+||**Beneficiary**|
 |`TITLE`|Beneficiary|
 |`EXPLANATION`|The website owner may earn a share of the author rewards on posts submitted using their website.|
 |`ACCOUNT`|"Beneficiary account:" by default - user account. It is a field for searching a user, and adding him as beneficiary. On waivio - waivio - receives the beneficiary reward, but for the site, the user can change this setting.|
 |`PERCENT`|"Beneficiary %:" percent for beneficiary. By default - 5%|
-|`BLOCK`|"Referral"|
+||**Referral**|
 |`TITLE`|Referral payments|
 |`EXPLANATION`|The website owner may receive referral commissions when users claim their rewards through the website.|
 |`ACCOUNT`|"Account for referral payments:" by default - user account. It is a field for searching a user, and adding him as referral. On waivio - waivio - receives the referral reward, but for the site, the user can change this setting.|
