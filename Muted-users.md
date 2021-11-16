@@ -22,3 +22,30 @@ To add users to the blacklist or whitelist, the site owner must go to Rewards / 
 Website administrators can add users to blacklists. All object updates and votes on updates from blacklisted users are ignored. The website owner can also add users to their blacklist. They can also add users to their whitelist to override any other blacklist.
 Manage blacklist/whitelist
 Blacklisted users:
+
+
+
+***
+
+||MUTED|
+|-|--|
+|`TAB_NAME`|Muted {count}|
+|`EXPLANATION`|Website moderators can mute users. Posts, comments, and the profile content of muted users are not accessible on the website. The website owner can also mute users, but only the moderator who has muted a user can unmute them.|
+|`FIND`|"Mute users:" field to find a user|
+|`MUTE`|"Mute" button to add the user in muted list|
+|`SORTS`|List of user has 2 sorts: <ul><li>Rank</li><li>Recency</li></ul>|
+|`LIST`|list of users how was muted |
+
+
+***
+
+||BLACKLISTED|
+|-|--|
+|`TAB_NAME`|Blacklisted {count}|
+|`EXPLANATION`|Website administrators can add users to blacklists. All object updates and votes on updates from blacklisted users are ignored. The website owner can also add users to their blacklist. They can also add users to their whitelist to override any other blacklist.|
+|`LINK`|"Manage blacklist/whitelist" link to tab Blacklist in Rewards  |
+|`LIST`|list of users how was blacklist, pulls up from the Blacklist tab in Rewards |
+
+![2021-11-16_14-31](https://user-images.githubusercontent.com/67378322/141988495-e4383d1e-dc60-4d02-b423-2cfdbfad3b25.png)
+![2021-11-16_14-32_1](https://user-images.githubusercontent.com/67378322/141988499-ac1f0d58-1420-4c08-bf73-523e75b643ce.png)
+![2021-11-16_14-32](https://user-images.githubusercontent.com/67378322/141988498-8b185bf1-17da-45cb-a388-9fea2338e480.png)
