@@ -21,6 +21,8 @@ Managing the list of moderators is the same as for blacklists.
 > 
 > Website moderators:
 
+***
+
 |TITLE|Website moderators|
 |--|--|
 |`TEXT`|Some of the content on the Hive blockchain may violate local laws or company policies and it is essential that such content does not appear on the website.The website owner may grant moderator privileges to some Hive users. If a moderator flags a post or comment, that content will not appear on the website. If a moderator mute a user, none of that user's content will be displayed on the website.|
