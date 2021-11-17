@@ -16,3 +16,20 @@
 
 ![2021-09-09_10-21](https://user-images.githubusercontent.com/67378322/132641108-c32d0359-0543-44da-a171-942436f2c5cd.png)
 ![2021-09-09_10-22](https://user-images.githubusercontent.com/67378322/132641178-af819a5b-bdd9-4f88-94ee-e131222a4c8b.png)
+
+
+
+***
+By default - https://dining.gifts/map?type=restaurant&showPanel=true&center=49.2268638%2C-123.1288576&zoom=12  URL is opened.
+||HEADER|
+|--|--|
+|`LOGO`|dining.gifts logo|
+|`KEY_PHRASE`|Eat out, earn crypto.|
+|`REVIEWS`|link to https://dining.gifts/object/mds-dining-gifts/newsFilter/dininggifts-dw09owbl6bh|
+|`PARTNERS`|link to https://dining.gifts/object/mds-dining-gifts/page#voy-business-3-0|
+|`SIGN_IN`|button to sign in. After clicking, "Sign in" modal window is opened|
+|`LANG`|drop-down with supported languages|
+|`SEARCH`||
+|`NAV_MENU`|Navigation between Restaurant, Dish, Drink, Users. It is an object type. Depends on this, search and map marks are  |
+|`QUICK`|button to quick modal window for creating a review|
+|||
