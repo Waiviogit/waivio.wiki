@@ -11,7 +11,7 @@ After registration, a password and four private keys with different permissions 
 For authorization in the Waivio system, you can use a password or private keys.
 ![2021-02-08_17-40](https://user-images.githubusercontent.com/67378322/107242553-c58b0c80-6a34-11eb-9ad6-53dba26246b6.png)
 
-Authorization via social networks is also available:
+Authorization via social networks is also available (guest-user):
 * Google
 * Facebook
 
