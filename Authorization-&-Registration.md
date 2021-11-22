@@ -3,10 +3,10 @@ Authorization takes place through the trusted HiveSigner system, Waivio does not
 Hive uses a hierarchical key system to keep you safe.
 You can register on the website https://signup.hive.io, after registration the user will have a hive account.
 After registration, a password and four private keys with different permissions are issued:
-* Owner
-* Active
-* Posting
-* Memo
+* Owner - Change Password, Change Keys, Recover Account;
+* Active - Transfer Funds, Power up/down, Voting Witnesses/Proposals;
+* Posting - Post, Comment, Vote, Reblog, Follow, Profile;
+* Memo - Send/View encrypted messages on transfers.
  
 For authorization in the Waivio system, you can use a password or private keys.
 ![2021-02-08_17-40](https://user-images.githubusercontent.com/67378322/107242553-c58b0c80-6a34-11eb-9ad6-53dba26246b6.png)
