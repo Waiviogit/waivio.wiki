@@ -31,5 +31,10 @@ By default - https://dining.gifts/map?type=restaurant&showPanel=true&center=49.2
 |`LANG`|drop-down with supported languages|
 |`SEARCH`||
 |`NAV_MENU`|Navigation between Restaurant, Dish, Drink, Users. It is an object type. Depends on this, search and map marks are  |
-|`QUICK`|button to quick modal window for creating a review|
-|||
+|`QUICK`|"Submit dish photos" button to quick modal window for creating a review|
+
+Search bar depends on the navigation menu, that is, which tab is open. Also, it works like usual search, so user can find an object which on this card, depends on its type (restaurant, dish, drink, user)  
+||SEARCH BAR|
+|--|--|
+|FILTERS||
+|CARDS||
