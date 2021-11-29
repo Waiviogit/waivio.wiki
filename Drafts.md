@@ -14,4 +14,4 @@
 |`CONFIRM`|"Confirm" button to submit actions|
 |`CANCEL`|"Cancel" button to cancel actions|
 
-![2021-09-21_16-13](https://user-images.githubusercontent.com/67378322/134176905-80cffeef-fda7-4a47-aea3-9b2708717188.png)
+![2021-11-29_13-51](https://user-images.githubusercontent.com/67378322/143863250-11422365-9f5f-4489-9f0c-489d9c9a94b0.png)
