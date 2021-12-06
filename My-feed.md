@@ -44,6 +44,8 @@ exclude_object_types for interesting objects:
 |`LIST`|a list of 5 objects is displayed|
 |`MORE_LINK`|"Discover more objects" link to https://www.waivio.com/discover-objects/hashtag|
 
+![2021-12-06_16-52](https://user-images.githubusercontent.com/67378322/144867924-a523e00d-e8e9-4085-a77c-a10fb79c4b0c.png)
+
 
 ***
 
@@ -67,3 +69,6 @@ exclude_object_types for interesting objects:
 |`EXPERTISE`|user expertise|
 |`LIST`|a list of 5 users is displayed|
 |`MORE_LINK`|"Discover more people" link to https://www.waivio.com/discover|
+
+![2021-12-06_16-55](https://user-images.githubusercontent.com/67378322/144868193-5bc14f75-b6d4-4aa1-9244-dc34e2d20d27.png)
+
