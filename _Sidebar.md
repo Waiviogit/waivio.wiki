@@ -6,6 +6,7 @@
 * [Authorization and Registration](https://github.com/Waiviogit/waivio/wiki/Authorization-&-Registration)
 * [Header and navigation bar](https://github.com/Waiviogit/waivio/wiki/Header-and-navigation-bar-waivio)
 * [My feed](https://github.com/Waiviogit/waivio/wiki/My-feed)
+* [Post](https://github.com/Waiviogit/waivio/wiki/Post)
 * [Notification](https://github.com/Waiviogit/waivio/wiki/Notification)
 * [Rewards](https://github.com/Waiviogit/waivio/wiki/Rewards)
 * [Discover](https://github.com/Waiviogit/waivio/wiki/Discover)
