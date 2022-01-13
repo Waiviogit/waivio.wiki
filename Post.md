@@ -24,8 +24,4 @@ We have 3 modes for post:
 2. modal window - after clicking on post in feed;
 3. full-screen - after refresh page on modal window mode, or after clicking on full-screen button.
 
-
-
-
-
 ![2021-12-07_13-37](https://user-images.githubusercontent.com/67378322/145022501-e417125b-b0a0-4e59-98a6-0bd6958152f2.png)
