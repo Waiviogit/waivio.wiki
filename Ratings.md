@@ -17,7 +17,10 @@ If the vote was set by this authorized user:
 
 It turns out that the user cannot remove his vote. Vote only can = 0
 
-Same for secondary cards.
+Same for secondary cards, and rating on object page.
+
+![2022-01-13_11-21](https://user-images.githubusercontent.com/67378322/149301867-bc586478-dad8-41c6-a626-dcb391684273.png)
+
 
 For Map cards:
 
