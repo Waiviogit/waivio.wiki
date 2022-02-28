@@ -1,1 +1,31 @@
-Wallet
+Main action in wallet:
+- Transfer
+- Power up
+- Power down
+- Manage delegation
+- Claim rewards
+- Swap tokens
+- Deposit
+- Withdraw
+
+![2022-02-28_10-58](https://user-images.githubusercontent.com/67378322/155954042-5418f09c-5642-4414-bfb4-718002bf4dc8.png)
+
+# Transfer - functionality to send money. From one user to another.
+After clicking on "Transfer" button, "Transfer funds" modal window is opened.
+![2022-02-28_11-03](https://user-images.githubusercontent.com/67378322/155954760-5c2198db-82bf-459c-bd1e-4561fe84f9fc.png)
+
+|||
+|---|---|
+|`TITLE`|Transfer funds|
+|`CLOSE`|cross button to close the window|
+|`TO`|field to find a user. <br> Placeholder: Find users|
+|`AMOUNT`|field to enter amount that user wants to send|
+|`CURRENCY`|drop-down to choose the currency that user wants to send. Currencies. Displays the currencies that the user has. Sorting - First the first three WAIV, HIVE, HBD, after them the rest by price, if currency == 0 then this currencies sorting by alphabet. <br> If user click on Transfer button on Waiv wallet tab, waiv - by default. If on Hive or Hive Engine wallet - hive by default. |
+|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
+|`VALUE`|estimated transaction value in usd <br>Estimated transaction value: {number} USD|
+|`MEMO`|additional textarea to leave a comment for transaction <br> Placeholder: Additional message to include in this payment|
+|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
+|`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
+|`CANCEL`|button to cancel transaction and close the modal window|
+
+** Highlighted in orange after hovering over: `TO`, `AMOUNT`, `CURRENCY`, `MEMO`.
