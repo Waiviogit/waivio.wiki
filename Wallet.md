@@ -56,6 +56,11 @@ After clicking on "Power up" button, "Power up" modal window is opened.
 |`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
 |`CANCEL`|button to cancel transaction and close the modal window|
 
+Error messages:
+- Amount has to be higher than 0.
+- Amount is required.
+- Insufficient funds.
+
 
 # Power down
 Functionality to stake Liquid token. User can power up only for himself.
@@ -76,4 +81,67 @@ After clicking on "Power down" button, "Power down" modal window is opened.
 |`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
 |`CANCEL`|button to cancel transaction and close the modal window|
 
+Error messages:
+- Amount has to be higher than 0.
+- Amount is required.
+- Insufficient funds.
 
+# Manage delegations
+Functionality to delegate stake token to another user. 
+After clicking on "Manage delegations" button, "Manage delegations" modal window is opened.
+
+![2022-02-28_14-36](https://user-images.githubusercontent.com/67378322/155985159-ce7ef285-e671-493f-826a-8645deb5c8b1.png)
+
+
+|||
+|----|----|
+|`TITLE`|Manage delegations|
+|`CLOSE`|cross button to close the window|
+|TOKEN|Token: {token} <br>show info about specific token|
+|POWER|Available voting power for delegations: {price} {token}P <br> Show the amount of stake for a specific token|
+|LIST|user list - here users which have a delegation from authorized user. Each user has: avatar, username, delegation amount (color text - orange), edit button|
+|EDIT|open Edit delegation modal window|
+|DELEGATE|open Delegate modal window|
+
+||Delegate modal window|
+|---|---|
+|`TITLE`|Delegate|
+|`NOTICE`|Please enter the name of the account that you wish to delegate a portion of your voting power to.|
+|`ACCOUNT`|"Target account:" field to find a user. Placeholder: Find users|
+|`AMOUNT`|"Amount to delegate:" field to enter amount that user wants to delegate|
+|`MAX`|button to set max amount that user can delegate|
+|`CURRENCY`|drop-down to choose the currency that user wants to delegate. Displays the currencies that the user has. Sorting - First the first two WAIV, HIVE, after them the rest by price, if currency == 0 we don't show this currencies, but if user delegated to another, and now he has 0 balance, we show this delegation, but "Delegate" button is blocked |
+|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
+|`VALUE`|Est. amount: {NUMBER} {userCurrency(USD / CAD / ...}|
+|`NOTES`|Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation. <br>Click the button below to be redirected to HiveSinger to complete your transaction.|
+|`DELEGATE`|after clicking "Delegate" - redirect to HiveSigner. Not active if user or amount is empty|
+|`CANCEL`|button to cancel transaction and close the modal window|
+
+
+![2022-02-28_15-53](https://user-images.githubusercontent.com/67378322/155994873-71bbab58-0e21-4803-95b0-07f2ba0581e8.png)
+
+
+||Edit delegation modal window|
+|---|---|
+|`TITLE`|Edit delegation|
+|`NOTICE`|Please enter the name of the account that you wish to delegate a portion of your voting power to.|
+|`ACCOUNT`|user card with avatar and name. User can't choose another account|
+|`AMOUNT`|"Amount to delegate:" field to enter amount that user wants to delegate|
+|`MAX`|button to set max amount that user can delegate|
+|`CURRENCY`|drop-down to choose the currency that user wants to delegate. Displays the currencies that the user has. Sorting - First the first two WAIV, HIVE, after them the rest by price, if currency == 0 we don't show this currencies, but if user delegated to another, and now he has 0 balance, we show this delegation, but "Delegate" button is blocked |
+|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
+|`VALUE`|Est. amount: {NUMBER} {userCurrency(USD / CAD / ...)}|
+|`NOTES`|Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation. <br>Click the button below to be redirected to HiveSinger to complete your transaction.|
+|`SUBMIT`|after clicking "Submit" - redirect to HiveSigner. Not active if amount is empty|
+|`CANCEL`|button to cancel action and close the modal window|
+|`NOTE`|To remove delegation, click undelegate. - info about delegation |
+|`UNDELEGATE`|action to undelegate (return delegation to authorized user)|
+ 
+![2022-02-28_16-07](https://user-images.githubusercontent.com/67378322/155996949-dca8f148-cbca-4101-9036-78c5a014c6ad.png)
+
+About undelegation:
+- when user undelegated hive we sent 0 vest;
+- when user undelegated hive engine tokens we sent all amount what user has delegated; hive engine has the functionality undelegate not all amount, but some part.
+About edit:
+- when user edit delegation for hive, what he enters in amount field it will be replaced to the previous delegation; how would 2 operations happen undelegation + new delegation; example: 1(original amount) + 2 (set amount when edit) = 2; 
+- when user edit delegation for hive engine tokens, what he enters in amount field it will be added to the previous delegation; example: 1 + 2 = 3;
