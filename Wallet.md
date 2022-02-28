@@ -20,7 +20,7 @@ After clicking on "Transfer" button, "Transfer funds" modal window is opened.
 |---|---|
 |`TITLE`|Transfer funds|
 |`CLOSE`|cross button to close the window|
-|`TO`|field to find a user. <br> Placeholder: Find users|
+|`TO`|field to find a user. <br> Placeholder: Find users <br> After chosen a user, button to clear is opened <br>![2022-02-28_13-26](https://user-images.githubusercontent.com/67378322/155975925-03759cac-c1e4-4721-beeb-d48a8081cda0.png)|
 |`AMOUNT`|field to enter amount that user wants to send|
 |`CURRENCY`|drop-down to choose the currency that user wants to send. Currencies. Displays the currencies that the user has. Sorting - First the first three WAIV, HIVE, HBD, after them the rest by price, if currency == 0 then this currencies sorting by alphabet. <br> If user click on Transfer button on Waiv wallet tab, waiv - by default. If on Hive or Hive Engine wallet - hive by default. |
 |`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
@@ -31,3 +31,7 @@ After clicking on "Transfer" button, "Transfer funds" modal window is opened.
 |`CANCEL`|button to cancel transaction and close the modal window|
 
 ** Highlighted in orange after hovering over: `TO`, `AMOUNT`, `CURRENCY`, `MEMO`.
+Error messages:
+- Amount has to be higher than 0.
+- Amount is required.
+- Insufficient funds.
