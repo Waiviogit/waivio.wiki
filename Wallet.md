@@ -10,7 +10,8 @@ Main action in wallet:
 
 ![2022-02-28_10-58](https://user-images.githubusercontent.com/67378322/155954042-5418f09c-5642-4414-bfb4-718002bf4dc8.png)
 
-# Transfer - functionality to send money. From one user to another.
+# Transfer 
+Functionality to send money. From one user to another.
 After clicking on "Transfer" button, "Transfer funds" modal window is opened.
 ![2022-02-28_11-03](https://user-images.githubusercontent.com/67378322/155954760-5c2198db-82bf-459c-bd1e-4561fe84f9fc.png)
 
