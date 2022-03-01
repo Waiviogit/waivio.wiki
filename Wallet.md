@@ -145,3 +145,33 @@ About undelegation:
 About edit:
 - when user edit delegation for hive, what he enters in amount field it will be replaced to the previous delegation; how would 2 operations happen undelegation + new delegation; example: 1(original amount) + 2 (set amount when edit) = 2; 
 - when user edit delegation for hive engine tokens, what he enters in amount field it will be added to the previous delegation; example: 1 + 2 = 3;
+
+
+# Claim rewards
+Button to add rewards that user earned to his general balance
+![2022-03-01_10-02](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
+
+# Swap 
+Functionality to change (swap) one token to another.
+After clicking on "Swap" button, "Swap tokens" modal window is opened.
+
+![2022-03-01_10-06](https://user-images.githubusercontent.com/67378322/156129592-9aff17ec-2d99-46de-842c-9a4e7de1cb63.png)
+
+|||
+|---|---|
+|`TITLE`|Swap tokens|
+|`CLOSE`|cross button to close the window|
+|`FROM`|field to enter amount that user wants to swap|
+|`TO`|field to show how many tokens user will recieve|
+|`MAX`|button to set max amount that user can swap|
+|`AMOUNT`|field to enter amount that user wants to swap|
+|`CURRENCY`|drop-down to choose the currency that user wants to send. Displays the currencies that the user has. WAIV -> SWAP.HIVE by default. If user chose currency in From, fields in To and Your balance are empty|
+|`ARROW`|button to change currency place|
+|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
+|`VALUE`|estimated transaction value in usd <br>Estimated transaction value: {number} USD|
+|`IMPACT`|Estimated price impact: {number}%|
+|`SLIDER`|Max price impact: 0.5%, 1%, 5%, 10%, 25%, 49% <br> slider depends on `IMPACT`|
+|`IMPACT_NOTE`|Large transactions may have an impact on the exchange rate. If this impact is greater than the set value, the transaction will be cancelled.|
+|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
+|`SUBMIT`|after clicking "Submit" - redirect to HiveSigner|
+|`CANCEL`|button to cancel transaction and close the modal window|
