@@ -218,6 +218,7 @@ ADDRESS: BTC BCH DOGE LTC SWIFT |5
 # Withdraw
 Functionality to withdraw token from hive and hive engine system.
 After clicking on "Withdraw" button, "Withdraw" modal window is opened.
+
 ![2022-03-01_15-18](https://user-images.githubusercontent.com/67378322/156176265-0b4620bb-164e-4147-aef3-327cbdfe3e22.png)
 
 
