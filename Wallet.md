@@ -190,10 +190,13 @@ After clicking on "Deposit" button, "Deposit" modal window is opened.
 |`STEP_1`|Step 1:<br>Select the crypto token to deposit:<br> Step 1 has `TOKEN_DROPDOWN`|
 |`TOKEN_DROPDOWN`|Placeholder: "Select the crypto token"|
 |`STEP_2`|Step 2: <br>Follow the deposit instructions: <br>Please select the crypto token first. <br> Or <br> Please send any amount of {token} to the following address and you will receive an equal amount of SWAP.{token} in the @{username} account once the transaction has received the required number of confirmations on the external chain.|
+|`DONE`|after clicking "Submit" - redirect to HiveSigner and in broadcast we sent record about deposit instruction to write it in blockchain, and after that show in account-history in HIVE ENGINE WALLET <br>![2022-03-01_13-36](https://user-images.githubusercontent.com/67378322/156162401-800d9d5b-3c8f-48ef-8836-678f6dfe1ddc.png)|
+|`CONTINUE`| instead of `DONE` button for Hive and HBD we have "Continue", after clicking, redirect to Transfer with filled fields|
+|`CANCEL`|button to cancel transaction and close the modal window|
 
 
-ACCOUNT: BLURT BTS EOS GOLOS HBD HIVE SBD STEEM ENG TLOS WAX 11
-ADDRESS: BTC BCH DOGE LTC SWIFT 5
+ACCOUNT: BLURT BTS EOS GOLOS HBD HIVE SBD STEEM ENG TLOS WAX |11
+ADDRESS: BTC BCH DOGE LTC SWIFT |5
 |||
 |--|--|
 ||STEP_2 For tokens with account and memo |
@@ -201,4 +204,12 @@ ADDRESS: BTC BCH DOGE LTC SWIFT 5
 |`MEMO`|"Memo (required field):" blocked field with specific memo|
 |`MEMO_NOTE`|Attention: Failure to specify the memo will result in loss of funds!|
 |`COPY`|button to copy content from fields|
+
+|||
+|--|--|
+||STEP_2 For tokens with address|
+|`ADDRESS`|"Address" blocked field with specific Address|
+|`QR`|wallet qr code|
+|`COPY`|button to copy content|
+
 
