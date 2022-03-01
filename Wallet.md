@@ -233,5 +233,5 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 |`MIN_AMOUNT`|Minimal withdraw amount: 0.0075|
 |`ADDRESS`|"Destination address:" can be field to enter address or already filled account name |
 |`QR`|for tokens which have address, user can scan qr code via web-camera|
-|NOTE|Click the button below to be redirected to HiveSinger to complete your transaction.|
+|`NOTE`|Click the button below to be redirected to HiveSinger to complete your transaction.|
 |`WITHDRAW`|submit action, redirect to hivesigner|
