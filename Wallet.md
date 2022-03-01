@@ -176,3 +176,29 @@ After clicking on "Swap" button, "Swap tokens" modal window is opened.
 |`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
 |`SUBMIT`|after clicking "Submit" - redirect to HiveSigner|
 |`CANCEL`|button to cancel transaction and close the modal window|
+
+# Deposit
+In general, it is instructions for how to bring tokens in hive / hive-engine system.
+After clicking on "Deposit" button, "Deposit" modal window is opened.
+
+![2022-03-01_10-53](https://user-images.githubusercontent.com/67378322/156137938-1b6dab04-86fd-48c0-9d87-3145699420b5.png)
+
+|||
+|---|---|
+|`TITLE`|Deposit|
+|`INFO`|All crypto deposits are processed by Hive-Engine.com. Once the deposit is made, you will receive an equal amount of the SWAP version of the deposited token, which can be exchanged for other tokens on the Hive-Engine blockchain. <br>There is a 0.75% fee on deposits (minimum fee 0.001 for HIVE). <br> Please note that you will also have to pay standard network fees when sending cryptos.|
+|`STEP_1`|Step 1:<br>Select the crypto token to deposit:<br> Step 1 has `TOKEN_DROPDOWN`|
+|`TOKEN_DROPDOWN`|Placeholder: "Select the crypto token"|
+|`STEP_2`|Step 2: <br>Follow the deposit instructions: <br>Please select the crypto token first. <br> Or <br> Please send any amount of {token} to the following address and you will receive an equal amount of SWAP.{token} in the @{username} account once the transaction has received the required number of confirmations on the external chain.|
+
+
+ACCOUNT: BLURT BTS EOS GOLOS HBD HIVE SBD STEEM ENG TLOS WAX 11
+ADDRESS: BTC BCH DOGE LTC SWIFT 5
+|||
+|--|--|
+||STEP_2 For tokens with account and memo |
+|`ACCOUNT`|"Account" blocked field with specific username|
+|`MEMO`|"Memo (required field):" blocked field with specific memo|
+|`MEMO_NOTE`|Attention: Failure to specify the memo will result in loss of funds!|
+|`COPY`|button to copy content from fields|
+
