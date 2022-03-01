@@ -212,4 +212,8 @@ ADDRESS: BTC BCH DOGE LTC SWIFT |5
 |`QR`|wallet qr code|
 |`COPY`|button to copy content|
 
+![2022-03-01_14-32](https://user-images.githubusercontent.com/67378322/156169791-1cbc2593-4c34-4c0e-a318-f6aa7f895c8a.png)
+![2022-03-01_14-33](https://user-images.githubusercontent.com/67378322/156169799-d600c9b1-97d7-4558-9010-8ad977a0fb2f.png)
+
+
 
