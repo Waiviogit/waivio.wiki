@@ -149,6 +149,7 @@ About edit:
 
 # Claim rewards
 Button to add rewards that user earned to his general balance
+
 ![2022-03-01_10-02](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
 
 # Swap 
