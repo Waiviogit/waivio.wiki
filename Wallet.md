@@ -215,5 +215,23 @@ ADDRESS: BTC BCH DOGE LTC SWIFT |5
 ![2022-03-01_14-32](https://user-images.githubusercontent.com/67378322/156169791-1cbc2593-4c34-4c0e-a318-f6aa7f895c8a.png)
 ![2022-03-01_14-33](https://user-images.githubusercontent.com/67378322/156169799-d600c9b1-97d7-4558-9010-8ad977a0fb2f.png)
 
+# Withdraw
+Functionality to withdraw token from hive and hive engine system.
+After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 
-
+|||
+|---|---|
+|`TITLE`|Withdraw|
+|INFO|All crypto withdrawals are processed by Hive-Engine.com. <br>There is a 0.75% fee on withdrawals. <br>Please note that standard network transfer fees will also be subtracted from the amount.<br><br> Where "Hive-Engine.com" - link to https://hive-engine.com/|
+|`AMOUNT`|"Withdraw:" field to enter amount|
+|`MAX`|button to set max amount that user can swap|
+|`CURRENCY`|drop-down to choose the currency that user wants to withdraw. Displays the currencies that user can withdraw|
+|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
+|`RECEIVE`|field show amount of token that user will receive|
+|`RECEIVE_CURRENCY`|field show currency that user will receive|
+|`EST`|Est.amount: {number} {userCurrency(USD, CAD or ...)}|
+|`MIN_AMOUNT`|Minimal withdraw amount: 0.0075|
+|`ADDRESS`|"Destination address:" can be field to enter address or already filled account name |
+|`QR`|for tokens which have address, user can scan qr code via web-camera|
+|NOTE|Click the button below to be redirected to HiveSinger to complete your transaction.|
+|`WITHDRAW`|submit action, redirect to hivesigner|
