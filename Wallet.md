@@ -1,12 +1,12 @@
 Main action in wallet:
-- Transfer
-- Power up
-- Power down
-- Manage delegation
-- Claim rewards
-- Swap tokens
-- Deposit
-- Withdraw
+- [Transfer](https://github.com/Waiviogit/waivio/wiki/Wallet#transfer)
+- [Power up](https://github.com/Waiviogit/waivio/wiki/Wallet#power-up)
+- [Power down](https://github.com/Waiviogit/waivio/wiki/Wallet#power-down)
+- [Manage delegation](https://github.com/Waiviogit/waivio/wiki/Wallet#manage-delegations)
+- [Claim rewards](https://github.com/Waiviogit/waivio/wiki/Wallet#claim-rewards)
+- [Swap](https://github.com/Waiviogit/waivio/wiki/Wallet#swap)
+- [Deposit](https://github.com/Waiviogit/waivio/wiki/Wallet#deposit)
+- [Withdraw](https://github.com/Waiviogit/waivio/wiki/Wallet#withdraw)
 
 ![2022-02-28_10-58](https://user-images.githubusercontent.com/67378322/155954042-5418f09c-5642-4414-bfb4-718002bf4dc8.png)
 
