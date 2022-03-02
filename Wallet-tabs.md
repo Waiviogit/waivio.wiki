@@ -1,1 +1,1 @@
-w
+Wallet has 3 tabs: WAIV, HIVE, HIVE ENGINE.
