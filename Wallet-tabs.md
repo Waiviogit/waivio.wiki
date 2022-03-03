@@ -8,6 +8,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`NAME_POWER`|WAIV Power|
 |`NOTE_POWER`|Staked WAIV tokens|
 |`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({delegationSum}) WP|
+|||
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
 
@@ -33,5 +34,6 @@ By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ET
 
 |||
 |---|---|
-|||
-|||
+|`NAME`|{token} ({userCurrency} {valueInUserCurrency}) Example: SWAP.HIVE (C$ 2.85)|
+|`NOTE`|{token} Pegged|
+|`AMOUNT`|{number} {token}|
