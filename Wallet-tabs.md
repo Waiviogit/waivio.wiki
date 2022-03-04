@@ -1,4 +1,9 @@
 Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
+-[Currency block WAIV]()
+-[Currency block HIVE]()
+-[Currency block HIVE Engine]()
+-[Account history for hive engine]()
+
 ## Currency block WAIV
 |||
 |---|---|
@@ -29,7 +34,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`LINK`|"Advanced report" link to page with report|
 
-## Currency block HIVE Engine wallet
+## Currency block HIVE Engine
 By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ETH. 
 After 4 default, other tokens that the user has will be displayed (balance > 0)
 
