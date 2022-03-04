@@ -68,15 +68,15 @@ Account history for hive engine:
 |`market_close`||
 |`market_buyRemaining`||
 |`tokens_create`||
-|tokens_transferToContract||
-|tokens_transferFromContract||
-|tokens_updatePrecision||
-|tokens_updateUrl||
-|tokens_updateMetadata||
-|tokens_transferOwnership||
-|tokens_enableStaking||
-|tokens_enableDelegation||
-|tokens_transferFee||
-|witnesses_proposeRound||
+|`tokens_transferToContract`||
+|`tokens_transferFromContract`||
+|`tokens_updatePrecision`||
+|`tokens_updateUrl`||
+|`tokens_updateMetadata`||
+|`tokens_transferOwnership`||
+|`tokens_enableStaking`||
+|`tokens_enableDelegation`||
+|`tokens_transferFee`||
+|`witnesses_proposeRound`||
 
 ** exports.HISTORY_API_OPS 
