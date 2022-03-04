@@ -1,7 +1,8 @@
 Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
--[Currency block WAIV]()
--[Currency block HIVE]()
--[Currency block HIVE Engine]()
+
+-[Currency block WAIV](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#currency-block-waiv)
+-[Currency block HIVE](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#currency-block-hive)
+-[Currency block HIVE Engine](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#currency-block-hive-engine)
 -[Account history for hive engine]()
 
 ## Currency block WAIV
@@ -44,7 +45,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`NOTE`|{token} Pegged|
 |`AMOUNT`|{number} {token}|
 
-Account history for hive engine:
+## Account history for hive engine:
 |Operation| Text| Quantity|
 |--|---|---|
 |`tokens_delegate`|Delegated to <br>Delegation from|yes|
