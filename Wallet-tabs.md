@@ -73,7 +73,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`hivepegged_buy`|Deposit|yes|
 |`hivepegged_withdraw`|Withdraw|yes|
 |`tokens_issue`|Mining rewards |yes|
-|`createDepositRecord`|Deposit instruction|n|
+|`createDepositRecord`|Deposit instruction|no|
 |`market_expire`||
 |`market_sellRemaining`||
 |`market_close`||
