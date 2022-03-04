@@ -60,7 +60,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`market_sell`|Sold WAIV to|yes|
 |`market_buy`|Bought WAIV from|yes|
 |`market_cancel`|Cancel order to sell|yes (black)|
-|`tokens_transfer`|Transferred to <br>Received from (yes)|
+|`tokens_transfer`|Transferred to <br>Received from|yes|
 |`marketpools_swapTokens`|Swap <br> Example: Swap -1 SWAP.HIVE + 1 WAIV|yes2|
 |`tokens_stake`|Powered up |yes (black)|
 |`tokens_unstakeStart`|Started power down|yes (black)|
