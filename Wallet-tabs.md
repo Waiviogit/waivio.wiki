@@ -55,44 +55,44 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 ## Account history for hive engine:
 |Operation| Text| Quantity|
 |--|---|---|
-|`tokens_delegate`|tokens were delegated <br>Delegated to <br>Delegation from|yes|
-|`tokens_undelegateStart`|an undelegation was started <br>Undelegated started from <br>Undelegated started to|yes|
-|`tokens_undelegateDone`| an undelegation was completed <br>Undelegated completed|yes|
-|`market_placeOrder`|an order was placed <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Limit order to marketSell <br>Limit order to marketBuy|no|
+|`tokens_delegate`|tokens were delegated. <br><br>Delegated to <br>Delegation from|yes|
+|`tokens_undelegateStart`|an undelegation was started. <br><br>Undelegated started from <br>Undelegated started to|yes|
+|`tokens_undelegateDone`| an undelegation was completed. <br> <br>Undelegated completed|yes|
+|`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Limit order to marketSell <br>Limit order to marketBuy|no|
 |`market_placeOrder`|orderType: "sell" <br>orderType: "buy" <br>Limit order to sell <br>Limit order to buy|yes (black)|
 |`market_sell`|Sold WAIV to|yes|
 |`market_buy`|Bought WAIV from|yes|
-|`market_cancel`|an order was canceled <br>Cancel order to sell|yes (black)|
-|`tokens_transfer`|tokens were transfered between accounts <br>Transferred to <br>Received from|yes|
+|`market_cancel`|an order was canceled.<br> <br>Cancel order to sell|yes (black)|
+|`tokens_transfer`|tokens were transfered between accounts.<br> <br>Transferred to <br>Received from|yes|
 |`marketpools_swapTokens`|Swap <br> Example: Swap -1 SWAP.HIVE + 1 WAIV|yes2|
-|`tokens_stake`|tokens were staked <br>Powered up |yes (black)|
-|`tokens_unstakeStart`|an unstake was started <br>Started power down|yes (black)|
-|`tokens_cancelUnstake`|an unstake was canceled <br>Canceled power down|yes (black)|
+|`tokens_stake`|tokens were staked. <br> <br>Powered up |yes (black)|
+|`tokens_unstakeStart`|an unstake was started.<br> <br>Started power down|yes (black)|
+|`tokens_cancelUnstake`|an unstake was canceled.<br> <br>Canceled power down|yes (black)|
 |`tokens_unstakeDone`|tokens were unstaked|
 |`airdrops_newAirdrop`|Airdrop|yes|
 |`comments_curationReward`|Curator rewards (post)|yes|
 |`comments_authorReward`|Author rewards (post)|yes|
 |`comments_beneficiaryReward`|Curator rewards (comment)|yes|
 |`mining_lottery`|Mining rewards|yes|
-|`hivepegged_buy`|SWAP.HIVE was deposited <br>Deposit|yes|
-|`hivepegged_withdraw`|SWAP.HIVE was withdrawn <br>Withdraw|yes|
+|`hivepegged_buy`|SWAP.HIVE was deposited. <br> <br>Deposit|yes|
+|`hivepegged_withdraw`|SWAP.HIVE was withdrawn.<br> <br>Withdraw|yes|
 |`tokens_issue`|lottery was won <br>Mining rewards |yes|
 |`createDepositRecord`|Deposit instruction|no|
-|`market_expire`|an order expired|
-|`market_sellRemaining`|transfer of remaining tokens|
-|`market_close`|an order was closed|
-|`market_buyRemaining`|transfer of remaining tokens|
-|`tokens_create`|a token was created|
-|`tokens_transferToContract`|tokens were transfered from an account to a contract|
-|`tokens_transferFromContract`|tokens were transfered from a contract to an account|
-|`tokens_updatePrecision`|the precision of a token was updated|
-|`tokens_updateUrl`|the url of a token was updated|
-|`tokens_updateMetadata`|the metadata of a token was updated|
-|`tokens_transferOwnership`|the ownership of a token was transfered|
-|`tokens_enableStaking`|staking was enabled for a token|
-|`tokens_enableDelegation`|delegation was enabled for a token|
-|`tokens_transferFee`|fee for executing the action|
-|`witnesses_proposeRound`|witness rewards for proposing a new round|
+|`market_expire`|an order expired.|
+|`market_sellRemaining`|transfer of remaining tokens.|
+|`market_close`|an order was closed.|
+|`market_buyRemaining`|transfer of remaining tokens.|
+|`tokens_create`|a token was created.|
+|`tokens_transferToContract`|tokens were transfered from an account to a contract.|
+|`tokens_transferFromContract`|tokens were transfered from a contract to an account.|
+|`tokens_updatePrecision`|the precision of a token was updated.|
+|`tokens_updateUrl`|the url of a token was updated.|
+|`tokens_updateMetadata`|the metadata of a token was updated.|
+|`tokens_transferOwnership`|the ownership of a token was transfered.|
+|`tokens_enableStaking`|staking was enabled for a token.|
+|`tokens_enableDelegation`|delegation was enabled for a token.|
+|`tokens_transferFee`|fee for executing the action.|
+|`witnesses_proposeRound`|witness rewards for proposing a new round.|
 
 ** exports.HISTORY_API_OPS 
 https://github.com/hive-engine/ssc_tokens_history/tree/hive
@@ -150,3 +150,7 @@ Hive Backed Dollar:
 
 SWAP.HIVE / SWAP.LTC / SWAP.BTC (if user balance for the token > 0):
 * Withdraw.
+
+![2022-03-07_14-14](https://user-images.githubusercontent.com/67378322/157032714-2ecee421-78cc-4643-a920-93dff60df578.png)
+![2022-03-07_14-15](https://user-images.githubusercontent.com/67378322/157032717-61114927-d507-41f0-b6ce-95c415c766cb.png)
+![2022-03-07_14-15_1](https://user-images.githubusercontent.com/67378322/157032718-05707b5f-faa9-49ab-b5ea-97dc3de6ede8.png)
