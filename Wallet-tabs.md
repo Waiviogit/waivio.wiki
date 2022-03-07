@@ -93,3 +93,31 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 
 ** exports.HISTORY_API_OPS 
 https://github.com/hive-engine/ssc_tokens_history/tree/hive
+
+## Left sidebar
+If user filled his account in Edit Profile, we display his information in left sidebar.
+|||
+|---|---|
+|`ABOUT_ME`|user description|
+|`LOCATION`|user location|
+|`WEBSITE`|user website|
+|`EMAIL`|user email|
+|`JOINED`|date when user joined to hive platform|
+|`EXPERTISE`|user expertise (hive expertise + waiv)|
+|`ACTIVE`|date last activity |
+|`VOTE_VALUE`|user vote value|
+|`SOCIAL`|links to social profile in Facrbook, Twitter, LinkedIn, YouTube, Instagram, GitHub, Bitcoin, Ethereum|
+||WAIV BLOCK|
+|`TITLE`|WAIV token|
+|`UPVOTE`|Upvoting mana: {number}%|
+|`DOWNVOTE`|Downvoting mana: {number}%|
+|`VOTE`|WAIV vote: {number} {userCurrency}|
+||HIVE BLOCK|
+|`TITLE`|HIVE token|
+|`REPUTATION`|Hive reputation: {number}|
+|`UPVOTE`|Upvoting mana: {number}%|
+|`DOWNVOTE`|Downvoting mana: {number}%|
+|`RC`|Resource credits: {number}%|
+|`VOTE`|HIVE vote: {number} {userCurrency}|
+
+![2022-03-07_11-50](https://user-images.githubusercontent.com/67378322/157007850-a982e7ee-49ce-430b-8de9-62c6b2159b77.png)
