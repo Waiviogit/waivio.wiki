@@ -128,20 +128,25 @@ If user filled his account in Edit Profile, we display his information in left s
 
 ## Contest menu
 WAIV:
-* Power up
-* Transfer
+* Power up;
+* Transfer.
+
 WAIV Power:
-* Power down
-* Delegate
+* Power down;
+* Delegate.
+
 HIVE:
-* Power up
-* Transfer
-* Convert to SWAP.HIVE
+* Power up;
+* Transfer;
+* Convert to SWAP.HIVE.
+
 HIVE Power:
-* Power down
-* Delegate
+* Power down;
+* Delegate.
+
 Hive Backed Dollar:
-* Transfer
-* Convert to SWAP.HBD
+* Transfer;
+* Convert to SWAP.HBD.
+
 SWAP.HIVE / SWAP.LTC / SWAP.BTC (if user balance for the token > 0):
-* Withdraw
+* Withdraw.
