@@ -38,7 +38,7 @@ Error messages:
 
 
 # Power up
-Functionality to stake Liquid token. User can power up only for himself.
+Functionality to stake liquid token. User can power up only for himself.
 After clicking on "Power up" button, "Power up" modal window is opened.
 
 ![2022-02-28_13-36](https://user-images.githubusercontent.com/67378322/155977329-1f5aecba-d107-42eb-adde-f5a227eab9aa.png)
@@ -63,7 +63,7 @@ Error messages:
 
 
 # Power down
-Functionality to stake Liquid token. User can power up only for himself.
+Functionality to unstake token. User can power up only for himself.
 After clicking on "Power down" button, "Power down" modal window is opened.
 
 ![2022-02-28_14-06](https://user-images.githubusercontent.com/67378322/155980889-2721c28d-76ac-4c08-809e-0e3fe99562e0.png)
@@ -87,7 +87,7 @@ Error messages:
 - Insufficient funds.
 
 # Manage delegations
-Functionality to delegate stake token to another user. 
+Functionality to delegate staked token to another user. 
 After clicking on "Manage delegations" button, "Manage delegations" modal window is opened.
 
 ![2022-02-28_14-36](https://user-images.githubusercontent.com/67378322/155985159-ce7ef285-e671-493f-826a-8645deb5c8b1.png)
