@@ -9,6 +9,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 - [Account history for hive engine](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#account-history-for-hive-engine)
 
 - [Left sidebar](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#left-sidebar) 
+- [Contest menu](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#contest-menu) 
 
 
 ## Currency block WAIV
@@ -123,3 +124,24 @@ If user filled his account in Edit Profile, we display his information in left s
 |`VOTE`|HIVE vote: {number} {userCurrency}|
 
 ![2022-03-07_11-50](https://user-images.githubusercontent.com/67378322/157007850-a982e7ee-49ce-430b-8de9-62c6b2159b77.png)
+
+
+## Contest menu
+WAIV:
+* Power up
+* Transfer
+WAIV Power:
+* Power down
+* Delegate
+HIVE:
+* Power up
+* Transfer
+* Convert to SWAP.HIVE
+HIVE Power:
+* Power down
+* Delegate
+Hive Backed Dollar:
+* Transfer
+* Convert to SWAP.HBD
+SWAP.HIVE / SWAP.LTC / SWAP.BTC (if user balance for the token > 0):
+* Withdraw
