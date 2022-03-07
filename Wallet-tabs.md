@@ -8,6 +8,8 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 
 - [Account history for hive engine](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#account-history-for-hive-engine)
 
+- [Left sidebar](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#left-sidebar) 
+
 
 ## Currency block WAIV
 |||
