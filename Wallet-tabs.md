@@ -73,8 +73,8 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`comments_authorReward`|Author rewards (post)|yes|
 |`comments_beneficiaryReward`|Curator rewards (comment)|yes|
 |`mining_lottery`|Mining rewards|yes|
-|`hivepegged_buy`|SWAP.HIVE was withdrawn <br>SWAP.HIVE was deposited <br>Deposit|yes|
-|`hivepegged_withdraw`|Withdraw|yes|
+|`hivepegged_buy`|SWAP.HIVE was deposited <br>Deposit|yes|
+|`hivepegged_withdraw`|SWAP.HIVE was withdrawn <br>Withdraw|yes|
 |`tokens_issue`|lottery was won <br>Mining rewards |yes|
 |`createDepositRecord`|Deposit instruction|no|
 |`market_expire`|an order expired|
