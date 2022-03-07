@@ -25,6 +25,8 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
 
+![2022-03-07_14-28](https://user-images.githubusercontent.com/67378322/157034603-00afb1f1-2224-40ec-ba15-e36f03b85778.png)
+
 ## Currency block HIVE
 |||
 |---|---|
@@ -42,6 +44,8 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`LINK`|"Advanced report" link to page with report|
 
+![2022-03-07_14-28_1](https://user-images.githubusercontent.com/67378322/157034606-dde23475-caaa-47c2-8f6e-064e0f044ff2.png)
+
 ## Currency block HIVE Engine
 By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ETH. 
 After 4 default, other tokens that the user has will be displayed (balance > 0)
@@ -51,6 +55,9 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`NAME`|{token} ({userCurrency} {valueInUserCurrency}) Example: SWAP.HIVE (C$ 2.85)|
 |`NOTE`|{token} Pegged|
 |`AMOUNT`|{number} {token}|
+
+![2022-03-07_14-28_2](https://user-images.githubusercontent.com/67378322/157034607-595eb13b-4c14-4bb3-a30f-427714cdb159.png)
+
 
 ## Account history for hive engine:
 |Operation| Text| Quantity|
