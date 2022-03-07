@@ -59,7 +59,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 ![2022-03-07_14-28_2](https://user-images.githubusercontent.com/67378322/157034607-595eb13b-4c14-4bb3-a30f-427714cdb159.png)
 
 
-## Account history for hive engine:
+## Account history for hive engine
 |Operation| Text| Quantity|
 |--|---|---|
 |`tokens_delegate`|tokens were delegated. <br><br>Delegated to <br>Delegation from|yes|
