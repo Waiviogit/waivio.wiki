@@ -109,12 +109,12 @@ If user filled his account in Edit Profile, we display his information in left s
 |`ACTIVE`|date last activity |
 |`VOTE_VALUE`|user vote value|
 |`SOCIAL`|links to social profile in Facrbook, Twitter, LinkedIn, YouTube, Instagram, GitHub, Bitcoin, Ethereum|
-||WAIV BLOCK|
+||**WAIV BLOCK**|
 |`TITLE`|WAIV token|
 |`UPVOTE`|Upvoting mana: {number}%|
 |`DOWNVOTE`|Downvoting mana: {number}%|
 |`VOTE`|WAIV vote: {number} {userCurrency}|
-||HIVE BLOCK|
+||**HIVE BLOCK**|
 |`TITLE`|HIVE token|
 |`REPUTATION`|Hive reputation: {number}|
 |`UPVOTE`|Upvoting mana: {number}%|
