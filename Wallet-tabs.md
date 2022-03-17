@@ -65,7 +65,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`tokens_delegate`|tokens were delegated. <br><br>Delegated to <br>Delegation from|yes|
 |`tokens_undelegateStart`|an undelegation was started. <br><br>Undelegated started from <br>Undelegated started to|yes|
 |`tokens_undelegateDone`| an undelegation was completed. <br> <br>Undelegated completed|yes|
-|`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Limit order to marketSell <br>Limit order to marketBuy|no|
+|`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Market order to sell <br>Market order to buy ({quantityLocked} SWAP.HIVE)|yes (black)|
 |`market_placeOrder`|orderType: "sell" <br>orderType: "buy" <br>Limit order to sell <br>Limit order to buy|yes (black)|
 |`market_sell`|Sold WAIV to|yes|
 |`market_buy`|Bought WAIV from|yes|
