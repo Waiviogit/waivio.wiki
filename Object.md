@@ -390,7 +390,9 @@ Also, you can choose in drop-down and click "Add" button
 
 ![2021-11-01_14-36](https://user-images.githubusercontent.com/67378322/139672412-a5786e21-76df-44ed-978e-ef55831ac3d6.png)
 
-* yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кпопок List/Page в списках нет.
+* yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кнопок List/Page в списках нет.
 
 ![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
+
+* If admin or owner on waivio muted some user, so we should not consider his vote for object updates and this also applies to websites. So object on waivio and sitest the same.
 
