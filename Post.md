@@ -25,3 +25,6 @@ We have 3 modes for post:
 3. full-screen - after refresh page on modal window mode, or after clicking on full-screen button.
 
 ![2021-12-07_13-37](https://user-images.githubusercontent.com/67378322/145022501-e417125b-b0a0-4e59-98a6-0bd6958152f2.png)
+
+When we are publishing review we add "This review was sponsored in part by Waivio Service (@{sponsorName})" via waivio.com and dining.gifts
+![2022-03-14_09-44](https://user-images.githubusercontent.com/67378322/158127607-064a750a-57cf-4354-9abe-3aca43a4adf9.png)
