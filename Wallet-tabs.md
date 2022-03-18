@@ -69,7 +69,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`market_placeOrder`|orderType: "sell" <br>orderType: "buy" <br>Limit order to sell <br>Limit order to buy|yes (black)|
 |`market_sell`|Sold WAIV to|yes|
 |`market_buy`|Bought WAIV from|yes|
-|`market_cancel`|an order was canceled.<br> <br>Cancel order to sell|yes (black)|
+|`market_cancel`|an order was canceled.<br> <br>Cancel order to sell <br>Cancel order to buy|yes (black)|
 |`tokens_transfer`|tokens were transfered between accounts.<br> <br>Transferred to <br>Received from|yes|
 |`marketpools_swapTokens`|Swap <br> Example: Swap -1 SWAP.HIVE + 1 WAIV|yes2|
 |`tokens_stake`|tokens were staked. <br> <br>Powered up |yes (black)|
