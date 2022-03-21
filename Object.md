@@ -396,3 +396,8 @@ Also, you can choose in drop-down and click "Add" button
 
 * If admin or owner on waivio muted some user, so we should not consider his vote for object updates and this also applies to websites. So the objects look the same on waivio and websites.
 
+* If object has list / page (1st place), list is opened instead of Review tab.
+
+* If object has custom sorting, object which the first is opened instead of Review tab.
+
+
