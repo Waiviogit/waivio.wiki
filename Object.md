@@ -410,3 +410,5 @@ When opening an object, the tab that opens by default may vary:
 * If news blog - blog
 
 * If object type hashtag - Review tab, mobal version
+
+* Ussualy, About tab is opened in mobal version
