@@ -66,7 +66,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`tokens_undelegateStart`|an undelegation was started. <br><br>Undelegated started from <br>Undelegated started to|yes|
 |`tokens_undelegateDone`| an undelegation was completed. <br> <br>Undelegated completed|yes|
 |`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Market order to sell <br>Market order to buy ({quantityLocked} SWAP.HIVE)|yes (black)|
-|`market_placeOrder`|orderType: "sell" <br>orderType: "buy" <br>Limit order to sell <br>Limit order to buy|yes (black)|
+|`market_placeOrder`|orderType: "buy" <br>orderType: "sell" <br>Limit order to buy {price} per WAIV {quantity} WAIV <br>Limit order to sell {price} per WAIV {quantityLocked} WAIV |yes2 (black)|
 |`market_sell`|Sold WAIV to|yes|
 |`market_buy`|Bought WAIV from|yes|
 |`market_cancel`|an order was canceled.<br> <br>Cancel order to sell <br>Cancel order to buy|yes (black)|
@@ -85,7 +85,7 @@ After 4 default, other tokens that the user has will be displayed (balance > 0)
 |`hivepegged_withdraw`|SWAP.HIVE was withdrawn.<br> <br>Withdraw|yes|
 |`tokens_issue`|lottery was won <br>Mining rewards |yes|
 |`createDepositRecord`|Deposit instruction|no|
-|`market_expire`|an order expired.|
+|`market_expire`|an order expired.<br> Market expired to sell {sum} WAIV <br>Market expired to buy {sum} SWAP.HIVE | yes (black)|
 |`market_sellRemaining`|transfer of remaining tokens.|
 |`market_close`|an order was closed.|
 |`market_buyRemaining`|transfer of remaining tokens.|
