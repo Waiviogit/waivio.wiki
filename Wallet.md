@@ -238,3 +238,6 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 |`QR`|for tokens which have address, user can scan qr code via web-camera|
 |`NOTE`|Click the button below to be redirected to HiveSinger to complete your transaction.|
 |`WITHDRAW`|submit action, redirect to hivesigner|
+
+
+* wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
