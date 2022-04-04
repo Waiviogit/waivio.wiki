@@ -20,7 +20,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`AMOUNT`|{number} WAIV|
 |`NAME_POWER`|WAIV Power|
 |`NOTE_POWER`|Staked WAIV tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({delegationSum}) WP|
+|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum)}) WP|
 |||
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
@@ -35,7 +35,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`AMOUNT`|{number} Hive|
 |`NAME_POWER`|Hive Power|
 |`NOTE_POWER`|Staked HIVE tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({delegationSum}) HP|
+|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum)}) HP|
 |`NAME_HBD`|Hive Backed Dollar|
 |`NOTE_HBD`|A stable coin pegged to USD|
 |`AMOUNT_HBD`| {number} HBD|
@@ -164,7 +164,7 @@ SWAP.HIVE / SWAP.LTC / SWAP.BTC (if user balance for the token > 0):
 ![2022-03-07_14-15_1](https://user-images.githubusercontent.com/67378322/157032718-05707b5f-faa9-49ab-b5ea-97dc3de6ede8.png)
 
 
-## Delegation modal window ({delegationSum})
+## Delegation modal window ({delegationSum}) for WP and HP
 After clicking {delegationSum} modal window is opened, with users list, who sent user - Received, whom the user sent - Delegated.
 If user doesn't do delegation action - this modal window isn't displayed, because user can't click.
 delegationSum = sum user received + sum user delegated;
