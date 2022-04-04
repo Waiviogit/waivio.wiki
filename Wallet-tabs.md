@@ -20,7 +20,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`AMOUNT`|{number} WAIV|
 |`NAME_POWER`|WAIV Power|
 |`NOTE_POWER`|Staked WAIV tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum)}) WP|
+|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) WP|
 |||
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
@@ -35,7 +35,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 |`AMOUNT`|{number} Hive|
 |`NAME_POWER`|Hive Power|
 |`NOTE_POWER`|Staked HIVE tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum)}) HP|
+|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) HP|
 |`NAME_HBD`|Hive Backed Dollar|
 |`NOTE_HBD`|A stable coin pegged to USD|
 |`AMOUNT_HBD`| {number} HBD|
