@@ -135,3 +135,11 @@ Modal window to display the post in the final result. The modal window opens aft
 ***
 
 - if the user typed the # symbol, then a dropdown opens immediately with a search for hashtags & objects (like in Discord); if the user selects an object, then it is inserted in the usual way, if there are no more entries, then we simply highlight the first word (up to the first space) as hashtag and continue typing [#2165](https://github.com/Waiviogit/waivio/issues/2165)
+
+
+# Supported video
+https://rumble.com/embed/v8ca18/?pub=4
+https://www.bitchute.com/video/9hZ91UDX0V8/
+https://vimeo.com/519189256
+https://3speak.tv/
+youtube
