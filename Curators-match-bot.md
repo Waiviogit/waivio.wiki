@@ -1,6 +1,6 @@
 Main task [#2197](https://github.com/Waiviogit/waivio/issues/2197)
 
-> Curators match bot repeats the curators' voices with a specified coefficient (from 1% to 1000%).
+> Curators match bot repeats the curators' voices with a specified coefficient (from 1% to 10 000%).
 
 By default, the bot repeats only positive votes, but if the user specifies (ticks the check box), then downvotes are repeated with the same coefficient. In this case, the table uses the ± symbol in front of Vote ratio to indicate that negative votes are also repeated.
 
@@ -40,12 +40,12 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`TITLE`|Add new curator|
 |`CLOSE`|button to close the modal window|
 |`CURATOR`| "Curator" user search field. Placeholder - "Find curator". Starred as a required field|
-|`RATIO`|"Vote ratio (1%-1000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 1000%, which is equal to 100% of the curator's vote|
+|`RATIO`|"Vote ratio (1%-10 000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote|
 |`RATIO_NOTE`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.|
 |`DISLIKE`|"Match downvotes" checkbox, which means that the bot will repeat dislikes |
 |`COMMENTS_LIKE`|"Match votes on comments" a checkbox that means that the bot will repeat likes on comments|
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE. HIVE OR WAIV - means if one is less than the specified percentage, then the bot stops liking |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting.|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -59,7 +59,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |---|--|
 |`TITLE`|Edit match bot rules for curator {@username}|
 |`CLOSE`|button to close the modal window|
-|`RATIO`|"Vote ratio (1%-1000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 1000%, which is equal to 100% of the curator's vote|
+|`RATIO`|"Vote ratio (1%-10 000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote|
 |`RATIO_NOTE`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.
 |`MANA_TEXT`|Min. Voting Power (mana):|
 |`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
