@@ -48,7 +48,12 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 
 ## Currency block HIVE Engine
 By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ETH. 
-After 4 default, other tokens that the user has will be displayed (balance > 0)
+After 4 default, other tokens that the user has will be displayed (balance > 0).
+Before tab, we show hive blockchain status - block delay status. 
+2 options:
+HIVE Engine blockchain status: Delay by {numbers} blocks
+HIVE Engine blockchain status: Up-to-date
+Delay > 100 - will be display the delay.  
 
 |||
 |---|---|
