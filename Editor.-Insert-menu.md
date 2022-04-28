@@ -3,6 +3,7 @@ Plus button:
 * follows cursor;
 * after clicking, menu is opened;
 * if the menu is open, the plus button is turned over, pressing the button again will close the menu.
+_*After inserting any element, the cursor always falls on the line below and the plus button next to it._
 
 Items:
 * [Photo](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#photo)
