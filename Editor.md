@@ -1,4 +1,5 @@
 * [Insert menu](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu)
+* [Toolbar](https://github.com/Waiviogit/waivio/wiki/Editor.-Toolbar)
 
 Only an authorized user can create posts, no difference is the hive user or the guest.
 
