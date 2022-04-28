@@ -18,7 +18,7 @@ Items:
 
 ![2022-04-28_13-53_1](https://user-images.githubusercontent.com/67378322/165737333-eef70d01-b235-45cc-a149-eca970c2e7f5.png)
 
-## Photo
+# Photo
 "Photo" button to add photo to post. After clicking "Add image" modal window is opened.
 || Add image - modal window|
 |---|---|
@@ -35,13 +35,13 @@ _*You can transfer many pictures at once from the computer to the editor_
 ![2022-04-28_13-54](https://user-images.githubusercontent.com/67378322/165737336-57ba1098-2d46-4c12-8b0e-75e1bd4821c8.png)
 
 
-## Object
+# Object
 "Object" button to add object to post. After clicking, a field for searching an object link opens. This is the object search field. After searching for an object and clicking on it, the field will collapse the object will be added - a link in the text and a card under the field.
 
 ![2022-04-28_14-00](https://user-images.githubusercontent.com/67378322/165738089-de384001-8d76-4e74-894d-3e5f1c0f69a1.png)
 
 
-## Code
+# Code
 "Code" button to add code to post. We are support block code and inline.
 * Block code - user can click the "Code" button from the "Insert" menu, after which the code area will appear in the editor. Or the user can select a couple of lines of text, after which another menu (toolbar) will appear and press the "{}" button - the result will be the same.
 
@@ -54,7 +54,7 @@ _*You can transfer many pictures at once from the computer to the editor_
 
 
 
-## Video
+# Video
 "Video" button to add video to post. After clicking, a field for inserting a video link opens.
 Video platforms we support:
 
@@ -75,7 +75,7 @@ After inserting a link, the user can press ENTER button to add a video to the po
 ![2022-04-28_14-24](https://user-images.githubusercontent.com/67378322/165741885-fbd9dae1-284e-4bab-806e-154eebb25387.png)
 
 
-## Line
+# Line
 "Line" button to add line to post.  After clicking, a line appears.
 
 ![2022-04-28_14-15](https://user-images.githubusercontent.com/67378322/165740504-b0d928c0-342b-4c17-8c7b-917510069532.png)
