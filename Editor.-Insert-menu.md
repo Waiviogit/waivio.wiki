@@ -5,11 +5,11 @@ Plus button:
 * if the menu is open, the plus button is turned over, pressing the button again will close the menu.
 
 Items:
-* [Photo]()
-* [Object]()
-* [Code]()
-* [Video]()
-* [Line]()
+* [Photo](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#photo)
+* [Object](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#object)
+* [Code](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#code)
+* [Video](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#video)
+* [Line](https://github.com/Waiviogit/waivio/wiki/Editor.-Insert-menu#line)
 
 
 `MENU_TITLE` - Insert
