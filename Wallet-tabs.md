@@ -71,7 +71,7 @@ Delay > 100 - will be display the delay.
 |`tokens_undelegateStart`|an undelegation was started. <br><br>Undelegated started from <br>Undelegated started to|yes|
 |`tokens_undelegateDone`| an undelegation was completed. <br> <br>Undelegated completed|yes|
 |`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Market order to sell <br>Market order to buy ({quantityLocked} SWAP.HIVE)|yes (black)|
-|`market_placeOrder`|orderType: "buy" <br>orderType: "sell" <br>Limit order to buy {price} per WAIV {quantity} WAIV <br>Limit order to sell {price} per WAIV {quantityLocked} WAIV |yes2 (black)|
+|`market_placeOrder`|orderType: "buy" <br>orderType: "sell" <br>Limit order {fromAmount} {fromToken} > {toAmount} {toToken} {price} per WAIV {quantity} WAIV <br>Limit order {fromAmount} {fromToken} > {toAmount} {toToken} {price}  {price} per WAIV {quantityLocked} WAIV |yes2 (black)|
 |`market_sell`|Sold to {user}      - {amount} WAIV + {amount} SWAP.HIVE|yes2|
 |`market_buy`|Bought from {user}       + {amount} WAIV - {amount} SWAP.HIVE|yes2|
 |`market_cancel`|an order was canceled.<br> <br>Cancel order to sell <br>Cancel order to buy|yes (black)|
