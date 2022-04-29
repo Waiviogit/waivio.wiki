@@ -109,12 +109,13 @@ Modal window to display the post in the final result. The modal window opens aft
 
 
 # Supported video
-|Name|	Link|
-|YouTube|	https://www.youtube.com/|
-|YouTube Shorts|	https://www.youtube.com/shorts/|
-|BitChute|	https://www.bitchute.com/|
-|Rumble|	https://rumble.com/|
-|Vimeo|	https://vimeo.com/|
-|DTube|	https://d.tube/|
-|3Speak|	https://3speak.tv/|
-|Odysee|	https://odysee.com/|
+|Name|Link|
+|---|--|
+|YouTube|https://www.youtube.com/|
+|YouTube Shorts|https://www.youtube.com/shorts/|
+|BitChute|https://www.bitchute.com/|
+|Rumble|https://rumble.com/|
+|Vimeo|https://vimeo.com/|
+|DTube|https://d.tube/|
+|3Speak|https://3speak.tv/|
+|Odysee|https://odysee.com/|
