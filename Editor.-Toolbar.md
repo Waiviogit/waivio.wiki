@@ -1,4 +1,4 @@
-Toolbar - menu to format textб appears after text selection.<br>
+Toolbar - menu to format text, appears after text selection.<br>
 Options:
 * H1 - text transform to heading 1
 * H2 - text transform to heading 2
