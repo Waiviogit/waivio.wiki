@@ -109,9 +109,12 @@ Modal window to display the post in the final result. The modal window opens aft
 
 
 # Supported video
-- https://rumble.com/embed/v8ca18/?pub=4
-- https://www.bitchute.com/video/9hZ91UDX0V8/
-- https://vimeo.com/519189256
-- https://3speak.tv/
-- youtube
-- youtube -> shorts
+|Name|	Link|
+|YouTube|	https://www.youtube.com/|
+|YouTube Shorts|	https://www.youtube.com/shorts/|
+|BitChute|	https://www.bitchute.com/|
+|Rumble|	https://rumble.com/|
+|Vimeo|	https://vimeo.com/|
+|DTube|	https://d.tube/|
+|3Speak|	https://3speak.tv/|
+|Odysee|	https://odysee.com/|
