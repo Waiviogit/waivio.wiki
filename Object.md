@@ -96,7 +96,7 @@ Object - it is a special construction, as tag but with different types
 |`NAME`|object name|
 |`TITLE`|object title|
 |`TYPE`|object type|
-|`EXPERTISE`|object expertise|
+|`EXPERTISE`|object expertise. When calculating expertise, both WAIV and HIVE must be considered|
 |`FOLLOW`|"Follow" button to subscribe to an object|
 |`EDIT`|button to edit the object. After clicking, fields for editing and adding open, the button changes to "View"|
 |||
