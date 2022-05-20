@@ -28,3 +28,10 @@ We have 3 modes for post:
 
 When we are publishing review we add "This review was sponsored in part by Waivio Service (@{sponsorName})" via waivio.com and dining.gifts
 ![2022-03-14_09-44](https://user-images.githubusercontent.com/67378322/158127607-064a750a-57cf-4354-9abe-3aca43a4adf9.png)
+
+
+Sorting in tooltip and like modal window from the biggest upvoute to the smallest.
+
+![2022-05-20_14-13](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
+
+![2022-05-20_14-14](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
