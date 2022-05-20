@@ -14,3 +14,5 @@ Options:
 
 ![2022-04-28_14-54](https://user-images.githubusercontent.com/67378322/165746606-584109f5-b22b-41cd-b2d2-76d1fd1b992e.png)
 
+- [editor / menu] in order to expand the functionality of the editor, it is proposed to add pagination to the context menu https://github.com/Waiviogit/waivio/issues/3737
+
