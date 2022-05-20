@@ -110,6 +110,22 @@ Delay > 100 - will be display the delay.
 ** exports.HISTORY_API_OPS 
 https://github.com/hive-engine/ssc_tokens_history/tree/hive
 
+
+### Deposit instructions
+2 types:
+1st - with account: BLURT, BTS, EOS, GOLOS CLASSIC, HBD, HIVE, SAVVA, SBD, STEEM, SteemEngine ENG, TLOS, WAX
+<br>
+`Deposit instructions by Hive-Engine.com:`<br>
+`Rate: 1 HBD > 0.9925 SWAP.HBD`<br>
+`Send to: graphene-swap`<br>
+`Memo: SWAP.HBD wiv01`<br>
+
+2nd - with address: Bitcoin, Bitcoin Cash, Dogecoin, Litecoin, SwiftCash<br>
+`Deposit instructions by Hive-Engine.com:`<br>
+`Rate: 1 BTC > 0.9925 SWAP.BTC`<br>
+`Address: bc1qngvyr2jrtxa3cd03tghx507gpqyh924w0zfry6`<br>
+
+
 ## Left sidebar
 If user filled his account in Edit Profile, we display his information in left sidebar.
 |||
