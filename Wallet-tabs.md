@@ -194,3 +194,8 @@ If user do undelegation, we show expiring card (without user name)
 
 ![2022-04-04_13-18](https://user-images.githubusercontent.com/67378322/161524282-cee88d29-19b4-4806-bf13-26e7c57b5112.png)
 ![2022-04-04_13-18_1](https://user-images.githubusercontent.com/67378322/161524288-b099748a-075a-4108-8ea6-9fda7dd6e8fe.png) 
+
+# Additional messages in HIVE history 
+- [notifications / route] when assigning a withdraw route, 1. the notification text should be 'waivio.match set withdraw route to waivio' 2. this notification did not appear in the waivio.match history https://github.com/Waiviogit/waivio/issues/3055
+
+- [notifications / route] when canceling a withdraw route, 1. the notification must be "vancouverdining canceled withdraw route to waivio.acc" 2. this notification must be included in the notifications list for vancouverdining  https://github.com/Waiviogit/waivio/issues/3057
