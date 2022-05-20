@@ -14,7 +14,7 @@ Primary card - it is the card for an object which has a campaign. And for this c
 |`INFO`| if the object has a title, then it is displayed, if there is no title, but there is a description, the description is displayed. If there is no title and description, nothing is displayed. Not clickable.
 |`PRICE`| object price. Not clickable.
 |`YOU_EARN`| YOU EARN: {currencyIcon} {price} - the largest review reward is displayed. |
-|`EARN`| button "Earn {price} USD" to go to the list of secondaries of objects. On the same page, the content of the central feed changes to a list of secondaries by cards. If the primary object contains several secondary objects and there is a range of prices, then only the maximum value is indicated with the prefix "Earn up to {price}".
+|`EARN`| button "Earn {price} USD" to go to the list of secondaries of objects. On the same page, the content of the central feed changes to a list of secondaries by cards. If the primary object contains several secondary objects and there is a range of prices, then only the maximum value is indicated with the prefix "Earn up to {price}". {price} - on the card, the amount must be shown with two decimal places
 
 
 > Everything that is displayed on the card, regulated, edited, added to the object page.
