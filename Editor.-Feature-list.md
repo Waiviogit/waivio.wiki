@@ -51,3 +51,4 @@
 * Saved paragraphs and indents at the beginning of lines, in Preview and in the posts.
 * Use # in editor to add an object.
 * Edit post / review
+* when Copy / Paste text containing pictures from URLs, the pictures must be transferred to the editor with the same URLs and displayed immediately. This will make it much easier to create Page objects from posts.
