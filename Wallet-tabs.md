@@ -13,7 +13,7 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 - [Right sidebar. Open orders HIVE](https://github.com/Waiviogit/waivio/wiki/Right-sidebar.-Open-orders-HIVE)
 - [Contest menu](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#contest-menu) 
 
-- [Additional messages in HIVE history]()
+- [Additional messages in HIVE history](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#additional-messages-in-hive-history)
 
 
 ## Currency block WAIV
@@ -202,3 +202,6 @@ If user do undelegation, we show expiring card (without user name)
 - [notifications / route] when assigning a withdraw route, 1. the notification text should be 'waivio.match set withdraw route to waivio' 2. this notification did not appear in the waivio.match history https://github.com/Waiviogit/waivio/issues/3055
 
 - [notifications / route] when canceling a withdraw route, 1. the notification must be "vancouverdining canceled withdraw route to waivio.acc" 2. this notification must be included in the notifications list for vancouverdining  https://github.com/Waiviogit/waivio/issues/3057
+
+- Limit order 
+![image](https://user-images.githubusercontent.com/67378322/169780189-2dbf64eb-eca7-42e7-aa13-088c1e85cd38.png)
