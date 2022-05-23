@@ -204,4 +204,5 @@ If user do undelegation, we show expiring card (without user name)
 - [notifications / route] when canceling a withdraw route, 1. the notification must be "vancouverdining canceled withdraw route to waivio.acc" 2. this notification must be included in the notifications list for vancouverdining  https://github.com/Waiviogit/waivio/issues/3057
 
 - Limit order 
+
 ![image](https://user-images.githubusercontent.com/67378322/169780189-2dbf64eb-eca7-42e7-aa13-088c1e85cd38.png)
