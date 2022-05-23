@@ -56,7 +56,7 @@ _*You can transfer many pictures at once from the computer to the editor_
 
 
 
-# Video
+# Video. Supported platform
 "Video" button to add video to post. After clicking, a field for inserting a video link opens.
 Video platforms we support:
 
@@ -70,6 +70,11 @@ Video platforms we support:
 |DTube|https://d.tube/|
 |3Speak|https://3speak.tv/|
 |Odysee|https://odysee.com/|
+|Twitch|https://www.twitch.tv/|
+|PeerTube|https://media.zat.im/videos/local|
+|TikTok|https://www.tiktok.com/en/|
+|Instagram|https://www.instagram.com/|
+|Facebook|https://www.facebook.com/|
 
 Placeholder - Paste video link and press Enter.
 After inserting a link, the user can press ENTER button to add a video to the post.
