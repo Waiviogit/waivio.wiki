@@ -50,3 +50,4 @@
 * Save empty lines that user added. 
 * Saved paragraphs and indents at the beginning of lines, in Preview and in the posts.
 * Use # in editor to add an object.
+* Edit post / review
