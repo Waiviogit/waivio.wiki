@@ -13,6 +13,8 @@ Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
 - [Right sidebar. Open orders HIVE](https://github.com/Waiviogit/waivio/wiki/Right-sidebar.-Open-orders-HIVE)
 - [Contest menu](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#contest-menu) 
 
+- [Additional messages in HIVE history]()
+
 
 ## Currency block WAIV
 |||
