@@ -4,7 +4,7 @@ Orders sorted by price (orange in layout).
 <br>For buy - from larger to smaller, for sell - from smaller to larger.
 <br>We will display 5 (taking into account sorting), after clicking on the show more - will load 5 more and so on.
 <br>All numbers rounded to 3 decimal places.
-<br>Tables are displayed only for theWAIV wallet
+<br>Tables are displayed only for the WAIV wallet
 
 |||
 |--|--|
