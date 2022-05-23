@@ -121,3 +121,8 @@ https://github.com/Waiviogit/waivio/issues/2635
 |DTube|https://d.tube/|
 |3Speak|https://3speak.tv/|
 |Odysee|https://odysee.com/|
+|Twitch|https://www.twitch.tv/|
+|PeerTube|https://media.zat.im/videos/local|
+|TikTok|https://www.tiktok.com/en/|
+|Instagram|https://www.instagram.com/|
+|Facebook|https://www.facebook.com/|
