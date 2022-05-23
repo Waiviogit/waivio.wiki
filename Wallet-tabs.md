@@ -74,11 +74,11 @@ Delay > 100 - will be display the delay.
 |`tokens_undelegateDone`| an undelegation was completed. <br> <br>Undelegated completed|yes|
 |`market_placeOrder`|an order was placed.<br> <br>orderType: "marketSell" <br>orderType: "marketBuy" <br>Market order to sell <br>Market order to buy ({quantityLocked} SWAP.HIVE)|yes (black)|
 |`market_placeOrder`|orderType: "buy" <br>orderType: "sell" <br>Limit order {fromAmount} {fromToken} > {toAmount} {toToken} {price} per WAIV {quantity} WAIV <br>Limit order {fromAmount} {fromToken} > {toAmount} {toToken} {price}  {price} per WAIV {quantityLocked} WAIV |yes2 (black)|
-|`market_sell`|Sold to {user}      - {amount} WAIV + {amount} SWAP.HIVE|yes2|
-|`market_buy`|Bought from {user}       + {amount} WAIV - {amount} SWAP.HIVE|yes2|
+|`market_sell`|Sold to {user}      - {amount} WAIV + {amount} SWAP.HIVE<br> price per token {price} {symbolOut} per {symbolIn}|yes2|
+|`market_buy`|Bought from {user}       + {amount} WAIV - {amount} SWAP.HIVE<br> price per token {price} {symbolOut} per {symbolIn}|yes2|
 |`market_cancel`|an order was canceled.<br> <br>Cancel order to sell <br>Cancel order to buy|yes (black)|
 |`tokens_transfer`|tokens were transfered between accounts.<br> <br>Transferred to <br>Received from|yes|
-|`marketpools_swapTokens`|Swap <br> Example: Swap -1 SWAP.HIVE + 1 WAIV|yes2|
+|`marketpools_swapTokens`|Swap <br> Example: Swap -1 SWAP.HIVE + 1 WAIV <br> price per token {price} {symbolOut} per {symbolIn}|yes2|
 |`tokens_stake`|tokens were staked. <br> <br>Powered up |yes (black)|
 |`tokens_unstakeStart`|an unstake was started.<br> <br>Started power down|yes (black)|
 |`tokens_cancelUnstake`|an unstake was canceled.<br> <br>Canceled power down|yes (black)|
