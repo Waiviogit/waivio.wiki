@@ -111,5 +111,4 @@ _____
 _____
 ![56](https://user-images.githubusercontent.com/67378322/180424185-f0f5023a-653b-41ac-a8f0-642127a6bf60.png)
 _____
-![57](https://user-images.githubusercontent.com/67378322/180424193-4b5b6b6c-bbe6-452a-87e3-28f3e7e8db1f.png)
 _____
