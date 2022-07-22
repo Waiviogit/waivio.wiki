@@ -14,7 +14,7 @@ Click to open the modal:
 |`CROSS`|cross button to close the modal window|
 |`STEPS`|3 steps to show for user where he is now: <ul><li>Find the dish</li><li>Submit photos</li><li>Confirm and earn</li></ul> <br>Depending on which step the user is on, the desired step is displayed in orange, the rest in gray.|
 
-## 1 step
+# 1 step
 ![image](https://user-images.githubusercontent.com/67378322/180393115-02422569-f56a-4174-b24a-2519719034b7.png)
 
 In this step, user needs to choose a restaurant and dish or drink for review.
@@ -37,7 +37,7 @@ After choosing restaurant / dish / drink, card is displayed.
 
 ![image](https://user-images.githubusercontent.com/67378322/180397092-1d49c44a-0416-491d-a617-e5c1aea153d4.png)
 
-## 2nd Step
+# 2 Step
 ![image](https://user-images.githubusercontent.com/67378322/180398252-c92d6e14-0f59-4c22-aa60-34e0e0ce4082.png)
 
 Requirement block - all requirements for post-review are located here.
@@ -58,7 +58,7 @@ Footer:
 
 **Campaign booking takes place from the second to the third step.**
 
-## 3rd Step
+# 3 Step
 
 ![image](https://user-images.githubusercontent.com/67378322/180400685-0d88228f-046f-468c-986c-2e86e7ab25de.png)
 
