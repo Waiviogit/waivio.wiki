@@ -9,6 +9,7 @@
 * [Post](https://github.com/Waiviogit/waivio/wiki/Post)
 * [Notification](https://github.com/Waiviogit/waivio/wiki/Notification)
 * [Rewards](https://github.com/Waiviogit/waivio/wiki/Rewards)
+* [Rewards. Presentation](https://github.com/Waiviogit/waivio/wiki/Rewards.-Presentation)
 * [Discover](https://github.com/Waiviogit/waivio/wiki/Discover)
 * [Tools](https://github.com/Waiviogit/waivio/wiki/Tools)
 * [Match bot](https://github.com/Waiviogit/waivio/wiki/Match-bot-(EN))
