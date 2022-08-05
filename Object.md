@@ -914,6 +914,7 @@ Also, you can choose in drop-down and click "Add" button
 |Company ID|companyId|
 |Product ID|productId|
 
+Additional: 
 galleryAlbum
 
 
