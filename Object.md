@@ -38,6 +38,7 @@
   - [B&B](https://github.com/Waiviogit/waivio/wiki/Object#bb)
   - [Car](https://github.com/Waiviogit/waivio/wiki/Object#car)
   - [Test](https://github.com/Waiviogit/waivio/wiki/Object#test)
+- [Updates field for back-end (names)](https://github.com/Waiviogit/waivio/wiki/Object#updates-field-for-back-end-names)
 - [Important moments](https://github.com/Waiviogit/waivio/wiki/Object#important-moments)
 
 
