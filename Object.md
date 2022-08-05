@@ -880,6 +880,43 @@ Also, you can choose in drop-down and click "Add" button
 * Status
 * Authority
 
+# Updates field for bakc-end (names)
+
+|Front-name|exposedFields|
+|-|-|
+|Parent|parent|
+|List|listItem|
+|Page|menuPage|
+|Button|button|
+|News filter|newsFilter|
+|Blog|blog|
+|Form|form|
+|Custom sorting|sortCustom|
+|Name|name|
+|Description|description|
+|Ratings|rating|
+|Tag category|tagCategory|
+|Tag|categoryItem|
+|Gallery item|galleryItem|
+|Price|price|
+|Hours|workTime|
+|Address|address|
+|Map|map|
+|Website|website|
+|Phone|phone|
+|Email|email|
+|Social links|link|
+|Avatar|avatar|
+|Title|title|
+|Background|background|
+|Status|status|
+|Authority|authority|
+|Company ID|companyId|
+|Product ID|productId|
+
+galleryAlbum
+
+
 
 # Important moments
 
