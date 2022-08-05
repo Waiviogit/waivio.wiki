@@ -201,7 +201,7 @@ Also, you can choose in drop-down and click "Add" button
 
 
 # Objects type & updated. What updates can we add to a specific type of object?
-## Restaurant / Business / Place / Indices / Commodity / Currency / Stocks / App / Currencies / Company / Organization / Hotel / Motel / Resort / B&B / Car / Test
+## Restaurant
 * Parent
 * List
 * Page
@@ -224,6 +224,7 @@ Also, you can choose in drop-down and click "Add" button
 * Phone
 * Email
 * Social links
+* Company ID
 * Avatar
 * Title
 * Background
@@ -267,6 +268,7 @@ Also, you can choose in drop-down and click "Add" button
 * Gallery item
 * Price
 * Website
+* Product ID
 * Avatar
 * Title
 * Background
@@ -342,6 +344,7 @@ Also, you can choose in drop-down and click "Add" button
 * Gallery item
 * Price
 * Website
+* Product ID
 * Phone
 * Email
 * Social links
@@ -379,6 +382,479 @@ Also, you can choose in drop-down and click "Add" button
 * Background
 * Status
 * Authority
+
+## Business
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Place
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Indices
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Commodity
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Currency
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Stocks
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## App
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Currencies
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Company
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Organization
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Hotel
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Motel
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Resort
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## B&B
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Car
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Test
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
 
 # Important moments
 
