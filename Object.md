@@ -880,7 +880,7 @@ Also, you can choose in drop-down and click "Add" button
 * Status
 * Authority
 
-# Updates field for bakc-end (names)
+# Updates field for back-end (names)
 
 |Front-name|exposedFields|
 |-|-|
