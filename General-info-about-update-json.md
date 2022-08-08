@@ -11,7 +11,7 @@ Request – **append-object**.
 |`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Text for comment with update information. <br>Field type: string.|
 |`title`|`"title": ""`|Empty because for comments don't need to send title.|
 |`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Unique name of recently created comment with append object. <br>Field type: string.|
-|`lastUpdated`|`"lastUpdated": 1659946674699`|Time when update was added. <br>Field type: number.|
+|`lastUpdated`|`"lastUpdated": 1659946674699`|Time when update was added. Unix Timestamp format. <br>Field type: number.|
 |`wobjectName`|`"wobjectName": "test rest id05071512"`|The name of the object to which the update is added. <br>Field type: string.|
 |`votePower`|`"votePower": 100`|Vote power (like) from user, where 100 = 1%, 10000 = 100%. <br>Field type: number.|
 |`field`|`"field": {`<br>`"name": "parent",` <br>`"body": "vuf-test-rest-v6",` <br> `"locale": "en-US"` <br>`}`|Information about update. <br>Field type: object. <br> `name` - name of field. Field type: string; <br>`body` - value of field. Field type: string; <br>`locale` - locale of field (en-US etc.). Field type: string.|
