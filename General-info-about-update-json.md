@@ -1,6 +1,6 @@
 Request – **append-object**.
 
-## Example Value (in JSON). Front side
+### Request
 
 
 |Field Name|Example Value (in JSON)|Description|
@@ -39,7 +39,7 @@ Request – **append-object**.
 ***
 
 
-## Example Value (in JSON). Back side
+### Response
 
 |Field Name|Example Value (in JSON)|Description|
 |--|--|---|
