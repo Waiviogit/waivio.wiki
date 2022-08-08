@@ -1,4 +1,4 @@
-Request – /objects-bot/append-object **append-object**.
+Request – /objects-bot/append-object
 
 ### Request
 
