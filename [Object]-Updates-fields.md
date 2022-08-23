@@ -1,0 +1,26 @@
+Field:
+```
+field {
+    name: "parent",
+    body: "nbj-test",
+    locale: "en-US"
+}
+```
+
+
+Information about update.
+<br>Field type: object.
+* name - name of field. Field type: string;
+* body - value of field. Field type: string;
+* locale - locale of field (en-US etc.). Field type: string.
+
+
+|Field Name|Example Value (in JSON)|Description|
+|--|--|---|
+|`parent`|`field {` <br>`name: "parent",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`body` - object permlink|
+|# **Block**|# **Menu**|
+|`listItem` (List)|`field {` <br>`alias: "test list"` <br> `type: "menuList"` <br>`name: "listItem",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`alias` - list title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For list should be "menuList" type|
+|`listItem` (Page)|`field {` <br>`alias: "test page"` <br> `type: "menuPage"` <br>`name: "listItem",`<br>`body: "dfr-test-page-id17080903",` <br>`locale: "en-US"`<br>`}`|`alias` - page title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For page should be "menuPage" type|
+|`button`|`field {` <br>`name: "button",`<br>`body: "{\"title\":\"Button\", \"link\":\"https://waiviodev.com/object/vvr-floret\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information about title and link|
+|`newsFilter`|`field {` <br>`name: "newsFilter",`<br>`body: "{\"allowList\":[[\"lqd-test-rest-id04071600\", \"yht-test-rest-id27071652\"], [\"nbj-test\"]], \"ignoreList\":[\"lac-closed-panda\"], \"typeList\":[\"restaurant\"]}",` <br>`locale: "en-US"`<br> `title: "News"` <br>`}`|`body` - include information about news filter rules: allowList, ignoreList, typeList. This field include |
+
