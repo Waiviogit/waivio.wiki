@@ -27,4 +27,21 @@ Information about update.
 |`newsFilter`|`field {` <br>`name: "newsFilter",`<br>`body: "{\"allowList\":[[\"lqd-test-rest-id04071600\", \"yht-test-rest-id27071652\"], [\"nbj-test\"]], \"ignoreList\":[\"lac-closed-panda\"], \"typeList\":[\"restaurant\"]}",` <br>`locale: "en-US"`<br> `title: "News"` <br>`}`|`body` - include information about news filter rules: allowList, ignoreList, typeList. This field includes object permlinks |
 |`blog`|`field {` <br>`name: "blog",`<br>`body: "daine-cherry",` <br>`locale: "en-US"`<br> `blogTitle: "Blog"` <br>`}`|`body` - username, `blogTitle` - title for blog|
 |`form`|`field {` <br>`name: "form",`<br>`body: "{\"formTitle\":\"Google form\", \"formColumn\":\"Middle\", \"formForm\":\"Link\", \"formLink\":\"https://u014064.stepform.io/034U7gF\"}",` <br>`locale: "en-US"`<br> `title: "Google form"` <br> `column: "Middle"` <br> `form: "Link"` <br> `link: "https://u014064.stepform.io/034U7gF"` <br>`}`|`body` - all info<br> `blogTitle` - title for blog <br>`column` - has 3 options: "Middle", "Middle + Right", "Entire Width" <br> `form` - has 2 option: "Link", "Widget" <br>`link` - link value or widget code |
-
+|`sortCustom`|`field {` <br>`name: "sortCustom",`<br>`body: "[\"dfr-test-page-id17080903\",\"vhi-test-list-2\"]",` <br>`locale: "en-US"`<br>`}`|`body` - array with object permlinks|
+|# **Block**|# **About**|
+|`name`|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
+|`description`|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
+|`rating`|`field {` <br>`name: "rating",`<br>`body: "Tasty",` <br>`locale: "en-US"`<br>`}`|`body` - rating name|
+|`tagCategory`|`field {` <br>`name: "tagCategory",`<br>`body: "testing",` <br>`locale: "en-US"`<br>`}`|`body` - tag category name|
+|`categoryItem` Tag|`field {` <br>`name: "categoryItem",`<br>`body: "testing",` <br>`locale: "en-US"`<br> `tagCategory: "testing",`<br>`id: "26050a17-760b-4ba6-9880-7ebd7947ae33"`<br>`}`|`body` - object permlink <br>`id` - ? <br>`tagCategory` - tag category permlink|
+|`galleryItem`|`field {` <br>`name: "galleryItem",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br> `id: "3r6ezkqmi4n"`<br>`}`|`body` - image link<br> `id` - ?|
+|_____|____|
+|`price`|`field {` <br>`name: "price",`<br>`body: "30-50",` <br>`locale: "en-US"`<br>`}`|`body` - text about price|
+|`workTime` Hours|`field {` <br>`name: "workTime",`<br>`body: "24/7",` <br>`locale: "en-US"`<br>`}`|`body` - text about hours|
+|`address`|`field {` <br>`name: "address",`<br>`body: "{\"address\":\"Address\", \"street\":\"Street\", \"city\":\"City\", \"state\":\"State\", \"postalCode\":\"Postal code\", \"country\":\"Country\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information from all fields: address, street, city, state, postalCode, country |
+|`map`|`field {` <br>`name: "map",`<br>`body: "{\"latitude\":\"52.464702\", \"longitude\":\"19.245764\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: latitude, longitude |
+|`website`|`field {` <br>`name: "website",`<br>`body: "{\"title\":\"site\",\"link\":\"https://waiviodev.com/object/vvr-floret\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: title, link |
+|`phone`|`field {` <br>`name: "phone",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`number: "678876678",` <br>`}`|`body` - phone name `number` - phone number. Field type - string|
+|`email`|`field {` <br>`name: "email",`<br>`body: "test@test.com",` <br>`locale: "en-US"`<br>`}`|`body` - email information|
+|`link` Social links|`field {` <br>`name: "link",`<br>`body: "{\"linkFacebook\":\"jase-carmel\", \"linkTwitter\":\"jase-carmel\", \"linkYouTube\":\"jase-carmel\", \"linkInstagram\":\"jase-carmel\", \"linkGitHub\":\"jase-carmel\"}"` <br>`locale: "en-US"`<br>`}`|`body` - information form fields: linkFacebook, linkTwitter, linkYouTube, linkInstagram, linkGitHub |
+|`companyId`|`field {` <br>`name: "companyId",`<br>`body: "{\"companyIdType\":\"TEST\", \"companyId\":\"35345T6456\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId|
