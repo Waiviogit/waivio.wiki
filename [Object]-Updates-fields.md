@@ -46,3 +46,8 @@ Information about update.
 |`link` Social links|`field {` <br>`name: "link",`<br>`body: "{\"linkFacebook\":\"jase-carmel\", \"linkTwitter\":\"jase-carmel\", \"linkYouTube\":\"jase-carmel\", \"linkInstagram\":\"jase-carmel\", \"linkGitHub\":\"jase-carmel\"}"` <br>`locale: "en-US"`<br>`}`|`body` - information form fields: linkFacebook, linkTwitter, linkYouTube, linkInstagram, linkGitHub |
 |`companyId`|`field {` <br>`name: "companyId",`<br>`body: "{\"companyIdType\":\"TEST\", \"companyId\":\"35345T6456\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId|
 |# **Block**| **SETTINGS**|
+|`avatar`|`field {` <br>`name: "avatar",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br>`}`|`body` - image link|
+|`title`|`field {` <br>`name: "title",`<br>`body: "test title",` <br>`locale: "en-US"`<br>`}`|`body` - object title|
+|`background`|`field {` <br>`name: "background",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br>`}`|`body` - image link|
+|`status`|`field {` <br>`name: "status",`<br>`body: "{\"title\":\"relisted\",\"link\":\"https://waiviodev.com/object/vvr-floret\"}",` <br>`locale: "en-US"`<br>`}`|`body` - status information, has 4 statuses: Unavailable, Relisted (+link), NSFW, Flagged |
+|`authority`|`field {` <br>`name: "authority",`<br>`body: "administrative",` <br>`locale: "en-US"`<br>`}`|`body` - has two options: administrative, ownership|
