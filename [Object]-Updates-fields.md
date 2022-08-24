@@ -20,7 +20,7 @@ Information about update.
 |Field Name|Example Value (in JSON)|Description|
 |--|--|---|
 |`parent`|`field {` <br>`name: "parent",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`body` - object permlink|
-|# **Block**|# **Menu**|
+|# **Block**|# **MENU**|
 |`listItem` (List)|`field {` <br>`alias: "test list"` <br> `type: "menuList"` <br>`name: "listItem",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`alias` - list title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For list should be "menuList" type|
 |`listItem` (Page)|`field {` <br>`alias: "test page"` <br> `type: "menuPage"` <br>`name: "listItem",`<br>`body: "dfr-test-page-id17080903",` <br>`locale: "en-US"`<br>`}`|`alias` - page title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For page should be "menuPage" type|
 |`button`|`field {` <br>`name: "button",`<br>`body: "{\"title\":\"Button\", \"link\":\"https://waiviodev.com/object/vvr-floret\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information about title and link|
@@ -28,7 +28,7 @@ Information about update.
 |`blog`|`field {` <br>`name: "blog",`<br>`body: "daine-cherry",` <br>`locale: "en-US"`<br> `blogTitle: "Blog"` <br>`}`|`body` - username, `blogTitle` - title for blog|
 |`form`|`field {` <br>`name: "form",`<br>`body: "{\"formTitle\":\"Google form\", \"formColumn\":\"Middle\", \"formForm\":\"Link\", \"formLink\":\"https://u014064.stepform.io/034U7gF\"}",` <br>`locale: "en-US"`<br> `title: "Google form"` <br> `column: "Middle"` <br> `form: "Link"` <br> `link: "https://u014064.stepform.io/034U7gF"` <br>`}`|`body` - all info<br> `blogTitle` - title for blog <br>`column` - has 3 options: "Middle", "Middle + Right", "Entire Width" <br> `form` - has 2 option: "Link", "Widget" <br>`link` - link value or widget code |
 |`sortCustom`|`field {` <br>`name: "sortCustom",`<br>`body: "[\"dfr-test-page-id17080903\",\"vhi-test-list-2\"]",` <br>`locale: "en-US"`<br>`}`|`body` - array with object permlinks|
-|# **Block**|# **About**|
+|# **Block**|# **ABOUT**|
 |`name`|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
 |`description`|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
 |`rating`|`field {` <br>`name: "rating",`<br>`body: "Tasty",` <br>`locale: "en-US"`<br>`}`|`body` - rating name|
@@ -45,3 +45,4 @@ Information about update.
 |`email`|`field {` <br>`name: "email",`<br>`body: "test@test.com",` <br>`locale: "en-US"`<br>`}`|`body` - email information|
 |`link` Social links|`field {` <br>`name: "link",`<br>`body: "{\"linkFacebook\":\"jase-carmel\", \"linkTwitter\":\"jase-carmel\", \"linkYouTube\":\"jase-carmel\", \"linkInstagram\":\"jase-carmel\", \"linkGitHub\":\"jase-carmel\"}"` <br>`locale: "en-US"`<br>`}`|`body` - information form fields: linkFacebook, linkTwitter, linkYouTube, linkInstagram, linkGitHub |
 |`companyId`|`field {` <br>`name: "companyId",`<br>`body: "{\"companyIdType\":\"TEST\", \"companyId\":\"35345T6456\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId|
+|# **Block**|# **SETTINGS**|
