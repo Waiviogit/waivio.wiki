@@ -15,23 +15,27 @@ Card modes:
 Action items in the menu are highlighted in orange.
 
 
-Menu in cards for users:
+Menu in cards for **users**:
 
 |Reserved|Released|Expired|Completed|Rejected|
 |----|---|--|---|---|
 |View reservation|View reservation|View reservation|View reservation|View reservation|
-|Release reservation	|||Open review|Open review|
-||||Show report|Rejection note|
+|Release reservation	|||Open review|Rejection note|
+|Decrease reward|||Decrease reward||
+|Follow @{sponsor} / Unfollow @{sponsor}|||Show report||
+|Follow {primaryObject} / Unfollow {primaryObject}||
 
 ![2021-06-11_10-51](https://user-images.githubusercontent.com/67378322/121651214-0eb2a200-caa3-11eb-8951-634bd119295b.png)
 
+
+Menu in cards for **sponsor**:
 |Reserved|Released|Expired|Completed|Rejected|
 |----|---|--|---|---|
 |View reservation|View reservation|View reservation|View reservation|View reservation|
-|Reject reservation|||Open review|Open review|
+|Release reservation|||Open review||
 |Increase reward|||Show report|Rejection note|
 ||||Reject review|Reinstate reward|
-|Add to blacklist|Add to blacklist|Add to blacklist|Add to blacklist|Add to blacklist|
+|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|
 
 Note: if the user is already on the blacklist, then the "Add to blacklist" option in the menu should not be shown.
 
