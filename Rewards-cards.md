@@ -2,7 +2,6 @@
 
 Card modes:
 
-* Reserve;
 * Reserved;
 * Expired;
 * Released;
