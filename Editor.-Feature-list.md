@@ -52,3 +52,6 @@
 * Use # in editor to add an object.
 * Edit post / review
 * when Copy / Paste text containing pictures from URLs, the pictures must be transferred to the editor with the same URLs and displayed immediately. This will make it much easier to create Page objects from posts.
+
+# Copy-paste
+* if in a new post Paste text with links to objects, hyphenation to the next line is lost. All hyphenation must be in place. https://github.com/Waiviogit/waivio/issues/2675
