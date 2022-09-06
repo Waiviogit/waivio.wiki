@@ -52,6 +52,8 @@
 * Use # in editor to add an object.
 * Edit post / review
 * when Copy / Paste text containing pictures from URLs, the pictures must be transferred to the editor with the same URLs and displayed immediately. This will make it much easier to create Page objects from posts.
+* if the post contains a link to a supported video, then it is replaced with an embedded video, however, if this link has a title, then leave it as a text link https://github.com/Waiviogit/waivio/issues/2085
+* if someone writes a post on Peakd or Hive.blog and includes links to our objects (the post does not have Json), then they should be linked (just by the presence of URLs to objects in the post text)
 
 # Copy-paste
 * if in a new post Paste text with links to objects, hyphenation to the next line is lost. All hyphenation must be in place. https://github.com/Waiviogit/waivio/issues/2675
