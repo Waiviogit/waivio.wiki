@@ -44,8 +44,8 @@ Information about update.
 |`phone`|`field {` <br>`name: "phone",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`number: "678876678",` <br>`}`|`body` - phone name `number` - phone number. Field type - string|
 |`email`|`field {` <br>`name: "email",`<br>`body: "test@test.com",` <br>`locale: "en-US"`<br>`}`|`body` - email information|
 |`link` Social links|`field {` <br>`name: "link",`<br>`body: "{\"linkFacebook\":\"jase-carmel\", \"linkTwitter\":\"jase-carmel\", \"linkYouTube\":\"jase-carmel\", \"linkInstagram\":\"jase-carmel\", \"linkGitHub\":\"jase-carmel\"}"` <br>`locale: "en-US"`<br>`}`|`body` - information form fields: linkFacebook, linkTwitter, linkYouTube, linkInstagram, linkGitHub |
-|`companyId`|`field {` <br>`name: "companyId",`<br>`body: "{\"companyIdType\":\"TEST\", \"companyId\":\"35345T6456\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId https://github.com/Waiviogit/waivio/issues/3944|
-|`productId`|`field {` <br>`name: "productId",`<br>`body: "{\"productIdType\":\"TEST\", \"productId\":\"35345T6456\", \"productIdImage\": \"https://{link}\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId https://github.com/Waiviogit/waivio/issues/3943|
+|`companyId`|`field {` <br>`name: "companyId",`<br>`body: "{\"companyIdType\":\"TEST\", \"companyId\":\"35345T6456\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId [task](https://github.com/Waiviogit/waivio/issues/3944)|
+|`productId`|`field {` <br>`name: "productId",`<br>`body: "{\"productIdType\":\"TEST\", \"productId\":\"35345T6456\", \"productIdImage\": \"https://{link}\"}",` <br>`locale: "en-US"`<br>`}`|`body` - information from fields: companyIdType, companyId [task](https://github.com/Waiviogit/waivio/issues/3943)|
 |# **Block**| **SETTINGS**|
 |`avatar`|`field {` <br>`name: "avatar",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br>`}`|`body` - image link|
 |`title`|`field {` <br>`name: "title",`<br>`body: "test title",` <br>`locale: "en-US"`<br>`}`|`body` - object title|
