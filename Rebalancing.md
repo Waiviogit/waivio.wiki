@@ -7,6 +7,8 @@ Main information: <br>https://www.waivio.com/object/wxu-rebalancing-introduction
 
 Rebalancing is placed in User profile -> Wallet
 
+# Rebalancing table
+
 |ELEMENT|DECRIPTION|
 |---|---|
 |`TEXT_READ_MORE`|Grow your crypto holdings by doing arbitrage between your personal holdings and the open market. Read more about the [rebalancing strategy](https://www.waivio.com/object/wxu-rebalancing-introduction/page). <BR> where "rebalancing strategy" link to https://www.waivio.com/object/wxu-rebalancing-introduction/page|
