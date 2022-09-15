@@ -33,6 +33,7 @@ Rebalancing is placed in User profile -> Wallet
 |`REBALANCE`|amounts for both tokens, display what token user should swap to receive another. <br>Example: <BR>+0.11089371 SWAP.HIVE <BR>-0.06042979 SWAP.HBD <BR> Both number are link to swap modal window with data set. All fields are disabled in modal window. Link can be orange - active, light gray - not active |
 |`EARN`|% that user will earn if he does recommend swap|
 |`SHOW_ALL`|"Show all available pairs" - checkbox to show all available pairs to user|
+
 User can see only pairs if he has one of the pair.
 initial rebalancing - shows when Earn more than 30%.
 
