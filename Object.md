@@ -227,6 +227,7 @@ Also, you can choose in drop-down and click "Add" button
 
 
 # Objects type & updated. What updates can we add to a specific type of object?
+Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW72KF_Q4Qmt8nvwOTY/edit?usp=sharing
 ## Restaurant
 * Parent
 * List
