@@ -84,6 +84,13 @@ tracking after the initial rebalancing.|
 
 ![image](https://user-images.githubusercontent.com/67378322/190359957-5666d655-c085-4899-ae9e-d1002a751acc.png)
 
+## Notification
+Rebalancing alert for {token} / {token}: {number}% difference
+<br> After clicking / link to user's rebalancing tab in his profile -> wallet
+![image](https://user-images.githubusercontent.com/67378322/191961090-5f4f9e92-fde9-4474-9d7d-0a811098242f.png)
+![image](https://user-images.githubusercontent.com/67378322/191961149-f4ceff84-4d46-49e9-9396-671f0e393d5c.png)
+
+
 
 
 If tables are empty:
