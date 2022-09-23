@@ -5,6 +5,8 @@
 * Insert object
 * Insert line
 * Insert code
+* Insert emoji
+* Insert table
 * Insert video from supported platform: 
 
 |Name|Link|
@@ -33,6 +35,10 @@
 * link
 * code (block, and in-line(less than 1 line))
 * quote
+* labeled list
+* numbered list
+* underline
+* remove text-style
 
 # Create new object
 * via right sidebar
