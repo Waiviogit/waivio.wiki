@@ -33,4 +33,7 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 ![2021-11-05_11-45_1](https://user-images.githubusercontent.com/67378322/140491335-082c18ff-43b7-4977-ae73-5a90a673c172.png)
 ![2021-11-05_11-45_2](https://user-images.githubusercontent.com/67378322/140491336-791f36d4-a71e-4d3f-b133-a0c2a22642fa.png)
 
+## Additional information
+- a legal section may have a contract and/or legal highlights. A reservation can have 4 display options.https://github.com/Waiviogit/waivio/issues/4282
+![image](https://user-images.githubusercontent.com/67378322/191959812-8e44db4d-c225-4c6b-ac17-f6ebd908a724.png)
 
