@@ -86,7 +86,11 @@ tracking after the initial rebalancing.|
 
 
 
+If tables are empty:
+- texts: <br>Only tokens with a positive balance can participate in rebalancing
+<br>Please add tokens for monitoring
+https://github.com/Waiviogit/waivio/issues/4314
 
-
+![image](https://user-images.githubusercontent.com/67378322/191960684-dd3dc376-18f1-4722-a799-c7852f5a1986.png)
 
 
