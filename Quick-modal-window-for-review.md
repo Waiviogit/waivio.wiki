@@ -78,7 +78,9 @@ Result:
 ![image](https://user-images.githubusercontent.com/67378322/180401877-41fb1d67-019d-4c9f-bfa2-06308f8b976e.png)
 
 
-
+# Additional information and changes:
+- if there is no reward for this dish, then the user should be warned about this  https://github.com/Waiviogit/waivio/issues/3967
+![image](https://user-images.githubusercontent.com/67378322/191964142-312a8068-dd4d-4fa7-802d-77c46f691fba.png)
 
 
 
