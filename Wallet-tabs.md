@@ -1,4 +1,4 @@
-Wallet has 3 tabs: WAIV wallet, HIVE wallet, HIVE Engine wallet.
+Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 
 - [Currency block WAIV](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#currency-block-waiv)
 
