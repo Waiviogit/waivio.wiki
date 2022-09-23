@@ -127,3 +127,7 @@ https://github.com/Waiviogit/waivio/issues/2635
 |TikTok|https://www.tiktok.com/en/|
 |Instagram|https://www.instagram.com/|
 |Facebook|https://www.facebook.com/|
+
+***
+## Additional information:
+- under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  https://github.com/Waiviogit/waivio/issues/4218
