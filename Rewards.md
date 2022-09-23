@@ -54,3 +54,5 @@ An unauthorized user only sees All tab
 
 [- MAP & FILTERS ](https://github.com/Waiviogit/waivio/wiki/MAP-&-FILTERS)
 ***
+## Additional information
+- when a user makes a reservation, the sponsor receives 2 standard notifications, but should receive one special: "[username] made reservation for [primary object]". https://github.com/Waiviogit/waivio/issues/4294
