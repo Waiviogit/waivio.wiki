@@ -5,7 +5,8 @@ Main tasks: <br>https://github.com/Waiviogit/waivio/issues/4108
 
 Main information: <br>https://www.waivio.com/object/wxu-rebalancing-introduction/page
 
-Rebalancing is placed in User profile -> Wallet
+Rebalancing is placed in User profile -> Wallet.
+Only an authorized user can see his own Rebalancing tab. A user can't see another user's Rebalancing tab.
 
 # Rebalancing table
 
