@@ -1,4 +1,4 @@
-
+Modal window template. The same for all fields.
 |||
 |--|--|
 |`TITLE`|Update object: {objectName}|
