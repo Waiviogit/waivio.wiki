@@ -19,7 +19,7 @@ Information about update.
 
 |Field Name<br>+Details|Example Value (in JSON)|Description|
 |--|--|---|
-|`parent` <br>[Parent](https://github.com/Waiviogit/waivio/wiki/Object-fields:-Parent)|`field {` <br>`name: "parent",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`body` - object permlink|
+|[`parent`](https://github.com/Waiviogit/waivio/wiki/Object-fields:-Parent)|`field {` <br>`name: "parent",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`body` - object permlink|
 |# **Block**| **MENU**|
 |`listItem` (List)|`field {` <br>`alias: "test list"` <br> `type: "menuList"` <br>`name: "listItem",`<br>`body: "nbj-test",` <br>`locale: "en-US"`<br>`}`|`alias` - list title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For list should be "menuList" type|
 |`listItem` (Page)|`field {` <br>`alias: "test page"` <br> `type: "menuPage"` <br>`name: "listItem",`<br>`body: "dfr-test-page-id17080903",` <br>`locale: "en-US"`<br>`}`|`alias` - page title. Field type: string<br>`body` - object permlink <br> `type` - listItem has 2 types: menuList, menuPage. For page should be "menuPage" type|
