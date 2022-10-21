@@ -4,7 +4,7 @@ Main modal windows details [Add update object modal window. Main template](https
 
 |||
 |--|--|
-|`TITLE`|field for page title. Optional field. If it stays empty, object name will be page title|
+|`TITLE`|field for page title. Placeholder: Page title. Optional field. If it stays empty, object name will be page title|
 |`SEARCH`|search field by page object type, to find an object<br>label: Find object|
 |`CREATE`| "Create new page" link to open modal window for object creation, where page type is blocked. After creation, both modal windows are closed, and page title = object name|
 
