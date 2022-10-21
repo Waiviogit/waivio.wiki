@@ -9,7 +9,7 @@ Main modal windows details [Add update object modal window. Main template](https
 
 
 
-![image](https://user-images.githubusercontent.com/67378322/197152148-526ef203-c58a-49c3-b541-a48728144a72.png)
+![image](https://user-images.githubusercontent.com/67378322/197153156-0f0585c0-467b-4276-bfa1-e72a7c5cfeb7.png)
 
 ### View mode in left sidebar:
 - look like button;
