@@ -5,7 +5,7 @@ Main modal windows details [Add update object modal window. Main template](https
 |||
 |--|--|
 |`TITLE`|field for list title. Placeholder: List title. Optional field. If it stays empty, object name will be list title|
-|`SEARCH`|search field, to find an object that will parent, any object can be parent <br>label: Find object|
+|`SEARCH`|search field by list object type, to find an object <br>label: Find object|
 |`CREATE`| "Create new list" link to open modal window for object creation, where list type is blocked. After creation, both modal windows are closed, and list title = object name|
 
 When modal window is opened, cursor is already in search field.
