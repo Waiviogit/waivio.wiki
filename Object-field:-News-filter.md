@@ -9,20 +9,27 @@ Main modal windows details [Add update object modal window. Main template](https
 |`NEW_RULE`| link "Add new rule", to add new rule. That means that posts should have all objects that were added to one of the rules.|
 |`LINK`|text field to enter link<br>Placeholder: Website|
 |`CARD`|object avatar and name, and delete button, display above the search field, after the object was added.|
+|`IGNORE`| user can add objects that will be ignored, so posts with these objects won't show in feed. Label: Ignore list. Ignore list has only "rules and"|
+|`TYPES`| user can add object type, so posts, where this object type is present, will show. Label: List types |
+
+All the tags that we add within one rule mean that all these objects must be on the post. (rules and)
+Creating rules means that one of the rules must apply to the post. (rule or)
+![image](https://user-images.githubusercontent.com/67378322/197472268-084e1298-2d86-4c36-bc10-f9e4e4e51f59.png)
 
 
 
 
 ### View mode in left sidebar:
 - look like button;
-- position: after page;
-- if the object has added a button (the first place), we will open Review tab, when user opens the object.
+- position: after button (type);
+- if the object has added a newsFilter, we will open this post feed instead of Review tab, when user opens the object.
 
 ![image](https://user-images.githubusercontent.com/67378322/197152397-0c435b06-bcf2-47db-8061-a7204a9e8967.png)
 
 ### Action:
 After clicking on Button in left sidebar, link will open in new tab.
 
+![image](https://user-images.githubusercontent.com/67378322/197472184-235f39fc-b568-4b83-879b-87f0ceb217b0.png)
 
 
 
