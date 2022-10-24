@@ -36,15 +36,19 @@ If the object has this sorting, then this sorting will be selected when the page
 If user has one custom sorting, and he wants to add one more, in modal window update he will see last active custom sorting
 
 (before)
+
 ![image](https://user-images.githubusercontent.com/67378322/197509180-d21694c8-12d3-4271-bd18-9852a7ab4540.png)
 
 (open modal)
+
 ![image](https://user-images.githubusercontent.com/67378322/197509273-eb6a0dae-79cf-4295-a550-dcc923e9690a.png)
 
 (after adding)
+
 ![image](https://user-images.githubusercontent.com/67378322/197509691-d544193e-a4c0-45dd-9f0f-61b07ddbb6b7.png)
 
 (open modal one more time)
+
 ![image](https://user-images.githubusercontent.com/67378322/197510639-8acc0bc3-214c-4c21-b695-785a9a2a6847.png)
 
 
