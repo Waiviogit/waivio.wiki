@@ -34,7 +34,7 @@ Information about update.
 |[`name`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Name)|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
 |[`description`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Description)|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
 |[`rating`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Ratings)|`field {` <br>`name: "rating",`<br>`body: "Tasty",` <br>`locale: "en-US"`<br>`}`|`body` - rating name|
-|`tagCategory`|`field {` <br>`name: "tagCategory",`<br>`body: "testing",` <br>`locale: "en-US"`<br>`}`|`body` - tag category name|
+|[`tagCategory`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Tag-category)|`field {` <br>`name: "tagCategory",`<br>`body: "testing",` <br>`locale: "en-US"`<br>`}`|`body` - tag category name|
 |`categoryItem` Tag|`field {` <br>`name: "categoryItem",`<br>`body: "testing",` <br>`locale: "en-US"`<br> `tagCategory: "testing",`<br>`id: "26050a17-760b-4ba6-9880-7ebd7947ae33"`<br>`}`|`body` - object permlink <br>`id` - ? <br>`tagCategory` - tag category permlink|
 |`galleryItem`|`field {` <br>`name: "galleryItem",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br> `id: "3r6ezkqmi4n"`<br>`}`|`body` - image link<br> `id` - ?|
 |_____|____|
