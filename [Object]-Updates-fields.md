@@ -31,7 +31,7 @@ Information about update.
 |[`form`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Form)|`field {` <br>`name: "form",`<br>`body: "{\"formTitle\":\"Google form\", \"formColumn\":\"Middle\", \"formForm\":\"Link\", \"formLink\":\"https://u014064.stepform.io/034U7gF\"}",` <br>`locale: "en-US"`<br> `title: "Google form"` <br> `column: "Middle"` <br> `form: "Link"` <br> `link: "https://u014064.stepform.io/034U7gF"` <br>`}`|`body` - all info<br> `blogTitle` - title for blog <br>`column` - has 3 options: "Middle", "Middle + Right", "Entire Width" <br> `form` - has 2 option: "Link", "Widget" <br>`link` - link value or widget code |
 |[`sortCustom`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Custom-sorting)|`field {` <br>`name: "sortCustom",`<br>`body: "[\"dfr-test-page-id17080903\",\"vhi-test-list-2\"]",` <br>`locale: "en-US"`<br>`}`|`body` - array with object permlinks|
 |# **Block**| **ABOUT**|
-|`name`|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
+|[`name`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Name)|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
 |`description`|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
 |`rating`|`field {` <br>`name: "rating",`<br>`body: "Tasty",` <br>`locale: "en-US"`<br>`}`|`body` - rating name|
 |`tagCategory`|`field {` <br>`name: "tagCategory",`<br>`body: "testing",` <br>`locale: "en-US"`<br>`}`|`body` - tag category name|
