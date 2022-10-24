@@ -10,12 +10,14 @@ Main modal windows details [Add update object modal window. Main template](https
 |`LINK`|text field to enter link<br>Placeholder: Website|
 |`CARD`|object avatar and name, and delete button, display above the search field, after the object was added.|
 |`IGNORE`| user can add objects that will be ignored, so posts with these objects won't show in feed. Label: Ignore list. Ignore list has only "rules and"|
-|`TYPES`| user can add object type, so posts, where this object type is present, will show. Label: List types |
+|`TYPES`| user can add object type, so posts, where this object type is present, will show. Label: List types. List types has only "rules and" |
 
 All the tags that we add within one rule mean that all these objects must be on the post. (rules and)
 
 Creating rules means that one of the rules must apply to the post. (rule or)
 ![image](https://user-images.githubusercontent.com/67378322/197472268-084e1298-2d86-4c36-bc10-f9e4e4e51f59.png)
+
+![image](https://user-images.githubusercontent.com/67378322/197475890-521438cc-cef0-4162-a5d1-2ff8db812b4f.png)
 
 
 
