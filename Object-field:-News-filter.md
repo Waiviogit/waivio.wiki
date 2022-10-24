@@ -13,6 +13,7 @@ Main modal windows details [Add update object modal window. Main template](https
 |`TYPES`| user can add object type, so posts, where this object type is present, will show. Label: List types |
 
 All the tags that we add within one rule mean that all these objects must be on the post. (rules and)
+
 Creating rules means that one of the rules must apply to the post. (rule or)
 ![image](https://user-images.githubusercontent.com/67378322/197472268-084e1298-2d86-4c36-bc10-f9e4e4e51f59.png)
 
