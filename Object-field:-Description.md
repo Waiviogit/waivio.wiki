@@ -1,0 +1,32 @@
+Main modal windows details [Add update object modal window. Main template](https://github.com/Waiviogit/waivio/wiki/Add-update-object-modal-window.-Main-template)
+
+**Description** - field to add description for object.
+
+|||
+|--|--|
+|`DESC`|textarea to enter description. <br> Placeholder: Full description. <br>Require field. <br> Maximum number of characters - 512.|
+
+![image](https://user-images.githubusercontent.com/67378322/197532584-1d3eee4a-c6c8-41e3-a369-ea9ad8621b58.png)
+
+
+
+### View mode
+- link "Show more" displays;
+- position after block buttons;
+
+
+(edit mode)
+
+![image](https://user-images.githubusercontent.com/67378322/197532804-8b020c7b-ea8d-4e1f-9e4f-30c2200dca73.png)
+
+(view mode)
+
+![image](https://user-images.githubusercontent.com/67378322/197533090-4be8a256-dcd5-44cc-8908-2d2b5aa4d3ab.png)
+
+
+### Page displays (example):
+
+
+![image](https://user-images.githubusercontent.com/67378322/197533482-0ed7030d-14b3-4677-8fa9-363ec832e376.png)
+
+
