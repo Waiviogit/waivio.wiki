@@ -27,7 +27,6 @@ Creating rules means that one of the rules must apply to the post. (rule or)
 - position: after button (type);
 - if the object has added a newsFilter, we will open this post feed instead of Review tab, when user opens the object.
 
-![image](https://user-images.githubusercontent.com/67378322/197152397-0c435b06-bcf2-47db-8061-a7204a9e8967.png)
 
 ### Action:
 After clicking on Button in left sidebar, link will open in new tab.
