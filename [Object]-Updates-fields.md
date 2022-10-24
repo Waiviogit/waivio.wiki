@@ -32,7 +32,7 @@ Information about update.
 |[`sortCustom`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Custom-sorting)|`field {` <br>`name: "sortCustom",`<br>`body: "[\"dfr-test-page-id17080903\",\"vhi-test-list-2\"]",` <br>`locale: "en-US"`<br>`}`|`body` - array with object permlinks|
 |# **Block**| **ABOUT**|
 |[`name`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Name)|`field {` <br>`name: "name",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`}`|`body` - object name|
-|`description`|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
+|[`description`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Description)|`field {` <br>`name: "description",`<br>`body: "test description",` <br>`locale: "en-US"`<br>`}`|`body` - object description|
 |`rating`|`field {` <br>`name: "rating",`<br>`body: "Tasty",` <br>`locale: "en-US"`<br>`}`|`body` - rating name|
 |`tagCategory`|`field {` <br>`name: "tagCategory",`<br>`body: "testing",` <br>`locale: "en-US"`<br>`}`|`body` - tag category name|
 |`categoryItem` Tag|`field {` <br>`name: "categoryItem",`<br>`body: "testing",` <br>`locale: "en-US"`<br> `tagCategory: "testing",`<br>`id: "26050a17-760b-4ba6-9880-7ebd7947ae33"`<br>`}`|`body` - object permlink <br>`id` - ? <br>`tagCategory` - tag category permlink|
