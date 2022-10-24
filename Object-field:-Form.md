@@ -9,6 +9,7 @@ Main modal windows details [Add update object modal window. Main template](https
 |`FORM`|dropdown to chose type for form. Label: Form. <br>2 options: <ul><li>Link - add from via link, by default;</li><li>Widget - add via widget code.</li></ul>|
 |`LINK`|text field to add form link, if user chooses Link in Form dropdown. Label: Link|
 |`WIDGET`|textarea to add widget code, if user chooses Widget in Form dropdown. Label: Widget. Placeholder: Widget|
+|`BACK`| "Back to reviews" link to Reviews tab, if widget on Entire Width |
 
 
 
