@@ -40,7 +40,7 @@ Information about update.
 |_____|____|
 |[`price`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Price)|`field {` <br>`name: "price",`<br>`body: "30-50",` <br>`locale: "en-US"`<br>`}`|`body` - text about price|
 |[`workTime`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Hours) Hours|`field {` <br>`name: "workTime",`<br>`body: "24/7",` <br>`locale: "en-US"`<br>`}`|`body` - text about hours|
-|`address`|`field {` <br>`name: "address",`<br>`body: "{\"address\":\"Address\", \"street\":\"Street\", \"city\":\"City\", \"state\":\"State\", \"postalCode\":\"Postal code\", \"country\":\"Country\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information from all fields: address, street, city, state, postalCode, country |
+|[`address`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Address)|`field {` <br>`name: "address",`<br>`body: "{\"address\":\"Address\", \"street\":\"Street\", \"city\":\"City\", \"state\":\"State\", \"postalCode\":\"Postal code\", \"country\":\"Country\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information from all fields: address, street, city, state, postalCode, country |
 |`map`|`field {` <br>`name: "map",`<br>`body: "{\"latitude\":\"52.464702\", \"longitude\":\"19.245764\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: latitude, longitude |
 |`website`|`field {` <br>`name: "website",`<br>`body: "{\"title\":\"site\",\"link\":\"https://waiviodev.com/object/vvr-floret\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: title, link |
 |`phone`|`field {` <br>`name: "phone",`<br>`body: "test rest",` <br>`locale: "en-US"`<br>`number: "678876678",` <br>`}`|`body` - phone name `number` - phone number. Field type - string|
