@@ -39,7 +39,7 @@ Information about update.
 |[`galleryItem`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Gallery-item)|`field {` <br>`name: "galleryItem",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br> `id: "3r6ezkqmi4n"`<br>`}`|`body` - image link<br> `id` - ?|
 |_____|____|
 |[`price`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Price)|`field {` <br>`name: "price",`<br>`body: "30-50",` <br>`locale: "en-US"`<br>`}`|`body` - text about price|
-|`workTime` Hours|`field {` <br>`name: "workTime",`<br>`body: "24/7",` <br>`locale: "en-US"`<br>`}`|`body` - text about hours|
+|[`workTime`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Hours) Hours|`field {` <br>`name: "workTime",`<br>`body: "24/7",` <br>`locale: "en-US"`<br>`}`|`body` - text about hours|
 |`address`|`field {` <br>`name: "address",`<br>`body: "{\"address\":\"Address\", \"street\":\"Street\", \"city\":\"City\", \"state\":\"State\", \"postalCode\":\"Postal code\", \"country\":\"Country\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information from all fields: address, street, city, state, postalCode, country |
 |`map`|`field {` <br>`name: "map",`<br>`body: "{\"latitude\":\"52.464702\", \"longitude\":\"19.245764\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: latitude, longitude |
 |`website`|`field {` <br>`name: "website",`<br>`body: "{\"title\":\"site\",\"link\":\"https://waiviodev.com/object/vvr-floret\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: title, link |
