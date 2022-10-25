@@ -38,7 +38,7 @@ Information about update.
 |[`categoryItem`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Tag) Tag|`field {` <br>`name: "categoryItem",`<br>`body: "testing",` <br>`locale: "en-US"`<br> `tagCategory: "testing",`<br>`id: "26050a17-760b-4ba6-9880-7ebd7947ae33"`<br>`}`|`body` - object permlink <br>`id` - ? <br>`tagCategory` - tag category permlink|
 |[`galleryItem`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Gallery-item)|`field {` <br>`name: "galleryItem",`<br>`body: "https://waivio.nyc3.digitaloceanspaces.com/1661327547_be82a1df-e17a-44d2-8f08-836c3a53e1f7",` <br>`locale: "en-US"`<br> `id: "3r6ezkqmi4n"`<br>`}`|`body` - image link<br> `id` - ?|
 |_____|____|
-|`price`|`field {` <br>`name: "price",`<br>`body: "30-50",` <br>`locale: "en-US"`<br>`}`|`body` - text about price|
+|[`price`](https://github.com/Waiviogit/waivio/wiki/Object-field:-Price)|`field {` <br>`name: "price",`<br>`body: "30-50",` <br>`locale: "en-US"`<br>`}`|`body` - text about price|
 |`workTime` Hours|`field {` <br>`name: "workTime",`<br>`body: "24/7",` <br>`locale: "en-US"`<br>`}`|`body` - text about hours|
 |`address`|`field {` <br>`name: "address",`<br>`body: "{\"address\":\"Address\", \"street\":\"Street\", \"city\":\"City\", \"state\":\"State\", \"postalCode\":\"Postal code\", \"country\":\"Country\"}",` <br>`locale: "en-US"`<br>`}`|`body` - include information from all fields: address, street, city, state, postalCode, country |
 |`map`|`field {` <br>`name: "map",`<br>`body: "{\"latitude\":\"52.464702\", \"longitude\":\"19.245764\"}"` <br>`locale: "en-US"`<br>`}`|`body` - include information from two fields: latitude, longitude |
