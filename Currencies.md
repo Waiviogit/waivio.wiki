@@ -11,6 +11,7 @@ Mexican Peso | MXN | MX$
 Ruble | RUB | ₽
 Yuan | CNH | ¥
 Ukrainian Hryvnia | UAH | ₴
+Swiss frank | CHF |  ₣ 
 
 * By default, the user has the selected currency USD;
 * On the waivio, the user can select the currency to display this currency throughout waivio application;
