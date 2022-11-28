@@ -239,5 +239,16 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 |`NOTE`|Click the button below to be redirected to HiveSinger to complete your transaction.|
 |`WITHDRAW`|submit action, redirect to hivesigner|
 
+## Withdraw pairs
+- WAIV - HIVE
+- WAIV - ETH
+- WAIV - BTC
+- WAIV - LTC
+- SWAP.BTC - BTC
+- SWAP.ETH - ETH
+- SWAP.LTC - LTC
+- SWAP.HIVE - HIVE
+- SWAP.HBD - HBD
+- SWAP.SAVVA - SAVVA
 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
