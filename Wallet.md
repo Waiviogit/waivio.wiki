@@ -239,7 +239,7 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 |`NOTE`|Click the button below to be redirected to HiveSinger to complete your transaction.|
 |`WITHDRAW`|submit action, redirect to hivesigner|
 
-## Withdraw pairs
+## Withdraw pairs (hive account)
 - WAIV - HIVE
 - WAIV - ETH
 - WAIV - BTC
@@ -250,6 +250,12 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 - SWAP.HIVE - HIVE
 - SWAP.HBD - HBD
 - SWAP.SAVVA - SAVVA
+
+## Withdraw pairs (guest account)
+- WAIV - HIVE
+- WAIV - ETH
+- WAIV - BTC
+- WAIV - LTC
 
 Additional warning for BTC: Minimum withdrawal amount: 0.01 SWAP.BTC
 
