@@ -1,3 +1,5 @@
+https://github.com/Waiviogit/waivio/issues/3430
+
 All campaigns that the user can reserve are shown.
 This tab has 2 steps:
 1. show primary cards;
