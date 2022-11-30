@@ -101,4 +101,28 @@ https://github.com/Waiviogit/waivio/issues/4314
 
 ![image](https://user-images.githubusercontent.com/67378322/191960684-dd3dc376-18f1-4722-a799-c7852f5a1986.png)
 
+## List with all pairs
+WAIV / SWAP.BTC
+WAIV / SWAP.HBD
+WAIV / SWAP.ETH
+WAIV / SWAP.LTC
 
+SWAP.HIVE / SWAP.HBD
+SWAP.HIVE / SWAP.BTC
+SWAP.HIVE / SWAP.ETH
+SWAP.HIVE / SWAP.LTC
+
+SWAP.BTC / SWAP.ETH
+SWAP.BTC / SWAP.HBD
+
+SWAP.ETH / SWAP.HBD
+
+SPS / SWAP.HIVE
+SPS / SWAP.ETH
+SPS / SWAP.BTC
+SPS / SWAP.LTC
+
+DEC / SWAP.HIVE
+DEC / SWAP.ETH
+DEC / SWAP.BTC
+DEC / SWAP.LTC
