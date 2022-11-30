@@ -1,3 +1,4 @@
+https://github.com/Waiviogit/waivio/issues/3431
 The secondary object cards that the user has reserved are displayed.
 
 ![2021-11-04_16-07](https://user-images.githubusercontent.com/67378322/140329751-b1c990ab-fbdd-4f5b-abe3-82ed3905e261.png)
