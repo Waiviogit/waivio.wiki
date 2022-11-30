@@ -1,3 +1,4 @@
+https://github.com/Waiviogit/waivio/issues/3432
 6 statuses to the card, they are shown to the sponsor (the user and reward are indicated in HIVE).
 
 Card modes:
