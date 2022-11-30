@@ -1,3 +1,4 @@
+https://github.com/Waiviogit/waivio/issues/3428
 All campaigns that have been created are shown, regardless of the possibility for a given user to reserve. This tab has 2 steps:
 1. show primary cards;
 2. show secondary cards for the specific primary card (after clicking on "Earn" button).
