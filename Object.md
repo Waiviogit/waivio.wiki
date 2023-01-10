@@ -937,6 +937,25 @@ galleryAlbum
 
 * If admin or owner on waivio muted some user, so we should not consider his vote for object updates and this also applies to websites. So the objects look the same on waivio and websites.
 
+* if there is no field in the interface language, then it must be taken from others, starting with English and further according to the popularity of languages. [#4581](https://github.com/Waiviogit/waivio/issues/4581)
+
+Language priority:
+```
+exports.LANGUAGES_POPULARITY = [
+  { lang: 'en-US', score: 1 },
+  { lang: 'zh-CN', score: 2 },
+  { lang: 'es-ES', score: 3 },
+  { lang: 'ar-SA', score: 4 },
+  { lang: 'pt-BR', score: 5 },
+  { lang: 'ms-MY', score: 6 },
+  { lang: 'fr-FR', score: 7 },
+  { lang: 'ja-JP', score: 8 },
+  { lang: 'ru-RU', score: 9 },
+  { lang: 'de-DE', score: 10 },
+  { lang: 'uk-UA', score: 11 },
+];
+```
+
 ***
 When opening an object, the tab that opens by default may vary:
 
