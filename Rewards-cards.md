@@ -44,4 +44,4 @@ Note: if the user is already on the blacklist, then the "Add to blacklist" optio
 Card Comments - Each card is a place where the user can discuss details with the sponsor. Comments can be simply written in free form, or they can be commands (Release reservation, Reject reward, etc.)
 
 ## Additional information
-- the user made a reservation for one dish, and now he has all the dishes from the restaurant shown as if there is a reservation on the bottom. All cards should simply contain a Details> link. https://github.com/Waiviogit/waivio/issues/4507
+- the user made a reservation for one dish, and now he has all the dishes from the restaurant shown as if there is a reservation on the bottom. All cards should simply contain a Details> link. [#4507](https://github.com/Waiviogit/waivio/issues/4507)
