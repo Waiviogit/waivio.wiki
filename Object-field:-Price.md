@@ -24,4 +24,6 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ![image](https://user-images.githubusercontent.com/67378322/197711893-b2ee501f-7a50-41dc-82ab-d3552183f98d.png)
 
+## Additional information
+- if there were line breaks in update, then it is desirable to repeat them when displaying the object. In object cards, continue to replace new lines with spaces, as space is limited there [#4317](https://github.com/Waiviogit/waivio/issues/4317)
 
