@@ -282,6 +282,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Product
 * Parent
+* Gallery item
+* Price
+* Options
+* Department
 * List
 * Page
 * Button
@@ -294,10 +298,12 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Ratings
 * Tag category
 * Tag
-* Gallery item
-* Price
 * Website
+* Weight
+* Dimensions
+* Features
 * Product ID
+* Group ID
 * Avatar
 * Title
 * Background
@@ -948,7 +954,16 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 |Status|status|
 |Authority|authority|
 |Company ID|companyId|
+|GroupId|groupId|
 |Product ID|productId|
+|Dimensions|dimensions|
+|Weight|productWeight|
+|Options|options|
+|Departments|departments|
+|Merchant|merchant|
+|Manufacturer|manufacturer|
+|Brand|brand|
+|Features|features|
 
 Additional: 
 galleryAlbum
