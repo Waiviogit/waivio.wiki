@@ -160,7 +160,7 @@ If user filled his account in Edit Profile, we display his information in left s
 
 ## Contest menu
 ### Hive user
-WAIV:
+**WAIV**:
 * Power up (default);
 * Transfer;
 * Withdraw to LTC;
@@ -168,24 +168,24 @@ WAIV:
 * Withdraw to ETH;
 * Withdraw to HIVE;
 
-WAIV Power:
+**WAIV Power**:
 * Power down (default);
 * Delegate.
 
-HIVE:
+**HIVE**:
 * Power up (default);
 * Transfer;
 * Convert to SWAP.HIVE.
 
-HIVE Power:
+**HIVE Power**:
 * Power down (default);
 * Delegate.
 
-Hive Backed Dollar:
+**Hive Backed Dollar**:
 * Transfer (default);
 * Convert to SWAP.HBD.
 
-SWAP.HIVE / SWAP.LTC / SWAP.BTC / SWAP.ETH (if user balance for the token > 0):
+**SWAP.HIVE / SWAP.LTC / SWAP.BTC / SWAP.ETH** (if user balance for the token > 0):
 * Withdraw (default);
 * Swap.
 
@@ -194,7 +194,7 @@ SWAP.HIVE / SWAP.LTC / SWAP.BTC / SWAP.ETH (if user balance for the token > 0):
 ![2022-03-07_14-15_1](https://user-images.githubusercontent.com/67378322/157032718-05707b5f-faa9-49ab-b5ea-97dc3de6ede8.png)
 
 ### Guest user
-WAIV:
+**WAIV**:
 * Transfer (default);
 * Withdraw to LTC;
 * Withdraw to BTC;
@@ -202,7 +202,7 @@ WAIV:
 * Withdraw to HIVE;
 
 
-HIVE:
+**HIVE**:
 * Transfer (default);
 * Withdraw to LTC;
 * Withdraw to BTC;
