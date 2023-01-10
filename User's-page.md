@@ -3,7 +3,7 @@
 
 ## Additional information and changes
 - second level menu for Followers / Following https://github.com/Waiviogit/waivio/issues/4360
-![image](https://user-images.githubusercontent.com/67378322/191962355-06ebd67a-ff1d-49a0-b206-7b4de096624e.png)
+![image](https://user-images.githubusercontent.com/67378322/211554413-1959a957-c556-42c3-846f-3d94b9880c30.png)
 - second level menu for Posts / Comments / Activity https://github.com/Waiviogit/waivio/issues/4416
 ![image](https://user-images.githubusercontent.com/67378322/211554293-4527d037-9080-4ace-afa4-1a4abf4aa71e.png)
 -  when specifying the rank (plankton - whale) of the user, you need to first bring the planks to $, and then add $ value and Hive Power and WAIV power. So the system will adjust to the changing rates of tokens. https://github.com/Waiviogit/waivio/issues/3892
