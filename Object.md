@@ -882,6 +882,36 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Status
 * Authority
 
+## Widget
+* Parent
+* Form (new form update, from back - widget)
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Newsfeed
+* Parent
+* News filter (new news filter, from back - newsFeed)
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
 # Updates field for back-end (names)
 
 |Front-name|exposedFields|
@@ -891,8 +921,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 |Page|menuPage|
 |Button|button|
 |News filter|newsFilter|
+|News filter (new)|newsFeed|
 |Blog|blog|
 |Form|form|
+|Form (new)|widget|
 |Custom sorting|sortCustom|
 |Name|name|
 |Description|description|
