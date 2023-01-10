@@ -107,6 +107,7 @@ Modal window to display the post in the final result. The modal window opens aft
 ***
 
 - if the user typed the # symbol, then a dropdown opens immediately with a search for hashtags & objects (like in Discord); if the user selects an object, then it is inserted in the usual way, if there are no more entries, then we simply highlight the first word (up to the first space) as hashtag and continue typing [#2165](https://github.com/Waiviogit/waivio/issues/2165)
+- the list of predictions should not disappear by space, but only if nothing has already been found [#4051](https://github.com/Waiviogit/waivio/issues/4051)
 
 - when Copy / Paste text containing pictures from URLs, the pictures must be transferred to the editor with the same URLs and displayed immediately. This will make it much easier to create Page objects from posts.
 https://github.com/Waiviogit/waivio/issues/2635
