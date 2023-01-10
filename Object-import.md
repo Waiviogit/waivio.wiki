@@ -1,0 +1,12 @@
+## Additional information
+- [import / products] Amazon can only have one product under one ASIN, datafiniti often has duplicates. When importing records with one ASIN, you must select the most recent record, ignore the rest. [#4742](https://github.com/Waiviogit/waivio/issues/4742)
+- [import / product] [#4744](https://github.com/Waiviogit/waivio/issues/4744)
+  1. the names of departments are best left in the register as they are; 
+  2. description to collect and, if possible, run through chatGPT or equivalent; 
+  3. avatar - take from PrimaryImage (or 1st), bring to a square (can be a transparent background); 
+  4. upload other pictures to gallery 
+- [import / books] [#4749](https://github.com/Waiviogit/waivio/issues/4749)
+  1. Brand is listed as a publisher; there are as many as 3(!) publishers in the Publisher field - apparently, take only the first one; 
+  2. Departments - sometimes written as Categories or taxonomy
+- [import / books] Datafiniti announced that the MostRecentPriceAmount field contains the actual price of the product, if it exists, then it makes sense to use it for our Price [#4751](https://github.com/Waiviogit/waivio/issues/4751)
+- [import / books] weight must be imported [4750](https://github.com/Waiviogit/waivio/issues/4750)
