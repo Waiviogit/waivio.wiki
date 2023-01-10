@@ -159,35 +159,54 @@ If user filled his account in Edit Profile, we display his information in left s
 
 
 ## Contest menu
+### Hive user
 WAIV:
-* Power up;
-* Transfer.
+* Power up (default);
+* Transfer;
+* Withdraw to LTC;
+* Withdraw to BTC;
+* Withdraw to ETH;
+* Withdraw to HIVE;
 
 WAIV Power:
-* Power down;
+* Power down (default);
 * Delegate.
 
 HIVE:
-* Power up;
+* Power up (default);
 * Transfer;
 * Convert to SWAP.HIVE.
 
 HIVE Power:
-* Power down;
+* Power down (default);
 * Delegate.
 
 Hive Backed Dollar:
-* Transfer;
+* Transfer (default);
 * Convert to SWAP.HBD.
 
-SWAP.HIVE / SWAP.LTC / SWAP.BTC (if user balance for the token > 0):
-* Withdraw;
+SWAP.HIVE / SWAP.LTC / SWAP.BTC / SWAP.ETH (if user balance for the token > 0):
+* Withdraw (default);
 * Swap.
 
 ![2022-03-07_14-14](https://user-images.githubusercontent.com/67378322/157032714-2ecee421-78cc-4643-a920-93dff60df578.png)
 ![2022-03-07_14-15](https://user-images.githubusercontent.com/67378322/157032717-61114927-d507-41f0-b6ce-95c415c766cb.png)
 ![2022-03-07_14-15_1](https://user-images.githubusercontent.com/67378322/157032718-05707b5f-faa9-49ab-b5ea-97dc3de6ede8.png)
 
+### Guest user
+WAIV:
+* Transfer (default);
+* Withdraw to LTC;
+* Withdraw to BTC;
+* Withdraw to ETH;
+* Withdraw to HIVE;
+
+
+HIVE:
+* Transfer (default);
+* Withdraw to LTC;
+* Withdraw to BTC;
+* Withdraw to ETH;
 
 ## Delegation modal window ({delegationSum}) for WP and HP
 After clicking {delegationSum} modal window is opened, with users list, who sent user - Received, whom the user sent - Delegated.
