@@ -48,7 +48,8 @@ This is important as this is the name of the fields to be exported.
 ![image](https://user-images.githubusercontent.com/67378322/213131984-3f8d2931-0ae3-4d6a-aff5-71eebd712a39.png)
 3. You will see Authorization Required modal window
 ![image](https://user-images.githubusercontent.com/67378322/213132205-46075d96-add0-4a46-bc50-3f4f1bb174be.png)
-4. Click Continue and Allow permission
+4. Click Continue
+5. Complete authorization and give permission 
 5. Click Export JSON one more time
 6. You should see notification Running script and modal window with json
 
@@ -57,5 +58,10 @@ This is important as this is the name of the fields to be exported.
 
 
 
+# Exported JSON 
+"Exported JSON" modal window has link to download the file and complete json.
+**Every time when script is running, file is created on your Google Drive.** Even if you edit the same table, every time file will be created. So, don't forget to delete unnecessary files from your Google Drive that were created in this way.
 
+# Advise
+- Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
 
