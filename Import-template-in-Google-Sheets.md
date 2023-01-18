@@ -1,4 +1,4 @@
-## Install
+# Install
 1. Create or open table in Google Sheets https://drive.google.com/
 2. Click on Extensions tab in top menu 
 ![image](https://user-images.githubusercontent.com/67378322/213120995-3da4e289-bcdc-45a7-bbc4-0c19074c465e.png)
@@ -28,6 +28,32 @@
 
 if the new tab does not appear. You can try to return to the script, add some comment(// comment), save again, return to the table and refresh page. Usually, when the page loads, the new tab appears later.
 ![image](https://user-images.githubusercontent.com/67378322/213125404-6d14fbd9-14fc-4258-9ee1-6e7fd76d45dd.png)
+
+
+# Add fields to Google Sheets
+1. Open [google template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) with fields and copy to your table 
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+asins | brand | categories | colors | dateAdded | dateUpdated | descriptions | dimension | features | imageURLs | isbn | manufacturer | merchants | mostRecentPriceAmount | mostRecentPriceCurrency | name | primaryImageURLs | sizes | weight | emails | latitude | longitude | address | city | province | postalCode | country
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  |   | Department 1; Department 2; Department 3; | color 1; color 2; color 3; | 2023-01-11T19:12:13Z | 2023-01-12T19:12:13Z | value: description... |   | key: FieldName; value: FieldValue*key: FieldName; value: FieldValue*key: FieldName; value: FieldValue* |   |   |   | name: merchantsName |   |   |   |   | size 1; size 2 |   | test@test.test | -72.821958 | 38.59247 | test address 123 | city1 | province1 | postalCode1 | country1
+
+2. You need to freeze the first row (View -> Freeze -> 1 row).
+This is important as this is the name of the fields to be exported.
+![image](https://user-images.githubusercontent.com/67378322/213129756-218b6822-d6a8-49ef-ab98-db80e3735083.png)
+
+# Permission
+1. Click Export JSON
+2. Click Export JSON for this sheet
+![image](https://user-images.githubusercontent.com/67378322/213131984-3f8d2931-0ae3-4d6a-aff5-71eebd712a39.png)
+3. You will see Authorization Required modal window
+![image](https://user-images.githubusercontent.com/67378322/213132205-46075d96-add0-4a46-bc50-3f4f1bb174be.png)
+4. Click Continue and Allow permission
+5. Click Export JSON one more time
+6. You should see notification Running script and modal window with json
+
+![image](https://user-images.githubusercontent.com/67378322/213132930-e4bf4bc1-44fa-4eb1-8e04-02b4f5987fc3.png)
+![image](https://user-images.githubusercontent.com/67378322/213133031-5172896b-fdae-4754-a368-db8bdf958b32.png)
 
 
 
