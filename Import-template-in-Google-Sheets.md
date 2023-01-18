@@ -6,7 +6,7 @@
 3. Click on Apps Script 
 ![image](https://user-images.githubusercontent.com/67378322/213121088-ad2cfead-aab6-4a2a-8ba4-04eb2f04d138.png)
 
-4. Add name (for example, Import JSON)
+4. Add name (for example, Export JSON)
 ![image](https://user-images.githubusercontent.com/67378322/213121483-8f4ce645-e327-4b15-8da7-60ee3f6c65ab.png)
 
 5. Delete existing code 
