@@ -12,7 +12,7 @@
 5. Delete existing code 
 ![image](https://user-images.githubusercontent.com/67378322/213121867-514e7e8c-097f-4030-afae-815c3d569993.png)
 
-6. Copy script code from [here](https://github.com/Waiviogit/waivio/wiki/Import-template-script) 
+6. Copy script code from [here](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON) 
 ![image](https://user-images.githubusercontent.com/67378322/213122718-b979e3ac-0c26-410b-8951-a5af679b45d2.png)
 
 7. Insert code in script editor
