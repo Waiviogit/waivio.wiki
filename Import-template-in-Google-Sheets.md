@@ -35,10 +35,11 @@
 ![image](https://user-images.githubusercontent.com/67378322/213702671-14b60de1-f475-4a56-8b15-5431be5b9f3b.png)
 
 if the new tab does not appear. Refresh page one more time or you can try to return to the script, add some comment(// comment), save again, return to the table and refresh page. Usually, when the page loads, the new tab appears later.
-![image](https://user-images.githubusercontent.com/67378322/213125404-6d14fbd9-14fc-4258-9ee1-6e7fd76d45dd.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213703154-de03fcee-8a44-41dc-9e0c-6344e76c452f.png)
 
 
-# Add fields to Google Sheets
+# Add template to Google Sheets
 1. Open [google template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) with fields and copy to your table 
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
