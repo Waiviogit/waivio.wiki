@@ -86,7 +86,7 @@ This is important as this is the name of the fields to be exported.
 
 # Exported JSON 
 "Exported JSON" modal window has: 
-- direct link to download the file to your google drive;
+- direct link to download the file, leads to your google drive;
 - json - that was created by script.
 
 **Every time when script is running, file is created on your Google Drive.** Even if you edit the same table, every time file will be created. So, don't forget to delete unnecessary files from your Google Drive that were created in this way.
