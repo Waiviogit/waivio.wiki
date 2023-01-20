@@ -1,3 +1,11 @@
+Content:
+[Set up script to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
+[Add template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
+[Permission](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#permission)
+[About Exported JSON modal window](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#exported-json)
+[About table fields](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#table-fields)
+[Recommendation](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#recommendation)
+
 # Set up
 1. Create or open table in Google Sheets https://drive.google.com/
 2. Click on Extensions tab in top menu 
