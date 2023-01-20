@@ -62,6 +62,8 @@ This is important as this is the name of the fields to be exported.
 ![image](https://user-images.githubusercontent.com/67378322/213704121-e711629f-0e2f-4308-912f-5390145b68d6.png)
 
 # Permission
+1st time after clicking on "Export JSON for this sheet" you need to give permission to the script.
+
 1. Click Export JSON
 2. Click Export JSON for this sheet
 
