@@ -67,24 +67,35 @@ This is important as this is the name of the fields to be exported.
 
 
 # Table fields
-|Field name|Example Value| Description|
-|---|---|--|
+|Field Name|Example Value| Description|
+|:---:|:---:|--|
 |`asins`|![image](https://user-images.githubusercontent.com/67378322/213658601-68c7e464-e25f-47b9-a195-f4a145788273.png)|The ASIN (Amazon identifier) used for this product.<br> Field type: string|
 |`brand`|![image](https://user-images.githubusercontent.com/67378322/213659015-21d6a416-b09a-40a6-9949-9aba7db8e139.png)|The brand name of this product. <br>Field type: string|
-|`categories`|![image](https://user-images.githubusercontent.com/67378322/213660538-41ae7d46-3c0d-4c79-98d9-d1edc161c84a.png)|A list of departments where the product can be found. <br>**Each department must be separated by ";"**. <br>There is no need to put a ";" after the last department.<br>Field type: array|
+|`categories`|![image](https://user-images.githubusercontent.com/67378322/213660538-41ae7d46-3c0d-4c79-98d9-d1edc161c84a.png)|A list of departments where the product can be found. <br>**Each department must be separated by ";"**. <br>There is no need to put a ";" after the last department.<br>Field type: array <br><br> **In order to successfully import objects such as a book and a restaurant, the relevant department must be in the list of categories (Books, Restaurant).**|
 |`colors`|![image](https://user-images.githubusercontent.com/67378322/213661115-35eca7c2-4135-4d99-b8ea-6732a33c83c8.png)|A list of colors available for this product. <br>That will be options with "color" category name. <br>**Each color must be separated by ";"**. <br>There is no need to put a ";" after the last color.<br>Field type: array|
 |`dateAdded`|![image](https://user-images.githubusercontent.com/67378322/213662839-269aa01a-527e-42c2-a4a5-b74739be09fc.png)|The date this product was first added.<br>Field type: date|
 |`dateUpdated`|![image](https://user-images.githubusercontent.com/67378322/213662922-f599cdb2-5252-4fc3-a75e-8b582bb6d51f.png)|The most recent date this product was updated.<br>Field type: date|
 |`descriptions`|![image](https://user-images.githubusercontent.com/67378322/213664911-dc513b82-26ac-44d8-85e8-d3713cdbeaf5.png)|The description for this product. <br> **Mandatory prefix to the beginning of the description "value: ".** <br>_(*This is related to the field type, the prefix will not be displayed<br> in the final result of the exported description.)_  <br><br>Field type: nested |
 |`dimension`|![image](https://user-images.githubusercontent.com/67378322/213665131-94e7b0e3-1960-4be4-876c-50fcdbcfe980.png)|The length, width, and height of this product. Units included. <br>Field type: string|
-|`features`||A list of features associated with this product. <br> The feature list can be collected from specific feature sections available on product listings for the product. <br> Key associated with fields: <ul><li>`Parent ASIN` - Group ID </li><li>`Age Range` - reading age for **book** type</li><li>`Publication Date` - publication date for **book** type</li><li>`Number of Pages` - number of pages for **book** type</li><li>`Author` - author for **book** type </li><li>`Publisher` - publisher for **book** type</li><li>`Language` - book language for **book** type</li><li>`Format` - that will be options with "format" category name. </li></ul>|
-||||
-||||
-||||
-||||
-||||
-||||
-
+|`features`|![image](https://user-images.githubusercontent.com/67378322/213685357-ad59c144-db0d-46a2-88ec-7b610c699f32.png)|A list of features associated with this product. <br> The feature list can be collected from specific feature sections available on product listings for the product. Format for recording characteristics: <br>`key: Feature Name; value: Feature description*`<br><br>**Key from value must be separated by ";"**.<br>**Each feature must be separated by "*"**. <br><br> Key associated with fields: <ul><li>`Parent ASIN` - Group ID </li><li>`Age Range` - reading age for **book** type</li><li>`Publication Date` - publication date for **book** type</li><li>`Number of Pages` - number of pages for **book** type</li><li>`Author` - author for **book** type </li><li>`Publisher` - publisher for **book** type</li><li>`Language` - book language for **book** type</li><li>`Format` - that will be options with "format" category name for **book** type. </li></ul> <br>Other keys will be written in features (list of characteristics). <br><br> Field type: nested|
+|`imageURLs`|![image](https://user-images.githubusercontent.com/67378322/213688134-025d1cb3-586b-4f56-ac73-57e06c7a6037.png)|A list of image URLs for this product. <br>**Each url must be separated by ";"**. <br>There is no need to put a ";" after the last url.<br>Field type: array|
+|`isbn`|![image](https://user-images.githubusercontent.com/67378322/213688417-564fbbf0-81ba-4224-8eb5-74029c42d524.png)|The ISBN code for this product.<br> Field type: string|
+|`manufacturer`|![image](https://user-images.githubusercontent.com/67378322/213689483-23048ad7-e6e3-4e29-b52d-a14ec8120524.png)|The manufacturer of this product.<br>Field type: string|
+|`merchants`|![image](https://user-images.githubusercontent.com/67378322/213690285-bed19ae0-2113-498b-8c6e-9fb1ef322bd3.png)|The merchant of this product.<br> **Mandatory prefix to the beginning of the description "name: ".** <br>_(*This is related to the field type, the prefix will not be displayed<br> in the final result of the exported description.)_  <br><br>Field type: nested|
+|`mostRecentPriceAmount`|![image](https://user-images.githubusercontent.com/67378322/213690578-75792aca-7c51-4e3d-93bb-42f021a90491.png)|The product's most recent price amount scraped.<br>Field type: float|
+|`mostRecentPriceCurrency`|![image](https://user-images.githubusercontent.com/67378322/213690782-7a39c41b-90a6-4fb7-bdee-239199f1d7a7.png)|The currency listed for mostRecentPriceAmount.<br>Field type: string|
+|`name`|![image](https://user-images.githubusercontent.com/67378322/213691101-ef1f8af4-9369-4116-ae56-162cd893873d.png)|The product's name.<br>Field type: string|
+|`primaryImageURLs`|![image](https://user-images.githubusercontent.com/67378322/213691524-e2763ea2-e420-40db-86cb-34c78668f897.png)|The product's avatar. <br>Field type: array|
+|`sizes`|![image](https://user-images.githubusercontent.com/67378322/213691894-25b9c129-995a-42e5-86e2-6727e437dc06.png)|A list of sizes available for this product. <br>That will be options with "size" category name. <br>**Each size must be separated by ";"**. <br>There is no need to put a ";" after the last size.<br>Field type: array|
+|`weight`|![image](https://user-images.githubusercontent.com/67378322/213692045-3769070e-fe2a-4f9c-83f8-34cd71bec987.png)|The weight of the product. Units included.<br>Field type: string|
+|`emails`|![image](https://user-images.githubusercontent.com/67378322/213692427-fb1cc686-d162-468f-a40a-5aabe171677e.png)|The email of the restaurant. <br> **Only for restaurant type** <br>Field type: string|
+|`latitude`|![image](https://user-images.githubusercontent.com/67378322/213692840-582c2758-8c20-4ed1-b79c-56f2b9649a3e.png)|The latitude of the restaurant map coordinate. In order to add map update.<br> **Only for restaurant type** <br>Field type: float|
+|`longitude`|![image](https://user-images.githubusercontent.com/67378322/213692885-ba10506d-348d-4b0b-b84e-60dfdb7ceda2.png)|The longitude of the restaurant map coordinate. In order to add map update. <br> **Only for restaurant type**<br>Field type: float|
+|address|![image](https://user-images.githubusercontent.com/67378322/213693394-06eefead-0500-498c-8f23-babf8c4e005e.png)|The address of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
+|city|![image](https://user-images.githubusercontent.com/67378322/213693625-1cb07d08-bd35-4c21-a9ec-039b88db9b0a.png)|The city of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
+|province|![image](https://user-images.githubusercontent.com/67378322/213693696-1ab0cbe7-adf1-4c0f-9171-a1e5791b6ed9.png)|The province of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
+|postalCode|![image](https://user-images.githubusercontent.com/67378322/213693774-6164f130-efd3-4186-ab39-9b2074c48f3a.png)|The postal code of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
+|country|![image](https://user-images.githubusercontent.com/67378322/213693846-6cd56de2-b3dd-4efd-98a0-06c0579e8726.png)|The country of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
 
 # Recommendation
 - Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
