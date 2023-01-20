@@ -59,9 +59,33 @@ This is important as this is the name of the fields to be exported.
 
 
 # Exported JSON 
-"Exported JSON" modal window has link to download the file and complete json.
+"Exported JSON" modal window has: 
+- direct link to download the file to your google drive;
+- json - that was created by script.
+
 **Every time when script is running, file is created on your Google Drive.** Even if you edit the same table, every time file will be created. So, don't forget to delete unnecessary files from your Google Drive that were created in this way.
 
-# Advise
+
+# Table fields
+|Field name|Example Value| Description|
+|---|---|--|
+|`asins`|![image](https://user-images.githubusercontent.com/67378322/213658601-68c7e464-e25f-47b9-a195-f4a145788273.png)|The ASIN (Amazon identifier) used for this product.<br> Field type: string|
+|`brand`|![image](https://user-images.githubusercontent.com/67378322/213659015-21d6a416-b09a-40a6-9949-9aba7db8e139.png)|The brand name of this product. <br>Field type: string|
+|`categories`|![image](https://user-images.githubusercontent.com/67378322/213660538-41ae7d46-3c0d-4c79-98d9-d1edc161c84a.png)|A list of departments where the product can be found. <br>**Each department must be separated by ";"**. <br>There is no need to put a ";" after the last department.<br>Field type: array|
+|`colors`|![image](https://user-images.githubusercontent.com/67378322/213661115-35eca7c2-4135-4d99-b8ea-6732a33c83c8.png)|A list of colors available for this product. <br>That will be options with "color" category name. <br>**Each color must be separated by ";"**. <br>There is no need to put a ";" after the last color.<br>Field type: array|
+|`dateAdded`|![image](https://user-images.githubusercontent.com/67378322/213662839-269aa01a-527e-42c2-a4a5-b74739be09fc.png)|The date this product was first added.<br>Field type: date|
+|`dateUpdated`|![image](https://user-images.githubusercontent.com/67378322/213662922-f599cdb2-5252-4fc3-a75e-8b582bb6d51f.png)|The most recent date this product was updated.<br>Field type: date|
+|`descriptions`|![image](https://user-images.githubusercontent.com/67378322/213664911-dc513b82-26ac-44d8-85e8-d3713cdbeaf5.png)|The description for this product. <br> **Mandatory prefix to the beginning of the description "value: ".** <br>_(*This is related to the field type, the prefix will not be displayed<br> in the final result of the exported description.)_  <br><br>Field type: nested |
+|`dimension`|![image](https://user-images.githubusercontent.com/67378322/213665131-94e7b0e3-1960-4be4-876c-50fcdbcfe980.png)|The length, width, and height of this product. Units included. <br>Field type: string|
+|`features`||A list of features associated with this product. <br> The feature list can be collected from specific feature sections available on product listings for the product. <br> Key associated with fields: <ul><li>`Parent ASIN` - Group ID </li><li>`Age Range` - reading age for **book** type</li><li>`Publication Date` - publication date for **book** type</li><li>`Number of Pages` - number of pages for **book** type</li><li>`Author` - author for **book** type </li><li>`Publisher` - publisher for **book** type</li><li>`Language` - book language for **book** type</li><li>`Format` - that will be options with "format" category name. </li></ul>|
+||||
+||||
+||||
+||||
+||||
+||||
+
+
+# Recommendation
 - Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
 
