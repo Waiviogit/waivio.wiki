@@ -155,3 +155,6 @@ Pay attention to fields:
 - Don't change field order and don't delete columns, because the script is guided by the location index.
 - It is not necessary to fill in all cells. Empty cells will be skipped.
 
+# Links
+- [Export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON)
+- [Fields template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing)
