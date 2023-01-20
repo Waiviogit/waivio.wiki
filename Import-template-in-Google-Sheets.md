@@ -89,13 +89,15 @@ etc.
 
 ![image](https://user-images.githubusercontent.com/67378322/213713413-427b73c2-bfdf-43da-8f28-0b13cbdd8ec5.png)
 
-Below, table about all fields from template.
+Below, table of all fields from the template.
+
 Quick summary:
-Pay attention to fileds: 
-- categories, colors, sizes, imageURLs - because different option should be separated by ";".
-- feature - format for recording: `key: Feature Name; value: Feature description*`, key from value must be separated by ";", each feature must be separated by "*".
-- description - should has prefix to the beginning `value:`.
-- merchants - should has prefix to the beginning `name:`.
+Pay attention to fields: 
+- `categories`, `colors`, `sizes`, `imageURLs` - because different option should be separated by ";".
+- `description` - should has prefix to the beginning `value:`.
+- `merchants` - should has prefix to the beginning `name:`.
+- `features` - format for recording: `key: Feature Name; value: Feature description*`, key from value must be separated by ";", each feature must be separated by "*".
+
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
