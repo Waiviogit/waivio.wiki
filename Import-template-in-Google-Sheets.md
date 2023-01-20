@@ -17,20 +17,24 @@
 ![image](https://user-images.githubusercontent.com/67378322/213700694-320d64ed-5152-42be-a13d-cf15a44ce132.png)
 
 6. Copy script code from [here](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON) 
-![image](https://user-images.githubusercontent.com/67378322/213122718-b979e3ac-0c26-410b-8951-a5af679b45d2.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213701730-7b436f4c-94e0-412c-b9fe-53386273a3fe.png)
 
 7. Insert code in script editor
-![image](https://user-images.githubusercontent.com/67378322/213123264-7daa2822-c6f3-4f17-89b0-033e0818d9bf.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213702302-f5c8f640-1149-47bf-b7ee-291514337c8a.png)
 
 8. Click on Save project button
-![image](https://user-images.githubusercontent.com/67378322/213123428-c65986cf-94f7-48d4-a6ec-9e49b8e56281.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213702387-ed0ae059-6717-46e1-9456-48637dbd8d6e.png)
 
 9. Come back to your table and refresh page
 
 10. Now, you should have new tab in top menu.
-![image](https://user-images.githubusercontent.com/67378322/213123939-02dc9456-4d15-415e-bf02-8066604f83d6.png)
 
-if the new tab does not appear. You can try to return to the script, add some comment(// comment), save again, return to the table and refresh page. Usually, when the page loads, the new tab appears later.
+![image](https://user-images.githubusercontent.com/67378322/213702671-14b60de1-f475-4a56-8b15-5431be5b9f3b.png)
+
+if the new tab does not appear. Refresh page one more time or you can try to return to the script, add some comment(// comment), save again, return to the table and refresh page. Usually, when the page loads, the new tab appears later.
 ![image](https://user-images.githubusercontent.com/67378322/213125404-6d14fbd9-14fc-4258-9ee1-6e7fd76d45dd.png)
 
 
