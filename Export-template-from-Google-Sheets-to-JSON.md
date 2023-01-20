@@ -91,6 +91,9 @@ This is important as this is the name of the fields to be exported.
 
 **Every time when script is running, file is created on your Google Drive.** Even if you edit the same table, every time file will be created. So, don't forget to delete unnecessary files from your Google Drive that were created in this way.
 
+![image](https://user-images.githubusercontent.com/67378322/213723060-33179063-084e-4b90-8c04-3fe04fac3722.png)
+
+
 
 # Table fields
 1st line of the table - these are the names of the fields, each next is a separate object:
