@@ -1,16 +1,20 @@
-# Install
+# Set up
 1. Create or open table in Google Sheets https://drive.google.com/
 2. Click on Extensions tab in top menu 
-![image](https://user-images.githubusercontent.com/67378322/213120995-3da4e289-bcdc-45a7-bbc4-0c19074c465e.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213699748-83c625df-c4d2-419a-92bf-fd608d728789.png)
 
 3. Click on Apps Script 
-![image](https://user-images.githubusercontent.com/67378322/213121088-ad2cfead-aab6-4a2a-8ba4-04eb2f04d138.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213700307-9a4f3d84-c4d2-4e04-8325-db2460feb1fe.png)
 
 4. Add name (for example, Export JSON)
-![image](https://user-images.githubusercontent.com/67378322/213121483-8f4ce645-e327-4b15-8da7-60ee3f6c65ab.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213700981-76ed4740-73d9-4ffc-a0f8-8c872af707f5.png)
 
 5. Delete existing code 
-![image](https://user-images.githubusercontent.com/67378322/213121867-514e7e8c-097f-4030-afae-815c3d569993.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213700694-320d64ed-5152-42be-a13d-cf15a44ce132.png)
 
 6. Copy script code from [here](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON) 
 ![image](https://user-images.githubusercontent.com/67378322/213122718-b979e3ac-0c26-410b-8951-a5af679b45d2.png)
