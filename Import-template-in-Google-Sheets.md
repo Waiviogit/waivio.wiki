@@ -40,29 +40,30 @@ if the new tab does not appear. Refresh page one more time or you can try to ret
 
 
 # Add template to Google Sheets
-1. Open [google template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) with fields and copy to your table 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-asins | brand | categories | colors | dateAdded | dateUpdated | descriptions | dimension | features | imageURLs | isbn | manufacturer | merchants | mostRecentPriceAmount | mostRecentPriceCurrency | name | primaryImageURLs | sizes | weight | emails | latitude | longitude | address | city | province | postalCode | country
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  |   | Department 1; Department 2; Department 3; | color 1; color 2; color 3; | 2023-01-11T19:12:13Z | 2023-01-12T19:12:13Z | value: description... |   | key: FieldName; value: FieldValue*key: FieldName; value: FieldValue*key: FieldName; value: FieldValue* |   |   |   | name: merchantsName |   |   |   |   | size 1; size 2 |   | test@test.test | -72.821958 | 38.59247 | test address 123 | city1 | province1 | postalCode1 | country1
+1. Open [google template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) with fields and copy to your table.
 
 2. You need to freeze the first row (View -> Freeze -> 1 row).
 This is important as this is the name of the fields to be exported.
-![image](https://user-images.githubusercontent.com/67378322/213129756-218b6822-d6a8-49ef-ab98-db80e3735083.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213704121-e711629f-0e2f-4308-912f-5390145b68d6.png)
 
 # Permission
 1. Click Export JSON
 2. Click Export JSON for this sheet
-![image](https://user-images.githubusercontent.com/67378322/213131984-3f8d2931-0ae3-4d6a-aff5-71eebd712a39.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213705238-31509656-8891-43c1-9c8d-185623ca1843.png)
+
 3. You will see Authorization Required modal window
-![image](https://user-images.githubusercontent.com/67378322/213132205-46075d96-add0-4a46-bc50-3f4f1bb174be.png)
+
+![image](https://user-images.githubusercontent.com/67378322/213705389-53bed02b-ee93-46ed-8411-c20499d03146.png)
+
 4. Click Continue
 5. Complete authorization and give permission 
 5. Click Export JSON one more time
 6. You should see notification Running script and modal window with json
 
 ![image](https://user-images.githubusercontent.com/67378322/213132930-e4bf4bc1-44fa-4eb1-8e04-02b4f5987fc3.png)
+
 ![image](https://user-images.githubusercontent.com/67378322/213133031-5172896b-fdae-4754-a368-db8bdf958b32.png)
 
 
