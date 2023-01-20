@@ -10,6 +10,8 @@
 
 - [Recommendation](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#recommendation)
 
+- [Links](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) 
+
 # Set up
 1. Create or open table in Google Sheets https://drive.google.com/
 2. Click on Extensions tab in top menu 
