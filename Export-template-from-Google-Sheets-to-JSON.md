@@ -2,7 +2,7 @@ Content:
 
 - [Set up script to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
 
-- [Add template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
+- [Add template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#add-template-to-google-sheets)
 
 - [Permission](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#permission)
 
