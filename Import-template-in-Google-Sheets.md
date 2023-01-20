@@ -99,4 +99,5 @@ This is important as this is the name of the fields to be exported.
 
 # Recommendation
 - Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
+- In order to successfully import objects such as a book and a restaurant, the relevant department must be in the list of categories (Books, Restaurant).
 
