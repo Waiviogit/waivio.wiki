@@ -36,6 +36,8 @@ Menu in cards for **sponsor**:
 |Increase reward|||Show report|Rejection note|
 ||||Reject review|Reinstate reward|
 |Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|Add to blacklist / Delete from blacklist|
+||||Hide post||
+||||Mute user||
 
 Note: if the user is already on the blacklist, then the "Add to blacklist" option in the menu should not be shown.
 
@@ -45,3 +47,4 @@ Card Comments - Each card is a place where the user can discuss details with the
 
 ## Additional information
 - the user made a reservation for one dish, and now he has all the dishes from the restaurant shown as if there is a reservation on the bottom. All cards should simply contain a Details> link. [#4507](https://github.com/Waiviogit/waivio/issues/4507)
+- add Hide post and Mute user to the menu on reservations. The Show report item does not need to be selected. [#3752](https://github.com/Waiviogit/waivio/issues/3762)
