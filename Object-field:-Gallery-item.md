@@ -27,3 +27,7 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ![image](https://user-images.githubusercontent.com/67378322/197553306-d8ee06b2-e4f2-408e-b2d6-e0d7421b529c.png)
 
+### Additional information
+
+- Avatar does not need to be shown in the carousel if the object hasn't a groupId [#4790](https://github.com/Waiviogit/waivio/issues/4790)
+
