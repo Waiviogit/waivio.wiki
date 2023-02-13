@@ -186,8 +186,9 @@ If user filled his account in Edit Profile, we display his information in left s
 * Convert to SWAP.HBD.
 
 **SWAP.HIVE / SWAP.LTC / SWAP.BTC / SWAP.ETH** (if user balance for the token > 0):
-* Withdraw (default);
-* Swap.
+* Swap to WAIV (default);
+* Swap;
+* Withdraw to {HIVE / LTC / BTC / ETH}.
 
 ![2022-03-07_14-14](https://user-images.githubusercontent.com/67378322/157032714-2ecee421-78cc-4643-a920-93dff60df578.png)
 ![2022-03-07_14-15](https://user-images.githubusercontent.com/67378322/157032717-61114927-d507-41f0-b6ce-95c415c766cb.png)
@@ -225,3 +226,6 @@ If user do undelegation, we show expiring card (without user name)
 - Limit order 
 
 ![image](https://user-images.githubusercontent.com/67378322/169780189-2dbf64eb-eca7-42e7-aa13-088c1e85cd38.png)
+
+### Additional information
+- [wallet / HE] for the 4 major currencies, the context menu should start with Swap to WAIV, and then contain links to Swap and Withdraw to HIVE/LTC/BTC/ETH, respectively. [#4722](https://github.com/Waiviogit/waivio/issues/4722)
