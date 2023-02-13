@@ -26,7 +26,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 |`NOTE_POWER`|Staked WAIV tokens|
 |`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) WP|
 |||
-|`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
+|`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)} <br>When counting Est. Account Value should be excluded by WP which is delegated to others.[#4318](https://github.com/Waiviogit/waivio/issues/4318)|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
 
 ![2022-03-07_14-28](https://user-images.githubusercontent.com/67378322/157034603-00afb1f1-2224-40ec-ba15-e36f03b85778.png)
