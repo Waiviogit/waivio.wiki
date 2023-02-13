@@ -55,5 +55,5 @@ An unauthorized user only sees All tab
 [- MAP & FILTERS ](https://github.com/Waiviogit/waivio/wiki/MAP-&-FILTERS)
 ***
 ## Additional information
-- when a user makes a reservation, the sponsor receives 2 standard notifications, but should receive one special: "[username] made reservation for [primary object]". https://github.com/Waiviogit/waivio/issues/4294
+- when a user makes a reservation, the sponsor receives 2 standard notifications, but should receive one special: "[username] made reservation for [primary object]". [#4754](https://github.com/Waiviogit/waivio/issues/4294)
 - [reward / submit] similar to dining.gifts, rewards cards on Waivio.com should also have Submit dish/product/book photos as their main option. At the same time, both Submit and Reserve and Details are sent to the same confirmation screen. At the end there are three options - Cancel, Submit, Reserve. Submit immediately makes a reservation and opens the editor. [#4754](https://github.com/Waiviogit/waivio/issues/4754)
