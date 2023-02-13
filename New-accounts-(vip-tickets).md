@@ -56,3 +56,6 @@ Like a normal modal for transactions but:
 - "Memo" also blocked
 
 ![2021-09-22_15-38](https://user-images.githubusercontent.com/67378322/134345526-b148eb92-cae7-4e69-a2df-3057d1f30025.png)
+
+### Additional information
+- [VIP tickets / WAIV] change payment for VIP tickets from HIVE to WAIV. The price should be calculated dynamically based on 3 HIVE per ticket and at the rate of USD in WAIV. [#4709](https://github.com/Waiviogit/waivio/issues/4709)
