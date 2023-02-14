@@ -131,4 +131,5 @@ https://github.com/Waiviogit/waivio/issues/2635
 
 ***
 ## Additional information:
-- under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  https://github.com/Waiviogit/waivio/issues/4218
+- under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  [#4218](https://github.com/Waiviogit/waivio/issues/4218)
+- [editor / comments] object search stopped working in comments [#4364](https://github.com/Waiviogit/waivio/issues/4364)
