@@ -51,7 +51,7 @@ Object - it is a special construction, as tag but with different types
 
 # OBJECT TYPES:
 
-* Hashtag
+* [Hashtag](https://github.com/Waiviogit/waivio/wiki/Object-type:-Hashtag)
 * Restaurant
 * Dish
 * Business
