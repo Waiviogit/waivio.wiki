@@ -1,2 +1,3 @@
 ### Additional information
 - Add the ability to add multiple Group ID [#4566](https://github.com/Waiviogit/waivio/issues/4566)
+- [object / reviews] it makes sense to combine reviews for all products with the same Group ID. In this case, the review is on the hardcover version of the book, and it makes sense to show it on the paperback as well. [#4752](https://github.com/Waiviogit/waivio/issues/4752)
