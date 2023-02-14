@@ -31,5 +31,6 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ### Additional information
 - [object / description] stop removing line breaks from Descriptions. Also increase the max field size to 1,000 characters [#4737](https://github.com/Waiviogit/waivio/issues/4737)
+- [object / description] 1. show descriptions above departments 2. if description is up to 200 characters - show it in its entirety at once. If more, then show up to about 150 characters, so that it ends with the end of the phrase (if possible), and then make the Description button, which will open something similar to page in the middle column, where all the description text goes at the beginning, and then pictures from Photos galleries (up to 15) in column width. [#4798](https://github.com/Waiviogit/waivio/issues/4798)
 
 
