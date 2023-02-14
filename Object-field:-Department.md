@@ -1,2 +1,3 @@
 ### Additional information
 - Add predictive search for departments [#4891](https://github.com/Waiviogit/waivio/issues/4891)
+- [object / departments] we have expanded the possible list of departments to 10, but only 2 should be shown, then Show more. Ideally, you should show the most characteristic departments that contain the smallest number of objects (but not less than, say, 5) [#4783](https://github.com/Waiviogit/waivio/issues/4783)
