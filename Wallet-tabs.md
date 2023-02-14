@@ -229,3 +229,4 @@ If user do undelegation, we show expiring card (without user name)
 
 ### Additional information
 - [wallet / HE] for the 4 major currencies, the context menu should start with Swap to WAIV, and then contain links to Swap and Withdraw to HIVE/LTC/BTC/ETH, respectively. [#4722](https://github.com/Waiviogit/waivio/issues/4722)
+- [wallet / charts] the last point in the charts should reflect the current day. If today the price has fallen, then the chart should reflect this. [#4846]
