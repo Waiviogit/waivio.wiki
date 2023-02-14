@@ -1,2 +1,2 @@
 ### Additional information
-- On mobile in About tab, after the Rewards card, you need to show the last 5 posts of this object and the Show more link, which will redirect to the Reviews tab [#4916](https://github.com/Waiviogit/waivio/issues/4916)
+- [objects / mobile] on the about page on objects, add a reward card display. Many objects open on the About page, while rewards are only shown on the Reviews page and can be difficult for new users to find. (+comment below about add 5 post in about tab)) [#4916](https://github.com/Waiviogit/waivio/issues/4688)
