@@ -12,3 +12,4 @@
 - [import / books] weight must be imported [#4750](https://github.com/Waiviogit/waivio/issues/4750)
 - [data import / price] apparently MostRecentPrice is not available in all records on Datadfiniti. It makes sense in its absence to take the price from the secondary fields [#4775](https://github.com/Waiviogit/waivio/issues/4775)
 - [data import / group iD] looks like, we can use features / Parent ASIN as the Group ID. For this group of goods, he performs this role (B08RD2P6MJ) [#4776](https://github.com/Waiviogit/waivio/issues/4776)
+- [data import / dialog] the user must consciously choose the object type selection field himself (no default value). [#4799](https://github.com/Waiviogit/waivio/issues/4799)
