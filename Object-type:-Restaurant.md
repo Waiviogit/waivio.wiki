@@ -1,0 +1,46 @@
+A restaurant is a type of object that is most often used in review to add a post to a specific restaurant.
+
+### Fields
+* Parent
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+* Price
+* Hours
+* Address
+* Map
+* Website
+* Phone
+* Email
+* Social links
+* Company ID
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+### View mode
+![image](https://user-images.githubusercontent.com/67378322/218742516-c419d4bc-dbd6-4148-84e9-cf274f9daf4d.png)
+________
+![image](https://user-images.githubusercontent.com/67378322/218742550-423edcfc-e9be-4b85-b1ae-5a134fe07f22.png)
+
+
+### Edit mode
+![image](https://user-images.githubusercontent.com/67378322/218742674-3bb0d4b6-4449-4cef-b3a8-df340c3886c7.png)
+________
+![image](https://user-images.githubusercontent.com/67378322/218742806-c69e5508-7df0-4234-8f4f-144f8284e927.png)
+________
+![image](https://user-images.githubusercontent.com/67378322/218743013-abb57404-4508-49d5-be90-55a5b53e94a6.png)
+
+
