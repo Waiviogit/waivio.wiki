@@ -52,7 +52,7 @@ Object - it is a special construction, as tag but with different types
 # OBJECT TYPES:
 
 * [Hashtag](https://github.com/Waiviogit/waivio/wiki/Object-type:-Hashtag)
-* Restaurant
+* [Restaurant](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant)
 * Dish
 * Business
 * Product 
@@ -79,6 +79,7 @@ Object - it is a special construction, as tag but with different types
 * Test
 * Widget
 * Newsfeed
+* [Book](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book)
 
 # How to create an object?
 - In editor link "Create new object" - after clicking ["Create new object"](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window) modal window opens
@@ -921,6 +922,49 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Tag
 * Gallery item
 * Website
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Book
+* Parent
+
+NAVIGATE
+* Gallery item
+* Price
+* Options
+* Department
+
+MENU
+* List
+* Page
+* Button
+* News filter
+* Blog
+* Form
+* Custom sorting
+
+ABOUT
+* Name
+* Author
+* Publisher
+* Description
+* Ratings
+* Tag category
+* Tag
+* Website
+* Reading age
+* Language
+* Publication date
+* Print length
+* Weight
+* Dimensions
+* Product ID
+* Group ID
+
+SETTINGS
 * Avatar
 * Title
 * Background
