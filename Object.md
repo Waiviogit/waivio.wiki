@@ -77,6 +77,8 @@ Object - it is a special construction, as tag but with different types
 * Person
 * Car
 * Test
+* Widget
+* Newsfeed
 
 # How to create an object?
 - In editor link "Create new object" - after clicking ["Create new object"](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window) modal window opens
