@@ -63,3 +63,4 @@ An unauthorized user only sees All tab
 - [campaign / create] add the Campaign reach (Local / Global) parameter so that you can separate local campaigns from global ones [#4758](https://github.com/Waiviogit/waivio/issues/4758)
 - [earn / global] the first time you open Earn, it should open either Reserved (if any) or Global (now opening Local). [#4944](https://github.com/Waiviogit/waivio/issues/4944)
 - [rewards / eligible] if the user does not have any eligible reward, then show the message: There are no rewards available for you to claim at this moment. [#4764](https://github.com/Waiviogit/waivio/issues/4764)
+- [rewards / cards] Rename the Submit dish photos button to Submit photos - the object type can be omitted, otherwise the label will be too long in the case of product or restaurant. [#4843](https://github.com/Waiviogit/waivio/issues/4843)
