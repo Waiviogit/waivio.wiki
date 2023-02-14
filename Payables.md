@@ -46,3 +46,6 @@ The table opens
 |`DETAILS`| links:<ul><li>Reservation - link to reservation</li><li>Report - link to report</li></ul>|
 |`AMOUNT HIVE`| the amount of remuneration for a specific review. The amount for the review, if a new one appears, then a new one is added to the old amount|
 |`BALANCE HIVE`| running total |
+
+### Additional information
+- [payable / pay] Add button "Pay all" on Payable tab [#4396](https://github.com/Waiviogit/waivio/issues/4396)
