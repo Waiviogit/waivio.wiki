@@ -29,4 +29,7 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ![image](https://user-images.githubusercontent.com/67378322/197533482-0ed7030d-14b3-4677-8fa9-363ec832e376.png)
 
+### Additional information
+- [object / description] stop removing line breaks from Descriptions. Also increase the max field size to 1,000 characters [#4737](https://github.com/Waiviogit/waivio/issues/4737)
+
 
