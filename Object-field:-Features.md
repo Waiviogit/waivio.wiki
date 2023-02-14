@@ -1,0 +1,2 @@
+### Additional information
+- [object / features] large fields should be shown with See more (3), as well as add word wrap (1. wrap words to the next line as a whole) and do not ignore line wraps (2). [#4849](https://github.com/Waiviogit/waivio/issues/4849)
