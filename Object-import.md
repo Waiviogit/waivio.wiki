@@ -13,3 +13,4 @@
 - [data import / price] apparently MostRecentPrice is not available in all records on Datadfiniti. It makes sense in its absence to take the price from the secondary fields [#4775](https://github.com/Waiviogit/waivio/issues/4775)
 - [data import / group iD] looks like, we can use features / Parent ASIN as the Group ID. For this group of goods, he performs this role (B08RD2P6MJ) [#4776](https://github.com/Waiviogit/waivio/issues/4776)
 - [data import / dialog] the user must consciously choose the object type selection field himself (no default value). [#4799](https://github.com/Waiviogit/waivio/issues/4799)
+- [data import / book] quite often there is a situation when importing books - two options appear simultaneously: "paperback" and "paperbackpaperback". It would be nice to catch such an option on pre-processing and not add an erroneous option. [#4886](https://github.com/Waiviogit/waivio/issues/4886)
