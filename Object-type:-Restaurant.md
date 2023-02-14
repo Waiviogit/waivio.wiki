@@ -6,6 +6,7 @@ A restaurant is a type of object that is most often used in review to add a post
 
 ### Fields
 * Parent
+MENU
 * List
 * Page
 * Button
@@ -13,6 +14,7 @@ A restaurant is a type of object that is most often used in review to add a post
 * Blog
 * Form
 * Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -28,6 +30,7 @@ A restaurant is a type of object that is most often used in review to add a post
 * Email
 * Social links
 * Company ID
+SETTINGS
 * Avatar
 * Title
 * Background
