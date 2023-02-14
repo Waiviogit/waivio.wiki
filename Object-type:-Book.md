@@ -1,6 +1,6 @@
-- [Fields]()
-- [View mode]()
-- [Edit mode]()
+- [Fields](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book#fields)
+- [View mode](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book#view-mode)
+- [Edit mode](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book#edit-mode)
 
 A book is a type of object that is most often used in reviews or posts and represents the book.
 
