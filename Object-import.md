@@ -18,3 +18,4 @@
 - [data import / options] it turns out that sometimes options (color, size) are hidden in the prices section and, apparently, they should be taken into account too (possibly if the options are not found in the usual place) [#4847](https://github.com/Waiviogit/waivio/issues/4847)
 - [data import / gallery] in many galleries there are empty pictures, also video icons are too small, it also makes sense to ignore them when importing [#4841](https://github.com/Waiviogit/waivio/issues/4841)
 - [data import / descriptions] 1. in this case, the product description was under Product Features, points 2 and 3 are already described in other tasks [#4780](https://github.com/Waiviogit/waivio/issues/4780)
+- Add Set option categories if objects with the same groupId have no options, when importing (rename to "version") [#4910](https://github.com/Waiviogit/waivio/issues/4910)
