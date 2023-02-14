@@ -1,1 +1,2 @@
 - [options / show all] if there are more than 15 options, then you need to add the Show All (number) button and show all options for this option in the central column. It will be necessary to group the objects so that for different sizes of the same color, only one card is shown. [#4855](https://github.com/Waiviogit/waivio/issues/4855)
+- [object / options] if the product in the Group ID is marked as unavailable, it must be excluded from the options list. [#4815](https://github.com/Waiviogit/waivio/issues/4815)
