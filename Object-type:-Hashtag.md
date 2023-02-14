@@ -1,0 +1,4 @@
+## Fields
+* Avatar
+* Status
+* Authority
