@@ -1,6 +1,6 @@
-- [Fields]()
-- [View mode]()
-- [Edit mode]()
+- [Fields](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant#fields)
+- [View mode](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant#view-mode)
+- [Edit mode](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant#edit-mode)
 
 A restaurant is a type of object that is most often used in review to add a post to a specific restaurant.
 
