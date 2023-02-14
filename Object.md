@@ -301,6 +301,9 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Website
 * Weight
 * Dimensions
+* Manufacturer
+* Brand
+* Merchant
 * Features
 * Product ID
 * Group ID
