@@ -1,0 +1,2 @@
+### Additional information
+- On mobile in About tab, after the Rewards card, you need to show the last 5 posts of this object and the Show more link, which will redirect to the Reviews tab [#4916](https://github.com/Waiviogit/waivio/issues/4916)
