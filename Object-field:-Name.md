@@ -21,5 +21,8 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ![image](https://user-images.githubusercontent.com/67378322/197531213-0a5b547f-dcec-42a7-973b-dbed19417c85.png)
 
+### Additional information
+- [object / name] allow to enter object names up to 200 characters [#4817](https://github.com/Waiviogit/waivio/issues/4817)
+
 
 
