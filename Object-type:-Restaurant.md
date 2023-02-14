@@ -1,3 +1,7 @@
+- [Fields]()
+- [View mode]()
+- [Edit mode]()
+
 A restaurant is a type of object that is most often used in review to add a post to a specific restaurant.
 
 ### Fields
