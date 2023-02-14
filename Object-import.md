@@ -11,3 +11,4 @@
 - [import / books] Datafiniti announced that the MostRecentPriceAmount field contains the actual price of the product, if it exists, then it makes sense to use it for our Price [#4751](https://github.com/Waiviogit/waivio/issues/4751)
 - [import / books] weight must be imported [#4750](https://github.com/Waiviogit/waivio/issues/4750)
 - [data import / price] apparently MostRecentPrice is not available in all records on Datadfiniti. It makes sense in its absence to take the price from the secondary fields [#4775](https://github.com/Waiviogit/waivio/issues/4775)
+- [data import / group iD] looks like, we can use features / Parent ASIN as the Group ID. For this group of goods, he performs this role (B08RD2P6MJ) [#4776](https://github.com/Waiviogit/waivio/issues/4776)
