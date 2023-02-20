@@ -55,7 +55,7 @@ Object - it is a special construction, as tag but with different types
 * [Restaurant](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant)
 * Dish
 * Business
-* Product 
+* [Product](https://github.com/Waiviogit/waivio/wiki/Object-type:-Product) 
 * Drink
 * Place
 * List
