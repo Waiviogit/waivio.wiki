@@ -49,3 +49,4 @@ The table opens
 
 ### Additional information
 - [payable / pay] Add button "Pay all" on Payable tab [#4396](https://github.com/Waiviogit/waivio/issues/4396)
+- Add checkboxes and price to pay all mobile window [#4958](https://github.com/Waiviogit/waivio/issues/4958)
