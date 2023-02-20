@@ -1,10 +1,10 @@
-PAYABLES - helps sponsors keep track of their obligations to users and processing parties and make payments on time.
+PAYABLE - helps sponsors keep track of their obligations to users and processing parties and make payments on time.
 
 Sorting:
-* amount - by the amount of reward;
-* time - by time.
+* Amount - by the amount of reward;
+* Time - by time.
 
-If user has unpaid review more than 21 days - show orange (!).
+If user has unpaid review more than 21 days, orange sign (!) will be showed after tab name in left sidebar.
 
 Filters:
 * Over 7 days - the sponsor gets stuck in front of the recipient for more than 7 days;
