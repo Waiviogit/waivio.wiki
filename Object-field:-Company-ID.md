@@ -2,6 +2,7 @@ Main modal windows details [Add update object modal window. Main template](https
 
 **Company ID** - field to add company ID for object. In order to be able to synchronize external company databases with objects on the Hive blockchain.
 Company ID to type objects: business, restaurant, place, company, organization, hotel, motel, resort, B&B.
+Company IDs have been added to the search index so that users can quickly find objects by their universal IDs.
 
 |||
 |--|--|
