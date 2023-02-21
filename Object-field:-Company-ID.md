@@ -12,7 +12,7 @@ Company IDs have been added to the search index so that users can quickly find o
 |`ID_NOTE`|Text: <br> Company identifiers are often alphanumeric, but there are no limitations on this text field.|
 
 
-![image](https://user-images.githubusercontent.com/67378322/220370813-29ab8fa0-9067-4784-ab9e-e4e38859636d.png)
+![image](https://user-images.githubusercontent.com/67378322/220371890-85a409ff-40c1-4c10-8063-a53826918e8d.png)
 
 ### Edit mode
 ![image](https://user-images.githubusercontent.com/67378322/220371210-7fea9ba3-6971-45a5-944f-beff52d33d17.png)
