@@ -14,8 +14,7 @@ Main modal windows details [Add update object modal window. Main template](https
 ![image](https://user-images.githubusercontent.com/67378322/220357215-4a2ef1b2-3319-44a4-913a-3d00fbe6dd4f.png)
 ________________
 
-![image](https://user-images.githubusercontent.com/67378322/220358045-6d207716-5931-4d5b-ada3-c733251ef48f.png)
-
+![image](https://user-images.githubusercontent.com/67378322/220358207-9c342da7-56e3-4038-86ed-4b4d67cb76cc.png)
 ![image](https://user-images.githubusercontent.com/67378322/220357847-bb118825-1bdf-4420-9ce6-aa4d0f16c348.png)
 
 
