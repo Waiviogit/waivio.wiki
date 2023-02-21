@@ -11,6 +11,10 @@ Main modal windows details [Add update object modal window. Main template](https
 ![image](https://user-images.githubusercontent.com/67378322/220350219-3f67b908-3094-4e0c-9415-2ebac48ec1ee.png)
 
 
+### Edit mode
+![image](https://user-images.githubusercontent.com/67378322/220356065-688ebdbc-4693-4da5-9de4-71fa171e73e5.png)
+
+
 ### View mode
 - position: after website
 Can be more than 1. After more than 3, "show more" button will be displayed.
