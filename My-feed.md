@@ -82,3 +82,6 @@ After clicking on payout, a modal window is opened
 <br> ![2021-12-07_11-24](https://user-images.githubusercontent.com/67378322/145002408-e66047c6-b154-4196-a4f0-4005c2d5477f.png)
 <br> If post is older than 7 days, we display information with author and curators 
 <br> ![2021-12-07_11-26](https://user-images.githubusercontent.com/67378322/145002722-45a6a072-7022-4c9d-a0d2-b04e7c3f719e.png) ![2021-12-07_11-28](https://user-images.githubusercontent.com/67378322/145002980-ff4f1123-7a3d-4ef4-98c3-e46f85e744e6.png) 
+
+## Additional information
+- Display the newsfeed feed itself (not the review of this item) [#4828](https://github.com/Waiviogit/waivio/issues/4828)
