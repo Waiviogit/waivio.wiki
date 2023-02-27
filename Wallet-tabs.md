@@ -24,7 +24,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 |`AMOUNT`|{number} WAIV|
 |`NAME_POWER`|WAIV Power|
 |`NOTE_POWER`|Staked WAIV tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) WP <br> - [wallet / WAIV] WP should show how many tokens a given user owns, and in brackets the difference in delegations. Otherwise, it is difficult to understand the scale of the user. [#4930](https://github.com/Waiviogit/waivio/issues/4930)|
+|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) WP <br><br> - [wallet / WAIV] WP should show how many tokens a given user owns, and in brackets the difference in delegations. Otherwise, it is difficult to understand the scale of the user. [#4930](https://github.com/Waiviogit/waivio/issues/4930)|
 |||
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)} <br>When counting Est. Account Value should be excluded by WP which is delegated to others. [#4318](https://github.com/Waiviogit/waivio/issues/4318)|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
