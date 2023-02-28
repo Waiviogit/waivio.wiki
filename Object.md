@@ -372,6 +372,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Service
 * Parent
+* Gallery item
+* Price
+* Options
+* Department
 * List
 * Page
 * Button
@@ -384,13 +388,12 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Ratings
 * Tag category
 * Tag
-* Gallery item
-* Price
 * Website
-* Product ID
 * Phone
 * Email
 * Social links
+* Product ID
+* Group ID
 * Avatar
 * Title
 * Background
