@@ -65,3 +65,10 @@ At the top of the page there is a navbar with three tabs.
 <br> * Several users can be added to the lists at once
 
 ![2021-11-08_11-44](https://user-images.githubusercontent.com/67378322/140719567-5a593fcd-6c78-4e3c-8288-64fd021f9f7b.png)
+
+# Global blacklist
+If user from this list muted users or hides posts, so there are will be hidden from all sites and waivio.
+
+Users in global blacklist for testing purpose:
+polt - staging
+wiv01 - prod
