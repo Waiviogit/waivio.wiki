@@ -19,8 +19,11 @@ The global feed consists of the [primary cards](https://github.com/Waiviogit/wai
 
 ## Breadcrumbs
 1st step: just title - Global rewards
+
 2nd step: "Eligible rewards" or "All rewards", depending on the Eligibility filter checkbox + primary object name.
+
 Primary object name - not clickable.
+
 Eligible/All - clickable, way to return to 1st step with primary cards.
 
 ![image](https://user-images.githubusercontent.com/67378322/222450995-61cf38f9-9fe4-4a18-a6a0-1369f48637ff.png)
