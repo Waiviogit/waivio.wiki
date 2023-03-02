@@ -26,7 +26,12 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 ![image](https://user-images.githubusercontent.com/67378322/222443298-2fa24af8-db26-4907-97a0-a147a51543fa.png)
 
 ***
-Breadcrumbs (path, step 2 with secondary cards) + Sorted by:
+
+## Breadcrumbs
+Breadcrumbs (path, step 2 with secondary cards)
+
+## Sorting
+Sorted by:
 
 Default sort - default.
 
@@ -43,6 +48,8 @@ Default sort - default.
 The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
 
 ![2021-11-04_11-09](https://user-images.githubusercontent.com/67378322/140287275-8ee4cd21-5ef2-4888-bca0-ccc2845f5ea6.png)
+
+## Filters
 
 Filters availability:
 
