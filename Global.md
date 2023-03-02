@@ -65,4 +65,4 @@ Filters availability:
 
 After clicking on "Earn (price) ..." all (available) [secondary objects (details)](https://github.com/Waiviogit/waivio/wiki/Secondary-card)  associated with the primary are opened, is the 2nd step, at the top is displayed breadcrumbs (path).
 
-![2021-11-04_11-12](https://user-images.githubusercontent.com/67378322/140287655-7cee3e11-200c-4ba5-95db-381d8751ea68.png)
+![image](https://user-images.githubusercontent.com/67378322/222453587-3524efcd-6a10-4b69-84e5-9f2c3f005cf5.png)
