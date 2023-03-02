@@ -1,6 +1,4 @@
-![2021-11-04_13-10](https://user-images.githubusercontent.com/67378322/140303923-1da10664-0435-4500-9c52-6a9140bc9f77.png)
-
-Secondary card - it is the card for an object which has a campaign. And for this campaign, this object is the secondary object.
+**Secondary card** - it is the card for an object which has a campaign. And for this campaign, this object is the secondary object.
 
 |Element|Description|
 |-------|----------|
@@ -12,7 +10,6 @@ Secondary card - it is the card for an object which has a campaign. And for this
 |`AVATAR`| object avatar. If the object's secondary does not have an avatar, then the parent's avatar is pulled by default. After clicking - the object page is opened. |
 |`PRIMARY NAME`| parent's name. If present, it displays above the object name, in gray letters. After clicking - the object page is opened |
 |`NAME`| object name, after clicking - the object page is opened. |
-|`WEIGHT`| object weight. А tooltip is displayed on hover "Total payout for all related posts in USD, without bidbots and upvote services". |
 |`RATING`| object rating. There is an opportunity to vote on stars. |
 |`OBJECT TYPE`| object type. Not clickable.|
 |`PRICE`| object price. Not clickable.|
@@ -22,6 +19,13 @@ Secondary card - it is the card for an object which has a campaign. And for this
 |`RESERVE`| button for booking a campaign, after clicking a modal booking window opens.
 |`DAYS`| "for {number} days" - the inscription displays the number of days that this campaign will be available for reservation. Not clickable.
 |`DETAILS`| link, after clicking on which a modal window for booking opens. |
+|`HEART`| button to add to shop. If primary object is book or product type.|
+
 
 
 > Everything that is displayed on the card, regulated, edited, added to the object page.
+
+![image](https://user-images.githubusercontent.com/67378322/222457522-2b8c5ef4-9a8c-4691-b862-8cfe880a8014.png)
+
+![image](https://user-images.githubusercontent.com/67378322/222457580-74aa8d31-7d5f-49cf-8157-e2972b23daff.png)
+
