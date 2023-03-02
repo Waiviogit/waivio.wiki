@@ -48,6 +48,8 @@ Default sort - Default.
 
 * Proximity - closest in distance to the user (from nearest to farthest).
 
+![image](https://user-images.githubusercontent.com/67378322/222453031-63dc7e9d-8469-42da-a21d-3317cf61bf3a.png)
+
 
 ## Filters
 
