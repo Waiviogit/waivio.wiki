@@ -4,8 +4,8 @@
 A campaign's belonging to a global is specified when creating a campaign.
 
 This tab has 2 steps:
-1. show primary cards;
-2. show secondary cards for the specific primary card (after clicking on "Earn" button).
+1. feed with primary cards;
+2. feed with secondary cards for the specific primary card (after clicking on "Earn" button).
 
 The criteria for booking a campaign are specified by the sponsor when creating it.
 
