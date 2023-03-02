@@ -10,19 +10,7 @@ This tab has 2 steps:
 The criteria for booking a campaign are specified by the sponsor when creating it.
 
 ## Feed
-The global feed consists of the primary cards list.
-The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wiki/Primary-card) are displayed with all the necessary information: 
-* avatar;
-* name;
-* parent;
-* rating;
-* object type; 
-* price;
-* tags;
-* address; 
-* title or description;
-* the button "Earn {price} {currency}" \ "Earn up to {price} {currency}";
-* heart (If object book or product type).
+The global feed consists of the [primary cards](https://github.com/Waiviogit/waivio/wiki/Primary-card) list.
 
 ***
 ![image](https://user-images.githubusercontent.com/67378322/222443298-2fa24af8-db26-4907-97a0-a147a51543fa.png)
@@ -55,9 +43,6 @@ Default sort - Default.
 
 * Proximity - closest in distance to the user (from nearest to farthest).
 
-The presence of a search by area and a map with marks of the location of the campaign (which is indicated on the object page - Map).
-
-![2021-11-04_11-09](https://user-images.githubusercontent.com/67378322/140287275-8ee4cd21-5ef2-4888-bca0-ccc2845f5ea6.png)
 
 ## Filters
 
