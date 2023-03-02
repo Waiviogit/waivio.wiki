@@ -1,5 +1,9 @@
-https://github.com/Waiviogit/waivio/issues/3428
-All campaigns that have been created are shown, regardless of the possibility for a given user to reserve. This tab has 2 steps:
+## General information
+
+**Global** - the page displays all campaigns that are listed in the global category. They are not tied to a location.
+A campaign's belonging to a global is specified when creating a campaign.
+
+This tab has 2 steps:
 1. show primary cards;
 2. show secondary cards for the specific primary card (after clicking on "Earn" button).
 
@@ -8,7 +12,6 @@ The criteria for booking a campaign are specified by the sponsor when creating i
 The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wiki/Primary-card) are displayed with all the necessary information: 
 * avatar;
 * name;
-* weight;
 * parent;
 * rating;
 * object type; 
@@ -16,10 +19,11 @@ The cards of [primary objects (details)](https://github.com/Waiviogit/waivio/wik
 * tags;
 * address; 
 * title or description;
-* the button "Earn {price} {currency}" \ "Earn up to {price} {currency}".
+* the button "Earn {price} {currency}" \ "Earn up to {price} {currency}";
+* heart (If object book or product type).
 
 ***
-![2021-11-04_11-01](https://user-images.githubusercontent.com/67378322/140286169-98b9f8d5-4878-4693-ad61-75583875c686.png)
+![image](https://user-images.githubusercontent.com/67378322/222443298-2fa24af8-db26-4907-97a0-a147a51543fa.png)
 
 ***
 Breadcrumbs (path, step 2 with secondary cards) + Sorted by:
@@ -42,11 +46,13 @@ The presence of a search by area and a map with marks of the location of the cam
 
 Filters availability:
 
-* Rewards for: reviews - filter by review type
+* Eligibility: show all rewards - by default inactive, and mean that by default user can see only campaigns that he can execute. If the user clicks on the show all rewards checkbox, he will see all campaigns.
 
-* Sponsors - by sponsor
+* Rewards for: reviews - filter by review type.
 
-![2021-03-15_16-41](https://user-images.githubusercontent.com/67378322/111171122-506ba380-85ad-11eb-9263-405aac4899f4.png)
+* Sponsors - by sponsor.
+
+![image](https://user-images.githubusercontent.com/67378322/222447073-26a4adad-0501-4858-95d7-d25abb7a500e.png)
 
 After clicking on "Earn (price) ..." all (available) [secondary objects (details)](https://github.com/Waiviogit/waivio/wiki/Secondary-card)  associated with the primary are opened, the delay of the central feed changes, at the top is displayed breadcrumbs (path).
 
