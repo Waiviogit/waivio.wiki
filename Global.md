@@ -10,7 +10,6 @@ This page has kind of 2 steps:
 The criteria for booking a campaign are specified by the sponsor when creating it.
 
 By default, after clicking Earn, Global tab is opened. 
-An unauthorized user can also see this page.
 
 ## Feed with primary cards
 The global feed consists of the [primary cards](https://github.com/Waiviogit/waivio/wiki/Primary-card) list.
@@ -70,3 +69,9 @@ Filters availability:
 After clicking on "Earn (price) ..." all (available) [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card)  associated with the primary are opened, is the 2nd step, at the top breadcrumbs (path) are displayed.
 
 ![image](https://user-images.githubusercontent.com/67378322/222453587-3524efcd-6a10-4b69-84e5-9f2c3f005cf5.png)
+
+## An unauthorized user
+
+An unauthorized user can also see this page with all eligibility filter.
+![image](https://user-images.githubusercontent.com/67378322/222661253-8e29c2f5-befc-4640-8397-7803d283e272.png)
+
