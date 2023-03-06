@@ -1,8 +1,7 @@
 https://github.com/Waiviogit/waivio/issues/3431
 The secondary object cards that the user has reserved are displayed.
 
-![2021-11-04_16-07](https://user-images.githubusercontent.com/67378322/140329751-b1c990ab-fbdd-4f5b-abe3-82ed3905e261.png)
-
+![image](https://user-images.githubusercontent.com/67378322/223233714-238a0520-84b6-428f-8637-56a0fe377ec1.png)
 Campaigns with the status: `active`, `onHold` are displayed.
 
 Sorting availability:
