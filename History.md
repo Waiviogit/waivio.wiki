@@ -39,4 +39,4 @@ The footer of the card changes to:
   * Open review;
   * Rejection note.
 
-![2021-03-18_17-40](https://user-images.githubusercontent.com/67378322/111654024-0aaf1500-8811-11eb-8788-0367805eec70.png)
+![image](https://user-images.githubusercontent.com/67378322/223232639-56e63e92-ee0e-4276-a74f-58d096a86ffd.png)
