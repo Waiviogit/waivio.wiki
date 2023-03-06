@@ -77,6 +77,7 @@ An unauthorized user can also see this page with all eligibility filter.
 
 ## Map
 Map depends on user location. Trying to show appropriate campaign for user location.
+Reward icons are displayed on the map.
 |||
 |--|--|
 |`TITLE`|Map|
@@ -86,4 +87,4 @@ Map depends on user location. Trying to show appropriate campaign for user locat
 |`FULL_SCREEN`|button to open map in full-screen mode|
 |`USER_LOCATION`|button to move the map approximately to the user's location|
 
-![image](https://user-images.githubusercontent.com/67378322/223225833-1ff71424-95cd-47fb-b469-8263816b0b23.png)
+![image](https://user-images.githubusercontent.com/67378322/223228008-c0926062-deb4-49ac-b980-a68695fdc1ae.png)
