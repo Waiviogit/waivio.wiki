@@ -21,7 +21,7 @@ The page "Manage" displays information about campaigns and user balance.
 |`REMAINING`| display the remainder of unreserved and uncompleted reviews. <br>Monthly / Reward = Remaining; - as soon as the company is established. <br>Remaining - (Reserved + Completed) = Remaining - when backing up and completing a recall.|
 |`NOTE_UNDER_TABLE`| "** Only pending campaigns can be edited"|
 
-|`CREATE NEW CAMPAIGN BUTTON`| go to the page for creating a new campaign|
+|`CREATE_NEW_CAMPAIGN_BUTTON`| go to the page for creating a new campaign|
 |------|--------|
 
 |`HISTORY`| all user campaigns|
