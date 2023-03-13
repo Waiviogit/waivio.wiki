@@ -1,6 +1,6 @@
 The page "Manage" displays information about campaigns and user balance.
 
-|`ACCOUNT BALANCE`|the table displays information about the balance|
+|`ACCOUNT_BALANCE`|the table displays information about the balance|
 |-----|-----|
 |`TITLE`| "Account balance (WAIV)"|
 |`BALANCE`| the total balance of the user in Manage is displayed|
