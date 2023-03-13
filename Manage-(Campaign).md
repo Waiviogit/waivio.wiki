@@ -7,7 +7,7 @@ The page "Manage" displays information about campaigns and user balance.
 |`PAYABLE`| the payment amount for completed campaigns is displayed|
 |`RESERVED`| the payment amount for the reserved review is displayed|
 |`REMAINING`| the balance of the balance is displayed (Balance - Payables - Reserved = Remaining)|
-|`NOTE UNDER TABLE`| "* All campaigns will be suspended if accounts payable exceed 30 days"|
+|`NOTE_UNDER_TABLE`| "* All campaigns will be suspended if accounts payable exceed 30 days"|
 
 |`CAMPAIGN`|table with active and pending campaigns|
 |-----|-----|
@@ -19,7 +19,7 @@ The page "Manage" displays information about campaigns and user balance.
 |`BUDGET_TARGET`| campaign costs: <ul><li>Monthly ({userCurrency}) - total campaign budget</li><li>Reward ({userCurrency}) - amount for 1 review</li></ul>|
 |`CURRENT_MONTH`| results of the current month:<ul><li>Reserved - the number of only reserved reviews at the moment should be displayed</li><li>Completed - the number of completed reviews should be displayed</li>The numbers are clickable, and up-to-date information is displayed on how many are reserved and how many campaigns have been completed. After clicking, the reservation tab opens with the required campaign filtered and the corresponding status</ul>|
 |`REMAINING`| display the remainder of unreserved and uncompleted reviews. <br>Monthly / Reward = Remaining; - as soon as the company is established. <br>Remaining - (Reserved + Completed) = Remaining - when backing up and completing a recall.|
-|`NOTE UNDER TABLE`| "** Only pending campaigns can be edited"|
+|`NOTE_UNDER_TABLE`| "** Only pending campaigns can be edited"|
 
 |`CREATE NEW CAMPAIGN BUTTON`| go to the page for creating a new campaign|
 |------|--------|
