@@ -12,7 +12,6 @@ Filters:
 * Over 20 WAIV - the sponsor's mortgage in front of the recipient is more than 20 WAIV.
 
 
-After clicking on the arrow. The table opens.
 
 
 |`TITLE`| the amount to be paid for all completed campaigns of this sponsor. Look like this "Total: {sum} WAIV (${sum})". |
@@ -27,6 +26,8 @@ After clicking on the arrow. The table opens.
 |`ARROW`| after clicking, there is a transition to the payment history between the sponsor user and the executor user (open table)|
 |`PAY`| the button "Pay {sum} WAIV to open a modal window for a transaction |
 |`DAYS`|show the number of days to each line, from the date of the first unpaid review. Up to 21 days is displayed - in black, more - in orange|
+
+After clicking on the arrow. The table opens.
 
 
 |TABLE| table where history of actions and transfers between sponsor and selected user is displayed, in chronological order|
