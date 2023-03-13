@@ -11,15 +11,9 @@ Filters:
 * Over 30 days - the sponsor's congestion in front of the recipient is more than 30 days;
 * Over 20 WAIV - the sponsor's mortgage in front of the recipient is more than 20 WAIV.
 
-![image](https://user-images.githubusercontent.com/67378322/224719513-660e6994-4160-4e4a-9e29-c7319a9495ad.png)
 
-After clicking on the arrow
+After clicking on the arrow. The table opens.
 
-![image](https://user-images.githubusercontent.com/67378322/224719634-92adb3e1-5558-48cf-be1b-7fb4e0023ef7.png)
-
-The table opens
-
-![image](https://user-images.githubusercontent.com/67378322/224719751-9498b9a3-81ed-4dee-a56f-2524bcf0f9f4.png)
 
 |`TITLE`| the amount to be paid for all completed campaigns of this sponsor. Look like this "Total: {sum} WAIV (${sum})". |
 |---|---|
@@ -58,6 +52,12 @@ The table opens
 |`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
 |`SUBMIT`|redirect to HiveSigner|
 |`CANCEL`|close modal window, cancel action.|
+
+![image](https://user-images.githubusercontent.com/67378322/224719513-660e6994-4160-4e4a-9e29-c7319a9495ad.png)
+
+![image](https://user-images.githubusercontent.com/67378322/224719634-92adb3e1-5558-48cf-be1b-7fb4e0023ef7.png)
+
+![image](https://user-images.githubusercontent.com/67378322/224719751-9498b9a3-81ed-4dee-a56f-2524bcf0f9f4.png)
 
 ![image](https://user-images.githubusercontent.com/67378322/224724669-a873c220-5da0-4e5d-810c-a0eab0031ad4.png)
 
