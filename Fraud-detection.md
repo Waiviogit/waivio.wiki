@@ -34,4 +34,4 @@ At the moment, the check is carried out as follows:
 |`CARD`| [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card) with status "Completed" are displayed|
 |`CODES`|codes with the reason for suspicion of fraud are displayed, under the comment field|
 
-![2021-11-08_11-33](https://user-images.githubusercontent.com/67378322/140717818-f04291fc-5974-480d-9bd9-5727cc11c700.png)
+![image](https://user-images.githubusercontent.com/67378322/224935974-59400359-a848-4086-8ca8-b70b0539b69e.png)
