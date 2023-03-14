@@ -24,8 +24,10 @@ At the top of the page there is a navbar with three tabs.
 |`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
 
+The list show not only those blocked by the user himself, but also those blocked by those whom this user trusts (References subscription).
+References account name shows instead of button Delete.
 
-![2021-11-08_11-43](https://user-images.githubusercontent.com/67378322/140719564-effb99e4-e0be-4dcb-91f2-04f3a8e6c96b.png)
+![image](https://user-images.githubusercontent.com/67378322/224950515-96425bed-85e4-4aa1-90c0-92b71c1c0d7e.png)
 
 # References
 ||User search block|
@@ -43,7 +45,7 @@ At the top of the page there is a navbar with three tabs.
 |`EMPTY MESSAGE`|if the list is empty, the message "Your list is empty" is displayed|
 |`USER CARD`| The card has: <ul><li> waivio name - username on waivio, unique name</li><li>avatar</li><li>expertise - user expertise on the site</li><li>delete button - button to remove a user from the blacklist</li></ul>|
 
-![2021-11-08_11-43_1](https://user-images.githubusercontent.com/67378322/140719566-4fcc49af-a040-4534-8311-ec888fbca1fb.png)
+![image](https://user-images.githubusercontent.com/67378322/224950782-459e28d1-d365-4909-80fe-5b36e213e1dc.png)
 
 
 # Whitelist
@@ -64,7 +66,7 @@ At the top of the page there is a navbar with three tabs.
 
 <br> * Several users can be added to the lists at once
 
-![2021-11-08_11-44](https://user-images.githubusercontent.com/67378322/140719567-5a593fcd-6c78-4e3c-8288-64fd021f9f7b.png)
+![image](https://user-images.githubusercontent.com/67378322/224950841-08510b38-bf95-4ba0-82a2-1d8e3402a305.png)
 
 # Global blacklist
 If user from this list muted users or hides posts, so there are will be hidden from all sites and waivio.
