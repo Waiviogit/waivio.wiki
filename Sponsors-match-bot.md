@@ -6,7 +6,7 @@ For example the user has posted a review that is eligible to receive a direct re
 
 In order for the sponsor to add a match bot to the campaign. The Match bot should in turn add a sponsor. To do this, in the "Match bot" tab, click on the "Add sponsor" button.
 
-![2021-09-17_09-29](https://user-images.githubusercontent.com/67378322/133735116-92fc110f-a4b0-4d8b-a17e-69324b40ebe6.png)
+![image](https://user-images.githubusercontent.com/67378322/224961310-a3ab6c86-e75c-4c18-b8ee-7cb453d19d91.png)
 
 In the modal window, you need to fill in the fields:
 * choose a sponsor;
@@ -22,14 +22,11 @@ And click "Add sponsor" with further confirmation of the action in the modal win
 
 After refreshing the page, the sponsor is added to the bot's match list. And the sponsor can add a match bot to their campaigns.
 
-![2021-02-23_11-10](https://user-images.githubusercontent.com/67378322/108822554-e8d2c180-75c7-11eb-82a0-49edf7dca8a6.png)
 
 Additional functionality:
 * deactivation of the sponsor: after clicking on the checkbox in the "Active" column
 
-![2021-02-23_11-14](https://user-images.githubusercontent.com/67378322/108822867-5c74ce80-75c8-11eb-910d-1b51f2172e53.png)
-
-and confirmation of the action in the "Confirm rule inactivation" modal window
+And confirmation of the action in the "Confirm rule inactivation" modal window
 
 ![2021-02-23_11-15](https://user-images.githubusercontent.com/67378322/108823015-8cbc6d00-75c8-11eb-8629-4a327032d615.png)
 
