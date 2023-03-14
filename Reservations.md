@@ -37,6 +37,8 @@ The footer of the card changes to:
 * Open review;
 * Rejection note;
 * Reject review;
-* Reinstate reward.
+* Reinstate reward;
+* Mute user;
+* Hide post.
 
-![2021-04-06_10-54](https://user-images.githubusercontent.com/67378322/113677715-8e4c7b00-96c6-11eb-9e28-adaecf851559.png)
+![image](https://user-images.githubusercontent.com/67378322/224930185-545aec16-8cfc-47a5-8d56-a486ec8d3e14.png)
