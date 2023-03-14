@@ -31,7 +31,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`CHECKBOX`|"Active" checkbox for activating and deactivating authors for which the bot will like|
 |`AUTHOR`|"Author" the name of the author who will receive likes|
 |`UPVOTE`|"Upvote" the strength of bot's like|
-|`MANA`|"Min VP" minimum mana value the bot will like|
+|`MANA`|"Min VP" minimum mana value the bot will like and according to what currency|
 |`ACTION`|"Action" column include "Edit" link for opening a modal window for editing a rule|
 |`DATE`|"Expiry date:" the date until which the likes will be put. If no date has been selected, "termless" is displayed|
 |`NOTES`|"Notes" comments|
@@ -47,7 +47,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
 |`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -65,7 +65,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
 |`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - HIVE |
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -109,11 +109,11 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 2. An author writes a post
 3. User's like has appeared in the post automatically after 5 minutes
 
-![2021-11-09_11-17](https://user-images.githubusercontent.com/67378322/140896857-6dccc920-1425-4ca8-aca2-2caf8bad0482.png)
+![image](https://user-images.githubusercontent.com/67378322/224953821-5235ad25-f3f1-4e9f-a299-6fcb4d83b80e.png)
 
-![2021-11-09_11-17_1](https://user-images.githubusercontent.com/67378322/140896862-5bfe3c15-58eb-4b5e-9974-e70eadd2ec9b.png)
+![image](https://user-images.githubusercontent.com/67378322/224953907-d4455886-9afb-4f78-900e-53f468c64b76.png)
 
-![2021-11-09_11-18](https://user-images.githubusercontent.com/67378322/140896863-d541de7a-b240-4477-902d-4150356bc574.png)
+![image](https://user-images.githubusercontent.com/67378322/224953991-76b6a0b2-3ff9-4358-ac32-33d9febd80d3.png)
 
 ![2021-09-17_09-17_1](https://user-images.githubusercontent.com/67378322/133733896-adc20d8b-a706-4964-8b4b-7c063ecc0182.png)
 
