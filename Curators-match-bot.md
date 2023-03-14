@@ -45,7 +45,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`DISLIKE`|"Match downvotes" checkbox, which means that the bot will repeat dislikes |
 |`COMMENTS_LIKE`|"Match votes on comments" a checkbox that means that the bot will repeat likes on comments|
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE. HIVE OR WAIV - means if one is less than the specified percentage, then the bot stops liking |
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV. HIVE OR WAIV - means if one is less than the specified percentage, then the bot stops liking |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting.|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -62,7 +62,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`RATIO`|"Vote ratio (1%-10 000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote|
 |`RATIO_NOTE`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.
 |`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - HIVE |
+|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
 |`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
 |`DATE`|"Expiry date:" the date until which the likes will be put|
@@ -98,11 +98,13 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 * after update a rule, a notification of success appears ("Curator was successfully updated"), and the author appears in the list without reloading the page;
 * immediately after adding an author, the checkbox is active, the rule is activated.
 
-![2021-11-09_11-42](https://user-images.githubusercontent.com/67378322/140900451-34045211-93f4-4f5b-a7d3-a486e6488682.png)
+![image](https://user-images.githubusercontent.com/67378322/224958970-da703e52-f5e9-4158-9ca8-31f088d64114.png)
 
-![2021-11-09_11-42_1](https://user-images.githubusercontent.com/67378322/140900455-68e4a98e-f7ed-413e-9f87-f364a8e0fd14.png)
+![image](https://user-images.githubusercontent.com/67378322/224959070-3cb07bb3-3fdb-4d1e-8e6c-e8a9803c0c40.png)
 
-![2021-11-09_11-42_2](https://user-images.githubusercontent.com/67378322/140900458-b9ba87dd-1632-4060-8723-a7f0fdb47a5a.png)
+
+![image](https://user-images.githubusercontent.com/67378322/224959186-d9b30e65-5622-49a1-9c31-96b06081a8f0.png)
+
 
 ![2021-09-17_09-24_1](https://user-images.githubusercontent.com/67378322/133734698-a6b12efa-df10-447c-bbbe-4b9bd00b5af6.png)
 
