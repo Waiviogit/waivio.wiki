@@ -27,7 +27,7 @@ The footer of the card changes to:
 * Expired;
 * Rejected.
 
-- `THREE POINT` - the options for the following actions depend on the campaign status:
+- `THREE_POINT` - the options for the following actions depend on the campaign status:
 
 * View reservation;
 * Release reservation;
