@@ -4,12 +4,12 @@
 | [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
 | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) |
 | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) |
-| [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivables) |
+| [Receivable](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivable) |
 | [History](https://github.com/Waiviogit/waivio/wiki/History) | [History](https://github.com/Waiviogit/waivio/wiki/History) |
 | **Campaigns:** _____________| _______________________|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-(Campaign)) |
-| [Payables](https://github.com/Waiviogit/waivio/wiki/Payables) |
+| [Payable](https://github.com/Waiviogit/waivio/wiki/Payable) |
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
 | [Reservation](https://github.com/Waiviogit/waivio/wiki/Reservations) |
 | [Messages](https://github.com/Waiviogit/waivio/wiki/Messages) |
