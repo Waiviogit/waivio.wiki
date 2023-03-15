@@ -1,10 +1,10 @@
 | Hive-user | Guest-user | 
 |-----------|---------|
 | **Rewards:**_______________ | _______________________|
-| [All](https://github.com/Waiviogit/waivio/wiki/All) | [All](https://github.com/Waiviogit/waivio/wiki/All)  |
-| [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) | [Eligible](https://github.com/Waiviogit/waivio/wiki/Eligible) |
+| [Global](https://github.com/Waiviogit/waivio/wiki/Global) | [Global](https://github.com/Waiviogit/waivio/wiki/Global)  |
+| [Local](https://github.com/Waiviogit/waivio/wiki/Local) | [Local](https://github.com/Waiviogit/waivio/wiki/Local) |
 | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) | [Reserved](https://github.com/Waiviogit/waivio/wiki/Reserved) |
-| [Receivable](https://github.com/Waiviogit/waivio/wiki/Receivables) | [Receivables](https://github.com/Waiviogit/waivio/wiki/Receivable) |
+| [Receivable](https://github.com/Waiviogit/waivio/wiki/Receivable) | [Receivable](https://github.com/Waiviogit/waivio/wiki/Receivable) |
 | [History](https://github.com/Waiviogit/waivio/wiki/History) | [History](https://github.com/Waiviogit/waivio/wiki/History) |
 | **Campaigns:** _____________| _______________________|
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-(Campaign)) | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports) |
@@ -34,14 +34,13 @@ After clicking on the "+" - the list expands.
 
 When an item is selected, the text is highlighted in orange.
 
-An unauthorized user only sees All tab
+An unauthorized user only sees Global and Local tabs.
 
-![2020-09-25_11-13](https://user-images.githubusercontent.com/67378322/111152074-feb91e00-8598-11eb-8966-d31772f072c0.png)
+![image](https://user-images.githubusercontent.com/67378322/225235263-7634f51a-99b9-43f1-aea3-9fe036101e60.png)
 
-"All", "Eligible", "Reserved" tabs are opened on the basis of priority. So after clicking on the Rewards tab, it opens:
-- Reserved - if there is a reservation
-- Eligible - if there is no reservation, but there are available campaigns for reservation
-- All - if there are no reservations, and if there are no campaigns available for reservation
+"Global" / "Local", "Reserved" tabs are opened on the basis of priority. So after clicking on the Rewards tab, it opens:
+- Reserved - if there is a reservation;
+- Global - if there is no reservation.
 
 ***
 ## Additional documents:
