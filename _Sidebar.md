@@ -8,7 +8,7 @@
 * [My feed](https://github.com/Waiviogit/waivio/wiki/My-feed)
 * [Post](https://github.com/Waiviogit/waivio/wiki/Post)
 * [Notification](https://github.com/Waiviogit/waivio/wiki/Notification)
-* [Rewards](https://github.com/Waiviogit/waivio/wiki/Rewards)
+* [Earn (Rewards)](https://github.com/Waiviogit/waivio/wiki/Earn-(Rewards))
 * [Rewards. Presentation](https://github.com/Waiviogit/waivio/wiki/Rewards.-Presentation)
 * [Discover](https://github.com/Waiviogit/waivio/wiki/Discover)
 * [Tools](https://github.com/Waiviogit/waivio/wiki/Tools)
