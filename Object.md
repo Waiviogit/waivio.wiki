@@ -113,10 +113,11 @@ Object - it is a special construction, as tag but with different types
 - Object card is displayed in editor 
 - Object name is displayed in content field
 - Notification about success "Object has been created and saved to HIVE blockchain, in a few minutes it will be available in search." 
+- After creating an object, automatic updates are added to the object. For a restaurant, it's 9: tag categories - Good For, Feature, Cuisine; ratings - Food, Ambience, Value, Service; gallery album - Photos; (+ album Related - in this album, pictures are pulled from posts where there is this object)
 
-![2021-09-23_14-10](https://user-images.githubusercontent.com/67378322/134497596-2ef798e8-fc15-4e72-921e-299b6915eb78.png)
+![image](https://user-images.githubusercontent.com/67378322/225897889-6923e1d1-9f6d-4562-929e-e0d718f1e7b1.png)
 
-- after creating an object, automatic updates are added to the object. For a restaurant, it's 9: tag categories - Good For, Feature, Cuisine; ratings - Food, Ambience, Value, Service; gallery album - Photos; (+ album Related - in this album, pictures are pulled from posts where there is this object)
+
 
 
 
