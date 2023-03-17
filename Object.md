@@ -95,6 +95,7 @@ Object - it is a special construction, as tag but with different types
 |`TITLE`|Create new object|
 |`CLOSE`|button to close window|
 |`NAME`|input field for object name. Placeholder "Object name"|
+|`NAME_STYLE`|selecte the object name style. Options: <ul><li>Sentence case.</li><li>lowercase</li><li>UPPERCASE</li><li>Capitalize Each Word</li><li>tOGGLE cASE</li></ul>|
 |`LANG`|dropdown for selecting [language](https://github.com/Waiviogit/waivio/wiki/Languages). By default, English|
 |`TYPE`|dropdown for selection [object type](https://github.com/Waiviogit/waivio/wiki/Object#object-types)|
 |`LIKE`|checkbox with user-like, by default active. Without like, you can create an object. If the checkbox is inactive, an error under the checkbox appears "You need to like these updates to take effect"|
@@ -105,7 +106,7 @@ Object - it is a special construction, as tag but with different types
 |`NOTE`|Stay informed about object updates submitted by other users|
 |`CONFIRM`|button to confirm action, and create an object|
 
-![2021-09-23_13-55](https://user-images.githubusercontent.com/67378322/134495421-4b35cb0b-8982-4894-9741-2c3cf5d13506.png)
+![image](https://user-images.githubusercontent.com/67378322/225896322-c702ec6b-79a5-4f3a-bd11-f5fa2d381c1f.png)
 
 
 ## After an object was created 
