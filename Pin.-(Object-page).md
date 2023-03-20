@@ -23,5 +23,17 @@ User should add author and post permlink manually.
 
 ![image](https://user-images.githubusercontent.com/67378322/226326706-d5eabfc0-b658-4cdb-bba0-6813fbd83126.png)
 
+### Update is created
+After creating an update, the desired post will be displayed at the top of the object feed with the "Pinned" mark.
 
+![image](https://user-images.githubusercontent.com/67378322/226328816-1f5b9c30-cc2f-4bc6-8040-865f2140cdb2.png)
+
+### Pin update has already existed for the post
+
+There can only be one update with pin per post. It turns out that one user creates, others can do Approve / Reject.
+After clicking, on Pin in this post, the user will be redirected to Update tab with only the necessary update.
+
+![image](https://user-images.githubusercontent.com/67378322/226329913-410c8521-366e-4115-b9ac-4b14691ee02d.png)
+
+![image](https://user-images.githubusercontent.com/67378322/226330347-a17df7c6-1e63-41e6-a52f-b8226297a60a.png)
 
