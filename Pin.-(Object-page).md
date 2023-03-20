@@ -24,7 +24,7 @@ User should add author and post permlink manually.
 ![image](https://user-images.githubusercontent.com/67378322/226326706-d5eabfc0-b658-4cdb-bba0-6813fbd83126.png)
 
 ### Update is created
-After creating an update, the desired post will be displayed at the top of the object feed with the "Pinned" mark.
+After creating an update, the desired post will be displayed at the top of the object feed with the "Pinned" mark. And feed is refreshed.
 
 ![image](https://user-images.githubusercontent.com/67378322/226328816-1f5b9c30-cc2f-4bc6-8040-865f2140cdb2.png)
 
