@@ -163,7 +163,10 @@ A place to display all images and albums associated with the object.
 |`FIELD`|field to enter album name|
 |`CREATE`|"Create" button to create an album|
 
-![2021-09-27_13-51_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134895229-c57b3815-65a9-466c-8636-9819388a14e1.png)
+![image](https://user-images.githubusercontent.com/67378322/226545811-3b205ba2-f7df-4bcf-b227-797b715c5c26.png)
+
+![image](https://user-images.githubusercontent.com/67378322/226546357-c2eacba2-6fd7-45dc-8267-d90cbf5b7656.png)
+
 
 
 ## Updates
