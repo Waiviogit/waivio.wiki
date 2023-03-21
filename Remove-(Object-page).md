@@ -1,6 +1,6 @@
 **Remove** - update field that removes a post from the object feed.
 
-Remove post from:
+Remove post:
 - post: Reviews object tab -> a post -> three dots menu.
 Author and post permlink will be pulled up from the post and blocked in modal window.
 
