@@ -114,7 +114,7 @@ Quick summary:
 Pay attention to fields: 
 - `categories`, `imageURLs` - because different items should be separated by ";".
 - `features` - format for recording: `key: Feature Name; value: Feature description*`, key from value must be separated by ";", each feature must be separated by "*".
-- `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each feature must be separated by "*".
+- `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each line must be separated by "*".
 
 
 |Field Name|Example Value| Description|
@@ -133,12 +133,15 @@ Pay attention to fields:
 |`imageURLs`|![image](https://user-images.githubusercontent.com/67378322/213688134-025d1cb3-586b-4f56-ac73-57e06c7a6037.png)|A list of image URLs for this product. <br>**Each url must be separated by ";"**. <br>There is no need to put a ";" after the last url.<br>Field type: array|
 |`isbn`|![image](https://user-images.githubusercontent.com/67378322/213688417-564fbbf0-81ba-4224-8eb5-74029c42d524.png)|The ISBN code for this product.<br> Field type: string|
 |`manufacturer`|![image](https://user-images.githubusercontent.com/67378322/213689483-23048ad7-e6e3-4e29-b52d-a14ec8120524.png)|The manufacturer of this product.<br>Field type: string|
-|`merchants`|![image](https://user-images.githubusercontent.com/67378322/213690285-bed19ae0-2113-498b-8c6e-9fb1ef322bd3.png)|The merchant of this product.<br> **Mandatory prefix to the beginning of the description "name: ".** <br>_(*This is related to the field type, the prefix will not be displayed<br> in the final result of the exported description.)_  <br><br>Field type: nested|
+|`manufacturerLink`|![image](https://user-images.githubusercontent.com/67378322/227883969-dd3ae260-b21d-49a9-9634-3a6bd5291b3c.png)|The permlink to existing business object. <br>Field type: string <br><br> Permlink is a unique object identifier. Can be seen in the link. ![image](https://user-images.githubusercontent.com/67378322/227524389-5bd49279-c2ab-41c6-baf4-608422bf73bc.png)|
+|`merchants`|![image](https://user-images.githubusercontent.com/67378322/213690285-bed19ae0-2113-498b-8c6e-9fb1ef322bd3.png)|The merchant name of this product.<br>Field type: nested|
+|`merchantLink`|![image](https://user-images.githubusercontent.com/67378322/227884606-16efd030-6237-4e0a-9c1d-1ca035b5fa4f.png)|The permlink to existing business object. <br>Field type: string <br><br> Permlink is a unique object identifier. Can be seen in the link. ![image](https://user-images.githubusercontent.com/67378322/227524389-5bd49279-c2ab-41c6-baf4-608422bf73bc.png)|
 |`mostRecentPriceAmount`|![image](https://user-images.githubusercontent.com/67378322/213690578-75792aca-7c51-4e3d-93bb-42f021a90491.png)|The product's most recent price amount scraped.<br>Field type: float|
 |`mostRecentPriceCurrency`|![image](https://user-images.githubusercontent.com/67378322/213690782-7a39c41b-90a6-4fb7-bdee-239199f1d7a7.png)|The currency listed for mostRecentPriceAmount.<br>Field type: string|
 |`name`|![image](https://user-images.githubusercontent.com/67378322/213691101-ef1f8af4-9369-4116-ae56-162cd893873d.png)|The product's name.<br>Field type: string|
 |`primaryImageURLs`|![image](https://user-images.githubusercontent.com/67378322/213691524-e2763ea2-e420-40db-86cb-34c78668f897.png)|The product's avatar. <br>Field type: array|
-|`sizes`|![image](https://user-images.githubusercontent.com/67378322/213691894-25b9c129-995a-42e5-86e2-6727e437dc06.png)|A list of sizes available for this product. <br>That will be options with "size" category name. <br>**Each size must be separated by ";"**. <br>There is no need to put a ";" after the last size.<br>Field type: array|
+|`sizes`|![image](https://user-images.githubusercontent.com/67378322/227885034-dce3afaf-5454-4d08-ba29-f04d3d2879cc.png)|A list of sizes available for this product. <br>That will be option with "Size" category name.<br>**Only one size option can be added**.<br>Field type: array|
+|`waivio_tags`|![image](https://user-images.githubusercontent.com/67378322/227885818-ef5e2c8c-7e48-4e09-b33d-11a7bd218357.png)|A list of tags with tag category associated with this product. Format for recording tags: <br>`key: Category Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 |`weight`|![image](https://user-images.githubusercontent.com/67378322/213692045-3769070e-fe2a-4f9c-83f8-34cd71bec987.png)|The weight of the product. Units included.<br>Field type: string|
 |`emails`|![image](https://user-images.githubusercontent.com/67378322/213692427-fb1cc686-d162-468f-a40a-5aabe171677e.png)|The email of the restaurant. <br> **Only for restaurant type** <br>Field type: string|
 |`latitude`|![image](https://user-images.githubusercontent.com/67378322/213692840-582c2758-8c20-4ed1-b79c-56f2b9649a3e.png)|The latitude of the restaurant map coordinate. In order to add map update.<br> **Only for restaurant type** <br>Field type: float|
