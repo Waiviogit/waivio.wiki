@@ -1,4 +1,3 @@
-```
 // Includes functions for exporting active sheet or all sheets as JSON object (also Python object syntax compatible).
 // Tweak the makePrettyJSON_ function to customize what kind of JSON to export.
 
@@ -202,31 +201,36 @@ function getColumnsData_(sheet, range, rowHeadersColumnIndex) {
 Indexes (j) - fields name:
 0 - asins
 1 - brand
-2 - categories
-3 - colors 
-4 - dateAdded
-5 - dateUpdated
-6 - descriptions
-7 - dimension
-8 - features
-9 - imageURLs 
-10 - isbn
-11 - manufacturer
-12 - merchants
-13 - mostRecentPriceAmount
-14 - mostRecentPriceCurrency
-15 - name
-16 - primaryImageURLs
-17 - sizes
-18 - weight 
-19 - emails
-20 - latitude (only for restaurant)
-21 - longitude (only for restaurant)
-22 - address
-23 - city
-24 - province
-25 - postalCode
-26 - country
+2 - brandLink
+3 - categories
+4 - colors
+5 - dateAdded
+6 - dateUpdated
+7 - descriptions
+8 - dimension
+9 - features
+10 - groupId
+11 - imageURLs
+12 - isbn
+13 - manufacturer
+14 - manufacturerLink
+15 - merchants
+16 - merchantLink
+17 - mostRecentPriceAmount
+18 - mostRecentPriceCurrency
+19 - name
+20 - primaryImageURLs
+21 - sizes
+22 - waivio_tags
+23 - weight
+24 - emails
+25 - latitude (only for restaurant)
+26 - longitude (only for restaurant)
+27 - address (only for restaurant)
+28 - city (only for restaurant)
+29 - province (only for restaurant)
+30 - postalCode (only for restaurant)
+31 - country (only for restaurant)
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -241,40 +245,49 @@ function getObjects_(data, keys) {
       } else if (
         j === 0 ||
         j === 1 ||
-        j === 4 ||
+        j === 2 ||
         j === 5 ||
-        j === 7 ||
+        j === 6 ||
+        j === 8 ||
         j === 10 ||
-        j === 11 ||
+        j === 12 ||
         j === 13 ||
         j === 14 ||
-        j === 15 ||
+        j === 16 ||
+        j === 17 ||
         j === 18 ||
-        j === 20 ||
-        j === 21 ||
-        j === 22 ||
+        j === 19 ||
         j === 23 ||
-        j === 24 ||
         j === 25 ||
-        j === 26
+        j === 26 ||
+        j === 27 ||
+        j === 28 ||
+        j === 29 ||
+        j === 30 ||
+        j === 31
       ) {
         // string fields
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 2 || j === 9 || j === 16 || j === 17 || j === 3 || j === 19)
+        (j === 3 || j === 11 || j === 20 || j === 21 || j === 4 || j === 24)
       ) {
         // array fields
         object[keys[j]] = cellData
           .toString()
           .split(";")
           .map((item) => item.trim());
-      } else if (j === 8) {
+      } else if (j === 9) {
         var flagValueArray = true;
         object[keys[j]] = processString_(cellData, flagValueArray);
-      } else if (j === 6 || j === 12 || j === 21) {
+      } else if (j === 22) {
         object[keys[j]] = processString_(cellData);
-      } else {
+      } else if (j === 7) {
+        object[keys[j]] = [{value: cellData}];
+      } else if (j === 15) {
+        object[keys[j]] = [{name: cellData}];
+      } 
+      else {
         object[keys[j]] = [cellData];
       }
       hasData = true;
@@ -433,5 +446,3 @@ function arrayTranspose_(data) {
 
   return ret;
 }
-
-```
