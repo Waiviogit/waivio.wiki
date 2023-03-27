@@ -144,7 +144,9 @@ Pay attention to fields:
 |`waivio_tags`|![image](https://user-images.githubusercontent.com/67378322/227885818-ef5e2c8c-7e48-4e09-b33d-11a7bd218357.png)|A list of tags with tag categories associated with this product. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 |`weight`|![image](https://user-images.githubusercontent.com/67378322/213692045-3769070e-fe2a-4f9c-83f8-34cd71bec987.png)|The weight of the product. Units included.<br>Field type: string|
 
-____________-
+
+***
+
 
 ||Only for restaurant object type|
 |---|---|
