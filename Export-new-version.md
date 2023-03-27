@@ -148,8 +148,8 @@ Pay attention to fields:
 ***
 
 
-||Only for restaurant object type|
-|---|---|
+||Only for restaurant object type||
+|---|---|---|
 |`emails`|![image](https://user-images.githubusercontent.com/67378322/213692427-fb1cc686-d162-468f-a40a-5aabe171677e.png)|The email of the restaurant. <br> **Only for restaurant type** <br>Field type: string|
 |`latitude`|![image](https://user-images.githubusercontent.com/67378322/213692840-582c2758-8c20-4ed1-b79c-56f2b9649a3e.png)|The latitude of the restaurant map coordinate. In order to add map update.<br> **Only for restaurant type** <br>Field type: float|
 |`longitude`|![image](https://user-images.githubusercontent.com/67378322/213692885-ba10506d-348d-4b0b-b84e-60dfdb7ceda2.png)|The longitude of the restaurant map coordinate. In order to add map update. <br> **Only for restaurant type**<br>Field type: float|
