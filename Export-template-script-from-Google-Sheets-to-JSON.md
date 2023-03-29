@@ -209,29 +209,30 @@ Indexes (j) - fields name:
 6 - dateUpdated
 7 - descriptions
 8 - dimension
-9 - features
-10 - groupId
-11 - imageURLs
-12 - isbn
-13 - manufacturer
-14 - manufacturerLink
-15 - merchants
-16 - merchantLink
-17 - mostRecentPriceAmount
-18 - mostRecentPriceCurrency
-19 - name
-20 - primaryImageURLs
-21 - sizes
-22 - waivio_tags
-23 - weight
-24 - emails
-25 - latitude (only for restaurant)
-26 - longitude (only for restaurant)
-27 - address (only for restaurant)
-28 - city (only for restaurant)
-29 - province (only for restaurant)
-30 - postalCode (only for restaurant)
-31 - country (only for restaurant)
+  - dontFetchAmazonOptions 9
+9 - features 10
+10 - groupId 11
+11 - imageURLs 12
+12 - isbn 13
+13 - manufacturer 14
+14 - manufacturerLink 15
+15 - merchants 16
+16 - merchantLink 17
+17 - mostRecentPriceAmount 18
+18 - mostRecentPriceCurrency 19
+19 - name 20
+20 - primaryImageURLs 21
+21 - sizes 22
+22 - waivio_tags 23
+23 - weight 24
+24 - emails 25
+25 - latitude (only for restaurant) 26
+26 - longitude (only for restaurant) 27
+27 - address (only for restaurant) 28
+28 - city (only for restaurant) 29
+29 - province (only for restaurant) 30
+30 - postalCode (only for restaurant) 31
+31 - country (only for restaurant) 32
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -250,42 +251,43 @@ function getObjects_(data, keys) {
         j === 5 ||
         j === 6 ||
         j === 8 ||
-        j === 10 ||
-        j === 12 ||
+        j === 9 ||
+        j === 11 ||
         j === 13 ||
         j === 14 ||
-        j === 16 ||
+        j === 15 ||
         j === 17 ||
         j === 18 ||
         j === 19 ||
-        j === 23 ||
-        j === 25 ||
+        j === 20 ||
+        j === 24 ||
         j === 26 ||
         j === 27 ||
         j === 28 ||
         j === 29 ||
         j === 30 ||
-        j === 31
+        j === 31 ||
+        j === 32
       ) {
         // string fields
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 3 || j === 11 || j === 20 || j === 21 || j === 4 || j === 24)
+        (j === 3 || j === 12 || j === 21 || j === 22 || j === 4 || j === 25)
       ) {
         // array fields
         object[keys[j]] = cellData
           .toString()
           .split(";")
           .map((item) => item.trim());
-      } else if (j === 9) {
+      } else if (j === 10) {
         var flagValueArray = true;
         object[keys[j]] = processString_(cellData, flagValueArray);
-      } else if (j === 22) {
+      } else if (j === 23) {
         object[keys[j]] = processString_(cellData);
       } else if (j === 7) {
         object[keys[j]] = [{value: cellData}];
-      } else if (j === 15) {
+      } else if (j === 16) {
         object[keys[j]] = [{name: cellData}];
       } 
       else {
@@ -447,5 +449,4 @@ function arrayTranspose_(data) {
 
   return ret;
 }
-
 ```
