@@ -209,30 +209,30 @@ Indexes (j) - fields name:
 6 - dateUpdated
 7 - descriptions
 8 - dimension
-  - dontFetchAmazonOptions 9
-9 - features 10
-10 - groupId 11
-11 - imageURLs 12
-12 - isbn 13
-13 - manufacturer 14
-14 - manufacturerLink 15
-15 - merchants 16
-16 - merchantLink 17
-17 - mostRecentPriceAmount 18
-18 - mostRecentPriceCurrency 19
-19 - name 20
-20 - primaryImageURLs 21
-21 - sizes 22
-22 - waivio_tags 23
-23 - weight 24
-24 - emails 25
-25 - latitude (only for restaurant) 26
-26 - longitude (only for restaurant) 27
-27 - address (only for restaurant) 28
-28 - city (only for restaurant) 29
-29 - province (only for restaurant) 30
-30 - postalCode (only for restaurant) 31
-31 - country (only for restaurant) 32
+9 - dontFetchAmazonOptions
+10 - features
+11 - groupId
+12 - imageURLs
+13 - isbn
+14 - manufacturer
+15 - manufacturerLink
+16 - merchants
+17 - merchantLink
+18 - mostRecentPriceAmount
+19 - mostRecentPriceCurrency
+20 - name
+21 - primaryImageURLs 
+22 - sizes
+23 - waivio_tags
+24 - weight
+25 - emails
+26 - latitude (only for restaurant)
+27 - longitude (only for restaurant)
+28 - address (only for restaurant)
+29 - city (only for restaurant)
+30 - province (only for restaurant)
+31 - postalCode (only for restaurant)
+32 - country (only for restaurant)
  */
 function getObjects_(data, keys) {
   var objects = [];
