@@ -243,9 +243,11 @@ Also, you can choose in drop-down and click "Add" button
 Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW72KF_Q4Qmt8nvwOTY/edit?usp=sharing
 ## Restaurant
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -253,6 +255,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -269,9 +272,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -281,6 +286,7 @@ SETTINGS
 
 ## Dish / Drink
 * Parent
+
 ABOUT
 * Name
 * Description
@@ -289,9 +295,11 @@ ABOUT
 * Tag
 * Gallery item
 * Price
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -303,6 +311,7 @@ SETTINGS
 FEED
 * Pin
 * Remove
+
 SETTING
 * Avatar
 * Status
@@ -310,14 +319,17 @@ SETTING
 
 ## Product
 * Parent
+
 NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -325,6 +337,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -340,9 +353,11 @@ ABOUT
 * Features
 * Product ID
 * Group ID
+
 FEED
 * Pin
 * Remove
+
 SETTING
 * Avatar
 * Title
@@ -352,6 +367,7 @@ SETTING
 
 ## List
 * Parent
+
 ABOUT
 * Name
 * Description
@@ -359,11 +375,14 @@ ABOUT
 * Tag
 * Gallery item
 * Website
+
 LIST
 * Menu sorting
+
 FEED
 * Pin
 * Remove
+
 SETTING
 * Avatar
 * Title
@@ -374,6 +393,7 @@ SETTING
 ## Page
 * Content (Field where user writes a content)
 * Parent
+
 ABOUT
 * Name
 * Description
@@ -381,9 +401,11 @@ ABOUT
 * Tag
 * Gallery item
 * Website
+
 FEED
 * Pin
 * Remove
+
 SETTING
 * Avatar
 * Title
@@ -393,9 +415,11 @@ SETTING
 
 ## Crypto
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -403,6 +427,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -411,9 +436,11 @@ ABOUT
 * Gallery item
 * Website
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTING
 * Avatar
 * Title
@@ -423,14 +450,17 @@ SETTING
 
 ## Service
 * Parent
+
 NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -438,6 +468,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -450,9 +481,11 @@ ABOUT
 * Social links
 * Product ID
 * Group ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -463,9 +496,11 @@ SETTINGS
 
 ## Person
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -473,6 +508,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -488,9 +524,11 @@ ABOUT
 * Email
 * Social links
 * Product ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -500,9 +538,11 @@ SETTINGS
 
 ## Business
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -510,6 +550,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -526,9 +567,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -538,9 +581,11 @@ SETTINGS
 
 ## Place
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -548,6 +593,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -564,9 +610,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -576,9 +624,11 @@ SETTINGS
 
 ## Indices
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -586,6 +636,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -602,9 +653,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -614,9 +667,11 @@ SETTINGS
 
 ## Commodity
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -624,6 +679,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -639,9 +695,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -651,9 +709,11 @@ SETTINGS
 
 ## Currency
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -661,6 +721,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -676,9 +737,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -688,9 +751,11 @@ SETTINGS
 
 ## Stocks
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -698,6 +763,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -713,9 +779,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -725,9 +793,11 @@ SETTINGS
 
 ## App
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -735,6 +805,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -750,9 +821,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -762,9 +835,11 @@ SETTINGS
 
 ## Currencies
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -772,6 +847,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -787,9 +863,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -799,9 +877,11 @@ SETTINGS
 
 ## Company
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -809,6 +889,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -825,9 +906,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -837,9 +920,11 @@ SETTINGS
 
 ## Organization
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU(LEGACY)
 * List
 * Page
@@ -847,6 +932,7 @@ MENU(LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -863,9 +949,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -875,9 +963,11 @@ SETTINGS
 
 ## Hotel
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -885,6 +975,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -901,9 +992,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -913,9 +1006,11 @@ SETTINGS
 
 ## Motel
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -923,6 +1018,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -939,9 +1035,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -951,9 +1049,11 @@ SETTINGS
 
 ## Resort
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -961,6 +1061,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -977,9 +1078,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -989,9 +1092,11 @@ SETTINGS
 
 ## B&B
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -999,6 +1104,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -1015,9 +1121,11 @@ ABOUT
 * Email
 * Social links
 * Company ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1027,6 +1135,7 @@ SETTINGS
 
 ## Car
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
@@ -1037,6 +1146,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -1052,9 +1162,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1064,9 +1176,11 @@ SETTINGS
 
 ## Test
 * Parent
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -1074,6 +1188,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Description
@@ -1089,9 +1204,11 @@ ABOUT
 * Phone
 * Email
 * Social links
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1101,8 +1218,10 @@ SETTINGS
 
 ## Widget
 * Parent
+
 WIDGET
 * Form (new form update, from back - widget)
+
 ABOUT
 * Name
 * Description
@@ -1110,9 +1229,11 @@ ABOUT
 * Tag
 * Gallery item
 * Website
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1122,8 +1243,10 @@ SETTINGS
 
 ## Newsfeed
 * Parent
+
 NEWSFEED
 * News filter (new news filter, from back - newsFeed)
+
 ABOUT
 * Name
 * Description
@@ -1131,9 +1254,11 @@ ABOUT
 * Tag
 * Gallery item
 * Website
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1143,14 +1268,17 @@ SETTINGS
 
 ## Book
 * Parent
+
 NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
+
 MENU
 * Menu item
 * Menu sorting
+
 MENU (LEGACY)
 * List
 * Page
@@ -1158,6 +1286,7 @@ MENU (LEGACY)
 * News filter
 * Blog
 * Form
+
 ABOUT
 * Name
 * Author
@@ -1175,9 +1304,11 @@ ABOUT
 * Dimensions
 * Product ID
 * Group ID
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -1187,15 +1318,19 @@ SETTINGS
 
 ## Shop
 * Parent
+
 ABOUT
 * Name
 * Description
 * Gallery item
+
 SHOP
 * Shop filter
+
 FEED
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
