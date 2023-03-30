@@ -243,13 +243,17 @@ Also, you can choose in drop-down and click "Add" button
 Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW72KF_Q4Qmt8nvwOTY/edit?usp=sharing
 ## Restaurant
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -265,6 +269,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -273,6 +281,7 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Dish / Drink
 * Parent
+ABOUT
 * Name
 * Description
 * Ratings
@@ -280,6 +289,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Tag
 * Gallery item
 * Price
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -287,23 +300,32 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Authority
 
 ## Hashtag
+FEED
+* Pin
+* Remove
+SETTING
 * Avatar
 * Status
 * Authority
 
 ## Product
 * Parent
+NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -318,6 +340,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Features
 * Product ID
 * Group ID
+FEED
+* Pin
+* Remove
+SETTING
 * Avatar
 * Title
 * Background
@@ -326,13 +352,19 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## List
 * Parent
+ABOUT
 * Name
 * Description
 * Tag category
 * Tag
 * Gallery item
 * Website
-* Custom sorting
+LIST
+* Menu sorting
+FEED
+* Pin
+* Remove
+SETTING
 * Avatar
 * Title
 * Background
@@ -342,12 +374,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 ## Page
 * Content (Field where user writes a content)
 * Parent
+ABOUT
 * Name
 * Description
 * Tag category
 * Tag
 * Gallery item
 * Website
+FEED
+* Pin
+* Remove
+SETTING
 * Avatar
 * Title
 * Background
@@ -356,13 +393,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Crypto
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Tag category
@@ -370,6 +411,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Gallery item
 * Website
 * Social links
+FEED
+* Pin
+* Remove
+SETTING
 * Avatar
 * Title
 * Background
@@ -378,17 +423,22 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Service
 * Parent
+NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -400,6 +450,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Social links
 * Product ID
 * Group ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -409,13 +463,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Person
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Tag category
@@ -429,6 +487,11 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+* Product ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -437,13 +500,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Business
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -459,6 +526,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -467,13 +538,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Place
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -489,6 +564,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -497,13 +576,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Indices
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -518,6 +601,11 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+* Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -526,13 +614,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Commodity
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -547,6 +639,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -555,13 +651,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Currency
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -576,6 +676,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -584,13 +688,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Stocks
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -605,6 +713,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -613,13 +725,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## App
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -634,6 +750,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -642,13 +762,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Currencies
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -663,6 +787,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -671,13 +799,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Company
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -693,6 +825,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -701,13 +837,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Organization
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU(LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -723,6 +863,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -731,13 +875,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Hotel
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -753,6 +901,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -761,13 +913,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Motel
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -783,6 +939,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -791,13 +951,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Resort
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -813,6 +977,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -821,13 +989,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## B&B
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -843,6 +1015,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Email
 * Social links
 * Company ID
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -851,13 +1027,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Car
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -872,6 +1052,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -880,13 +1064,17 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Test
 * Parent
+MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
+ABOUT
 * Name
 * Description
 * Ratings
@@ -901,6 +1089,10 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 * Phone
 * Email
 * Social links
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -909,13 +1101,19 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Widget
 * Parent
+WIDGET
 * Form (new form update, from back - widget)
+ABOUT
 * Name
 * Description
 * Tag category
 * Tag
 * Gallery item
 * Website
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -924,13 +1122,19 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Newsfeed
 * Parent
+NEWSFEED
 * News filter (new news filter, from back - newsFeed)
+ABOUT
 * Name
 * Description
 * Tag category
 * Tag
 * Gallery item
 * Website
+FEED
+* Pin
+* Remove
+SETTINGS
 * Avatar
 * Title
 * Background
@@ -939,22 +1143,21 @@ Google table https://docs.google.com/spreadsheets/d/1gioaMYWbU-sO-c8Qz_ZrO_xQBW7
 
 ## Book
 * Parent
-
 NAVIGATE
 * Gallery item
 * Price
 * Options
 * Department
-
 MENU
+* Menu item
+* Menu sorting
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
-
 ABOUT
 * Name
 * Author
@@ -972,7 +1175,27 @@ ABOUT
 * Dimensions
 * Product ID
 * Group ID
+FEED
+* Pin
+* Remove
+SETTINGS
+* Avatar
+* Title
+* Background
+* Status
+* Authority
 
+## Shop
+* Parent
+ABOUT
+* Name
+* Description
+* Gallery item
+SHOP
+* Shop filter
+FEED
+* Pin
+* Remove
 SETTINGS
 * Avatar
 * Title
