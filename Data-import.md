@@ -27,7 +27,7 @@ threshold, the data import process will continue at a slower pace.
 
 `AUTH`: text with the link "Authorize now / Remove authorization", which leads to HiveSigner page in order to give authorization (Authorize now) or revoke it (Remove authorization). 
 ```
-The Data import bot requires authorization to upvote data updates on your behalf: _Authorize now_
+The Data import bot requires authorization to upvote data updates on your behalf: Authorize now
 The authorization is completed via HiveSigner and can be revoked at any time.
 ```
 `THRESHOLD_NOTE`: `WAIV voting power threshold: 70% (change)`
