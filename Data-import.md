@@ -45,14 +45,23 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 
 ## Active table
 The table with active imports. 
+
 **`ACTIVE`**: Column - "Active". Activation checkbox. If active - import is active, if not - not active.
+
 **`DATE`**: Column - "Start date". Import start date.
+
 **`TYPE`**: Column - "Object type". Object type selected when creating the import.
+
 **`AUTHORITY`**: Column - "Claimed authority". Claimed authority type selected when creating the import.
+
 **`OBJECTS_NUMBER`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
+
 **`UPDATES_NUMBER`**: Column - "Number of updates". Displays the number of updates found during the initial parsing of the import file.
+
 **`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have already been posted.
+
 **`POSTED_OBJECTS`**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
+
 **`ACTIONS`**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the import is stopped, the import record will be displayed in the "History" table.
 
 
