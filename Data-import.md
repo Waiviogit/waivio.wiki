@@ -38,8 +38,22 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 
 **`DISCLAIMER`**: `Disclaimer: The Data import bot service is provided on as-is / as-available basis.`
 
+**`UPLOAD_BTN`**: "Upload new file" button, which opens a `UPLOAD_MODAL_WINDOW` to upload the import file.
 
 ![image](https://user-images.githubusercontent.com/67378322/229374830-f3b693fa-1eb6-40ea-ac4b-8173b9ae8c06.png)
+
+
+## Active table
+The table with active imports. 
+**`ACTIVE`**: Column - "Active". Activation checkbox. If active - import is active, if not - not active.
+**`DATE`**: Column - "Start date". Import start date.
+**`TYPE`**: Column - "Object type". Object type selected when creating the import.
+**`AUTHORITY`**: Column - "Claimed authority". Claimed authority type selected when creating the import.
+**`OBJECTS_NUMBER`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
+**`UPDATES_NUMBER`**: Column - "Number of updates". Displays the number of updates found during the initial parsing of the import file.
+**`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have already been posted.
+**`POSTED_OBJECTS`**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
+**`ACTIONS`**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the import is stopped, the import record will be displayed in the "History" table.
 
 
 ## Vote modal window
@@ -99,3 +113,25 @@ Currently, there are 3 types available:
 
 ![image](https://user-images.githubusercontent.com/67378322/229375845-cb118988-81a9-46ed-9a2a-b2a03c8513c1.png)
 
+
+## Object list modal window
+The modal window with an object list that was imported.
+
+**`CROSS`**: The button to close the modal window.
+
+**`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
+
+![image](https://user-images.githubusercontent.com/67378322/229459128-35b6fe00-54e8-4c56-a747-24743eeccf9b.png)
+
+## Stop modal window
+The modal window with to stop the import.
+
+**`TITLE`**: `Stop JSON data file import`
+
+**`TEST`**: `Once stopped, the import cannot be resumed. To temporarily suspend/resume the data import, please consider using the Active checkbox.`
+
+**`SUBMIT`**: "Stop import" button to submit the stop action.
+
+**`CANCEL`**: "Cancel" button to cancel action and close the window.
+
+![image](https://user-images.githubusercontent.com/67378322/229457685-46ce4951-f530-4b38-8c52-d03ea7c8067d.png)
