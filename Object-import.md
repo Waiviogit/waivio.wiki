@@ -22,3 +22,4 @@
 - [data import / default] By default, set the voice power limit for imports to 30%. In practice, 75% is reached very quickly. [#4969](https://github.com/Waiviogit/waivio/issues/4969)
 - [data import / votes] user WAIV vote value: $0.0034 (according to my estimates, this should have been enough for 120 votes at $0.001), but he was denied import due to low voting power. Probably, we need to cut off only those who have WAIV vote less than $0.0011 (5 updates).
 [#4957](https://github.com/Waiviogit/waivio/issues/4957)
+- [data import / options] when importing options, their names must be capitalized as a heading (capital letters on all words) [#5031](https://github.com/Waiviogit/waivio/issues/5031)
