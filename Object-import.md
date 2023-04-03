@@ -25,3 +25,5 @@
 - [data import / options] when importing options, their names must be capitalized as a heading (capital letters on all words) [#5031](https://github.com/Waiviogit/waivio/issues/5031)
 - Add ChatGPT to rewrite description in import [#5119](https://github.com/Waiviogit/waivio/issues/5119)
 - Option will be pulled from amazona (and not from import if there is no flag).
+- Added mechanism to check images on duplicates
+- If there was no department from the main shop in the import, then one department is added from the main ones that matched with the keywords [#5057](https://github.com/Waiviogit/waivio/issues/5057)
