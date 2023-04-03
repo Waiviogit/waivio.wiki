@@ -41,6 +41,7 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 **`UPLOAD_BTN`**: "Upload new file" button, which opens a `UPLOAD_MODAL_WINDOW` to upload the import file.
 
 ![image](https://user-images.githubusercontent.com/67378322/229374830-f3b693fa-1eb6-40ea-ac4b-8173b9ae8c06.png)
+![image](https://user-images.githubusercontent.com/67378322/229490197-eec68b2f-d1de-4ac7-9ed8-59d8be23faad.png)
 
 
 ## Active table
@@ -63,6 +64,32 @@ The table with active imports.
 **`POSTED_OBJECTS`**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
 
 **`ACTIONS`**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the import is stopped, the import record will be displayed in the "History" table.
+
+![image](https://user-images.githubusercontent.com/67378322/229489471-e252b592-9731-43fd-ae58-0158c6fab3fb.png)
+![image](https://user-images.githubusercontent.com/67378322/229489920-1cc0601a-d81e-482c-a1f3-910ec8ab06a3.png)
+
+
+
+## History table
+The table with completed or stopped imports. 
+
+**`TITLE`**: `History`
+
+**`DATE`**: Column - "Start date". Import start date.
+
+**`END_DATE`**: Column - "Finish date". Import end date.
+
+**`TYPE`**: Column - "Object type". Object type selected when creating the import.
+
+**`AUTHORITY`**: Column - "Claimed authority". Claimed authority type selected when creating the import.
+
+**`SUBMITTED_OBJECTS`**: Column - "Submitted objects". Displays the number of objects that have been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
+
+**`SUBMITTED_UPDATES`**: Column - "Submitted updates". Displays the number of objects found during the initial parsing of the import file.
+
+**`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have been posted.
+
+![image](https://user-images.githubusercontent.com/67378322/229490498-ec5ecaf9-93c5-490f-bfb7-06dfabe7be5c.png)
 
 
 ## Vote modal window
