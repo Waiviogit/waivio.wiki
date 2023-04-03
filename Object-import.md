@@ -23,3 +23,4 @@
 - [data import / votes] user WAIV vote value: $0.0034 (according to my estimates, this should have been enough for 120 votes at $0.001), but he was denied import due to low voting power. Probably, we need to cut off only those who have WAIV vote less than $0.0011 (5 updates).
 [#4957](https://github.com/Waiviogit/waivio/issues/4957)
 - [data import / options] when importing options, their names must be capitalized as a heading (capital letters on all words) [#5031](https://github.com/Waiviogit/waivio/issues/5031)
+- Add ChatGPT to rewrite description in import [#5119](https://github.com/Waiviogit/waivio/issues/5119)
