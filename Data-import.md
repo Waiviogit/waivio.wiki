@@ -1,3 +1,5 @@
+Tasks list [link](https://github.com/Waiviogit/waivio/wiki/Object-import)
+
 **Data import** - automation tool for object importing/updating objects on the Hive blockchain.
 
 Location: Tools -> Data management -> Data import.
