@@ -166,7 +166,7 @@ The modal window with to stop the import.
 
 **`TITLE`**: `Stop JSON data file import`
 
-**`TEST`**: `Once stopped, the import cannot be resumed. To temporarily suspend/resume the data import, please consider using the Active checkbox.`
+**`TEXT`**: `Once stopped, the import cannot be resumed. To temporarily suspend/resume the data import, please consider using the Active checkbox.`
 
 **`SUBMIT`**: "Stop import" button to submit the stop action.
 
