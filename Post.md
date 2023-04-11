@@ -35,3 +35,7 @@ Sorting in tooltip and like modal window from the biggest upvoute to the smalles
 ![2022-05-20_14-13](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
 
 ![2022-05-20_14-14](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
+
+
+## Additional information
+- Add the ability to hide posts for the moderators, owners on their sites [#5011](https://github.com/Waiviogit/waivio/issues/5011)
