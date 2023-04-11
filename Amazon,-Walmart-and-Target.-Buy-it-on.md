@@ -7,4 +7,4 @@ Without affiliate link.
 ## Additional information
 - [object / buy-it-on] there are cases when a product is available under different ASINs in different geographies. For example, this product is on .com, but not on .ca. For such cases, you need to add a new type of Product IDs that will be used in a specific geography: amazon.ca, amazon.com, amazon.pl, amazon.co.uk, etc. [#4970](https://github.com/Waiviogit/waivio/issues/4970)
 - [product / buy it on] sometimes the Amazon button is not visible. When switching VPN to different proxy servers in the USA, the button periodically disappears. Even if our locale specifier is not accurate, the button with a link to .com (by default) should be. [#4994](https://github.com/Waiviogit/waivio/issues/4994)
-
+- [product / buy-it-on] in some situations, a product that is on amazon.com is not available on .ca and there is no alternative. For these cases, it is suggested to use Product ID: "amazon.ca none" or "amazon.ca null". In this case, the link to amazon.com will still be shown to the Canadian audience. [#5061](https://github.com/Waiviogit/waivio/issues/5061)
