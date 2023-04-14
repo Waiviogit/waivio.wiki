@@ -30,3 +30,4 @@
 - [data import / books] when creating pages of authors, the description for them is easy to get with chatGPT for the query "tell me more about [person name], the author of [book title]". The results are very accurate. [#5156](https://github.com/Waiviogit/waivio/issues/5156)
 - [data import / brand] if the values in the brand / manufacturer / merchant fields are the same, then write update for only one field (in the specified sequence) [#5207](https://github.com/Waiviogit/waivio/issues/5207)
 - [data import / book] for products, a rule is introduced that an option can have only one value. The same rule needs to be introduced for importing books. [#5155](https://github.com/Waiviogit/waivio/issues/5155)
+- [author / chatGPT] there are times when chatGPT doesn't know the author. These cases should be rejected and the description field should be left empty. [#5203](https://github.com/Waiviogit/waivio/issues/5203)
