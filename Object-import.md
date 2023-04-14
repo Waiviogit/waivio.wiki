@@ -27,3 +27,6 @@
 - Option will be pulled from amazona (and not from import if there is no flag).
 - Added mechanism to check images on duplicates
 - If there was no department from the main shop in the import, then one department is added from the main ones that matched with the keywords [#5057](https://github.com/Waiviogit/waivio/issues/5057)
+- [data import / books] when creating pages of authors, the description for them is easy to get with chatGPT for the query "tell me more about [person name], the author of [book title]". The results are very accurate. [#5156](https://github.com/Waiviogit/waivio/issues/5156)
+- [data import / brand] if the values in the brand / manufacturer / merchant fields are the same, then write update for only one field (in the specified sequence) [#5207](https://github.com/Waiviogit/waivio/issues/5207)
+- [data import / book] for products, a rule is introduced that an option can have only one value. The same rule needs to be introduced for importing books. [#5155](https://github.com/Waiviogit/waivio/issues/5155)
