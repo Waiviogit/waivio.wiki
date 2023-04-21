@@ -34,3 +34,4 @@
 - [data import / chatGPT] change "Crafted by ChatGPT" to "Description by ChatGPT." and put it as a continuation of the last paragraph, and not on a separate line (too striking, and "crafted" sometimes reads that this product was designed by ChatGPT.) [#5218](https://github.com/Waiviogit/waivio/issues/5218)
 - fix to import book options to look for the shortest option [#5239](https://github.com/Waiviogit/waivio/issues/5239)
 - It is necessary that regional asins be perceived as asins [#5239](https://github.com/Waiviogit/waivio/issues/5239)
+- Add socket for Data import page [#5113](https://github.com/Waiviogit/waivio/issues/5113)
