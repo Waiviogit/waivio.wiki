@@ -7,6 +7,8 @@ Location: Tools -> Data management -> Data import.
 This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema).
 Import file type: .txt, .json.
 
+Import download data is updated automatically.
+
 ## Element description:
 
 **`TITLE`**: `Data import bot`
