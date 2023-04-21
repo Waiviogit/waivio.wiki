@@ -31,4 +31,6 @@
 - [data import / brand] if the values in the brand / manufacturer / merchant fields are the same, then write update for only one field (in the specified sequence) [#5207](https://github.com/Waiviogit/waivio/issues/5207)
 - [data import / book] for products, a rule is introduced that an option can have only one value. The same rule needs to be introduced for importing books. [#5155](https://github.com/Waiviogit/waivio/issues/5155)
 - [author / chatGPT] there are times when chatGPT doesn't know the author. These cases should be rejected and the description field should be left empty. [#5203](https://github.com/Waiviogit/waivio/issues/5203)
-- [data import / chatGPT] change "Crafted by ChatGPT" to "Description by ChatGPT." and put it as a continuation of the last paragraph, and not on a separate line (too striking, and "crafted" sometimes reads that this product was designed by ChatGPT.) https://github.com/Waiviogit/waivio/issues/5218
+- [data import / chatGPT] change "Crafted by ChatGPT" to "Description by ChatGPT." and put it as a continuation of the last paragraph, and not on a separate line (too striking, and "crafted" sometimes reads that this product was designed by ChatGPT.) [#5218](https://github.com/Waiviogit/waivio/issues/5218)
+- fix to import book options to look for the shortest option [#5239](https://github.com/Waiviogit/waivio/issues/5239)
+- It is necessary that regional asins be perceived as asins [#5239](https://github.com/Waiviogit/waivio/issues/5239)
