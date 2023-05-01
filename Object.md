@@ -217,6 +217,7 @@ A place to display the experts of the object
 
 # Add updates
 After creating an object, the user can add updates. That is, choose the appearance for displaying the object such as avatar, name, description, etc.
+Updates can be created only if user has enough vote value in waiv, at least $0.001, or user in whitelist. The slider is always displayed in the modal update window. When opening the modal, the voice is automatically substituted with the smallest voice to match 0.001. Guest users can add updates, it's free for them and does not depend on the vote power (since they do not have it). Modal window template. The same for all fields.
 ## via left sidebar
 To add an update, you need:
 1. Log in
