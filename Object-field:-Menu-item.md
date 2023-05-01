@@ -26,7 +26,7 @@ Style and pictures can be chosen.
 
 ![image](https://user-images.githubusercontent.com/67378322/235448021-41c51271-b30c-4057-b274-d5cb9f43998d.png)
 
-### Types of objects in which there will be a new field:
+### Types of objects in which there will be a new field
 * restaurant
 * book
 * product
