@@ -273,7 +273,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -296,7 +296,7 @@ ABOUT
 * Gallery item
 * Price
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -308,7 +308,7 @@ SETTINGS
 * Authority
 
 ## Hashtag
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -354,7 +354,7 @@ ABOUT
 * Product ID
 * Group ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -379,7 +379,7 @@ ABOUT
 LIST
 * Menu sorting
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -402,7 +402,7 @@ ABOUT
 * Gallery item
 * Website
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -437,7 +437,7 @@ ABOUT
 * Website
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -482,7 +482,7 @@ ABOUT
 * Product ID
 * Group ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -525,7 +525,7 @@ ABOUT
 * Social links
 * Product ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -568,7 +568,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -611,7 +611,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -654,7 +654,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -696,7 +696,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -738,7 +738,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -780,7 +780,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -822,7 +822,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -864,7 +864,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -907,7 +907,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -950,7 +950,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -993,7 +993,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1036,7 +1036,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1079,7 +1079,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1122,7 +1122,7 @@ ABOUT
 * Social links
 * Company ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1163,7 +1163,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1205,7 +1205,7 @@ ABOUT
 * Email
 * Social links
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1230,7 +1230,7 @@ ABOUT
 * Gallery item
 * Website
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1255,7 +1255,7 @@ ABOUT
 * Gallery item
 * Website
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1305,7 +1305,7 @@ ABOUT
 * Product ID
 * Group ID
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
@@ -1327,7 +1327,7 @@ ABOUT
 SHOP
 * Shop filter
 
-FEED
+REVIEWS
 * Pin
 * Remove
 
