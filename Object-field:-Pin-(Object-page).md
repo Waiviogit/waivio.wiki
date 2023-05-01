@@ -9,7 +9,7 @@ Author and post permlink will be pulled up from the post and blocked in modal wi
 - as object update: Object page -> Edit mode -> left sidebar -> FEED block.
 User should add author and post permlink manually.
 
-![image](https://user-images.githubusercontent.com/67378322/226324262-7de9620e-7374-4bea-8919-dc4c870c0b19.png)
+![image](https://user-images.githubusercontent.com/67378322/235425973-00f921ed-74b0-4117-8ad7-0d1e5f907cb9.png)
 
 ### Update modal window
 
