@@ -133,7 +133,7 @@ Object - it is a special construction, as tag but with different types
 |`EXPERTISE`|object expertise. When calculating expertise, both WAIV and HIVE must be considered|
 |`FOLLOW`|"Follow" button to subscribe to an object|
 |`EDIT`|button to edit the object. After clicking, fields for editing and adding open, the button changes to "View"|
-|||
+|`HEART`|button to add/remove the user administrative authority to the obejct. Alt text - "Add to my shop" / "Remove from my shop".|
 
 
 ## Reviews
