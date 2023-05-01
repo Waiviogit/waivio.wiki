@@ -5,7 +5,7 @@ Tasks list [link](https://github.com/Waiviogit/waivio/wiki/Object-import)
 Location: Tools -> Data management -> Data import.
 
 This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema).
-Import file type: .txt, .json.
+Import file type: .txt, .json. Max size 50 mb.
 
 Import download data is updated automatically.
 
