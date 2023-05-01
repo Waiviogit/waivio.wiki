@@ -36,3 +36,4 @@
 - It is necessary that regional asins be perceived as asins [#5239](https://github.com/Waiviogit/waivio/issues/5239)
 - Add socket for Data import page [#5113](https://github.com/Waiviogit/waivio/issues/5113)
 - [data import / large file] an error occurs when uploading a file (35Mb) [#5228](https://github.com/Waiviogit/waivio/issues/5228)
+- [data import / book] there was an object book, it had asins. When trying to update a product using this ASIN, a new record was created instead of update and there is no asins in it, although it was in JSON. [#5154](https://github.com/Waiviogit/waivio/issues/5154)
