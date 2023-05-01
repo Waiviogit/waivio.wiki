@@ -1,0 +1,27 @@
+Main modal windows details [Add update object modal window. Main template](https://github.com/Waiviogit/waivio/wiki/Add-update-object-modal-window.-Main-template)
+
+**Menu item** - field to add button. Page, list, widget, newsfeed, in general any object that user can find though search, or external link can be added via Menu item.
+Style and pictures can be chosen.
+
+|||
+|--|--|
+|`TITLE`|field to enter button name. <br> Placeholder: Title|
+|`Style`|dropdown to choose button style. <br> Label: Style of the button. <br> Dropdown options: <ul><li>Standard - white button with black text, by default;</li><li>Highlight - orange button with white text;</li><li>Icon - picture + title; </li><li>Image - only image.</li></ul>|
+|`IMAGE_BLOCK`|block to add image will appear, if user chooses "Icon" or "Image" options in Style dropdown.|
+|`TYPE`|dropdown to choose button link type. <br> Label: Link type. <br> Dropdown options: <ul><li>Link - object search, by default;</li><li>Website - to add external link in field.</li></ul>|
+|`LINK`|field to search object or add external link. <ul><li>If user chooses "Link" in type dropdown, he sees: Label - Link to an object, Placeholder - Find objects </li> <li>If "Website": Label - Link to a website, Placeholder - Link to a website </li></ul>|
+
+
+![image](https://user-images.githubusercontent.com/67378322/235447819-4b84585d-8b16-4168-b792-1d0fc9ca0120.png)
+
+
+### View mode
+- position: after options
+
+![image](https://user-images.githubusercontent.com/67378322/235447972-3585661a-06f6-46b3-abac-2752c576e9da.png)
+
+
+
+### Page displays (example):
+
+![image](https://user-images.githubusercontent.com/67378322/235448021-41c51271-b30c-4057-b274-d5cb9f43998d.png)
