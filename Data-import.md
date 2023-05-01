@@ -149,10 +149,13 @@ Currently, there are 3 types available:
 
 **`AUTHORITY_NOTE`**: `Administrative authority indicates that other non-competing object updates posted by other users are allowed. Ownership authority indicates that all updates by other users must be ignored.`
 
-![image](https://user-images.githubusercontent.com/67378322/229375729-951b2751-7f95-4201-ace8-30c68c600a9a.png)
+**`CANCEL`**: "Cancel" button to cancel action and close the modal window.
 
-![image](https://user-images.githubusercontent.com/67378322/229375845-cb118988-81a9-46ed-9a2a-b2a03c8513c1.png)
+**`SUBMIT`**: "Submit" button to confirm the action and start import.
 
+![image](https://user-images.githubusercontent.com/67378322/235421268-91158783-e210-44f4-aca1-7db0cd516463.png)
+
+![image](https://user-images.githubusercontent.com/67378322/235421310-e94dc69b-754a-415f-8e0e-646a8ab4d768.png)
 
 ## Object list modal window
 The modal window with an object list that was imported.
