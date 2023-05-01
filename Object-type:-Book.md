@@ -40,6 +40,15 @@ ABOUT
 * Product ID
 * Group ID
 
+CONNECT
+* Related
+* Add-on
+* Similar
+
+REVIEWS
+* Pin
+* Remove
+
 SETTINGS
 * Avatar
 * Title
@@ -59,5 +68,6 @@ ___________
 _______
 ![image](https://user-images.githubusercontent.com/67378322/218745917-162026e2-1ccb-429e-93b0-15edf82c1e95.png)
 
-
+## Additional information 
+- Automatically add Books departments for manually added book objects [#5114](https://github.com/Waiviogit/waivio/issues/5114)
 
