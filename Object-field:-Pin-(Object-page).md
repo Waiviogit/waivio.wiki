@@ -6,7 +6,7 @@ Author and post permlink will be pulled up from the post and blocked in modal wi
 
 ![image](https://user-images.githubusercontent.com/67378322/226324128-ccad45f0-8553-452c-854a-d4df1690886c.png)
 
-- as object update: Object page -> Edit mode -> left sidebar -> FEED block.
+- as object update: Object page -> Edit mode -> left sidebar -> REVIEWS block.
 User should add author and post permlink manually.
 
 ![image](https://user-images.githubusercontent.com/67378322/235425973-00f921ed-74b0-4117-8ad7-0d1e5f907cb9.png)
