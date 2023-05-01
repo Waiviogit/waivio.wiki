@@ -177,4 +177,4 @@ The modal window with to stop the import.
 ![image](https://user-images.githubusercontent.com/67378322/229457685-46ce4951-f530-4b38-8c52-d03ea7c8067d.png)
 
 ## Additional information
-- При анализировании загруженного файла, региональные типы (amazon.ca, amazon.pl etc.) приравниваются к asins. То есть если был создан объект с product ID - тип:amazon.ca, id: {number}, то при импорте, если asins импорта совпадает с id этого объекта, то апдейты добавятся в этот объект, не будет создаваться новый объект. [#5154](https://github.com/Waiviogit/waivio/issues/5154#issuecomment-1506486947)
+- When analyzing an uploaded file, regional types (amazon.ca, amazon.pl etc.) are equated with asins. That is, if an object was created with a product ID - type: amazon.ca, id: {number}, then during import, if the asins of the import matches the id of this object, then updates will be added to this object, a new object will not be created.[#5154](https://github.com/Waiviogit/waivio/issues/5154#issuecomment-1506486947)
