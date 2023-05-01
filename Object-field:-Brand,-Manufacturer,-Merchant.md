@@ -44,3 +44,6 @@ One of the fields is essential.
 ## Page displays (example):
 
 ![image](https://user-images.githubusercontent.com/67378322/235423555-18a89540-a7ea-4fa5-a22f-8063a99e2604.png)
+
+## Additional information
+- [product / brand] make the brand, manufacturer, merchant fields clickable - open the search result for products in the corresponding field in the middle column (in extreme cases, even a common occurrence). [#5010](https://github.com/Waiviogit/waivio/issues/5010)
