@@ -39,3 +39,4 @@ Sorting in tooltip and like modal window from the biggest upvoute to the smalles
 
 ## Additional information
 - Add the ability to hide posts for the moderators, owners on their sites [#5011](https://github.com/Waiviogit/waivio/issues/5011)
+- [posts / sponsors] when a sponsor looks at a sponsored post, he needs to be shown two additional tools: Reject review and Add [user] to blacklist - this is much more convenient than looking for reservations in Earn / Reservations [#5180](https://github.com/Waiviogit/waivio/issues/5180)
