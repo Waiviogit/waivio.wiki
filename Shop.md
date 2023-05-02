@@ -33,3 +33,4 @@ Original: [#4477](https://github.com/Waiviogit/waivio/issues/4477)
 
 ## Additional information
 - [shop / no departments] if a product does not have any department, then it is not shown at all in the shop. Such products can be shown in the category Uncategorized [#5039](https://github.com/Waiviogit/waivio/issues/5039)
+- [profile / shop] if the store is empty, then the message should be: "This shop does not have any products." If the message is needed when exactly the department is empty, you can say: "There are no products in this department." [#5038](https://github.com/Waiviogit/waivio/issues/5038)
