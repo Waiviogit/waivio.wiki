@@ -70,4 +70,4 @@ _______
 
 ## Additional information 
 - Automatically add Books departments for manually added book objects [#5114](https://github.com/Waiviogit/waivio/issues/5114)
-
+- [book / new review] when writing a review on a book, you must also add the author(s) to the post title and links (in addition to the parent, if any) [#4672](https://github.com/Waiviogit/waivio/issues/4672)
