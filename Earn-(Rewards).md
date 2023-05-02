@@ -65,3 +65,4 @@ An unauthorized user only sees Global and Local tabs.
 - [rewards / cards] Rename the Submit dish photos button to Submit photos - the object type can be omitted, otherwise the label will be too long in the case of product or restaurant. [#4843](https://github.com/Waiviogit/waivio/issues/4843)
 - [beta / map] on the map in Earn, the geolocation refinement requests permission to access the GPS sensor. On Beta, the position is determined by IP, but it still makes sense to request access to the GPS sensor for clarification. [#4619](https://github.com/Waiviogit/waivio/issues/4619)
 - [cards / format] remove object weight from cards [#4986](https://github.com/Waiviogit/waivio/issues/4986)
+- [rewards / create] today the secondary object is mandatory. It must be optional and campaigns can be created with for one object (one link, etc.) [#4756](https://github.com/Waiviogit/waivio/issues/4756)
