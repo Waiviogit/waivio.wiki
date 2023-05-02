@@ -28,7 +28,7 @@ Settings - page to set up user setting.
 |`TITLE`|NSFW Posts|
 |`DESCRIPTION`|You can enable all posts tagged with NSFW to be shown as default.|
 |`CHECKBOX`| checkbox "Display NSFW Posts" be default inactive|
-|**SHOP**|block help control that objects from posts wasn't in the user shop.|
+|**SHOP**|by default, the Shop section also displays objects that are linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
 |`TITLE`|Shop|
 |`DESCRIPTION`|You can manage your public shopping list in the profile.|
 |`CHECKBOX`| checkbox "Do not show objects linked in posts" be default inactive|
