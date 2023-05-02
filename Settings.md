@@ -28,6 +28,10 @@ Settings - page to set up user setting.
 |`TITLE`|NSFW Posts|
 |`DESCRIPTION`|You can enable all posts tagged with NSFW to be shown as default.|
 |`CHECKBOX`| checkbox "Display NSFW Posts" be default inactive|
+|**SHOP**|block help control that objects from posts wasn't in the user shop.|
+|`TITLE`|Shop|
+|`DESCRIPTION`|You can manage your public shopping list in the profile.|
+|`CHECKBOX`| checkbox "Do not show objects linked in posts" be default inactive|
 |**NIGHTMODE**|dark version of the app|
 |`TITLE`|Nightmode|
 |`DESCRIPTION`|You can enable this option for a more eye-friendly experience at night.|
@@ -43,6 +47,7 @@ Settings - page to set up user setting.
 |_________|_________|
 |`SAVE`|"Save" button to save changes, after clicking the profile page opens|
 
-![2021-09-22_13-24](https://user-images.githubusercontent.com/67378322/134327309-df85df25-5f8a-4c73-81ab-ac005ed92321.png)
+![image](https://user-images.githubusercontent.com/67378322/235593812-06becf02-c208-4d1e-bb0b-5d9dd3b7df41.png)
 
-![2021-09-22_13-24_1](https://user-images.githubusercontent.com/67378322/134327323-0e3013ff-bd30-4207-b509-5d6331326036.png)
+![image](https://user-images.githubusercontent.com/67378322/235593856-532c4a8a-395f-460a-97fa-d53ae059fd25.png)
+
