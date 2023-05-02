@@ -20,3 +20,6 @@ ASIN scanner / missing
 
 according to the standard result, hopes to show another result, from which all ASINs that are already there are removed (separate request for new products only)
 ![image](https://cdn.discordapp.com/attachments/513888637356736530/1096835208453570610/image.png)
+
+## Additional information
+- Assin scanner should search for options' asins from amazon page [#5238](https://github.com/Waiviogit/waivio/issues/5238)
