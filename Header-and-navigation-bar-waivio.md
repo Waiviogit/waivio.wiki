@@ -29,4 +29,4 @@
 |`REWARDS`|"[REWARDS](https://github.com/Waiviogit/waivio/wiki/Rewards)" |
 |`DISCOVER`|"DISCOVER"|
 |`TOOLS`|"TOOLS"|
-|`ABOUT`|"ABOUT"|
+|`ABOUT`|https://www.waivio.com/object/ylr-waivio/page#oal-about-waivio|
