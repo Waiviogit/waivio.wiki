@@ -33,21 +33,19 @@ Related в правом сайдбаре у нас уже есть (наприм
 
 ### View mode
 First display those added by the user, and then our collection related (by parent).
-![image](https://user-images.githubusercontent.com/67378322/216320554-eb3d94f4-4bdf-4063-924a-c37bfd48860c.png)
-
+![image](https://user-images.githubusercontent.com/67378322/235602896-578a965f-08b2-4837-8378-66a4c69c634a.png)
 
 # Add-on
 
 ![image](https://user-images.githubusercontent.com/67378322/216319990-913fc276-148d-47f1-9713-6ffa2dc6b8a2.png)
 
 ### View mode
-![image](https://user-images.githubusercontent.com/67378322/216321068-395c2566-85cc-4a33-aaf6-6ffd4c57c3f3.png)
+![image](https://user-images.githubusercontent.com/67378322/235602841-d9abb665-9029-4b54-b19e-2cf965edc0a7.png)
 
 # Similar
 
 ![image](https://user-images.githubusercontent.com/67378322/216320071-0ca71743-b2fb-4686-bb5d-46ae5b6b5b97.png)
 
 ### View mode
-![image](https://user-images.githubusercontent.com/67378322/216321210-45912f0d-147d-4319-a401-1dfd09e8d70a.png)
-
+![image](https://user-images.githubusercontent.com/67378322/235602822-6b814d02-f670-4d9d-9f7f-9873fed566ee.png)
 
