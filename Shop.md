@@ -1,4 +1,4 @@
-Shop - tab offering better navigation for products, books, movies, games, etc.
+Shop tab will replace the Discover tab offering better navigation for products, books, movies, games, etc.
 
 Навигация по вложенным спискам Departments предполагает много уровней и не может быть реализована в рамках одно-уровневых меню, которые в настоящее время используются в интерфейсе Waivio.
 
