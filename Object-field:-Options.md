@@ -3,3 +3,4 @@
 - [options / sorting] if the order is not specified in the options, then it is better to sort alphabetically (otherwise it is difficult to navigate) [#4788](https://github.com/Waiviogit/waivio/issues/4788)
 - [object / options] if the option name is too long, then when you hover over it with the mouse in the upper field, you need to cut off the line so that the column height does not change when you hover the mouse over different options. [#4972](https://github.com/Waiviogit/waivio/issues/4972)
 - Image should open in image view mode, after clicking on option image in gallery [#5171](https://github.com/Waiviogit/waivio/issues/5171)
+- [options / select] options can be shown in three states: the selected object, other options available with the option selected, and options that are only available if you change the selected option. For example, if you select a size, you can see what colors it is available in. [#4850](https://github.com/Waiviogit/waivio/issues/4850)
