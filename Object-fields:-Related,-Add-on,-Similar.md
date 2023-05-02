@@ -49,3 +49,7 @@ First display those added by the user, and then our collection related (by paren
 ### View mode
 ![image](https://user-images.githubusercontent.com/67378322/235602822-6b814d02-f670-4d9d-9f7f-9873fed566ee.png)
 
+
+***
+# Additional information
+- [product / similar] Expanding Show more on similar, related and add-on should be done in the middle column so that you can see additional information about these products. Also, the "Show more" link should always be shown in the module (even if there are less than 5 objects). [#5206](https://github.com/Waiviogit/waivio/issues/5206)
