@@ -30,3 +30,6 @@ Shop tab will replace the Discover tab offering better navigation for products, 
 
 
 Original: [#4477](https://github.com/Waiviogit/waivio/issues/4477)
+
+## Additional information
+- [shop / no departments] if a product does not have any department, then it is not shown at all in the shop. Such products can be shown in the category Uncategorized [#5039](https://github.com/Waiviogit/waivio/issues/5039)
