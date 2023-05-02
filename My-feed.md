@@ -59,7 +59,7 @@ exclude_object_types for interesting objects:
 
 # Right sidebar "Interesting People"
 
-"Interesting People" - right sidebar that displays people that have expertise.
+"Interesting People" - right sidebar that displays people that have expertise and recently wrote posts.
 
 |Element|Description|
 |---|---|
