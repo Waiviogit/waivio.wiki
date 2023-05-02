@@ -51,6 +51,7 @@ If user has one custom sorting, and he wants to add one more, in modal window up
 
 ![image](https://user-images.githubusercontent.com/67378322/197510639-8acc0bc3-214c-4c21-b695-785a9a2a6847.png)
 
-
+## Additional information
+- [list / items] there is a custom sorting in the list and it looks like new items are not shown after that. If new items appear in addition to the items included in custom sorting, they should be shown at the end of the list. [#4883](https://github.com/Waiviogit/waivio/issues/4883)
 
 
