@@ -2,6 +2,9 @@
 
 Main modal windows details [Add update object modal window. Main template](https://github.com/Waiviogit/waivio/wiki/Add-update-object-modal-window.-Main-template)
 
+***
+
+
 Field:
 ```
 field {
