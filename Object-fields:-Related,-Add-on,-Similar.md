@@ -1,4 +1,5 @@
 For product, book, service objects, add Related, Add-on, Similar fields.
+
 **Related, Add-on, Similar** - fields that help add objects in right sidebar.
 
 ### Edit mode
