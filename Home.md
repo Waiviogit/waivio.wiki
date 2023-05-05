@@ -9,4 +9,4 @@
 |WaivioNotifications|(telegram) notifications of users and all activities for which there are notifications|
 |Waivio Notifier|(telegram) notifications about problems on the back|
 |Waivio Notify Chat(ik)|(telegram) notifications for staging and production about builds|
-|waivio_chat_bot|bot with chatGPT https://t.me/waivio_chat_bot|
+|Waivio chatbot| telegram bot with chatGPT https://t.me/waivio_chat_bot|
