@@ -38,3 +38,5 @@
 - [data import / large file] an error occurs when uploading a file (35Mb) [#5228](https://github.com/Waiviogit/waivio/issues/5228)
 - [data import / book] there was an object book, it had asins. When trying to update a product using this ASIN, a new record was created instead of update and there is no asins in it, although it was in JSON. [#5154](https://github.com/Waiviogit/waivio/issues/5154)
 - [data import / dialog] on large files there is a danger of pressing the Submit button again. It is proposed to add a loading indicator to it (similar to ASIN scanner), as well as change the name from Confirm to Submit. [#5227](https://github.com/Waiviogit/waivio/issues/5227)
+- [data import / upgrade] there was an old record with an asin number, importing a record with the same asin led to the creation of a new record, instead of upgrading an existing record [#5170](https://github.com/Waiviogit/waivio/issues/5170)
+- [data import / type] user mistakenly imported books as products. It would be good to check to avoid such cases. [#5299](https://github.com/Waiviogit/waivio/issues/5299)
