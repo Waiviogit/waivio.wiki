@@ -1,4 +1,4 @@
-Parent page https://github.com/Waiviogit/waivio/wiki/%5BObject%5D-General-info-about-update-request
+[Parent page](https://github.com/Waiviogit/waivio/wiki/%5BObject%5D-General-info-about-update-request)
 
 Main modal windows details [Add update object modal window. Main template](https://github.com/Waiviogit/waivio/wiki/Add-update-object-modal-window.-Main-template)
 
