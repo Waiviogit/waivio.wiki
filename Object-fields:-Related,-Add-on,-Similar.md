@@ -54,3 +54,4 @@ First display those added by the user, and then our collection related (by paren
 # Additional information
 - [product / similar] Expanding Show more on similar, related and add-on should be done in the middle column so that you can see additional information about these products. Also, the "Show more" link should always be shown in the module (even if there are less than 5 objects). [#5206](https://github.com/Waiviogit/waivio/issues/5206)
 - For these new lists (group id, departments, related, similar, add-on, show all on options), you need to add the display of rewards cards (both primary and secondary) if they are (as in lists, for example) [#5243](https://github.com/Waiviogit/waivio/issues/5243)
+- Add additional objects for Similar and Related lists, via departments [#5272](https://github.com/Waiviogit/waivio/issues/5272): objects are added based on departments of the object: Related - medium-sized departments; Similar - small.
