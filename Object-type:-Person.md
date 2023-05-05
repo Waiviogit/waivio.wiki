@@ -1,0 +1,1 @@
+- [person / books] if there are books that refer to a person as the author, then on the page of this person you need to show a list of books. When clicking on Show more (this link should always be there) show them in the center column. [#5202](https://github.com/Waiviogit/waivio/issues/5202)
