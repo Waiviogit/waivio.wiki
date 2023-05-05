@@ -1,1 +1,2 @@
 - [business / products] if there are links to business from products (in the role of brand, manufacturer, merchant), then this business object should have a Products block with a list of these products. By clicking on Show more (always shown) show these products in the middle column. [#5211](https://github.com/Waiviogit/waivio/issues/5211)
+  + books section too (where the business object = publisher) 
