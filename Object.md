@@ -1411,6 +1411,8 @@ galleryAlbum
 
 * Add pictures (gallery item, avatars etc.) from clipboard [#5288](https://github.com/Waiviogit/waivio/issues/5288)
 
+* Open image editor for a picture, that was pasted from the clipboard (for avatar field) [#5350](https://github.com/Waiviogit/waivio/issues/5350)
+
 Language priority:
 ```
 exports.LANGUAGES_POPULARITY = [
