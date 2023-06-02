@@ -1413,6 +1413,8 @@ galleryAlbum
 
 * Open image editor for a picture, that was pasted from the clipboard and from user device (for avatar field) [#5350](https://github.com/Waiviogit/waivio/issues/5350)
 
+* Image editor: The background should be filled with white. [5402](https://github.com/Waiviogit/waivio/issues/5402)
+
 Language priority:
 ```
 exports.LANGUAGES_POPULARITY = [
