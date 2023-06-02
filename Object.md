@@ -1407,6 +1407,8 @@ galleryAlbum
 
 * if there is no field in the interface language, then it must be taken from others, starting with English and further according to the popularity of languages. [#4581](https://github.com/Waiviogit/waivio/issues/4581)
 
+* We need to economize user vote power when user rejects the updates [#5292](https://github.com/Waiviogit/waivio/issues/5292)
+
 Language priority:
 ```
 exports.LANGUAGES_POPULARITY = [
