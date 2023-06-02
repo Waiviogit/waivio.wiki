@@ -1409,6 +1409,8 @@ galleryAlbum
 
 * We need to economize user vote power when user rejects the updates [#5292](https://github.com/Waiviogit/waivio/issues/5292)
 
+* Add pictures (gallery item, avatars etc.) from clipboard [#5288](https://github.com/Waiviogit/waivio/issues/5288)
+
 Language priority:
 ```
 exports.LANGUAGES_POPULARITY = [
