@@ -1,1 +1,1 @@
---
+- [ASIN scanner](https://github.com/Waiviogit/waivio/wiki/ASIN-scanner-(Removed))
