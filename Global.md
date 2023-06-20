@@ -7,9 +7,8 @@ This page has kind of 2 steps:
 1. feed with primary cards;
 2. feed with secondary cards for the specific primary card (after clicking on "Earn" button).
 
-The criteria for booking a campaign are specified by the sponsor when creating it.
 
-By default, after clicking Earn, Global tab is opened. 
+By default, after clicking Earn tab in main menu, Global tab is opened. 
 
 ## Feed with primary cards
 The global feed consists of the [primary cards](https://github.com/Waiviogit/waivio/wiki/Primary-card) list.
