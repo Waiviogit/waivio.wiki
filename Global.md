@@ -70,6 +70,6 @@ Breadcrumbs (path) are displayed.
 
 ## An unauthorized user
 
-An unauthorized user can also see this page with "all eligibility" filter.
+An unauthorized user can also see this page with "all eligibility" filter that is blocked.
 ![image](https://user-images.githubusercontent.com/67378322/222661253-8e29c2f5-befc-4640-8397-7803d283e272.png)
 
