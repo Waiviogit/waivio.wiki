@@ -1,7 +1,7 @@
 ## General information
 
 **Global** - the page displays all campaigns that are listed in the global category. They are not tied to a location.
-A campaign's belonging to a global is specified when creating a campaign.
+(A campaign's belonging to a global is specified when creating a campaign.)
 
 This page has kind of 2 steps:
 1. feed with primary cards;
