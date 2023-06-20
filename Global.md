@@ -19,9 +19,9 @@ The global feed consists of the [primary cards](https://github.com/Waiviogit/wai
 ***
 
 ## Breadcrumbs
-1st step: just title - Global rewards
+**1st step**: title - Global rewards
 
-2nd step: "Eligible rewards" or "All rewards", depending on the Eligibility filter checkbox + primary object name.
+**2nd step**: "Eligible rewards" or "All rewards" (depending on the Eligibility checkbox in Filter rewards block) + primary object name.
 
 Primary object name - not clickable.
 
@@ -35,11 +35,9 @@ Eligible/All - clickable, way to return to 1st step with primary cards.
 
 ## Sorting
 Sorting only for 1st step with primary cards.
-Sorting has text - Sorted by:
+Sorting has text - "Sorted by".
 
-Default sort - Default.
-
-* Default - consists of 2 sorts: payouts + proximity. This means that first there is sorting by payouts, and if there are objects with the same payout, then sorting by proximity will be added (that is, the object that is closer to the user will be displayed above).
+* Default - consists of 2 sorts: payouts + proximity. This means that first there is sorting by payouts, and if there are objects with the same payout, then sorting by proximity will be added (that is, the object that is closer to the user will be displayed above). By default.
 
 * Payouts - the meaning of which is to calculate which of the Rewards brings max. profit for the index server. If campaign has completed reviews - quantity completed review * reward * processing fees (commissionAgreement). For zero - reward * processing fees (commissionAgreement).
 
@@ -56,21 +54,22 @@ Default sort - Default.
 
 Filters availability:
 
-* Eligibility: show all rewards - by default inactive, and mean that by default user can see only campaigns that he can execute. If the user clicks on the show all rewards checkbox, he will see all campaigns. Filter presents only on 1st step with primary cards.
+* Eligibility has item "show all rewards" which by default inactive, and mean that by default user can see only campaigns that he can execute. If the user clicks on the show all rewards checkbox, he will see all campaigns. Filter presents only on 1st step with primary cards.
 
-* Rewards for: reviews - filter by review type.
+* Rewards for has "reviews" item that is filter by review type.
 
-* Sponsors - by sponsor.
+* Sponsors - filter by sponsor.
 
 ![image](https://user-images.githubusercontent.com/67378322/222447073-26a4adad-0501-4858-95d7-d25abb7a500e.png)
 
 ## Feed with secondary cards
-After clicking on "Earn (price) ..." all (available) [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card)  associated with the primary are opened, is the 2nd step, at the top breadcrumbs (path) are displayed.
+After clicking on "Earn (price) ..." all (available) [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card)  associated with the primary are opened. 
+Breadcrumbs (path) are displayed.
 
 ![image](https://user-images.githubusercontent.com/67378322/222453587-3524efcd-6a10-4b69-84e5-9f2c3f005cf5.png)
 
 ## An unauthorized user
 
-An unauthorized user can also see this page with all eligibility filter.
+An unauthorized user can also see this page with "all eligibility" filter.
 ![image](https://user-images.githubusercontent.com/67378322/222661253-8e29c2f5-befc-4640-8397-7803d283e272.png)
 
