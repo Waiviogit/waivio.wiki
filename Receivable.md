@@ -24,10 +24,10 @@ The table opens
 
 ||User card|
 |---|---|
-|`AVATAR`| after clicking the transition to the sponsor page|
-|`USERS_NAME`| after clicking the transition to the sponsor page |
-|`WAIVIO_NAME`| after clicking the transition to the sponsor page |
-|`ARROW`| after clicking, there is a transition to the payment history between the sponsor user and the executor user (open table)|
+|`AVATAR`| link to the sponsor page|
+|`USERS_NAME`| link to the sponsor page |
+|`WAIVIO_NAME`| link to the sponsor page |
+|`ARROW`| button to the payment history between the sponsor user and the executor user (open table)|
 |`SUM`| amount of rewards |
 
 
