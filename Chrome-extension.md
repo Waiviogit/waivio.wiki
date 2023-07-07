@@ -132,3 +132,4 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - Added datafinity call and look for records for walmart, target for product ID (from our account), to "Upload to Waivio"
 - Buttons are blocked until the page is fully loaded.
 - [extension / description] on some products the description is hidden under the About button. It looks like extension doesn't find it in these cases. [#5479](https://github.com/Waiviogit/waivio/issues/5479)
+- [extension / menu] small changes in button names. It's also good to add the version number at the bottom so you can easily figure out if you should do an upgrade [#5413](https://github.com/Waiviogit/waivio/issues/5413)
