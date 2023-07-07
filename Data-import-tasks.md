@@ -52,3 +52,4 @@
 - Import: The product name is constantly repeated in the text if the description is via ChatGPT [#5499](https://github.com/Waiviogit/waivio/issues/5499)
 - Add additional status for import - pending [#5482](https://github.com/Waiviogit/waivio/issues/5482)
 - [data import / ratings] ratings need to be imported only for the voice (Value), there is no need to save the value in Features [#5384](https://github.com/Waiviogit/waivio/issues/5384)
+- [extension / gallery] many key fields were not included in Json: gallery items, description, weight, dimensions, manufacturer. Some values, such as "Item model number", can also be saved as one of the Product IDs (perhaps this number can be used to find the product in other stores, for example, Wallmart, Target, etc) [#5384](https://github.com/Waiviogit/waivio/issues/5383)
