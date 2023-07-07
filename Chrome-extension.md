@@ -110,6 +110,7 @@ This functionality scans any Amazon URL and extract ASIN numbers of products fro
 
 ## Upload to Waivio
 This functionality scans the Amazon URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9e81c7a4-8156-4090-9b7d-16b5b3146f04)
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/5174b90c-0437-4a5b-86f2-3fa9ccbee4f8)
@@ -118,6 +119,7 @@ This functionality scans the Amazon URL, generates the required file, and immedi
 
 ## Create post draft
 This functionality creates a post based on a YouTube video using ChatGPT.
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/5f8bea80-400b-4c76-a8c7-ec077bae5d18)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/f6c33c6c-808a-4929-ad0e-9b45c47f9d11)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
