@@ -1,3 +1,5 @@
+## General information
+
 The **Waivio Chrome Extension** is a browser extension designed to efficiently scrape Amazon pages and extract crucial information tailored to Waivio's requirements. Currently working for Chrome and Brave browsers.
 
 Location: Tools -> Data management -> Chrome extension.
@@ -31,7 +33,7 @@ Create XLSX: users can download an .xlsx file in a tabular format.
 Copy to clipboard: page information can be copied to the clipboard for easy insertion into Google Sheets. This option copies the data without field names.
 Scan for ASINs: tool can scan any Amazon URL and extract ASIN numbers of products from that webpage. It generates a search query for Datafiniti's product search API tab, downloads the file, and also instantly copies the information to the clipboard.
 Upload to Waivio: tool scans the Amazon URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
-Create post draft: tool can create a post based on a YouTube video using chat GPT.
+Create post draft: tool can create a post based on a YouTube video using chatGPT.
 ```
 ```
 Link information:
@@ -58,7 +60,16 @@ Where:
 - Download file.zip - button to download the file in .zip format.
 - Download file.tar - button to download the file in .tar format.
 
-Additional information:
+![image](https://github.com/Waiviogit/waivio/assets/67378322/8ba1ac72-f2d7-469d-a9a4-9cdcf1062f30)
+
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/ad55554f-2769-4697-9da6-878004f68cb0)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/b5544b85-4c13-4d6e-9b00-dd7d59f1e37e)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/870bc1ba-0319-46ab-86a1-fc6bc8eda698)
+
+
+
+## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
 - Display the necessary buttons for a specific resource: for YouTube - "Create post draft", for Amazon - others, for different sources - "No actions available". [#5445](https://github.com/Waiviogit/waivio/issues/5445)
 - "Create post draft" has custom modal window similar to Wavio style with Copy button. [#5441](https://github.com/Waiviogit/waivio/issues/5441) [#5422](https://github.com/Waiviogit/waivio/issues/5422)
@@ -66,3 +77,55 @@ Additional information:
 - Added datafinity call and look for records for walmart, target for product ID (from our account), to "Upload to Waivio"
 - Buttons are blocked until the page is fully loaded.
 - [extension / description] on some products the description is hidden under the About button. It looks like extension doesn't find it in these cases. [#5479](https://github.com/Waiviogit/waivio/issues/5479)
+
+## Create JSON
+This functionality creates a .json file in a format suitable for further successful import to Waivio. Base fields template [here](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON).
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/0be46280-7e2c-4483-9ee5-2951ef23da11)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/1d51228b-0148-41b2-a5dd-d850f76b591d)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/eef8638b-eb17-4eb0-a8b4-55863816a2e5)
+
+## Create XLSX
+This functionality creates a table file in a format suitable for further successful import to Waivio. Base fields template [here](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON). This is to give the user control over the product data and provide the ability to edit the information before importing it.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/40604a6a-42c2-4189-af4b-ce58ce8fb5bc)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/1fc1ab9f-5707-4e40-8b1b-dbc93d34f2ad)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/f6baa577-1667-498e-ae35-f99af30a7c95)
+
+## Copy to clipboard
+This functionality copies the information to the clipboard so that it can be pasted into a pre-existing table template. Therefore, only the values are copied, and the field names are not copied. Base fields template [here](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON).
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/17b6c069-bcf9-4c2f-b7d3-96fef6df5342)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/8cfc0e6b-7f82-4d52-8733-00fa2d906580)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/65647cc4-222d-4acd-b896-ddc9fa4eb31f)
+
+
+## Scan for ASINs
+This functionality scans any Amazon URL and extract ASIN numbers of products from that webpage. It generates a search query for Datafiniti's product search API tab, downloads the file, and also instantly copies the information to the clipboard.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/da21aef2-738d-404b-a27e-1a40ad1504fa)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e6a5ba28-1a8a-4eec-a9c8-1fb679bffe4a)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/dd4bab16-231f-403b-b6ad-ec4c9c9bfc76)
+
+## Upload to Waivio
+This functionality scans the Amazon URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/9e81c7a4-8156-4090-9b7d-16b5b3146f04)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/5174b90c-0437-4a5b-86f2-3fa9ccbee4f8)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/a1c1c947-777e-44cd-9bcd-2e3a24a2e0fa)
+
+## Create post draft
+This functionality creates a post based on a YouTube video using ChatGPT.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/5f8bea80-400b-4c76-a8c7-ec077bae5d18)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/f6c33c6c-808a-4929-ad0e-9b45c47f9d11)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
+
