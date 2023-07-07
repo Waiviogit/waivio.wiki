@@ -47,3 +47,8 @@
 - Import: If Chat GPT does not respond, pull description from file [#5400](https://github.com/Waiviogit/waivio/issues/5400)
 - Import: If the hive engine is not working, that is, the import is not possible, then you can show the appropriate notification when submitting the import [#5403](https://github.com/Waiviogit/waivio/issues/5403)
 - Add additional modal window for import, when user are trying to import books with product type [#5348](https://github.com/Waiviogit/waivio/issues/5348)
+- [data import / duplicates] when you re-upload the same json, 4 updates are added. Two updates visible (avatar, description) and two hidden. First, you need to avoid duplicate avatars and descriptions (for example, for chatGPT, do not create a new description if it already exists). Secondly, we need to think about the other two entries. The fact is that in the future we may have automatic gateways and it is impossible to produce records on each check. [#5412](https://github.com/Waiviogit/waivio/issues/5412)
+- [data import / errors] Sometimes generating descriptions via ChatGPT causes errors. These errors must be recognized and then: 1. try a different query formulation, 2. use the description from the imported file, 3. leave the field empty [#5306](https://github.com/Waiviogit/waivio/issues/5306)
+- Import: The product name is constantly repeated in the text if the description is via ChatGPT [#5499](https://github.com/Waiviogit/waivio/issues/5499)
+- Add additional status for import - pending [#5482](https://github.com/Waiviogit/waivio/issues/5482)
+- [data import / ratings] ratings need to be imported only for the voice (Value), there is no need to save the value in Features [#5384](https://github.com/Waiviogit/waivio/issues/5384)
