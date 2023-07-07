@@ -69,14 +69,7 @@ Where:
 
 
 
-## Additional information:
-- "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
-- Display the necessary buttons for a specific resource: for YouTube - "Create post draft", for Amazon - others, for different sources - "No actions available". [#5445](https://github.com/Waiviogit/waivio/issues/5445)
-- "Create post draft" has custom modal window similar to Wavio style with Copy button. [#5441](https://github.com/Waiviogit/waivio/issues/5441) [#5422](https://github.com/Waiviogit/waivio/issues/5422)
-- [extension / path] if you open a product on amazon from a search, then the path is not shown, however, if the same product is opened via the link .../dp/[ASIN], then the optimal path is shown and can be used to form departments. So the extension just needs to be able to read the path, and the correct screen is the data admin's concern. [#5307](https://github.com/Waiviogit/waivio/issues/5307)
-- Added datafinity call and look for records for walmart, target for product ID (from our account), to "Upload to Waivio"
-- Buttons are blocked until the page is fully loaded.
-- [extension / description] on some products the description is hidden under the About button. It looks like extension doesn't find it in these cases. [#5479](https://github.com/Waiviogit/waivio/issues/5479)
+
 
 ## Create JSON
 This functionality creates a .json file in a format suitable for further successful import to Waivio. Base fields template [here](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON).
@@ -129,3 +122,11 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/f6c33c6c-808a-4929-ad0e-9b45c47f9d11)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
 
+## Additional information:
+- "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
+- Display the necessary buttons for a specific resource: for YouTube - "Create post draft", for Amazon - others, for different sources - "No actions available". [#5445](https://github.com/Waiviogit/waivio/issues/5445)
+- "Create post draft" has custom modal window similar to Wavio style with Copy button. [#5441](https://github.com/Waiviogit/waivio/issues/5441) [#5422](https://github.com/Waiviogit/waivio/issues/5422)
+- [extension / path] if you open a product on amazon from a search, then the path is not shown, however, if the same product is opened via the link .../dp/[ASIN], then the optimal path is shown and can be used to form departments. So the extension just needs to be able to read the path, and the correct screen is the data admin's concern. [#5307](https://github.com/Waiviogit/waivio/issues/5307)
+- Added datafinity call and look for records for walmart, target for product ID (from our account), to "Upload to Waivio"
+- Buttons are blocked until the page is fully loaded.
+- [extension / description] on some products the description is hidden under the About button. It looks like extension doesn't find it in these cases. [#5479](https://github.com/Waiviogit/waivio/issues/5479)
