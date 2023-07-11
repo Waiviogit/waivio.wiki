@@ -49,3 +49,7 @@ Style and pictures can be chosen.
 * b&b
 * car
 * test
+
+
+## Additional information
+* Title for menu item isn't a required field if our object was chosen [#5448](https://github.com/Waiviogit/waivio/issues/5448)
