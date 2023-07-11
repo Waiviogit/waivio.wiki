@@ -1452,3 +1452,5 @@ When opening an object, the tab that opens by default may vary:
 * Image editor: The background should be filled with white. [#5402](https://github.com/Waiviogit/waivio/issues/5402)
 
 * Fix the display of the avatar in the carousel and display another picture if user click on avatar [#5444](https://github.com/Waiviogit/waivio/issues/5444)
+
+* It is necessary to open the first menuItem when opening the object page (add functionality like for the old list, page, etc.) [#5230](https://github.com/Waiviogit/waivio/issues/5230)
