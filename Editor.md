@@ -133,3 +133,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 ## Additional information:
 - under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  [#4218](https://github.com/Waiviogit/waivio/issues/4218)
 - [editor / comments] object search with # should work in comments [#4364](https://github.com/Waiviogit/waivio/issues/4364)
+- If there are no tags on waivio, and the user wrote them in editor, then it needs to be added to json_metadata in tags [#5431](https://github.com/Waiviogit/waivio/issues/5431)
