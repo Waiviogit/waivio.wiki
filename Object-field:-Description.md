@@ -35,5 +35,6 @@ Main modal windows details [Add update object modal window. Main template](https
 - Open picture in view mode by clicking from Description page [#5264](https://github.com/Waiviogit/waivio/issues/5264)
 - [products / Description] now we do not show the description button if the text of this description is short. It is necessary to expand the conditions that even if the description is short, but there is more than one photo in the gallery, then the button must be shown anyway. [#5046](https://github.com/Waiviogit/waivio/issues/5046)
 - the description preview (left sidebar) will look for a period in the sentence, so as not to display an incomplete sentence or a broken word.
+- Mix paragraphs with pictures from gallery on description page [#5485](https://github.com/Waiviogit/waivio/issues/5485)
 
 
