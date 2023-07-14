@@ -41,6 +41,15 @@ After clicking on the arrow. The table opens.
 |`AMOUNT`| the amount of remuneration for a specific review. The amount for the review, if a new one appears, then a new one is added to the old amount|
 |`BALANCE`| running total |
 
+
+
+![image](https://user-images.githubusercontent.com/67378322/224719513-660e6994-4160-4e4a-9e29-c7319a9495ad.png)
+
+![image](https://user-images.githubusercontent.com/67378322/224719634-92adb3e1-5558-48cf-be1b-7fb4e0023ef7.png)
+
+![image](https://user-images.githubusercontent.com/67378322/224719751-9498b9a3-81ed-4dee-a56f-2524bcf0f9f4.png)
+
+
 |`PAY_ALL`| modal window|
 |--|--|
 |`TITLE`|Do you want to pay all payable?|
@@ -53,12 +62,6 @@ After clicking on the arrow. The table opens.
 |`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
 |`SUBMIT`|redirect to HiveSigner|
 |`CANCEL`|close modal window, cancel action.|
-
-![image](https://user-images.githubusercontent.com/67378322/224719513-660e6994-4160-4e4a-9e29-c7319a9495ad.png)
-
-![image](https://user-images.githubusercontent.com/67378322/224719634-92adb3e1-5558-48cf-be1b-7fb4e0023ef7.png)
-
-![image](https://user-images.githubusercontent.com/67378322/224719751-9498b9a3-81ed-4dee-a56f-2524bcf0f9f4.png)
 
 ![image](https://user-images.githubusercontent.com/67378322/224724669-a873c220-5da0-4e5d-810c-a0eab0031ad4.png)
 
