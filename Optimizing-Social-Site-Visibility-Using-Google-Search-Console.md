@@ -3,6 +3,8 @@
 * The user must own a site.
 * Possess or create a Google Analytics tag.
 * Be an administrator for the site in Google Analytics.
+* Use the same Google account for both Google Analytics and Google Search Console.
+
 
 **Steps:**
 1. Paste the Google Analytics code into the "Settings" section on Waivio and save.
