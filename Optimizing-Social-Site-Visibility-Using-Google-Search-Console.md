@@ -10,7 +10,7 @@ One method to encourage the Google bot to discover a new site is by directly add
 **Steps:**
 1. Paste the Google Analytics code into the "Settings" section on Waivio and save.
 2. Navigate to the Google Search Console.
-3. In the 'Select property type' modal, choose 'URL prefix'.
+3. In the "Select property type" modal, choose "URL prefix".
 4. Input your site's URL.
 5. Select verification via Google Analytics as your verification method (picture below).
 6. Your site will be successfully added to the Search Console.
