@@ -11,7 +11,7 @@
 2. Navigate to the Google Search Console.
 3. In the 'Select property type' modal, choose 'URL prefix'.
 4. Input your site's URL.
-5. Select verification via Google Analytics as your verification method
+5. Select verification via Google Analytics as your verification method (picture below).
 6. Your site will be successfully added to the Search Console.
 7. Enter your site's URL into the URL inspection tool (found in the search bar at the top).
 8. Click on "Request Indexing".
@@ -21,6 +21,6 @@ Note: The indexing request might take a few days or week to process.
 
 https://github.com/Waiviogit/waivio/assets/67378322/9c0a7cb1-238e-4359-96e4-dc73839cfd83
 
-(Select verification via Google Analytics as your verification method)
+(Step: Select verification via Google Analytics as your verification method)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/86067692-24ac-4700-95e0-d9b6aee587b5)
 
