@@ -22,7 +22,7 @@ Note: The indexing request might take a few days or week to process.
 
 https://github.com/Waiviogit/waivio/assets/67378322/9c0a7cb1-238e-4359-96e4-dc73839cfd83
 
+(Step: Select verification via Google Analytics as your verification method)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/86067692-24ac-4700-95e0-d9b6aee587b5)
 
-(Step: Select verification via Google Analytics as your verification method)
 
