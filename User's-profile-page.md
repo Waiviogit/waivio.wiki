@@ -8,3 +8,4 @@
 ![image](https://user-images.githubusercontent.com/67378322/211554293-4527d037-9080-4ace-afa4-1a4abf4aa71e.png)
 -  when specifying the rank (plankton - whale) of the user, you need to first bring the planks to $, and then add $ value and Hive Power and WAIV power. So the system will adjust to the changing rates of tokens. https://github.com/Waiviogit/waivio/issues/3892
 - [profile / expertise] the method of calculating Waivio expertise in theory should not lead to negative values [#4557](https://github.com/Waiviogit/waivio/issues/4557)
+- Split tabs so there are different urls for user profile Followers and Expertise pages [#5804](https://github.com/Waiviogit/waivio/issues/5804)
