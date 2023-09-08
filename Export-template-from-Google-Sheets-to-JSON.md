@@ -143,23 +143,11 @@ Pay attention to fields:
 |`primaryImageURLs`|![image](https://user-images.githubusercontent.com/67378322/227925750-49398b44-3afa-441d-b54f-f2ec01fd6daa.png)|The product's avatar. <br>Field type: array|
 |`sizes`|![image](https://user-images.githubusercontent.com/67378322/227885034-dce3afaf-5454-4d08-ba29-f04d3d2879cc.png)|A list of sizes available for this product. <br>That will be option with "Size" category name.<br>**Only one size option can be added**.<br>Field type: array|
 |`waivio_options`|![image](https://user-images.githubusercontent.com/67378322/235685180-bc067599-0dd9-4fe2-a1b0-e8fbea7cf984.png)|A list of options with all fields for options for the product. Format for recording options: <br>`category: Options category; value: Value; position: 1; image: "https://imagelink"*`<br><br>**Every field must be separated by ";"**.<br>**Each option must be separated by "*"**. <br> **One option has 4 fields: `category` and `value` are required.** <br> Field type: nested|
+|`waivio_product_ids`|![image](https://github.com/Waiviogit/waivio/assets/67378322/630178be-f15e-403c-9eec-514c71986462)|A list of product IDs with value associated with this product. Format for recording tags: <br>`key: Product ID type; value: Value*`<br><br>**Key from value must be separated by ";"**.<br>**Each product ID must be separated by "*"**. <br> Value can have only one option. <br> Field type: nested|
 |`waivio_tags`|![image](https://user-images.githubusercontent.com/67378322/227885818-ef5e2c8c-7e48-4e09-b33d-11a7bd218357.png)|A list of tags with tag categories associated with this product. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 |`weight`|![image](https://user-images.githubusercontent.com/67378322/227925967-ba229049-0dba-4f3b-998d-44702298ff25.png)|The weight of the product. Units included.<br>Field type: string|
 
 
-***
-
-
-|||Only for restaurant object type|
-|---|---|---|
-|`emails`|![image](https://user-images.githubusercontent.com/67378322/213692427-fb1cc686-d162-468f-a40a-5aabe171677e.png)|The email of the restaurant. <br> **Only for restaurant type** <br>Field type: string|
-|`latitude`|![image](https://user-images.githubusercontent.com/67378322/213692840-582c2758-8c20-4ed1-b79c-56f2b9649a3e.png)|The latitude of the restaurant map coordinate. In order to add map update.<br> **Only for restaurant type** <br>Field type: float|
-|`longitude`|![image](https://user-images.githubusercontent.com/67378322/213692885-ba10506d-348d-4b0b-b84e-60dfdb7ceda2.png)|The longitude of the restaurant map coordinate. In order to add map update. <br> **Only for restaurant type**<br>Field type: float|
-|address|![image](https://user-images.githubusercontent.com/67378322/213693394-06eefead-0500-498c-8f23-babf8c4e005e.png)|The address of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
-|city|![image](https://user-images.githubusercontent.com/67378322/213693625-1cb07d08-bd35-4c21-a9ec-039b88db9b0a.png)|The city of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
-|province|![image](https://user-images.githubusercontent.com/67378322/213693696-1ab0cbe7-adf1-4c0f-9171-a1e5791b6ed9.png)|The province of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
-|postalCode|![image](https://user-images.githubusercontent.com/67378322/213693774-6164f130-efd3-4186-ab39-9b2074c48f3a.png)|The postal code of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
-|country|![image](https://user-images.githubusercontent.com/67378322/213693846-6cd56de2-b3dd-4efd-98a0-06c0579e8726.png)|The country of the restaurant.<br> **Only for restaurant type** <br>Field type: string|
 
 # Recommendation
 - Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
