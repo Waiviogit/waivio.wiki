@@ -11,3 +11,4 @@
 * Add cashing for tik-tok preview for new newsfeed [#5648](https://github.com/Waiviogit/waivio/issues/5648)
 * Fix departments and group id for new product page [#5667](https://github.com/Waiviogit/waivio/issues/5667)
 * If the user has a personal affiliate code, but not for sites, then pull this personal code for sites too [#5679](https://github.com/Waiviogit/waivio/issues/5679)
+* Fixes for new product page. Part 2 [#5599](https://github.com/Waiviogit/waivio/issues/5599)
