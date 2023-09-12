@@ -7,3 +7,5 @@
 * [social.gifts / search] on click outside the search results, the window should disappear. Now it continues to be shown until you click the cross (by the way, it must be increased) [#5732](https://github.com/Waiviogit/waivio/issues/5732)
 * [social.gifts / search] add users to search [#5658](https://github.com/Waiviogit/waivio/issues/5658)
 * [social.gifts / tab] in the name of the page, you must leave the name of the site, and then add the name of the object that is shown through a hyphen. [#5625](https://github.com/Waiviogit/waivio/issues/5625)
+* [social.gifts / newsfeed] the size of tiktok images must be adjusted without distorting the form factor. Visually, even small violations of facial proportions are very noticeable. [#5619](https://github.com/Waiviogit/waivio/issues/5619)
+
