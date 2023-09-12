@@ -259,6 +259,8 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 
 Additional warning for BTC: Minimum withdrawal amount: 0.01 SWAP.BTC
 
+### Additional information 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
 * first complex withdraw operation WAIV > LTC (3 steps written in one json). As development progresses, more options will appear in the Withdraw dialog (HIVE, BTC, ETH). https://github.com/Waiviogit/waivio/issues/3804
 * Add validation for withdraw to BTC, if receive amount is less than 0,01 BTC block withdraw button [#4936](https://github.com/Waiviogit/waivio/issues/4936)
+* [wallets / HIVE] simplified HIVE withdrawal for guests via Blocktrades needs to be rewritten to simpleswap.io or similar service due to Blocktrades Exchange closing on June 30, 2023 [#5523](https://github.com/Waiviogit/waivio/issues/5523)
