@@ -1,5 +1,3 @@
-Tasks list [link](https://github.com/Waiviogit/waivio/wiki/Object-import)
-
 **Data import** - automation tool for object importing/updating objects on the Hive blockchain.
 
 Location: Tools -> Data management -> Data import.
@@ -190,6 +188,7 @@ The modal window with to stop the import.
 ![image](https://user-images.githubusercontent.com/67378322/229457685-46ce4951-f530-4b38-8c52-d03ea7c8067d.png)
 
 ## Additional information
+- Tasks list [link](https://github.com/Waiviogit/waivio/wiki/Object-import)
 - When analyzing an uploaded file, regional types (amazon.ca, amazon.pl etc.) are equated with asins. That is, if an object was created with a product ID - type: amazon.ca, id: {number}, then during import, if the asins of the import matches the id of this object, then updates will be added to this object, a new object will not be created.[#5154](https://github.com/Waiviogit/waivio/issues/5154#issuecomment-1506486947)
 - Add skip/limit for history table for data import and claim authority table [#5696](https://github.com/Waiviogit/waivio/issues/5696)
 - Add waiv upvoting mana and resource credit to data import page [#5531](https://github.com/Waiviogit/waivio/issues/5531)
