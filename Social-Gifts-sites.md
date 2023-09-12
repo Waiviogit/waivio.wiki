@@ -15,3 +15,6 @@
 * [social.gifts / product] long product names look bad in path (especially on mobile). There it makes sense to limit them to about 30 characters (trimming between words) [#5571](https://github.com/Waiviogit/waivio/issues/5571)
 * [social.gifts / newsfeed] loading of the next block of articles should be done much in advance. The bottom border of the newsfeed is quite jagged, and if the trigger is the lowest point, then users will often see a ragged presentation. [#5551](https://github.com/Waiviogit/waivio/issues/5551)
 * By default, instead of empty images, for Desktop logo, Mobile logo, List default image show and add - the avatar of the user who created the site. [#5542](https://github.com/Waiviogit/waivio/issues/5542)
+* Add Edit button for administrators and site owner to new product page [#5577](https://github.com/Waiviogit/waivio/issues/5577)
+* Add new view for discover page to social sites [#5535](https://github.com/Waiviogit/waivio/issues/5535)
+
