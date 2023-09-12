@@ -1468,3 +1468,5 @@ When opening an object, the tab that opens by default may vary:
 
 * Add white background for picture in light-box and carousel [#5484](https://github.com/Waiviogit/waivio/issues/5484)
 
+* [object / field] on this object, the avatar field is shown as rejected. However, the vote is on approve. [#5837](https://github.com/Waiviogit/waivio/issues/5837) - The Hive engine parser lags a few blocks behind the regular hive parser to avoid a situation where both wrote it at the same time
+
