@@ -121,3 +121,4 @@ The user can stop the website at any time. All traffic is redirected to the base
 
 ### Additional information
 - [websites / payments] transfer payment for sites from HBD to WAIV. Pricing is $1 per day, but billed at the current rate and reports are in dollars (displayed in the user's chosen currency). [#4712](https://github.com/Waiviogit/waivio/issues/4712)
+- Add link to website to manage table [#5393](https://github.com/Waiviogit/waivio/issues/5393)
