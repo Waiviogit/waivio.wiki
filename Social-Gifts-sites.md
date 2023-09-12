@@ -22,4 +22,5 @@
 * [social.gifts / shop] changes in the presentation: 1. move filters from the right column to the left, 2. remove the left column, expand the middle one, 3. update product cards in the same format as in lists (the picture is larger, etc.) [#5552](https://github.com/Waiviogit/waivio/issues/5552)
 * Mobile. Hide one last card for departments list to Shop [#5759](https://github.com/Waiviogit/waivio/issues/5759)
 * After creating the site, it must be activated immediately automatically [#5544](https://github.com/Waiviogit/waivio/issues/5544)
+* Related and Similar block should be limited by site objects [#5541](https://github.com/Waiviogit/waivio/issues/5541)
 
