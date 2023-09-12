@@ -40,12 +40,17 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 
 **`NOTE`**: `The data import bot will pause if WAIV voting power on the account drops below the set threshold.`
 
+**`STATUS`**: Block that displays the amount of user resources. <br> Text:
+<br>`Status of the user account:`
+<br>`WAIV upvoting mana: {amount}%`
+<br>`Resource credits: {amount}%`
+
 **`DISCLAIMER`**: `Disclaimer: The Data import bot service is provided on as-is / as-available basis.`
 
 **`UPLOAD_BTN`**: "Upload new file" button, which opens a `UPLOAD_MODAL_WINDOW` to upload the import file.
 
-![image](https://user-images.githubusercontent.com/67378322/229374830-f3b693fa-1eb6-40ea-ac4b-8173b9ae8c06.png)
-![image](https://user-images.githubusercontent.com/67378322/229490197-eec68b2f-d1de-4ac7-9ed8-59d8be23faad.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/42bcd348-9467-4473-9133-9caa8b9a9fc6)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/66fec54b-c70b-4853-92f8-014e4c000b58)
 
 
 ## Active table
@@ -68,6 +73,8 @@ The table with active imports.
 **`POSTED_OBJECTS`**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
 
 **`ACTIONS`**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the import is stopped, the import record will be displayed in the "History" table.
+
+**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
 
 ![image](https://user-images.githubusercontent.com/67378322/229489471-e252b592-9731-43fd-ae58-0158c6fab3fb.png)
 ![image](https://user-images.githubusercontent.com/67378322/229489920-1cc0601a-d81e-482c-a1f3-910ec8ab06a3.png)
@@ -92,6 +99,9 @@ The table with completed or stopped imports.
 **`SUBMITTED_UPDATES`**: Column - "Submitted updates". Displays the number of objects found during the initial parsing of the import file.
 
 **`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have been posted.
+
+**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
+
 
 ![image](https://user-images.githubusercontent.com/67378322/229490498-ec5ecaf9-93c5-490f-bfb7-06dfabe7be5c.png)
 
