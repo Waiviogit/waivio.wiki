@@ -1,10 +1,7 @@
 **Data import** - automation tool for object importing/updating objects on the Hive blockchain.
-
 Location: Tools -> Data management -> Data import.
-
 This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema).
 Import file type: .txt, .json. Max size 50 mb.
-
 Import download data is updated automatically.
 
 ## Element description:
@@ -172,7 +169,7 @@ The modal window with an object list that was imported.
 
 **`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
 
-![image](https://user-images.githubusercontent.com/67378322/229459128-35b6fe00-54e8-4c56-a747-24743eeccf9b.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/06cf9caf-3ff7-44ed-b7c4-a5408ce6407f)
 
 ## Stop modal window
 The modal window with to stop the import.
