@@ -8,5 +8,6 @@
 * [social.gifts / search] add users to search [#5658](https://github.com/Waiviogit/waivio/issues/5658)
 * [social.gifts / tab] in the name of the page, you must leave the name of the site, and then add the name of the object that is shown through a hyphen. [#5625](https://github.com/Waiviogit/waivio/issues/5625)
 * [social.gifts / newsfeed] the size of tiktok images must be adjusted without distorting the form factor. Visually, even small violations of facial proportions are very noticeable. [#5619](https://github.com/Waiviogit/waivio/issues/5619)
+* Add cashing for tik-tok preview for new newsfeed [#5648](https://github.com/Waiviogit/waivio/issues/5648)
 * Fix departments and group id for new product page [#5667](https://github.com/Waiviogit/waivio/issues/5667)
 * If the user has a personal affiliate code, but not for sites, then pull this personal code for sites too [#5679](https://github.com/Waiviogit/waivio/issues/5679)
