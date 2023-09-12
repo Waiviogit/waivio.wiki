@@ -20,5 +20,6 @@
 * Add possibility for the social site owner, that owner vote will have the same value as the administrator [#5610](https://github.com/Waiviogit/waivio/issues/5610)
 * Add our new user newfeed for dining.gifts / social gifts -> My feed for user [#5606](https://github.com/Waiviogit/waivio/issues/5606)
 * [social.gifts / shop] changes in the presentation: 1. move filters from the right column to the left, 2. remove the left column, expand the middle one, 3. update product cards in the same format as in lists (the picture is larger, etc.) [#5552](https://github.com/Waiviogit/waivio/issues/5552)
+* Mobile. Hide one last card for departments list to Shop [#5759](https://github.com/Waiviogit/waivio/issues/5759)
 
 
