@@ -1409,6 +1409,7 @@ exports.LANGUAGES_POPULARITY = [
 
 ***
 When opening an object, the tab that opens by default may vary:
+* if the object does not have any menu items (the first of which opens in the middle column) and there are no reviews, then it makes sense to open Description in it
 
 * If object has list / page (1st place), list is opened instead of Review tab.
 
@@ -1462,4 +1463,6 @@ When opening an object, the tab that opens by default may vary:
 * Remove notification error when adding update [#5649](https://github.com/Waiviogit/waivio/issues/5649)
 
 * [object / updates] the site owner is trying to reject the link to the "Light Roast Drinks" list. The updates list does not say that it has already rejected, however, when trying to reject, it gets an error that it has already voted this way (which is correct). [#5562](https://github.com/Waiviogit/waivio/issues/5562) - if this error has occurred, we send custom_json
+
+* [object / description] if the object does not have any menu items (the first of which opens in the middle column) and there are no reviews, then it makes sense to open Description in it in order not to leave the middle column empty. [#5205](https://github.com/Waiviogit/waivio/issues/5205)
 
