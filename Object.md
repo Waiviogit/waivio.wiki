@@ -1466,3 +1466,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [object / description] if the object does not have any menu items (the first of which opens in the middle column) and there are no reviews, then it makes sense to open Description in it in order not to leave the middle column empty. [#5205](https://github.com/Waiviogit/waivio/issues/5205)
 
+* Add white background for picture in light-box and carousel [#5484](https://github.com/Waiviogit/waivio/issues/5484)
+
