@@ -17,4 +17,5 @@
 * By default, instead of empty images, for Desktop logo, Mobile logo, List default image show and add - the avatar of the user who created the site. [#5542](https://github.com/Waiviogit/waivio/issues/5542)
 * Add Edit button for administrators and site owner to new product page [#5577](https://github.com/Waiviogit/waivio/issues/5577)
 * Add new view for discover page to social sites [#5535](https://github.com/Waiviogit/waivio/issues/5535)
+* Add possibility for the social site owner, that owner vote will have the same value as the administrator [#5610](https://github.com/Waiviogit/waivio/issues/5610)
 
