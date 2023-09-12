@@ -1458,3 +1458,6 @@ When opening an object, the tab that opens by default may vary:
 * [object / remove] if the post is no longer shown on the object, then the photos from this post should not be shown in the Related photo gallery [#5058](https://github.com/Waiviogit/waivio/issues/5058)
 
 * Change beneficiary for updates bot reward to waivio.updates [#5689](https://github.com/Waiviogit/waivio/issues/5689)
+
+* Remove notification error when adding update [#5649](https://github.com/Waiviogit/waivio/issues/5649)
+
