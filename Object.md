@@ -94,19 +94,19 @@ Object - it is a special construction, as tag but with different types
 |---|---|
 |`TITLE`|Create new object|
 |`CLOSE`|button to close window|
-|`NAME`|input field for object name. Placeholder "Object name"|
+|`NAME`|input field for object name. <br>Label: Name<br>Placeholder: "Enter name".|
 |`NAME_STYLE`|selecte the object name style. Options: <ul><li>Sentence case.</li><li>lowercase</li><li>UPPERCASE</li><li>Capitalize Each Word</li><li>tOGGLE cASE</li></ul>|
-|`LANG`|dropdown for selecting [language](https://github.com/Waiviogit/waivio/wiki/Languages). By default, English|
-|`TYPE`|dropdown for selection [object type](https://github.com/Waiviogit/waivio/wiki/Object#object-types)|
+|`LANG`|dropdown for selecting [language](https://github.com/Waiviogit/waivio/wiki/Languages). By default, English. Label: Language|
+|`TYPE`|dropdown for selection [object type](https://github.com/Waiviogit/waivio/wiki/Object#object-types). Label: Type. Placeholder: Select type|
 |`LIKE`|checkbox with user-like, by default active. Without like, you can create an object. If the checkbox is inactive, an error under the checkbox appears "You need to like these updates to take effect"|
 |`SLIDER`|slider for choosing the strength of the voice. By default, it is pulled up from the default settings of the user's [voting power](https://github.com/Waiviogit/waivio/wiki/Settings)|
-|`PRICE`|Your vote will be worth ${number} (min. $0.001) <br>______<br>The value of the voice strength is pulled from the slider|
-|`DESCRIPTION`|Object updates are posted by Waivio Bots in order to avoid technical posts in user feeds and spending limited resource credits on multiple posts by users, authors are required to upvote updates with voting power that should generate an equivalent of at least $0.001 to ensure validity of the posted content. Users receive 70% of author rewards in addition to standard curation rewards.|
+|`PRICE`|Your vote will be worth ${number} (min. $0.001 in WAIV token) <br>______<br>The value of the voice strength is pulled from the slider|
+|`DESCRIPTION`|Object updates are posted by Waivio Bots in order to avoid technical posts in user feeds and spending limited resource credits on multiple posts by users, authors are required to upvote updates with voting power that should generate an equivalent of at least $0.001 in WAIV token to ensure validity of the posted content. Users receive 70% of author rewards in addition to standard curation rewards.|
 |`FOLLOW`|checkbox for automatic object subscription. By default, inactive |
 |`NOTE`|Stay informed about object updates submitted by other users|
 |`CONFIRM`|button to confirm action, and create an object|
 
-![image](https://user-images.githubusercontent.com/67378322/225896322-c702ec6b-79a5-4f3a-bd11-f5fa2d381c1f.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/ebd1bf15-82c6-4266-8d9e-f2ea947d1d9e)
 
 
 ## After an object was created 
