@@ -1,0 +1,2 @@
+### Additional information
+- [affiliate / personal] unable to add PERSONAL code. This may be because this code has already been used by another user (The same code can be used by different users.) [#5778](https://github.com/Waiviogit/waivio/issues/5778)
