@@ -5,4 +5,5 @@
 * [social.gifts / pin] in object editing mode, there are no pin & remove commands on reviews [#5664](https://github.com/Waiviogit/waivio/issues/5664)
 * [social.gifts / newsfeed] add the ability to vote for posts inside the newsfeed. The vote is set to the strength specified in the user profile. [#5645](https://github.com/Waiviogit/waivio/issues/5645)
 * [social.gifts / search] on click outside the search results, the window should disappear. Now it continues to be shown until you click the cross (by the way, it must be increased) [#5732](https://github.com/Waiviogit/waivio/issues/5732)
+* [social.gifts / search] add users to search [#5658](https://github.com/Waiviogit/waivio/issues/5658)
 
