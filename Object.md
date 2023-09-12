@@ -1461,3 +1461,5 @@ When opening an object, the tab that opens by default may vary:
 
 * Remove notification error when adding update [#5649](https://github.com/Waiviogit/waivio/issues/5649)
 
+* [object / updates] the site owner is trying to reject the link to the "Light Roast Drinks" list. The updates list does not say that it has already rejected, however, when trying to reject, it gets an error that it has already voted this way (which is correct). [#5562](https://github.com/Waiviogit/waivio/issues/5562) - if this error has occurred, we send custom_json
+
