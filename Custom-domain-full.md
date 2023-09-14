@@ -13,6 +13,7 @@ Although GoDaddy is highlighted as an example for domain acquisition, the method
 
 ## 2. Set Up A Record (NS Type A) to point to Waivio:
 (_You can perform this step on either GoDaddy or Cloudflare. Here's how to do it on Cloudflare)_
+
 Go to the DNS page in your Cloudflare dashboard.
 Look for the record type labeled "A."
 Click the "Edit" button next to it.![image](https://github.com/Waiviogit/waivio/assets/67378322/54eeb954-0403-4afc-b359-4b880088a7ce)
