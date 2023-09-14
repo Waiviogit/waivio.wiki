@@ -14,26 +14,26 @@ Although GoDaddy is highlighted as an example for domain acquisition, the method
 ## 2. Set Up A Record (NS Type A) to point to Waivio:
 (_You can perform this step on either GoDaddy or Cloudflare. Here's how to do it on Cloudflare)_
 
-Go to the DNS page in your Cloudflare dashboard.
-Look for the record type labeled "A."
-Click the "Edit" button next to it.![image](https://github.com/Waiviogit/waivio/assets/67378322/54eeb954-0403-4afc-b359-4b880088a7ce)
-Update the IPv4 address field to 206.189.200.117
-Save the changes.![image](https://github.com/Waiviogit/waivio/assets/67378322/d79abcec-010f-423a-ba2e-049a695788a2)
+1. Go to the DNS page in your Cloudflare dashboard.
+1. Look for the record type labeled "A."
+1. Click the "Edit" button next to it.![image](https://github.com/Waiviogit/waivio/assets/67378322/54eeb954-0403-4afc-b359-4b880088a7ce)
+1. Update the IPv4 address field to 206.189.200.117
+1. Save the changes.![image](https://github.com/Waiviogit/waivio/assets/67378322/d79abcec-010f-423a-ba2e-049a695788a2)
 
 
 ## 3. Update Nameservers on GoDaddy:
-Head to GoDaddy and log in.
-Navigate to "DNS Management."
-Find and click on the "Nameservers" section.
-Click "Change Nameservers."
-![image](https://github.com/Waiviogit/waivio/assets/67378322/5eea7531-85ca-4dcf-ad5f-260c31ec9521)
+1. * Head to GoDaddy and log in.
+1. * Navigate to "DNS Management."
+1. * Find and click on the "Nameservers" section.
+1. * Click "Change Nameservers."
+1. * ![image](https://github.com/Waiviogit/waivio/assets/67378322/5eea7531-85ca-4dcf-ad5f-260c31ec9521)
 
-Select the option "I'll use my own nameservers."
-Enter the nameservers provided by Cloudflare in the respective fields.
-![image](https://github.com/Waiviogit/waivio/assets/67378322/3d3164e5-41c3-43e2-9297-7b314df249dc)
+1. * Select the option "I'll use my own nameservers."
+1. * Enter the nameservers provided by Cloudflare in the respective fields.
+1. * ![image](https://github.com/Waiviogit/waivio/assets/67378322/3d3164e5-41c3-43e2-9297-7b314df249dc)
 
-Save your changes.
-![image](https://github.com/Waiviogit/waivio/assets/67378322/b7f1e462-574e-46be-9fc1-a15c037e0aac)
+1. * Save your changes.
+1. * ![image](https://github.com/Waiviogit/waivio/assets/67378322/b7f1e462-574e-46be-9fc1-a15c037e0aac)
 
 
-Now you can go back to the "Create a website with custom domain" page and successfully create a site on Waivio!
+1. * Now you can go back to the "Create a website with custom domain" page and successfully create a site on Waivio!
