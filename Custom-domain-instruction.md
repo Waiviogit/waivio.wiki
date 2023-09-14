@@ -25,3 +25,7 @@ Open DNS Management
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/952e7170-ce8c-47f9-bde3-1d0cdae4dd43)
 
 
+![image](https://github.com/Waiviogit/waivio/assets/67378322/de30609e-6a3c-40e4-846e-4c5ce636d79e)
+
+
+
