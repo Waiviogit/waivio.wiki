@@ -97,78 +97,44 @@ The modal window with a slider to select the minimum threshold for the WAIV vote
 
 ![image](https://user-images.githubusercontent.com/67378322/229374454-5707210e-0ce3-4545-b39b-f085d9eb2c41.png)
 
-## Upload new file modal window
-The modal window to download a file to import.
+## Claim authority modal window
+The modal window to choose a list to claim.
 
-**`TITLE`**: `Upload new file`.
+**`TITLE`**: `Claim administrative authority`.
 
-**`TYPE_LABEL`**: `Select object type:`.
+**`FIELD_LABEL`**: `Select list:`.
 
-**`TYPE_DROPDOWN`**: The dropdown to select the type of objects to be imported. Placeholder - Select. 
+**`SEARCH`**: The search to find the list with objects to be claimed. Placeholder - Find object. 
 
-Currently, there are 3 types available:
-* book;
-* product;
-* restaurant.
-
-**`LOCAL_LABEL`**: `Select locale:`
-
-**`LOCAL_DROPDOWN`**: The language dropdown. By default, the user language is set.
-
-**`TAGS_CHECKBOX`**: Checkbox for enabling translating tags for the selected locale. Works only for restaurant type. Text: `Translate tags to the selected locale`
-
-**`DESCRIPTION_CHECKBOX`**: Checkbox for enabling description optimization with ChatGPT. The result will be text in 3 paragraphs. Text: `Optimize description with ChatGPT`
-
-**`FILE_LABEL`**: `Upload JSON file:`
-
-**`FILE`**: "Upload file" button to download the import file from user's device.
-
-**`FILE_PREVIEW`**: After the file was loaded, "Upload file" button is changed to the file name with the cross button. 
-
-**`FILE_NOTE`**: `The JSON file must be created according to the Datafiniti.io data schema.`
-
-**`AUTHORITY_NOTE`**: `Claim authority:`
-
-**`AUTHORITY_DROPDOWN`**: The dropdown to choose the authority type for the imported objects from the user.
-
-2 types:
-* administrative - by default;
-* ownership.
-
-**`AUTHORITY_NOTE`**: `Administrative authority indicates that other non-competing object updates posted by other users are allowed. Ownership authority indicates that all updates by other users must be ignored.`
+**`EMBEDDED_LISTS`**: Checkbox `Include objects from embedded lists` that signal the bot to include objects from embedded lists as well. Active by default.
 
 **`CANCEL`**: "Cancel" button to cancel action and close the modal window.
 
-**`SUBMIT`**: "Submit" button to confirm the action and start import.
+**`SUBMIT`**: "Submit" button to confirm the action and start claim.
 
-![image](https://user-images.githubusercontent.com/67378322/235421268-91158783-e210-44f4-aca1-7db0cd516463.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/b3a5a756-47aa-4606-adea-a4465e8b5a73)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/9b9683a9-9bf2-48c3-aa63-d76bb9ac1e15)
 
-![image](https://user-images.githubusercontent.com/67378322/235421310-e94dc69b-754a-415f-8e0e-646a8ab4d768.png)
 
 ## Object list modal window
-The modal window with an object list that was imported.
+The modal window with an base list that was claimed.
 
 **`CROSS`**: The button to close the modal window.
 
 **`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/06cf9caf-3ff7-44ed-b7c4-a5408ce6407f)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
 ## Stop modal window
 The modal window with to stop the import.
 
-**`TITLE`**: `Stop JSON data file import`
+**`TITLE`**: `Stop claim authority`
 
-**`TEXT`**: `Once stopped, the import cannot be resumed. To temporarily suspend/resume the data import, please consider using the Active checkbox.`
+**`TEXT`**: `Once stopped, the claim authority cannot be resumed. To temporarily suspend/resume the claim authority, please consider using the Active checkbox.`
 
-**`SUBMIT`**: "Stop import" button to submit the stop action.
+**`SUBMIT`**: "Stop claim" button to submit the stop action.
 
 **`CANCEL`**: "Cancel" button to cancel action and close the window.
 
-![image](https://user-images.githubusercontent.com/67378322/229457685-46ce4951-f530-4b38-8c52-d03ea7c8067d.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/ab65a55e-4995-4d58-bef3-079336593f18)
 
-## Additional information
-- Tasks list [link](https://github.com/Waiviogit/waivio/wiki/Object-import)
-- When analyzing an uploaded file, regional types (amazon.ca, amazon.pl etc.) are equated with asins. That is, if an object was created with a product ID - type: amazon.ca, id: {number}, then during import, if the asins of the import matches the id of this object, then updates will be added to this object, a new object will not be created.[#5154](https://github.com/Waiviogit/waivio/issues/5154#issuecomment-1506486947)
-- Add skip/limit for history table for data import and claim authority table [#5696](https://github.com/Waiviogit/waivio/issues/5696)
-- Add waiv upvoting mana and resource credit to data import page [#5531](https://github.com/Waiviogit/waivio/issues/5531)
