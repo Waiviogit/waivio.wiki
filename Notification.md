@@ -1,4 +1,4 @@
-# Page
+## Page
 
 |||
 |--|---|
@@ -8,7 +8,7 @@
 
 ![2021-09-17_16-20](https://user-images.githubusercontent.com/67378322/133789645-ab350b87-bda6-4725-b0bd-f1e37849bf86.png)
 
-# Notification_types
+## Notification_types
 Notification types - notifications that are displayed. They come from the back. Both the back (telegram) and the front (bell) are responsible for notifications. Expected Result: The notification came in a bell.
 
 |||
@@ -47,6 +47,6 @@ To make sure that notifications come from the backend. You need to open Network 
 Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
 
 ***
-
+## Additional information
 * [#3065](https://github.com/Waiviogit/waivio/issues/3065) - the notification text when deactivating the campaign should be "pacific.gifts has deactivated the campaign for Catch Kitchen and Bar".
 * after clicking on notification in bell, notification window should close.
