@@ -138,3 +138,5 @@ The modal window with to stop the import.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/ab65a55e-4995-4d58-bef3-079336593f18)
 
+## Additional information
+- [tools / claim bot] assisting users in claiming admin ownership for objects referenced from a list [#5526](https://github.com/Waiviogit/waivio/issues/5526)
