@@ -36,7 +36,7 @@ Resource credits: {amount}%
 
 **`DISCLAIMER`**: `The Claim authority bot service is provided on as-is / as-available basis.`
 
-**`UPLOAD_BTN`**: "Claim authority" button, which opens a `UPLOAD_MODAL_WINDOW` to select the list.
+**`UPLOAD_BTN`**: "Claim authority" button, which opens a `MODAL_WINDOW` to select the list.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/021bca13-4d5f-46d6-9846-a2509a08072b)
 
