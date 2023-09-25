@@ -20,3 +20,4 @@
 * evenName - sing_in/sing_up?
 * use_search (social sites)
 * click_submit_photos (social sites -> product page -> Submit photos button)
+* view_post (social sites)
