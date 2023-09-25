@@ -23,4 +23,4 @@
 * Mobile. Hide one last card for departments list to Shop [#5759](https://github.com/Waiviogit/waivio/issues/5759)
 * After creating the site, it must be activated immediately automatically [#5544](https://github.com/Waiviogit/waivio/issues/5544)
 * Related and Similar block should be limited by site objects [#5541](https://github.com/Waiviogit/waivio/issues/5541)
-
+* [social.gifts / shop] add stores to user profiles. Now they have the opportunity to put hearts, but not to see the store. [#5769](https://github.com/Waiviogit/waivio/issues/5769)
