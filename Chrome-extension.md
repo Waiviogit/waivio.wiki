@@ -1,16 +1,13 @@
 ## General information
 
-The **Waivio Chrome Extension** is a browser extension designed to efficiently scrape Amazon pages and extract crucial information tailored to Waivio's requirements. Currently working for Chrome and Brave browsers.
+The **Waivio Chrome Extension** is a browser extension designed to efficiently scrape Amazon, Sephora, and Walmart pages and extract crucial information tailored to Waivio's requirements. Currently working for Chrome and Brave browsers.
 
 Location: Tools -> Data management -> Chrome extension.
 
 Text: 
 ```
 Chrome extension
-The Waivio Chrome Extension is a browser extension designed to efficiently scrape Amazon pages and extract crucial 
-information tailored to Waivio's requirements. By effortlessly parsing through a product page, this extension gathers 
-relevant data such as product names, prices, avatars, and more. After processing the collected information, it generates a 
-compatible output file.
+The Waivio Chrome Extension is a browser tool designed to efficiently scrape Amazon, Sephora, and Walmart pages to extract crucial information tailored to Waivio's requirements. By effortlessly parsing through a product page, this extension gathers relevant data such as product names, prices, avatars, and more. After processing the collected information, it generates a compatible output file.
 ```
 
 ```
@@ -26,25 +23,7 @@ Installation instruction:
 
 Where `.zip` and .tar - links to download the file.
 
-```
-Extension features:
-Create JSON: users can receive a .json file containing the Amazon page information.
-Create XLSX: users can download an .xlsx file in a tabular format.
-Copy to clipboard: page information can be copied to the clipboard for easy insertion into Google Sheets. This option copies the data without field names.
-Scan for ASINs: tool can scan any Amazon URL and extract ASIN numbers of products from that webpage. It generates a search query for Datafiniti's product search API tab, downloads the file, and also instantly copies the information to the clipboard.
-Upload to Waivio: tool scans the Amazon URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
-Create post draft: tool can create a post based on a YouTube video using chatGPT.
-```
-```
-Link information:
-Please note that in order for the extension to work correctly, the Amazon page link should look as follows: https://www.amazon.com/dp/ASIN_NUMBER
 
-Here, amazon.com can be replaced with any Amazon regional site as well.
-All unnecessary information must be removed manually from the link.
-Examples:
-https://www.amazon.pl/dp/B01LYYIMIO
-https://www.amazon.com/dp/B0BPSNYSDC
-```
 ```
 Version:
 Current version: 1.1.4
@@ -60,7 +39,19 @@ Where:
 - Download file.zip - button to download the file in .zip format.
 - Download file.tar - button to download the file in .tar format.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/8ba1ac72-f2d7-469d-a9a4-9cdcf1062f30)
+```
+Extension features:
+Create JSON: users can receive a .json file containing the page information.
+Create XLSX: users can download an .xlsx file in a tabular format.
+Copy to clipboard: page information can be copied to the clipboard for easy insertion into Google Sheets. This option copies the data without field names.
+Scan for ASINs: tool can scan any Amazon URL and extract ASIN numbers of products from that webpage. It generates a search query for Datafiniti's product search API tab, downloads the file, and also instantly copies the information to the clipboard.
+Upload to Waivio: tool scans the URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
+Create post draft: tool can create a post based on a YouTube video using chatGPT.
+```
+
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7999f476-e08b-448c-b79f-5409813a4210)
+
 
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/ad55554f-2769-4697-9da6-878004f68cb0)
