@@ -1,7 +1,7 @@
 **Claim authority** - automation tool simplifies the process of claiming administrative ownership over all products, their variations mentioned in the specified list, and all embedded lists.
 Location: Tools -> Data management -> Claim authority.
 
-## Element description:
+## Element description
 
 **`TITLE`**: `Claim authority bot`
 
