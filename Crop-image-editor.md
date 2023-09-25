@@ -27,3 +27,6 @@ Location where crop editor can be found:
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/c3108a4b-1c83-458b-90b0-28ae4d48585f)
 
+### Additional information
+- Remove crop editor for general editor (leave the paste to clipboard) [#5605](https://github.com/Waiviogit/waivio/issues/5605) 
+
