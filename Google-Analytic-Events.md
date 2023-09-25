@@ -18,3 +18,5 @@
 * reserve_proposition_in_quick_rewards_modal
 * posted_review
 * evenName - sing_in/sing_up?
+* use_search (social sites)
+* click_submit_photos (social sites -> product page -> Submit photos button)
