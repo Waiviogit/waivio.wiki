@@ -127,5 +127,6 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - Extension: Remove "department" field from required [#5572](https://github.com/Waiviogit/waivio/issues/5572)
 - Add product export from Sephora to waivio product extension [#5862](https://github.com/Waiviogit/waivio/issues/5862)
 - Add product export from Walmart to waivio product extension [#5877](https://github.com/Waiviogit/waivio/issues/5877)
+- skuId from sephora should be written in the features instead of the product id [#5930](https://github.com/Waiviogit/waivio/issues/5930)
 
 
