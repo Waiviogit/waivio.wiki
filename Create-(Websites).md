@@ -18,7 +18,8 @@ Example: site.social.gifts.
 
 **`MARK`** - An indicator that verifies if the site's name is available. This mark appears after entering the name, positioned above the note "It will be used ...". It can show one of two statuses:<ul><li>Available - displayed in green;</li><li>Subdomain already exists - displayed in red. </li></ul>
 
-**`AGREEMENT`** - Checkbox to confirm agreement. Text: "I have read and agree to the terms and conditions of the Web Hosting Service Agreement," where "Web Hosting Service Agreement" is a link to [https://www.waivio.com/object/snn-web-hosting-agreement/page](https://www.waivio.com/object/snn-web-hosting-agreement/page) and appears in orange font. If the user doesn't activate the checkbox, they'll see an error message below it stating "Should accept agreement" displayed in red font.
+**`AGREEMENT`** - Checkbox to confirm agreement. 
+Text: "I have read and agree to the terms and conditions of the Web Hosting Service Agreement," where "Web Hosting Service Agreement" is a link to [https://www.waivio.com/object/snn-web-hosting-agreement/page](https://www.waivio.com/object/snn-web-hosting-agreement/page) and appears in orange font. If the user doesn't activate the checkbox, they'll see an error message below it stating "Should accept agreement" displayed in red font.
 
 **`BUTTON`** - An orange button labeled "Create New Website." Upon clicking, the "Configuration" page is launched, and tabs for setting up the site appear in the left sidebar.
 
