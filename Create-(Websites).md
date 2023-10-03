@@ -1,6 +1,6 @@
 A user can create a site using one of two methods:
 - **Standard**: using the social.gifts domain.
-- **Custom domain**: using their own domain.
+- **Custom domain**: using own domain.
 
 ## Standard
 In the standard method of creating a site, the user establishes a subdomain from social.gifts.
