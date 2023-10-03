@@ -72,27 +72,38 @@ This section allows users to customize the site's banner.
 
 ### Base object
 This object serves as a core reference for creating the website's main menu. 
+
 **`TITLE`** - Base object:
+
 **`SEARCH`** - Initially displays a user or object card that can be transformed into a search field. The base object can be a product, business object, or users. The site creator is set up by default.
+
 **`EDIT`** - "Edit" button to convert the user card into a search field. Once clicked, "Edit" changes to "View".
+
 **`NOTE`** - The main menu of the website will be created using the base object.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/e669af37-874f-4269-a989-5a61a3e86a6e)
 
 ### Default hashtag
+
 The "Default Hashtag" section allows users to specify a hashtag that will be recommended for all new posts on the website, aiding in organizing content and ensuring consistent appearance in the site's custom newsfeed. 
+
 **`TITLE`** - Default hashtag:
+
 **`SEARCH`** - A search field for hashtag type. Initially displays a search field that can be transformed into an object card.
+
 **`NOTE`** - This hashtag will be recommended for all new posts on the website, ensuring that they consistently appear in the website's custom newsfeed.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dad15a18-0cad-4878-a4c4-c4bc752f2cb3)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/73f43f8e-8907-4d28-81a1-c1ebdb6b8524)
 
 ### Website header
+
 The "Website Header" section allows users to modify the site name. By default, the site name is displayed as the full domain name in uppercase.
 
 **`TITLE`** - Website header:
+
 **`PREVIEW`** - Preview of the site name.
+
 **`BUTTON`** - "Edit" button that opens the "Edit website header" modal window.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/10f0e2ca-06b4-40ca-bad0-89bc766dc182)
