@@ -110,12 +110,6 @@ The "Website Header" section allows users to modify the site name. By default, t
 
 
 
-
-
-
-
-
-______
 ### "Website colors" modal window
 
 **`TITLE`** - Website colors
@@ -132,7 +126,7 @@ ______
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9279dd6a-5c2a-410b-96f2-8322bc98c531)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2b4b852e-1cd3-49ac-a2a9-652afed20856)
-__________
+
 
 ### "Choose image" modal window
 
