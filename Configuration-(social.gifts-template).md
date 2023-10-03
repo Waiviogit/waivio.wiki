@@ -1,4 +1,5 @@
 The Configuration tab houses the primary settings for customizing the appearance and structure of the site.
+
 ![Group 35 (1)](https://github.com/Waiviogit/waivio/assets/67378322/0159269a-c83a-442f-bc4e-707098ea2149)
 
 
