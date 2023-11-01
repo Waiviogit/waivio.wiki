@@ -1,3 +1,26 @@
+When managing your website's domain settings, it's common to want a cohesive user experience by redirecting the www subdomain to your apex domain. Setting this up correctly via Cloudflare ensures that visitors access your site seamlessly, regardless of the URL they enter. This guide will walk you through the three fundamental steps to properly configure the www-to-apex redirection:
+
+
+
+Here's a revised version of your instructions, aiming for clarity and coherence:
+
+
+
+Log in to the Cloudflare dashboard.
+Select your domain.
+Navigate to the DNS section and then the Records page.
+Look for a record with the name "www".
+If a "www" record exists:
+Click Edit.Decide if you're basing the record on IPv4 or IPv6. Either will work.Choose the type: "A" and enter "192.0.2.1" in the "IPv4 address" field (for IPv4) OR "AAAA" and enter "100::" in the "IPv6 address" field (both options are functional, so choose based on your preference or needs).Ensure the name remains as "www".Click Save.
+If a "www" record does not exist:
+Click "Add" record.Choose the type: "A" and enter "192.0.2.1" in the "IPv4 address" field (for IPv4)  "AAAA" and enter "100::" in the "IPv6 address" field (both options are functional, so choose based on your preference or needs).Set the name to "www".Click Save.
+
+
+
+
+
+
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/ecac4eeb-108b-446e-af3c-5e72d09ff567)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/ae6126af-bf70-4270-b632-66efffcbfd72)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/b535a0cc-244c-433e-8d6c-a82d3d0407cb)
