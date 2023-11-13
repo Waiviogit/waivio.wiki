@@ -1,13 +1,14 @@
 The Settings section for all sites is the same and contains general parameters: Default language, Base currency, Google Analytics 4 property ID, Beneficiary and Referral payments. By default, you can set 5%, and the website owner is like Beneficiary.
 
-![2021-07-21_14-29](https://user-images.githubusercontent.com/67378322/126481873-cc0cba52-0976-4b53-8e02-573345e07519.png)
-
 -----
 
 > Settings <br> 
 >
 > Default language:<br> 
 > Users can select another language for the interface in the user settings.
+>
+> Object editing by users:<br> 
+> Do not allow users to make changes to objects on the website. Only updates by approved administrators will be used.
 >
 > Base currency:<br> 
 > Disclaimer: Exchange rates are provided by third parties and may not always be accurate.<br>
@@ -32,9 +33,8 @@ The Settings section for all sites is the same and contains general parameters: 
 
 ***
 
-Page for inside setting up for a site
 
-|TITLE|Settings|
+|ELEMENT|DETAILS|
 |--|--|
 ||**Language**|
 |`TITLE`|Default language:|
@@ -44,6 +44,10 @@ Page for inside setting up for a site
 |`TITLE`|Base currency:|
 |`DROP_DOWN`|drop-down with currencies supported by platform. By default - USD|
 |`EXPLANATION`|Disclaimer: Exchange rates are provided by third parties and may not always be accurate.|
+||**Object view**|
+|`TITLE`|Object editing by users:|
+|`CHECKBOX`|checkbox (disabled by default), which gives the owner and admin group full control over all objects on the site. That is, only object updates that are approved by them will be used to form objects. This function will need to be limited to objects that have been claimed by one of the administrators.|
+|`CHECKBOX_TEXT`|Do not allow users to make changes to objects on the website. Only updates by approved administrators will be used.|
 ||**Tag**|
 |`TITLE`|Google Analytics 4 property ID:|
 |`INPUT`|input for Google Analytic tag. Placeholder - "Paste Measurement ID here"|
@@ -60,4 +64,9 @@ Page for inside setting up for a site
 |`EXPLANATION_2`|The terms for referral commissions are defined by the Campaign Management Services used by sponsors to launch their campaigns.|
 |`SAVE`|button "Save" to save the changes|
 
-![2021-11-16_11-20](https://user-images.githubusercontent.com/67378322/141957726-33200604-859e-4314-9156-8fbb4d59e1de.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e89a8ce2-70dd-48fe-9345-8a1673c27648)
+
+
+### Additional information
+- allow website owners to restrict object edits by users [#5734](https://github.com/Waiviogit/waivio/issues/5734)
+
