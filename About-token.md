@@ -28,3 +28,6 @@ If weight has the same advantage, the proposal that was created earlier gets
 Max Payment Per Day:<br>
 * if there are no active proposals, new tokens are not an issue
 * if there is an active proposal (s) and their total per day <Max Payment Per Day, we admit the sum of all proposals is 70, and Max Payment Per Day is 100, 70 tokens will be issued
+
+### Additional information
+* [Token] Set up DTF contract for waiv token [#5740](https://github.com/Waiviogit/waivio/issues/5740)
