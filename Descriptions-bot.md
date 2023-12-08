@@ -108,7 +108,7 @@ The modal window to choose a list to rewrite.
 
 **`SEARCH`**: The search to find the list with objects to be claimed. Placeholder - Find object. 
 
-**`EMBEDDED_LISTS`**: Checkbox `Include objects from embedded lists` that signal the bot to include objects from embedded lists as well. Active by default.
+**`EMBEDDED_LISTS`**: Checkbox ` Process embedded lists` that signal the bot to include objects from embedded lists as well. Active by default.
 
 **`CANCEL`**: "Cancel" button to cancel action and close the modal window.
 
