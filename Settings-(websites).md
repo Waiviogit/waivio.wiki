@@ -1,4 +1,4 @@
-The Settings section for all sites is the same and contains general parameters: Default language, Base currency, Google Analytics 4 property ID, Google Search Console HTML verification tag, Beneficiary and Referral payments.
+The Settings page for all sites is the same and contains general parameters: Default language, Base currency, Google Analytics 4 property ID, Google Search Console HTML verification tag, Beneficiary and Referral payments.
 
 
 |ELEMENT|DETAILS|
