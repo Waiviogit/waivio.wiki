@@ -1,12 +1,15 @@
 A hashtag is a type of object that is most often used in posts to add a post to a topic.
 
 ### Fields
+
 ABOUT
 * Name
 * Description
+
 REVIEWS
 * Pin
 * Remove
+
 SETTINGS
 * Avatar
 * Title
