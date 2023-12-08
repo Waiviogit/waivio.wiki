@@ -38,53 +38,52 @@ Resource credits: {amount}%
 
 **`UPLOAD_BTN`**: "Rewrite descriptions" button, which opens a `MODAL_WINDOW` to select the list.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/021bca13-4d5f-46d6-9846-a2509a08072b)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/667427c0-b3a3-49be-b7a6-52dacd1ccd3c)
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/f4ae43dc-ead7-4479-b247-792e55d3bbd5)
+
 
 
 ## Active table
-The table with active claim. 
+The table with active rewriting. 
 
-**`ACTIVE`**: Column - "Active". Activation checkbox. If active - claim is active, if not - not active.
+**`ACTIVE`**: Column - "Active". Activation checkbox. If active - rewrite is active, if not - not active.
 
-**`DATE`**: Column - "Start date". Claim start date.
+**`DATE`**: Column - "Start date". Rewrite start date.
 
 **`OBJECTS_NUMBER`**: Column - "Number of objects". Displays the number of objects found during the initial list scan.
 
-**`CLAIMED_OBJECTS`**: Column - "Claimed objects". Displays the number of objects that have already been claimed. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were claimed.
+**`UPDATED_OBJECTS`**: Column - "Updated objects". Displays the number of objects that have already been rewrite. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with the main list link.
 
-**`ACTIONS`**: Column - "Actions". Having actions to completely stop the claim. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the claim is stopped, the claim record will be displayed in the "History" table.
+**`ACTIONS`**: Column - "Actions". Having actions to completely stop the rewrite. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the rewrite is stopped, the rewrite record will be displayed in the "History" table.
 
 **`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
 
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/667427c0-b3a3-49be-b7a6-52dacd1ccd3c)
-
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/e5dc5ea9-9693-4a67-a408-a849946e26eb)
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/79f4c525-0337-4b6d-872f-64d1515b875b)
 
 
 
 ## History table
-The table with completed or stopped claims. 
+The table with completed or stopped rewrites. 
 
 **`TITLE`**: `History`
 
-**`DATE`**: Column - "Start date". Claim start date.
+**`DATE`**: Column - "Start date". Rewrite start date.
 
-**`END_DATE`**: Column - "Finish date". Claim end date.
+**`END_DATE`**: Column - "Finish date". Rewrite end date.
 
-**`BASE_LIST`**: Column - "Base list". Displays the list that have been claimed. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW`.
+**`BASE_LIST`**: Column - "Base list". Displays the list that have been rewritten. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW`.
 
-**`NUMBER_OF_OBJECTS`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
+**`NUMBER_OF_OBJECTS`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import list.
 
-**`CLAIMED_OBJECTS`**: Column - "Claimed objects". Displays the number of objects that have been posted.
+**`UPDATED_OBJECTS`**: Column - "Updated objects". Displays the number of objects that have been rewritten.
 
 **`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
 
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/f4d68f51-7125-48f8-a2ec-ca59b9e5d9ba)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/21cf78d0-06a7-4879-8846-1f53922ae6c6)
 
 
 ## Vote modal window
@@ -100,10 +99,10 @@ The modal window with a slider to select the minimum threshold for the WAIV vote
 
 ![image](https://user-images.githubusercontent.com/67378322/229374454-5707210e-0ce3-4545-b39b-f085d9eb2c41.png)
 
-## Claim authority modal window
-The modal window to choose a list to claim.
+## Descriptions bot modal window
+The modal window to choose a list to rewrite.
 
-**`TITLE`**: `Claim administrative authority`.
+**`TITLE`**: `Descriptions bot`.
 
 **`FIELD_LABEL`**: `Select list:`.
 
@@ -113,14 +112,15 @@ The modal window to choose a list to claim.
 
 **`CANCEL`**: "Cancel" button to cancel action and close the modal window.
 
-**`SUBMIT`**: "Submit" button to confirm the action and start claim.
+**`SUBMIT`**: "Submit" button to confirm the action and start rewrite.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/b3a5a756-47aa-4606-adea-a4465e8b5a73)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/9b9683a9-9bf2-48c3-aa63-d76bb9ac1e15)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/4f5e920f-f3fe-42b2-bf54-df80468780c8)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/17c28670-2279-48b3-b786-d63ff118def0)
 
 
 ## Object list modal window
-The modal window with an base list that was claimed.
+The modal window with a base list that was claimed.
 
 **`CROSS`**: The button to close the modal window.
 
@@ -128,18 +128,18 @@ The modal window with an base list that was claimed.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
-## Stop modal window
-The modal window with to stop the import.
+## Stop rewrite description
+The modal window with to stop the rewrite.
 
-**`TITLE`**: `Stop claim authority`
+**`TITLE`**: `Stop rewrite description`
 
-**`TEXT`**: `Once stopped, the claim authority cannot be resumed. To temporarily suspend/resume the claim authority, please consider using the Active checkbox.`
+**`TEXT`**: `Once stopped, the description bot cannot be resumed. To temporarily suspend/resume the rewrite description, please consider using the Active checkbox.`
 
-**`SUBMIT`**: "Stop claim" button to submit the stop action.
+**`SUBMIT`**: "Stop update" button to submit the stop action.
 
 **`CANCEL`**: "Cancel" button to cancel action and close the window.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/ab65a55e-4995-4d58-bef3-079336593f18)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/95dd0df6-3006-45c7-9553-d4e0f499b776)
 
 ## Additional information
-- [tools / claim bot] assisting users in claiming admin ownership for objects referenced from a list [#5526](https://github.com/Waiviogit/waivio/issues/5526)
+- [tools / descriptions bot] this bot goes through all nested lists and rewrites titles & descriptions for all lists, as well as names & descriptions for all objects that are linked from these lists. Running the bot again by one user should only rewrite the fields for newly added lists and objects.[#6067](https://github.com/Waiviogit/waivio/issues/6067)
