@@ -9,7 +9,7 @@ The Settings page is a centralized location for site-wide configurations. This p
 |`NOTE`|Users can select another language for the interface in the user settings.|
 ||**Currency**|
 |`TITLE`|Base currency:|
-|`DROP_DOWN`|drop-down with currencies supported by platform. By default - USD. [(Base currency details)] (https://github.com/Waiviogit/waivio/wiki/Currencies)|
+|`DROP_DOWN`|drop-down with currencies supported by platform. By default - USD. [(Base currency details)](https://github.com/Waiviogit/waivio/wiki/Currencies)|
 |`NOTE`|Disclaimer: Exchange rates are provided by third parties and may not always be accurate.|
 ||**Object view**|
 |`TITLE`|Object editing by users:|
