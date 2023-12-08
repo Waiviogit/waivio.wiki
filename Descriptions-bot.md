@@ -1,4 +1,4 @@
-**Descriptions bot** - bot goes through all nested lists and rewrites titles & descriptions for all lists, as well as names & descriptions for all objects that are linked from these lists. Running the bot again by one user should only rewrite the fields for newly added lists and objects.
+**Descriptions Bot** - This bot goes through all nested lists and rewrites the titles and descriptions for all lists, as well as the names and descriptions for all objects linked from these lists.
 Location: Tools -> Data management -> Descriptions bot.
 
 ## Element description
@@ -74,7 +74,7 @@ The table with completed or stopped rewrites.
 
 **`END_DATE`**: Column - "Finish date". Rewrite end date.
 
-**`BASE_LIST`**: Column - "Base list". Displays the list that have been rewritten. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW`.
+**`BASE_LIST`**: Column - "Base list". Displays the list that has been rewritten. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW`.
 
 **`NUMBER_OF_OBJECTS`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import list.
 
@@ -129,7 +129,7 @@ The modal window with a base list that was claimed.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
 ## Stop rewrite description
-The modal window with to stop the rewrite.
+The modal window to stop the rewrite.
 
 **`TITLE`**: `Stop rewrite description`
 
@@ -142,4 +142,4 @@ The modal window with to stop the rewrite.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/95dd0df6-3006-45c7-9553-d4e0f499b776)
 
 ## Additional information
-- [tools / descriptions bot] this bot goes through all nested lists and rewrites titles & descriptions for all lists, as well as names & descriptions for all objects that are linked from these lists. Running the bot again by one user should only rewrite the fields for newly added lists and objects.[#6067](https://github.com/Waiviogit/waivio/issues/6067)
+- [tools / descriptions bot] this bot goes through all nested lists and rewrites titles & descriptions for all lists, as well as names & descriptions for all objects that are linked from these lists. Running the bot again by one user should only rewrite the fields for newly added lists and objects. [#6067](https://github.com/Waiviogit/waivio/issues/6067)
