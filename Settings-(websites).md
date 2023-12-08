@@ -52,6 +52,10 @@ The Settings section for all sites is the same and contains general parameters: 
 |`TITLE`|Google Analytics 4 property ID:|
 |`INPUT`|input for Google Analytic tag. Placeholder - "Paste Measurement ID here"|
 |`EXPLANATION`|You can monitor website performance using Google Analytics. Please note, that Google Measurement ID should look like G-XXXXXXX.|
+||**HTML tag**|
+|`TITLE`|Google Search Console HTML verification tag:|
+|`INPUT`|input for HTML verification tag. Placeholder - "Paste your meta tag here"|
+|`EXPLANATION`|Obtain an HTML verification tag from Google Search Console and enter it here to verify site ownership. This tag will be added to your site's header.|
 ||**Beneficiary**|
 |`TITLE`|Beneficiary|
 |`EXPLANATION`|The website owner may earn a share of the author rewards on posts submitted using their website.|
@@ -64,9 +68,10 @@ The Settings section for all sites is the same and contains general parameters: 
 |`EXPLANATION_2`|The terms for referral commissions are defined by the Campaign Management Services used by sponsors to launch their campaigns.|
 |`SAVE`|button "Save" to save the changes|
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/e89a8ce2-70dd-48fe-9345-8a1673c27648)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7fa997e5-a9de-4ec4-9ea0-8f5a4730d006)
 
 
 ### Additional information
 - allow website owners to restrict object edits by users [#5734](https://github.com/Waiviogit/waivio/issues/5734)
+- [site settings / GSC] Add HTML verification tag for social site to site Settings [#5944](https://github.com/Waiviogit/waivio/issues/5944)
 
