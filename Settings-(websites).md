@@ -17,6 +17,10 @@ The Settings section for all sites is the same and contains general parameters: 
 > Paste Measurement ID here<br>
 > You can monitor website performance using Google Analytics. Please note, that Google Measurement ID should look like G-XXXXXXX.
 > 
+> Google Search Console HTML verification tag:<br>
+> Paste your meta tag here<br>
+> Obtain an HTML verification tag from Google Search Console and enter it here to verify site ownership. This tag will be added to your site's header.
+> 
 > Beneficiary
 > The website owner may earn a share of the author rewards on posts submitted using their website.
 > Beneficiary account:
