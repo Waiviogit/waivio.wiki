@@ -1,3 +1,5 @@
-We have a structure such that when search bots come, we give them a cached version of the page.
+- We have a structure such that when search bots come, we give them a cached version of the page.
 Cached pages are stored in MongoDB.
 https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers#user_agent_version
+
+- We created separate branch where it is easy to see page that we give and possible to debug. [#6133](https://github.com/Waiviogit/waivio/issues/6133)
