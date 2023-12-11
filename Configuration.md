@@ -70,3 +70,7 @@ Page for setting up a Map
 * All changes are saved immediately.
 
 ![2021-11-16_10-50](https://user-images.githubusercontent.com/67378322/141953068-56931d8f-45c5-4f2a-a497-a88623bdf2e6.png)
+
+### Additional information
+- [*.dining.gifts / configuration] add a Website header block, where the user can redefine the site name, message and set the site start page [#4648](https://github.com/Waiviogit/waivio/issues/4648)
+
