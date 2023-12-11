@@ -16,9 +16,12 @@ For a seamless and uninterrupted user experience, we also recommend checking and
 ```
  
 **`FIND_TITLE`**: Find affiliate program
+
 **`FIEND_FIELD`**: search field by affiliate programs object type.
+
 **`CODES_TITLE`**: Affiliate codes:
-**`CODES_LIST`**: list of affiliate programs that user added. Affiliate card include name, code and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approve vote.
+
+**`CODES_LIST`**: list of affiliate programs that the user added. Affiliate cards include name, code, and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approved vote.
 
 
 ### Additional information
