@@ -1,0 +1,63 @@
+Affiliate program - This object describes the process of generating affiliate links on products.
+For the affiliate program to work on the site, the user must be on the authorities list to the site and add ownership for this affiliate program object.
+
+
+
+Fields:
+* Parent
+
+ABOUT
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+
+AFFILIATE
+* Affiliate button
+* Product ID type
+* GEO area
+* URL template
+* Affiliate code
+
+REVIEWS
+* Pin
+* Remove
+
+SETTINGS
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+From standard fields:
+Ratings: Commissions, Payments
+Tag groups: Tags
+
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/8e6327a0-11a2-4ea4-8631-2c3f8c53a365)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/d3ad3a16-64d0-45f8-9c5f-ccad77cd02ce)
+
+### Affiliate section
+* **Affiliate button** - an image that is inserted inside a button with an affiliate link; 
+![image](https://github.com/Waiviogit/waivio/assets/67378322/ce29fe84-0cce-4408-82e2-19af7a179c0f)
+
+* **Product ID type** - a list of Product ID types that are recognized within this program; 
+![image](https://github.com/Waiviogit/waivio/assets/67378322/adaf0fdc-c320-44cc-bc75-da77a74037e1)
+
+* **GEO area** - a list of geographical areas in which this program operates, starting with Global (the whole world), continents (North America, South America, Europe, Asia, Africa, Oceania) and countries (Afghanistan, Albania, Andorra, Angola...). If there are several affiliate objects for the same Product ID type, then the one with a narrower geography is selected.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/53dbda0a-eaba-40db-96d6-f404edb7db42)
+
+* **URL template** - a text string specifies a template for generating affiliate links to products that include the user’s affiliate code.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/8435909f-a41c-415a-a7df-ad700e094fe4)
+
+* **Affiliate code** - user code from affiliate program. The user can add and reject their updates. Voices of other users on updates recorded by this user are not taken into account. The field contains the Context parameter. The value of the parameter is determined by the context from which this field is set (from the user profile -> waivio.com; site name, for example coffee.social.gifts).
+![image](https://github.com/Waiviogit/waivio/assets/67378322/564b8f4e-3d26-4c24-af77-eda2ee0a6832)
+
+
+
+### Additional information
+- [object type / affiliate program] new object to integrate 3rd party affiliate programs [#5318](https://github.com/Waiviogit/waivio/issues/5318)
+- original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
