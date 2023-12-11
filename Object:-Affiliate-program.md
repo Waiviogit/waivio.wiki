@@ -60,4 +60,4 @@ Tag groups: Tags
 
 ### Additional information
 - [object type / affiliate program] new object to integrate 3rd party affiliate programs [#5318](https://github.com/Waiviogit/waivio/issues/5318)
-- original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
+- Original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
