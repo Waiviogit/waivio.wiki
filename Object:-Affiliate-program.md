@@ -1,4 +1,4 @@
-Affiliate program - This object describes the process of generating affiliate links on products.
+Affiliate program - object describes the process of generating affiliate links on products.
 For the affiliate program to work on the site, the user must be on the authorities list to the site and add ownership for this affiliate program object.
 
 
