@@ -162,3 +162,9 @@ The "Website Header" section allows users to modify the site name. By default, t
 **`CROSS`** - The cross button allows users to close the modal window and cancel the action.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/c3c42d1f-f148-446a-ad81-2be65e2521e0)
+
+
+### Additional information
+- [*.social.gifts / configuration] improve the display of a loaded banner [#5971](https://github.com/Waiviogit/waivio/issues/5971)
+
+
