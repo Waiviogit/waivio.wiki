@@ -1,4 +1,4 @@
-A webpage is a type of object that assists in creating static web pages on the Hive blockchain, with React components being written to the blockchain. This is done using [React Page](https://react-page.github.io/beta). 
+A webpage is a type of object that assists in creating static web pages on the Hive blockchain, with React components being written to the blockchain. Webpage editor is done using [React Page](https://react-page.github.io/beta). 
 
 ### Fields
 * Parent 
