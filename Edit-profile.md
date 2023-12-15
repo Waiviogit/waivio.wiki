@@ -15,3 +15,6 @@ Edit profile - page for editing information about a user.
 |`SAVE`|button to save, if there is no change, the button is blocked|
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/7c27fd22-4062-4e64-bfaf-f882f97ffa92)
+
+### Additional information
+- [comments / signature] if the user has Signature in their profile, then it must be added to comments and posts. It remains outside the editor window and is simply added to Preview. [#6095](https://github.com/Waiviogit/waivio/issues/6095)
