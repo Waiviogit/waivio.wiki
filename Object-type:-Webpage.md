@@ -35,6 +35,7 @@ After clicking the 'Ready to Publish' button, a modal window appears to confirm 
 
 ### Object post-updated
 @{username} added webpage ({language}): Webpage {time}
+
 Example: @wiv01 added webpage (English): Webpage 2023-10-09 15:35:52
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/a940d0cb-a83d-4907-a936-a0a12fdfff98)
