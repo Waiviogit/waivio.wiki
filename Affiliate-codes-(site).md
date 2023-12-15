@@ -26,3 +26,4 @@ For a seamless and uninterrupted user experience, we also recommend checking and
 
 ### Additional information
 - [affiliate / codes] with the introduction of the affiliate program object new interface is required for entering codes by users [#5563](https://github.com/Waiviogit/waivio/issues/5563)
+- [social.gifts / affiliate] if the user has not set a region code, then button links for this region should not be used, but should lead to the one where the code is specified (according to the country-region-global hierarchy) [#5612](https://github.com/Waiviogit/waivio/issues/5612)
