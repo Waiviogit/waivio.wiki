@@ -1,4 +1,4 @@
-Affiliate codes - this page allows users to enter their affiliate codes for the site. 
+**Affiliate codes** - this page allows users to enter their affiliate codes for the site. 
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9a7154ec-897b-444c-a59b-05f26778330b)
 
