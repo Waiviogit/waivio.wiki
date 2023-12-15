@@ -1470,3 +1470,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [object / field] on this object, the avatar field is shown as rejected. However, the vote is on approve. [#5837](https://github.com/Waiviogit/waivio/issues/5837) - The Hive engine parser lags a few blocks behind the regular hive parser to avoid a situation where both wrote it at the same time
 
+* [update / reject] cont 2256: the user added a new avatar on the product, and the old one was rejected. Voice recorded as -99.99% [#5604](https://github.com/Waiviogit/waivio/issues/5604)
+
