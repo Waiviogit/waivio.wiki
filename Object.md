@@ -309,12 +309,17 @@ SETTINGS
 * Authority
 
 ## Hashtag
+ABOUT
+* Name
+* Description
+
 REVIEWS
 * Pin
 * Remove
 
-SETTING
+SETTINGS
 * Avatar
+* Title
 * Status
 * Authority
 
