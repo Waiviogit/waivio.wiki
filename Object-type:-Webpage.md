@@ -47,3 +47,4 @@ Example: @wiv01 added webpage (English): Webpage 2023-10-09 15:35:52
 
 ### Additional information
 - New: Object type / Webpage - allow users to edit and save webpages on the Hive blockchain [#4040](https://github.com/Waiviogit/waivio/issues/4040)
+- [webpage / vimeo] YT video plays correctly, but Vimeo only shows the intro [#6039](https://github.com/Waiviogit/waivio/issues/6039) - we create custom plugin for vimeo videos.
