@@ -1,0 +1,47 @@
+A webpage is a type of object that assists in creating static web pages on the Hive blockchain, with React components being written to the blockchain. This is done using [React Page](https://react-page.github.io/beta). 
+
+### Fields
+* Parent 
+
+ABOUT
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+
+REVIEWS
+* Pin
+* Remove
+
+SETTINGS
+* Avatar
+* Title
+* Status
+* Authority
+
+### View mode
+![image](https://github.com/Waiviogit/waivio/assets/67378322/b1b8bd13-9a74-4871-a061-4420dd3ede6c)
+
+
+### Edit mode
+![image](https://github.com/Waiviogit/waivio/assets/67378322/cf10dbe5-85aa-4153-a12b-3574398a2480)
+
+### Object modal window to add webpage
+After clicking the 'Ready to Publish' button, a modal window appears to confirm the update. This modal window also provides options to confirm vote power and language settings.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/957c6300-c8ca-47da-b5e1-2d57005a9ceb)
+
+
+### Object post-updated
+@{username} added webpage ({language}): Webpage {time}
+Example: @wiv01 added webpage (English): Webpage 2023-10-09 15:35:52
+![image](https://github.com/Waiviogit/waivio/assets/67378322/a940d0cb-a83d-4907-a936-a0a12fdfff98)
+
+
+
+
+
+
+### Additional information
+- New: Object type / Webpage - allow users to edit and save webpages on the Hive blockchain [#4040](https://github.com/Waiviogit/waivio/issues/4040)
