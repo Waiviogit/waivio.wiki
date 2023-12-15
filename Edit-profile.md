@@ -11,9 +11,7 @@ Edit profile - page for editing information about a user.
 |`AVATAR`| block "Profile picture" to add an avatar for user profile. Consist of: <ol><li>icon - like preview for avatar, after adding a picture, it is displayed in the icon</li><li>button "Change avatar" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
 |`COVER`|block "Cover picture" to add an cover for user profile. Consist of: <ol><li>icon - like preview for cover, after adding a picture, it is displayed in the icon</li><li>button "Change cover" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
 |`SOCIAL`|fields for entering links to social profiles, such as: <ol><li>Facebook</li><li>Twitter</li><li>LinkedIn</li><li>YouTube</li><li>Instagram</li><li>GitHub</li><li>Bitcoin</li><li>Ethereum</li></ol>|
-|`SIGNATURE`|field for adding signature|
+|`SIGNATURE`|field for adding signature for comments|
 |`SAVE`|button to save, if there is no change, the button is blocked|
 
-![2021-09-21_18-35](https://user-images.githubusercontent.com/67378322/134201641-24b8ff8e-23ef-49e8-ba3f-c61e7ca19c7e.png)
-
-![2021-09-21_18-35_1](https://user-images.githubusercontent.com/67378322/134201698-9f8e66a5-1a4f-4194-bb56-07a43330365c.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7c27fd22-4062-4e64-bfaf-f882f97ffa92)
