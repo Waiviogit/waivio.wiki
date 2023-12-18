@@ -101,20 +101,20 @@ The user can stop the website at any time. All traffic is redirected to the base
 
 |`TITLE`|Manage websites|
 |--|--|
-|`PRICE`|text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 HBD per day per active user;</li><li>Minimum 1 HBD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 HBD per day;</li></ul>|
-|`EXPLANATION`|Explanation about price: <br><br>Daily active users (DAU) is the total number of website visitors that engage with the desktop or mobile version of the site from a single device or a browser. The user who visits the website using multiple devices or browsers will be counted multiple times.|
-|`PAY`|orange button "Pay now". After clicking, "Transfer funds" modal window is opened. It is a way to pay for sites. In the modal window, a user has already been selected who needs to pay for sites.|
-|`TABLE_PRICE`|table "Account balance (HBD)" with columns: <ul><li>Paid (HBD) - shows how many HBD you have for a website or how much you need to pay; </li><li>Average DAU* - shows daily active users are averaged over the last 7 days;</li><li>Daily cost (HBD) - shows how much it will cost per user per day;</li><li>Days remaining (est)** - shows how many days the balance will last for the operation of sites;</li></ul>|
+|`PRICE`|text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 USD per day per active user;</li><li>Minimum 1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>|
+|`EXPLANATION`|Explanation about price: <br><br>Daily Active Users (DAU) refers to the total number of website visitors that interact with either the desktop or mobile version of the site from a single device or browser. Users accessing the website via multiple devices or browsers will be counted multiple times.|
+|`PAY`|orange button "Pay now". After clicking, "Transfer funds" modal window is opened. It is a way to pay for sites. In the modal window, a user has already been selected who needs to pay for sites. Pricing is $1 per day, but billed at the current rate and reports are in dollars.|
+|`TABLE_PRICE`|table "Account balance (USD)" with columns: <ul><li>Paid (USD) - shows how many USD you have for a website or how much you need to pay; </li><li>Average DAU* - shows daily active users are averaged over the last 7 days;</li><li>Daily cost (USD) - shows how much it will cost per user per day;</li><li>Days remaining (est)** - shows how many days the balance will last for the operation of sites;</li></ul>|
 |`NOTES`|* Daily active users are averaged over the last 7 days. <br><br>** If the account balance becomes negative, all websites will be suspended. The user is responsible for ensuring that the account balance remains positive. The estimate of the Days remaining is based on the current website usage and is subject to change.|
-|`SITES_TABLE`|table "Websites:" with columns:<ul><li>Active - checkbox for activations; </li><li>Website - website name;</li><li>Template - website template;</li><li>Status - website status; </li><li>Average DAU* - average number of users for the previous day;</li><li>Actions - link to delete site. Link displays if site has status - inactive or pending. Thus, if the user wants to delete a site, he needs to inactivate it before. After clicking on delete, a confirmation modal window is opened with text "Warning: All configuration data and website pages will be removed. The name of the website will be no longer protected." with 2 buttons: "Cancel" and "OK".</li></ul>|
+|`SITES_TABLE`|table "Websites:" with columns:<ul><li>Active - checkbox for activations; </li><li>Website - website name;</li><li>Template - website template;</li><li>Status - website status; </li><li>Average DAU* - average number of users for the previous day;</li><li>Primary canonical - radio-buttons to choose main site between all sites;</li><li>Actions - link to delete site. Link displays if site has status - inactive or pending. Thus, if the user wants to delete a site, he needs to inactivate it before. After clicking on delete, a confirmation modal window is opened with text "Warning: All configuration data and website pages will be removed. The name of the website will be no longer protected." with 2 buttons: "Cancel" and "OK".</li></ul>|
 |`NEW_SITE`|link to "Create" tab|
 
 
-![2021-11-12_14-16](https://user-images.githubusercontent.com/67378322/141465871-584c58df-d7c6-42fc-ab1f-8499b8d636e5.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/960aaef1-f56e-4918-8bd7-ff6a5a3ff44a)
 
 ***
 
-![2021-11-12_14-16_1](https://user-images.githubusercontent.com/67378322/141465874-87f265fe-0cd0-4471-b715-3fbbdd4e05bd.png)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7f960442-1329-412e-9126-02efe2c1abe5)
 
 ***
 
