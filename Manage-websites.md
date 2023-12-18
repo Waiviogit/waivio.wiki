@@ -1,3 +1,5 @@
+# Original task description
+
 In this mode, the user can activate and stop their sites, view the current statistics of daily active users (DAU) and the overall balance.
 
 One balance for all sites (similar to Rewards campaigns). If a user needs different balances for different sites, they can open additional accounts.
@@ -61,7 +63,7 @@ The user can stop the website at any time. All traffic is redirected to the base
 
 ***
 
-For documentation on waivio.
+# For documentation on waivio
 
 Page for managing websites.
 
