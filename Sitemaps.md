@@ -3,14 +3,14 @@ https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitem
 https://www.sitemaps.org/protocol.html
 
 ## Sitemap for waivio
-Waivio sitemap should include:
+Waivio sitemap includes:
 - all objects
 - users
 - posts
 
 Url /sitemap.xml
 
-Пример, если количество url до 50000
+Example, if the number of urls is up to 50000
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
