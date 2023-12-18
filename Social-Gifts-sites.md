@@ -25,3 +25,4 @@
 * Related and Similar block should be limited by site objects [#5541](https://github.com/Waiviogit/waivio/issues/5541)
 * [social.gifts / shop] add stores to user profiles. Now they have the opportunity to put hearts, but not to see the store. [#5769](https://github.com/Waiviogit/waivio/issues/5769)
 * Mobile. Create new menu for burger-menu, something like on amazon, for social site [#5760](https://github.com/Waiviogit/waivio/issues/5760)
+* [social.gifts / canonical] system of canonical URLs (cross-linking) between Waivio.com and hosted websites [#6129](https://github.com/Waiviogit/waivio/issues/6129)
