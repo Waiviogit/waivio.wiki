@@ -21,7 +21,7 @@ The page "Manage" displays information about campaigns and user balance.
 |`REMAINING`| display the remainder of unreserved and uncompleted reviews. <br>Monthly / Reward = Remaining; - as soon as the company is established. <br>Remaining - (Reserved + Completed) = Remaining - when backing up and completing a recall.|
 |`NOTE_UNDER_TABLE`| "** Only pending campaigns can be edited"|
 
-|`CREATE_NEW_CAMPAIGN_BUTTON`| go to the page for creating a new campaign|
+|`CREATE_NEW_CAMPAIGN_BUTTON`| button "Create new campaign" go to the page for creating a new campaign|
 |------|--------|
 
 |`HISTORY`| all user campaigns|
@@ -37,7 +37,8 @@ The page "Manage" displays information about campaigns and user balance.
 |`REVIEWS`| number of completed reviews|
 |`PAID`| paid (WAIV) payment for reviews|
 
+![image](https://github.com/Waiviogit/waivio/assets/67378322/77ee9167-8194-4705-bc0e-05fc0592482f)
 
-![image](https://user-images.githubusercontent.com/67378322/224708332-f3f166e9-a0bd-40c6-a734-06e74f610c17.png)
+
 
 ![2021-11-05_14-29](https://user-images.githubusercontent.com/67378322/140510330-a92cce46-2789-46a3-9180-8ed4330dffcc.png)
