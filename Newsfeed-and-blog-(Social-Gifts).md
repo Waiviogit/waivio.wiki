@@ -10,7 +10,7 @@ Key Features of the Presentation:
 This presentation style not only maximizes screen space but also delivers a dynamic and engaging way for users to consume content, whether it's vertical videos, horizontal images, or a mix of media formats.
 
 ### Element description
-Feed - post includes:
+Feed includes:
 - Video or image, or two picture;
 - Post title;
 - Post author avatar and name;
