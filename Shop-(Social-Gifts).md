@@ -2,7 +2,7 @@ The presentation of the shop object is optimized to use the full width of the sc
 ### Element description
 **Left sidebar** - This section features a list of departments along with filters.
 
-**Titles** - "Departments".
+**Breadcrumbs** - "Departments".
 
 **Main shop feed** - The main area of the shop consists of:
 - Department Names: Each department is clearly labeled.
@@ -13,6 +13,9 @@ The presentation of the shop object is optimized to use the full width of the sc
 - Show More Button: Each department has a "Show More" button, allowing users to explore additional products. In cases where no sub-departments exist, all objects pertaining to that department are displayed.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/bc140430-36a7-4e8d-9bf3-bc7d428d7d71)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/cf68c6a4-3ef8-4442-82ae-5f1ebd652ea5)
+
 
 
 
