@@ -33,6 +33,7 @@ Example, if there are more than 50,000 urls, then there will be a common sitemap
    </sitemap>
    <!-- additional Sitemap entries go here -->
 </sitemapindex>
+```
 
 
 ## Sitemap for social sites 
