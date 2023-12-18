@@ -2,7 +2,7 @@
 https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 https://www.sitemaps.org/protocol.html
 
-### Sitemap for waivio
+## Sitemap for waivio
 Waivio sitemap should include:
 - all objects
 - users
