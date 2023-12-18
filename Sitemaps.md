@@ -8,9 +8,9 @@ Waivio sitemap includes:
 - users
 - posts
 
-Url /sitemap.xml
+URL: /sitemap.xml
 
-Example, if the number of urls is up to 50000
+Example, if the number of URLs is up to 50000
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -21,7 +21,7 @@ Example, if the number of urls is up to 50000
 </urlset>
 
 ```
-Example, if there are more than 50,000 urls, then there will be a common sitemap with links to each sitemap (where are these 50,000 urls) 
+Example, if there are more than 50000 URLs, then there will be a common sitemap with links to each sitemap (where are these 50000 URLs) 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -37,9 +37,11 @@ Example, if there are more than 50,000 urls, then there will be a common sitemap
 
 
 ## Sitemap for social sites 
-Sitemap for social site should include all objects that related to site (have authority).
-Main utl will be: https://{site}/sitemap.xml
-Sitemap with max 50000 urls should be enough.
+Sitemap for social site includes all objects that related to site (have authority).
+
+Main URL: https://{site}/sitemap.xml
+
+Sitemap with max 50000 URLs.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
