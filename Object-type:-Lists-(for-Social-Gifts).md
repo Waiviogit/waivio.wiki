@@ -19,3 +19,4 @@ List has /checklist/ in URL.
 
 ### Additional information
 - [*.social.gifts / lists] presentation of lists on websites [#5138](https://github.com/Waiviogit/waivio/issues/5138)
+- Add title and description for new list on social sites [#5888](https://github.com/Waiviogit/waivio/issues/5888)
