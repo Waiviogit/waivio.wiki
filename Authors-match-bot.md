@@ -119,3 +119,5 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 
 ![2021-09-17_09-17](https://user-images.githubusercontent.com/67378322/133733841-007dc150-3ba2-48c1-acde-bc7db4482923.png)
 
+### Additional information
+- [matchbot / author] the user edited the old post, and it was upvoted in a new way by the author's bots. You need to add verification and not vote for post edits. [#6037](https://github.com/Waiviogit/waivio/issues/6037)
