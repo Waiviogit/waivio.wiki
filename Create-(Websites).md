@@ -57,6 +57,7 @@ Text: "I have read and agree to the terms and conditions of the Web Hosting Serv
  
 ## Common page elements
 ### Website hosting pricing section
+Located after "Create new website" button.
 
 **`TITLE`** - "Website hosting pricing".
 
