@@ -60,7 +60,7 @@ Text: "I have read and agree to the terms and conditions of the Web Hosting Serv
 
 **`TITLE`** - "Website hosting pricing".
 
-**`PRICE**` - text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 USD per day per active user;</li><li>Minimum 1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>|
+**`PRICE`** - text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 USD per day per active user;</li><li>Minimum 1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>
 **`EXPLANATION`** - Explanation about price: <br><br>Daily Active Users (DAU) refers to the total number of website visitors that interact with either the desktop or mobile version of the site from a single device or browser. Users accessing the website via multiple devices or browsers will be counted multiple times.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/fe38c8b6-f7d0-4022-aedf-79adbe14afd3)
