@@ -1493,3 +1493,5 @@ When opening an object, the tab that opens by default may vary:
 * [update / reject] cont 2256: the user added a new avatar on the product, and the old one was rejected. Voice recorded as -99.99% [#5604](https://github.com/Waiviogit/waivio/issues/5604)
 
 * [updates / no votes] if update does not have an Approve vote, then it should still be considered Approved by the author. Many of our updates do not have a confirmation voice from the author. When switching the social.gifts site to owner mode (only updates made by admins are taken into account), many such situations appeared. [#6136](https://github.com/Waiviogit/waivio/issues/6136)
+
+* [relisted object / posts] If the object has the relisted status (it links to another object), then you need to pull all the posts of the relisted object to the new one. [#5613](https://github.com/Waiviogit/waivio/issues/5613)
