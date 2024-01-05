@@ -1,3 +1,7 @@
 ### Additional information
-- Add save draft for comments [#5933](https://github.com/Waiviogit/waivio/issues/5933)
+- [comments / editor] the new editor is used to write comments, but the ancient editor is still invoked to edit them. For editing posts, a new one is already used, it is logical to use a new one for comments. [#5799](https://github.com/Waiviogit/waivio/issues/5799)
 - [mobile / comments] in the comments, the line for adding a video goes beyond the screen and the Enter button is not visible. And pressing Done (on the keyboard) doesn't work either. [#5826](https://github.com/Waiviogit/waivio/issues/5826)
+- Add save draft for comments [#5933](https://github.com/Waiviogit/waivio/issues/5933)
+- [comment / drafts] comment drafts should be kept for specific posts, not one draft for all posts. In addition, it is impossible to remove this draft simply by erasing. [#5866](https://github.com/Waiviogit/waivio/issues/5866)
+
+
