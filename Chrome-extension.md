@@ -131,6 +131,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - [extension / sephora] Apparently, the product Id can be simplified, it makes sense to save the SKU number as a separate Product ID (search for other IDs using it in Datafiniti), and also add a buy it on “Sephora” button [#5909](https://github.com/Waiviogit/waivio/issues/5909)
 - extension / walmart] The product ID is currently complex, but it can be simplified to a product number (there is a chance that Datafiniti can find the product using it and recover the Amazon ASIN too) [#5908](https://github.com/Waiviogit/waivio/issues/5908)
 - [extension / books] When importing books, Group ID is missing and different options are not combined [#6191](https://github.com/Waiviogit/waivio/issues/6191)
+- Take one asin kindle as group id for importing books via extension [#6236](https://github.com/Waiviogit/waivio/issues/6236)
+
 
 
 
