@@ -51,36 +51,38 @@ Object - it is a special construction, as tag but with different types
 
 # OBJECT TYPES:
 
-* [Hashtag](https://github.com/Waiviogit/waivio/wiki/Object-type:-Hashtag)
-* [Restaurant](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant)
-* Dish
-* Business
-* [Product](https://github.com/Waiviogit/waivio/wiki/Object-type:-Product) 
-* Drink
-* Place
-* List
-* Page
-* Crypto
-* Indices
-* Commodity
-* Currency
-* Stocks
-* App
-* Currencies
-* Service
-* Company
-* Organization
-* Hotel
-* Motel
-* Resort
-* B&B
-* Person
-* Car
-* Test
-* Widget
-* Newsfeed
-* [Book](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book)
-* Shop
+* list
+* page
+* [product](https://github.com/Waiviogit/waivio/wiki/Object-type:-Product) 
+* [book](https://github.com/Waiviogit/waivio/wiki/Object-type:-Book)
+* business
+* person
+* [hashtag](https://github.com/Waiviogit/waivio/wiki/Object-type:-Hashtag)
+* newsfeed
+* widget
+* webpage
+* shop
+* affiliate program
+* [restaurant](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant)
+* dish
+* drink
+* service
+* place
+* company
+* organization
+* app
+* crypto
+* indices
+* commodity
+* currency
+* stocks
+* currencies
+* hotel
+* motel
+* resort
+* b&b
+* car
+* test
 
 # How to create an object?
 - In editor link "Create new object" - after clicking ["Create new object"](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window) modal window opens
@@ -1495,3 +1497,6 @@ When opening an object, the tab that opens by default may vary:
 * [updates / no votes] if update does not have an Approve vote, then it should still be considered Approved by the author. Many of our updates do not have a confirmation voice from the author. When switching the social.gifts site to owner mode (only updates made by admins are taken into account), many such situations appeared. [#6136](https://github.com/Waiviogit/waivio/issues/6136)
 
 * [relisted object / posts] If the object has the relisted status (it links to another object), then you need to pull all the posts of the relisted object to the new one. [#5613](https://github.com/Waiviogit/waivio/issues/5613)
+
+* [new objects / list] update the list of object types: 1. widget with a small letter, 2. sorting, 3. to show more show 15 types. [#6052](https://github.com/Waiviogit/waivio/issues/6052)
+
