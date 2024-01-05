@@ -14,13 +14,16 @@ NAVIGATE
 * Department
 
 MENU
+* Menu item
+* Menu sorting
+
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
 
 ABOUT
 * Name
@@ -38,7 +41,16 @@ ABOUT
 * Product ID
 * Group ID
 
-SETTINGS
+CONNECT
+* Related
+* Add-on
+* Similar
+
+REVIEWS
+* Pin
+* Remove
+
+SETTING
 * Avatar
 * Title
 * Background
