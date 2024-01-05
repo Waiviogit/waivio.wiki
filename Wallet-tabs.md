@@ -234,3 +234,4 @@ If user do undelegation, we show expiring card (without user name)
 - [wallet / delegations] when showing delegations: show user icons, correct text for undelegation; show +/- signs correctly [#5019](https://github.com/Waiviogit/waivio/issues/5019)
 - [wallet / WAIV] Incoming and outgoing delegations do not affect EST. wallet balance (HIVE Wallet works correctly) [#5027](https://github.com/Waiviogit/waivio/issues/5027)
 - [HIVE exchange rate] rebalancing clients need a higher speed of updating the HIVE rate (once a minute or even more often), otherwise curious situations arise (such as the WAIV rate fell, although it grew by 30%, just not as fast as HIVE) [#4201](https://github.com/Waiviogit/waivio/issues/4201) - requests for data for the current rate are sent every 30 seconds
+- Fix time between sending marketInfo and engine rates on user profile. It should be more than 60 second [#6112](https://github.com/Waiviogit/waivio/issues/6112
