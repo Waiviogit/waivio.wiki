@@ -58,3 +58,5 @@ Sitemap with max 50000 URLs.
 ### Additional information
 - [social sites / sitemap] Add sitemap for social site [#5993](https://github.com/Waiviogit/waivio/issues/5993)
 - [waivio / sitemap] Add sitemap for waivio [#5995](https://github.com/Waiviogit/waivio/issues/5995)
+- Rewrite socket on sitemap and ads.txt to http [#6149](https://github.com/Waiviogit/waivio/issues/6149)
+
