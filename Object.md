@@ -360,6 +360,11 @@ ABOUT
 * Product ID
 * Group ID
 
+CONNECT
+* Related
+* Add-on
+* Similar
+
 REVIEWS
 * Pin
 * Remove
@@ -487,6 +492,11 @@ ABOUT
 * Social links
 * Product ID
 * Group ID
+
+CONNECT
+* Related
+* Add-on
+* Similar
 
 REVIEWS
 * Pin
@@ -1310,6 +1320,11 @@ ABOUT
 * Dimensions
 * Product ID
 * Group ID
+
+CONNECT
+* Related
+* Add-on
+* Similar
 
 REVIEWS
 * Pin
