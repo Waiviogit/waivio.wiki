@@ -40,3 +40,6 @@ Page for displaying payments history for sites
 ![2021-11-15_16-52](https://user-images.githubusercontent.com/67378322/141802777-c443f136-c825-4443-b7d0-ccc81d2e001f.png)
 
 ![2021-11-15_16-53](https://user-images.githubusercontent.com/67378322/141802779-588e0f1f-3e6e-4ff0-983d-ec2a65fa9573.png)
+
+### Additional information
+- [Hosting / Reports] This report on hosting costs in Canadian dollars is based on a fixed USD/CAD conversion rate for the entire report. Rate should be taken for every day. #6242
