@@ -136,3 +136,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - If there are no tags on waivio, and the user wrote them in editor, then it needs to be added to json_metadata in tags [#5431](https://github.com/Waiviogit/waivio/issues/5431)
 - Increase image size to 30 MB [#6070](https://github.com/Waiviogit/waivio/issues/6070)
 - [comments / links] in the comment there was a link to pacific.dining.gifts, however, when displayed on Waivio, it was replaced by waivio.com. In this case, there should be no substitution for the local host. [#6190](https://github.com/Waiviogit/waivio/issues/6190)
+- [social.gifts / default hashtag] the hashtag is added by default, but if the user wants to delete it, he must have this option. [#6155](https://github.com/Waiviogit/waivio/issues/6155)
