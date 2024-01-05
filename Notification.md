@@ -50,3 +50,4 @@ Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
 ## Additional information
 * [#3065](https://github.com/Waiviogit/waivio/issues/3065) - the notification text when deactivating the campaign should be "pacific.gifts has deactivated the campaign for Catch Kitchen and Bar".
 * after clicking on notification in bell, notification window should close.
+* [threads / notification] Add notifications for newly published threads, if a user activates the notification bell on objects. [#6031](https://github.com/Waiviogit/waivio/issues/6031) {username} published thread to {object}
