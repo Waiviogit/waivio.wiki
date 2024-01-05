@@ -1,0 +1,2 @@
+### Additional information
+- [threads / notification] Add notifications for newly published threads, if a user activates the notification bell on objects. [#6031](https://github.com/Waiviogit/waivio/issues/6031) {username} published thread to {object}
