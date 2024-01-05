@@ -60,5 +60,7 @@ Sitemap with max 50000 URLs.
 - [waivio / sitemap] Add sitemap for waivio [#5995](https://github.com/Waiviogit/waivio/issues/5995)
 - Rewrite socket on sitemap and ads.txt to http [#6149](https://github.com/Waiviogit/waivio/issues/6149)
 - Add menu items links (main menu site navigation) to sitemap [#6080](https://github.com/Waiviogit/waivio/issues/6080)
+- [*.social.gifts / sitemap] except products, you need to add all nested lists, as well as pages [#6040](https://github.com/Waiviogit/waivio/issues/6040)
+
 
 
