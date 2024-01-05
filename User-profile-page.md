@@ -11,4 +11,6 @@
 - Split tabs so there are different urls for user profile Followers and Expertise pages [#5804](https://github.com/Waiviogit/waivio/issues/5804)
 - [comment / link] from the link Show original post it is necessary to send to the post, and not limit the display to only the given thread (there is already an intermediate screen for this) [#5731](https://github.com/Waiviogit/waivio/issues/5731)
 - A certain amount has been removed, now all comments are shown - [post / comment] the grampo user wrote a comment on the post (there is in Comments on the profile), however, the comment is not visible on the post itself. Many other comments are missing too. [#5719](https://github.com/Waiviogit/waivio/issues/5719)
+- Take the last activity information from the user request. If it couldn't be found, send request last-activity [#6111](https://github.com/Waiviogit/waivio/issues/6111)
+
 
