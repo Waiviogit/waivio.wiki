@@ -31,3 +31,5 @@ Main modal windows details [Add update object modal window. Main template](https
 
 - Avatar does not need to be shown in the carousel if the object hasn't a groupId [#4790](https://github.com/Waiviogit/waivio/issues/4790)
 
+- Add opportunity to add the same photo to different album [#5992](https://github.com/Waiviogit/waivio/issues/5992)
+
