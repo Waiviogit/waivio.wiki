@@ -132,6 +132,7 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - extension / walmart] The product ID is currently complex, but it can be simplified to a product number (there is a chance that Datafiniti can find the product using it and recover the Amazon ASIN too) [#5908](https://github.com/Waiviogit/waivio/issues/5908)
 - [extension / books] When importing books, Group ID is missing and different options are not combined [#6191](https://github.com/Waiviogit/waivio/issues/6191)
 - Take one asin kindle as group id for importing books via extension [#6236](https://github.com/Waiviogit/waivio/issues/6236)
+- adaptation /gp/ amazon link mark: [extension / reload] On some Amazon URLs, the message telling you to change the URL format does not cause the page to reload (the message is slightly different). In theory, this URL does not need to be reloaded - this format appears when a person selects products from his Amazon Wishlist. [#6181](https://github.com/Waiviogit/waivio/issues/6181)
 
 
 
