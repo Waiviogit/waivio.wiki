@@ -133,6 +133,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - [extension / books] When importing books, Group ID is missing and different options are not combined [#6191](https://github.com/Waiviogit/waivio/issues/6191)
 - Take one asin kindle as group id for importing books via extension [#6236](https://github.com/Waiviogit/waivio/issues/6236)
 - adaptation /gp/ amazon link mark: [extension / reload] On some Amazon URLs, the message telling you to change the URL format does not cause the page to reload (the message is slightly different). In theory, this URL does not need to be reloaded - this format appears when a person selects products from his Amazon Wishlist. [#6181](https://github.com/Waiviogit/waivio/issues/6181)
+- Add import Publication date, Language, ‏ Print length fields for book via extension [#6251](https://github.com/Waiviogit/waivio/issues/6251)
+
 
 
 
