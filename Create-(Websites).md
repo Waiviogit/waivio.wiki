@@ -23,6 +23,7 @@ Text: "I have read and agree to the terms and conditions of the Web Hosting Serv
 
 **`BUTTON`** - An orange button labeled "Create new website." Upon clicking, the "Configuration" page is launched, and tabs for setting up the site appear in the left sidebar.
 
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/bcee0948-9f29-4e05-ba96-e3f375cd6da3)
 
 
@@ -52,5 +53,16 @@ Text: "I have read and agree to the terms and conditions of the Web Hosting Serv
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/165d2781-f98a-43b0-bfb1-cb25d6667476)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be5d4413-3a07-4220-94d4-259b411a7dc4)
+
+ 
+## Common page elements
+### Website hosting pricing section
+
+**`TITLE`** - "Website hosting pricing".
+
+**`PRICE**` - text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 USD per day per active user;</li><li>Minimum 1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>|
+**`EXPLANATION`** - Explanation about price: <br><br>Daily Active Users (DAU) refers to the total number of website visitors that interact with either the desktop or mobile version of the site from a single device or browser. Users accessing the website via multiple devices or browsers will be counted multiple times.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/fe38c8b6-f7d0-4022-aedf-79adbe14afd3)
 
 
