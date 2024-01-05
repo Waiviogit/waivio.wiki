@@ -14,13 +14,16 @@ NAVIGATE
 * Department
 
 MENU
+* Menu item
+* Menu sorting
+
+MENU (LEGACY)
 * List
 * Page
 * Button
 * News filter
 * Blog
 * Form
-* Custom sorting
 
 ABOUT
 * Name
