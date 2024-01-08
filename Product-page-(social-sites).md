@@ -70,3 +70,4 @@ The product page has been updated with a new implementation, adopting the classi
 ### Additional information
 - [Main task description](https://github.com/Waiviogit/waivio/issues/5127)
 - [*.social.gifts / products] presentation of products on websites [#5142](https://github.com/Waiviogit/waivio/issues/5142)
+- Implement Schema.org for new product page [#5856](https://github.com/Waiviogit/waivio/issues/5856)
