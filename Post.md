@@ -43,3 +43,4 @@ Sorting in tooltip and like modal window from the biggest upvoute to the smalles
 - [posts / share] It's time to change Twitter to X, and open the Share to X (and Share to Facebook) link in a new tab. This should work for both Waivio and *.Social.Gifts [#5787](https://github.com/Waiviogit/waivio/issues/5787)
 - Separate linked objects list to 2 blocks in posts [#5716](https://github.com/Waiviogit/waivio/issues/5716)
 - If images from images.hive are not available, we will request image links directly. [#6193](https://github.com/Waiviogit/waivio/issues/6193)
+- [social.gifts / post] The internal link from the comment on Waivio works correctly, but the social.gifts site opens to a blank page. [#6260](https://github.com/Waiviogit/waivio/issues/6260)
