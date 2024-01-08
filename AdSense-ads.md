@@ -47,4 +47,6 @@ A dropdown menu to select the advertising intensity level.
 ### Additional information
 - Paste AdSense code to all site pages to head tag [#5820](https://github.com/Waiviogit/waivio/issues/5820)
 - Add ads.txt for adsense [#5899](https://github.com/Waiviogit/waivio/issues/5899)
+- [social.gifts / adsense] Add a new tab to the site configuration: AdSense ads [#5802](https://github.com/Waiviogit/waivio/issues/5802)
+
 
