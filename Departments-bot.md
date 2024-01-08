@@ -138,3 +138,5 @@ The modal window with to stop the import.
 
 ### Additional information
 - Add user vote to update, if some department updates have already been added by a different user [#5824](https://github.com/Waiviogit/waivio/issues/5824)
+- [tools / department bot] convert list names into departments for referenced products [#5729](https://github.com/Waiviogit/waivio/issues/5729)
+
