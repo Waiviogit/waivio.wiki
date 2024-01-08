@@ -145,4 +145,6 @@ The modal window with to stop the import.
 ## Additional information
 - List duplicator bot [#5913](https://github.com/Waiviogit/waivio/issues/5913)
 - [list duplication / chatGPT] when duplicating lists, you need to rewrite their titles and descriptions using ChatGPT [#6065](https://github.com/Waiviogit/waivio/issues/6065)
+- [list duplication / text] change text: 1. List duplication; 2. List duplication bot; 3. This bot creates copies of lists, including all embedded lists, and links to products or other objects. It uses ChatGPT to rewrite titles and descriptions for all lists. [#6064](https://github.com/Waiviogit/waivio/issues/6064)
+
 
