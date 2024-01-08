@@ -2,6 +2,7 @@
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0b226890-fbf5-4562-a9fa-96fefb8dbd64)
 
+# Elements description
 
 **`TITLE`**: "AdSense advertisements"
 
