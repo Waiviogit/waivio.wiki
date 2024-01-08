@@ -1,4 +1,5 @@
-**Departments update bot** - this tool designed to automatically categorize products into departments using hierarchical structure of connected lists
+**Departments update bot** - this tool designed to automatically categorize products into departments using hierarchical structure of connected lists.
+
 Location: Tools -> Data management -> Departments bot.
 
 ## Element description
