@@ -144,3 +144,5 @@ The modal window with to stop the import.
 
 ## Additional information
 - List duplicator bot [#5913](https://github.com/Waiviogit/waivio/issues/5913)
+- [list duplication / chatGPT] when duplicating lists, you need to rewrite their titles and descriptions using ChatGPT [#6065](https://github.com/Waiviogit/waivio/issues/6065)
+
