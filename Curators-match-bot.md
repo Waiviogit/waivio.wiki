@@ -109,3 +109,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 ![2021-09-17_09-24_1](https://user-images.githubusercontent.com/67378322/133734698-a6b12efa-df10-447c-bbbe-4b9bd00b5af6.png)
 
 ![2021-09-17_09-25](https://user-images.githubusercontent.com/67378322/133734707-262d5470-5542-4b9f-b736-5db20c57d664.png)
+
+### Additional information
+- [Bots / Curator] there were 3 accounts that repeated coffee.time's votes, but only shoppingguide voted. VP on bookguide and localguide 100%. [#6253](https://github.com/Waiviogit/waivio/issues/6253)
+
