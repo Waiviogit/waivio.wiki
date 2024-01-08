@@ -135,3 +135,6 @@ The modal window with to stop the import.
 **`CANCEL`**: "Cancel" button to cancel action and close the window.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/428f3095-a282-4eb6-92b1-aa166de28e26)
+
+### Additional information
+- Add user vote to update, if some department updates have already been added by a different user [#5824](https://github.com/Waiviogit/waivio/issues/5824)
