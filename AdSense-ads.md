@@ -1,4 +1,4 @@
-AdSense advertisements page is designed to guide users through the integration of Google AdSense advertisements on their website. This information will be included on every page of the site, ensuring a seamless integration process.
+**AdSense advertisements** page is designed to guide users through the integration of Google AdSense advertisements on their website. This information will be included on every page of the site, ensuring a seamless integration process.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0b226890-fbf5-4562-a9fa-96fefb8dbd64)
 
