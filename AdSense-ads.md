@@ -10,7 +10,7 @@ When integrating the AdSense code into your website, you can choose the level of
 ```
 **`SAVE`**: "Save" button to confirm changes.
 
-### AdSense code section
+## AdSense code section
 A text area for inserting the AdSense code.
 
 **`LABEL`**: "AdSense code:"
@@ -19,7 +19,7 @@ A text area for inserting the AdSense code.
 
 **`NOTE`**: `This code will be displayed within the <head></head> tags on every page of your site.`
 
-### AdSense txt section
+## AdSense txt section
 A text area for inserting .txt content.
 
 **`LABEL`**: "Ads.txt:"
@@ -28,7 +28,7 @@ A text area for inserting .txt content.
 
 **`NOTE`**: "This text will be added to ads.txt to your site."
 
-### AdSense level section
+## AdSense level section
 A dropdown menu to select the advertising intensity level.
 
 **`LABEL`**: "Level:"
