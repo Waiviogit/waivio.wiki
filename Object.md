@@ -1500,3 +1500,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [new objects / list] update the list of object types: 1. widget with a small letter, 2. sorting, 3. to show more show 15 types. [#6052](https://github.com/Waiviogit/waivio/issues/6052)
 
+* - [lists / loading] when lists load slowly, the message “This list is empty” is displayed, but there should be a loading icon. Otherwise it confuses users. [#6281](https://github.com/Waiviogit/waivio/issues/6281)
+
