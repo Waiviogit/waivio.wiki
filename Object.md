@@ -1509,4 +1509,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [objects / descriptions] on objects when a description is shown in the central column (in the absence of reviews), the Reviews menu item should not be active. [#6258](https://github.com/Waiviogit/waivio/issues/6258)
 
+* [objects / updates] similar to 3573: Repeated problems with displaying updates on objects [#6294](https://github.com/Waiviogit/waivio/issues/6294) -> If there is a problem, updates will be provided, but without any rewards.
+
 
