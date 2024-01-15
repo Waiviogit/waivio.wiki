@@ -1507,4 +1507,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [objects / heart] By analogy with products, add hearts to all other types of objects (Add to favorites) [#6180](https://github.com/Waiviogit/waivio/issues/6180)
 
+* [objects / descriptions] on objects when a description is shown in the central column (in the absence of reviews), the Reviews menu item should not be active. [#6258](https://github.com/Waiviogit/waivio/issues/6258)
+
 
