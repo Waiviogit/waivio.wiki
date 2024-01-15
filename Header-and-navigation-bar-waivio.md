@@ -26,7 +26,7 @@
 |Element|Description|
 |---|----|
 |`MY_FEED`|"[MY FEED](https://github.com/Waiviogit/waivio/wiki/My-feed)" news feeds tab|
-|`REWARDS`|"[REWARDS](https://github.com/Waiviogit/waivio/wiki/Rewards)" |
-|`DISCOVER`|"DISCOVER"|
+|`EARN`|"[REWARDS](https://github.com/Waiviogit/waivio/wiki/Rewards)" |
+|`SHOP`|"SHOP"|
 |`TOOLS`|"TOOLS"|
-|`ABOUT`|https://www.waivio.com/object/ylr-waivio/page#oal-about-waivio|
+|`ABOUT`|https://www.waivio.com/object/ylr-waivio/page#mim-transform-your-passion-into-profit-with-waivio|
