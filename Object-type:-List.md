@@ -6,4 +6,5 @@
 - [list / items] there is a custom sorting in the list and it looks like new items are not shown after that. If new items appear in addition to the items included in custom sorting, they should be shown at the end of the list. [#4883](https://github.com/Waiviogit/waivio/issues/4883)
 - [lists / reject] in order to simplify the removal of objects from lists, it is proposed to add a link (reject) in edit mode. So users will not need to open the object in a separate tab. [#5524](https://github.com/Waiviogit/waivio/issues/5524)
 - [lists / locale] Give opportunity to add the same item to different locale [#6074](https://github.com/Waiviogit/waivio/issues/6074)
+- [lists / loading] when lists load slowly, the message “This list is empty” is displayed, but there should be a loading icon. Otherwise it confuses users. [#6281](https://github.com/Waiviogit/waivio/issues/6281)
 
