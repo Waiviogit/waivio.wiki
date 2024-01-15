@@ -146,6 +146,7 @@ A place to display posts and threads associated with this object.
 |`LINK_ADD`|"Write a new review" link to editor with title "Review: {objectName}, link in the post body and active object card<br>![2021-09-27_13-34_photo-resizer ru](https://user-images.githubusercontent.com/67378322/134892953-a4e841b4-2973-4f87-93a3-deadafd4f27d.png)|
 |`LINK_BE_THE_FIRST`|"Be the first to write a review" the same as `LINK_ADD`|
 |`POSTS`|regular news feed with posts where this object is linked|
+
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/d41fbb09-f8f4-4553-9f07-f725516681dd)
 
 
