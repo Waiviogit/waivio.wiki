@@ -28,3 +28,5 @@
 * [social.gifts / canonical] system of canonical URLs (cross-linking) between Waivio.com and hosted websites [#6129](https://github.com/Waiviogit/waivio/issues/6129)
 * [custom domain / https] When you go to the website coffeeshop.gifts, http://… (unsecure) opens. If you type https:// by hand, then everything works correctly. [#6035](https://github.com/Waiviogit/waivio/issues/6035) -> [Document](https://www.waivio.com/object/pvs-ensuring-secure-connections-manual-https-configuration-for-custom-domain-on-cloudflare/page)
 * [*.social.gifts / domains] If you enter a domain with the prefix "www.", an error occurs. Without the prefix everything works correctly. [#6034](https://github.com/Waiviogit/waivio/issues/6034) -> [Document](https://www.waivio.com/object/ckq-ensuring-smooth-redirects-manual-www-to-apex-domain-setup-on-cloudflare/page)
+* Change social gifts main page [#6299](https://github.com/Waiviogit/waivio/issues/6299)
+
