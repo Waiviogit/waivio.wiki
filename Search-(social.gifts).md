@@ -1,6 +1,6 @@
 Search includes various categories. After selecting one, a page displaying the search results appears. On the social.gifts template, this page is presented as follows.
 
-## Elements description
+### Elements description
 **`CATEGORY_NAME`**: Refers to the name of the category that has been selected.
 
 **`SEARCH_STRING`**: Indicates the string that has been used for the search.
