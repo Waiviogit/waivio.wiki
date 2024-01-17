@@ -8,6 +8,7 @@ Search includes various categories. After selecting one, a page displaying the s
 **`CARDS`**: Represents a list of cards that are relevant to the search.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/10289f24-5723-454f-b454-e0fe7c0f09a3)
+____
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/def8f1e3-3db3-421a-a8ff-9434f9e0bd7c)
 
 
