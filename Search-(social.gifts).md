@@ -2,7 +2,9 @@ Search includes various categories. After selecting one, a page displaying the s
 
 ## Elements description
 **`CATEGORY_NAME`**: Refers to the name of the category that has been selected.
+
 **`SEARCH_STRING`**: Indicates the string that has been used for the search.
+
 **`CARDS`**: Represents a list of cards that are relevant to the search.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/10289f24-5723-454f-b454-e0fe7c0f09a3)
