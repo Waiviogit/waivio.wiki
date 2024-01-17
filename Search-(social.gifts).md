@@ -5,11 +5,15 @@ Search includes various categories. After selecting one, a page displaying the s
 
 **`SEARCH_STRING`**: Indicates the string that has been used for the search.
 
-**`CARDS`**: Represents a list of cards that are relevant to the search.
+**`CARDS`**: Represents a list of cards corresponding to the search results. In the case of the 'Users' category, this list specifically comprises user profiles.
+
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/10289f24-5723-454f-b454-e0fe7c0f09a3)
 ____
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/def8f1e3-3db3-421a-a8ff-9434f9e0bd7c)
+___
+![image](https://github.com/Waiviogit/waivio/assets/67378322/2b51322a-670f-43cc-b769-0a218a4628ec)
+
 
 
 ### Additional information 
