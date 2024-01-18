@@ -25,3 +25,6 @@ Authorization via social networks is also available (guest-user):
 
 Guest-user - a user authorized through social networks.
 The guest username is distinguished by the prefix "waivio_" before the name: @waivio_username.
+
+### Additional information
+- If an authorization is not successful, there is an empty feed [#6277](https://github.com/Waiviogit/waivio/issues/6277)
