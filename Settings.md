@@ -1,4 +1,4 @@
-**Settings** - A page for configuring user settings.
+**Settings** - A page for configuring user settings. Tools -> Settings.
 
 
 |||
