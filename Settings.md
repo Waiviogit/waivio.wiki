@@ -1,4 +1,5 @@
-Settings - page to set up user setting.
+**Settings** - A page for configuring user settings.
+
 
 |||
 |-|-|
@@ -51,7 +52,4 @@ Settings - page to set up user setting.
 |_________|_________|
 |`SAVE`|"Save" button to save changes, after clicking the profile page opens|
 
-![image](https://user-images.githubusercontent.com/67378322/235593812-06becf02-c208-4d1e-bb0b-5d9dd3b7df41.png)
-
-![image](https://user-images.githubusercontent.com/67378322/235593856-532c4a8a-395f-460a-97fa-d53ae059fd25.png)
-
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7d31bfe7-7b82-4528-8b3c-f9f45c1a8263)
