@@ -52,3 +52,5 @@ Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
 * after clicking on notification in bell, notification window should close.
 * [threads / notification] Add notifications for newly published threads, if a user activates the notification bell on objects. [#6031](https://github.com/Waiviogit/waivio/issues/6031) {username} published thread to {object}
 * Fix text for notification if another user mentions the user in a comment [#6223](https://github.com/Waiviogit/waivio/issues/6223)
+* [notification / user threads] add notification and checkbox to Notifications for threads by followed users [#6313](https://github.com/Waiviogit/waivio/issues/6313)
+
