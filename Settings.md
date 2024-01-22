@@ -53,3 +53,6 @@
 |`SAVE`|"Save" button to save changes, after clicking the profile page opens|
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/7d31bfe7-7b82-4528-8b3c-f9f45c1a8263)
+
+### Additional information
+- [settings / favorites] Add favorites checkbox to the Settings to enable users to display linked objects in their posts in Favorites. [#6316](https://github.com/Waiviogit/waivio/issues/6316)
