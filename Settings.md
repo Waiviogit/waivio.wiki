@@ -31,7 +31,11 @@ Settings - page to set up user setting.
 |**SHOP**|by default, the Shop section also displays objects that are linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
 |`TITLE`|Shop|
 |`DESCRIPTION`|You can manage your public shopping list in the profile.|
-|`CHECKBOX`| checkbox "Do not show objects linked in posts" be default inactive|
+|`CHECKBOX`| checkbox "Do not show objects linked in posts" be default inactive.|
+|**FAVORITES**|by default, the Favorites section also displays objects that are linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
+|`TITLE`|Favorites|
+|`DESCRIPTION`|You can manage your public favorites list in the profile.|
+|`CHECKBOX`| checkbox "Do not show objects linked in posts" be default inactive.|
 |**NIGHTMODE**|dark version of the app|
 |`TITLE`|Nightmode|
 |`DESCRIPTION`|You can enable this option for a more eye-friendly experience at night.|
