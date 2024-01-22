@@ -2,7 +2,7 @@ The **Threads** on user profile page displays threads that the user has written,
 ### Elements description
 **`TEXT`** - A field for entering and publishing thread posts.
 
-**`FEED`** - A feed featuring threads, resembling comments but lacking the app and reblog buttons.
+**`FEED`** - A feed featuring threads, resembling comments but without the app and reblog buttons. When a thread is clicked, it opens in a modal window view.
 
 **`RIGHT_SIDEBAR`** - Contains the "Expertise" section.
 
