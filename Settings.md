@@ -6,28 +6,28 @@
 |`TITLE`|Settings|
 |**VOTING_POWER**|Block responsible for displaying the voting power slider.|
 |`TITLE`|Voting Power|
-|`DESCRIPTION`|Enable the Voting Power slider to specify the exact percentage of your Voting Power to use for likes.|
+|`DESCRIPTION`|You can enable Voting Power slider to specify exact percentage of your Voting Power to use for like.|
 |`DISABLE`| By default, if the checkbox is active, the slider is not displayed.|
 |`ENABLE`|If the checkbox is active, the slider is displayed.|
 |**PERCENT**|Block responsible for displaying the default voting power.|
 |`TITLE`|Default vote percent|
-|`DESCRIPTION`|Select your default vote value. It will be used as the default value in the voting slider and as the value used for voting when the voting slider is disabled.|
+|`DESCRIPTION`|You can select your default vote value. It will be used as default value in voting slider and as value used for vote when voting slider is disabled.|
 |`SLIDER`|By default 100%, you can change the values by dragging on the slider, or by selecting a certain percentage at the bottom.|
 |**LANGUAGE**| Language selection.|
 |`TITLE`|Interface language|
-|`DESCRIPTION`|Select the preferred language for the website, objects and its elements.|
+|`DESCRIPTION`|Select the preferred language of the website and objects|
 |`DROPDOWN`|Placeholder "Select your language" or the language you have chosen, dropdown with [languages](https://github.com/Waiviogit/waivio/wiki/Languages)|
 |**CONTENT_LANG**| |
 |`TITLE`|Content language preferences|
-|`DESCRIPTION`|Content from the blockchain (posts, comments) will be filtered according to these preferences.|
+|`DESCRIPTION`|Content from the blockchain (posts, comments) will be filtered according to these preferences|
 |`FIELD`|Field to select languages.|
 |**BASE_CURRENCY**|Block for selecting the currency in which the content will be displayed.|
 |`TITLE`|Base currency:|
 |`DROPDOWN`|Dropdown with [currencies](https://github.com/Waiviogit/waivio/wiki/Currencies). |
-|`DESCRIPTION`|The base currency is used for displaying rewards, vote values, and post earnings.|
+|`DESCRIPTION`|Base currency is used for displaying rewards, vote value and post earnings.|
 |**NSFW**|If the content is marked as not safe, it will be displayed minimized, with a link indicating that the content is not safe.|
 |`TITLE`|NSFW Posts|
-|`DESCRIPTION`|Enable this option to display all posts tagged with NSFW by default.|
+|`DESCRIPTION`|You can enable all posts tagged with NSFW to be shown as default.|
 |`CHECKBOX`| Checkbox "Display NSFW Posts" by default inactive.|
 |**SHOP**|By default, the Shop section also displays objects linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
 |`TITLE`|Shop|
