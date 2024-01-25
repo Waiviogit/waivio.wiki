@@ -3,3 +3,5 @@ Cached pages are stored in MongoDB.
 https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers#user_agent_version
 
 - We created separate branch where it is easy to see page that we give and possible to debug. [#6133](https://github.com/Waiviogit/waivio/issues/6133)
+
+- Change page caching for SEO (using CDN) [#6285](https://github.com/Waiviogit/waivio/issues/6285)
