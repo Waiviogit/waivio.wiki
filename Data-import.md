@@ -126,6 +126,7 @@ The modal window to download a file to import.
 Currently, there are 3 types available:
 * book;
 * product;
+* business;
 * restaurant.
 
 **`LOCAL_LABEL`**: `Select locale:`
@@ -189,3 +190,5 @@ The modal window with to stop the import.
 - When analyzing an uploaded file, regional types (amazon.ca, amazon.pl etc.) are equated with asins. That is, if an object was created with a product ID - type: amazon.ca, id: {number}, then during import, if the asins of the import matches the id of this object, then updates will be added to this object, a new object will not be created.[#5154](https://github.com/Waiviogit/waivio/issues/5154#issuecomment-1506486947)
 - Add skip/limit for history table for data import and claim authority table [#5696](https://github.com/Waiviogit/waivio/issues/5696)
 - Add waiv upvoting mana and resource credit to data import page [#5531](https://github.com/Waiviogit/waivio/issues/5531)
+- Add business type to Data import modal [#6338](https://github.com/Waiviogit/waivio/issues/6338)
+
