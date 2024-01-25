@@ -44,3 +44,5 @@ Sorting in tooltip and like modal window from the biggest upvoute to the smalles
 - Separate linked objects list to 2 blocks in posts [#5716](https://github.com/Waiviogit/waivio/issues/5716)
 - If images from images.hive are not available, we will request image links directly. [#6193](https://github.com/Waiviogit/waivio/issues/6193)
 - [social.gifts / post] The internal link from the comment on Waivio works correctly, but the social.gifts site opens to a blank page. [#6260](https://github.com/Waiviogit/waivio/issues/6260)
+- [social.gifts / posts] Post text and pictures are shown incorrectly. Waivio also has a bug. [#6318](https://github.com/Waiviogit/waivio/issues/6318)
+
