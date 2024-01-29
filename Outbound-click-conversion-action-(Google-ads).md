@@ -1,6 +1,4 @@
 How to set up an "Outbound Click" conversion action in Google Ads, tailored to both the "New" and "Old" design formats.
-Video with "New" design https://drive.google.com/file/d/1GlL9wPOv2alzgwOov9fzatkPNMkmAy5F/view?usp=sharing 
-Video with "Old" design https://drive.google.com/file/d/1OOmmLngIp7tYKnSf257bg55-5ONxBBBU/view?usp=sharing
 
 
 ## "New" Google Ads design
@@ -40,6 +38,10 @@ Video with "Old" design https://drive.google.com/file/d/1OOmmLngIp7tYKnSf257bg55
   - The Conversion action "Outbound click" is now created and added.
   - If you go back to the Summary page, you might see an Inactive status; you can click "Troubleshoot" for assistance.
 
+Video with "New" design https://drive.google.com/file/d/1GlL9wPOv2alzgwOov9fzatkPNMkmAy5F/view?usp=sharing 
+
+
+
 ## "Old" Google Ads design
 Difference in Menu Location.
 
@@ -48,6 +50,9 @@ Difference in Menu Location.
   - Select "Conversions" under the "Measurement" column.
   - This action should open the Summary page.
 After reaching this point, the process is the same as for the "New" design. Continue from the 2nd step ("Creating a New Conversion Action").
+
+Video with "Old" design https://drive.google.com/file/d/1OOmmLngIp7tYKnSf257bg55-5ONxBBBU/view?usp=sharing
+
 
 Note:
 **If the main menu is not visible** in either the new or old design, a pop-up may appear, asking if you want to switch to expert mode.
