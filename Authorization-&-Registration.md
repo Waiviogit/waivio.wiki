@@ -13,7 +13,6 @@ For authorization in the Waivio system, you can use a password or private keys.
 
 Authorization via social networks is also available (guest-user):
 * Google
-* Facebook
 
 ### User types
 **Hive-user** - the user has the right to use all the functionality of the application. A hive user is a user registered through hiveSigner.
