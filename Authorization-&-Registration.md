@@ -32,3 +32,5 @@ The guest username is distinguished by the prefix "waivio_" before the name: @wa
 ### Additional information
 - If an authorization is not successful, there is an empty feed [#6277](https://github.com/Waiviogit/waivio/issues/6277)
 - Hide Facebook buttons from sign in modals window waivio and sites [#6348](https://github.com/Waiviogit/waivio/issues/6348)
+- [authorization / hiveauth] Add a new authorization method via HiveAuth [#5945](https://github.com/Waiviogit/waivio/issues/5945)
+
