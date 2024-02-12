@@ -7,4 +7,6 @@
 - [lists / reject] in order to simplify the removal of objects from lists, it is proposed to add a link (reject) in edit mode. So users will not need to open the object in a separate tab. [#5524](https://github.com/Waiviogit/waivio/issues/5524)
 - [lists / locale] Give opportunity to add the same item to different locale [#6074](https://github.com/Waiviogit/waivio/issues/6074)
 - [lists / loading] when lists load slowly, the message “This list is empty” is displayed, but there should be a loading icon. Otherwise it confuses users. [#6281](https://github.com/Waiviogit/waivio/issues/6281)
+- [lists / locale] on the list 1 list item is in English locale, and 4 list items are in Russian locale, and only English is shown. If English is Reject, then 4 Russian ones will appear. For lists, additional analysis needs to be done - only if two list items point to the same thing, then choose the correct locale. Otherwise, show all links in all languages. This will work with partial translation. [#6033](https://github.com/Waiviogit/waivio/issues/6033)
+
 
