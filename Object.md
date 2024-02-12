@@ -1511,4 +1511,7 @@ When opening an object, the tab that opens by default may vary:
 
 * [objects / updates] similar to 3573: Repeated problems with displaying updates on objects [#6294](https://github.com/Waiviogit/waivio/issues/6294) -> If there is a problem, updates will be provided, but without any rewards.
 
+* [objects / updates] fix message to say "No updates found", no link required. [#6295](https://github.com/Waiviogit/waivio/issues/6295)
+
+
 
