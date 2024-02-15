@@ -4,4 +4,6 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - We created separate branch where it is easy to see page that we give and possible to debug. [#6133](https://github.com/Waiviogit/waivio/issues/6133)
 - Change page caching for SEO (using CDN) [#6285](https://github.com/Waiviogit/waivio/issues/6285)
 - [SEO / shop] The text version does not contain descriptions of links; it is also useful to have pictures with alt texts in the full version [#6005](https://github.com/Waiviogit/waivio/issues/6005)
+- [SEO / shop] Cont: 3277 (6036) - 1. link text "name - title"; 2. title; 3. title (from base object); 4. general menu [#6152](https://github.com/Waiviogit/waivio/issues/6152)
+
 
