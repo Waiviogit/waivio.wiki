@@ -3,5 +3,6 @@
 - [mobile / comments] in the comments, the line for adding a video goes beyond the screen and the Enter button is not visible. And pressing Done (on the keyboard) doesn't work either. [#5826](https://github.com/Waiviogit/waivio/issues/5826)
 - Add save draft for comments [#5933](https://github.com/Waiviogit/waivio/issues/5933)
 - [comment / drafts] comment drafts should be kept for specific posts, not one draft for all posts. In addition, it is impossible to remove this draft simply by erasing. [#5866](https://github.com/Waiviogit/waivio/issues/5866)
+- [social.gifts / guests] When a comment is posted by a guest account, nothing happens on the screen, although the comment is published normally. There is a danger of duplicates. [#6364](https://github.com/Waiviogit/waivio/issues/6364)
 
 
