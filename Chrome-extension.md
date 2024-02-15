@@ -135,6 +135,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - adaptation /gp/ amazon link mark: [extension / reload] On some Amazon URLs, the message telling you to change the URL format does not cause the page to reload (the message is slightly different). In theory, this URL does not need to be reloaded - this format appears when a person selects products from his Amazon Wishlist. [#6181](https://github.com/Waiviogit/waivio/issues/6181)
 - Add import Publication date, Language, ‏ Print length fields for book via extension [#6251](https://github.com/Waiviogit/waivio/issues/6251)
 - [extension / in-stock] I would like not to import options related to product availability - this changes too often [#6255](https://github.com/Waiviogit/waivio/issues/6255)
+- [extension / business] when forming an address line, the house number comes before the street name (1), you also need to read the name of the province (2), plus the postal code [#6383](https://github.com/Waiviogit/waivio/issues/6383)
+
 
 
 
