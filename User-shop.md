@@ -4,3 +4,4 @@
 
 ### Additional information
 - [profile shop / mobile] add an explicit link (Select) to call the departments list (at all nesting levels) [#6145](https://github.com/Waiviogit/waivio/issues/6145)
+- [guests / favorites] add shop and favorites to guest profiles. Guests should also be able to see hearts in the object shortcuts so they can easily add them. [#6366](https://github.com/Waiviogit/waivio/issues/6366)
