@@ -136,6 +136,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - Add import Publication date, Language, ‏ Print length fields for book via extension [#6251](https://github.com/Waiviogit/waivio/issues/6251)
 - [extension / in-stock] I would like not to import options related to product availability - this changes too often [#6255](https://github.com/Waiviogit/waivio/issues/6255)
 - [extension / business] when forming an address line, the house number comes before the street name (1), you also need to read the name of the province (2), plus the postal code [#6383](https://github.com/Waiviogit/waivio/issues/6383)
+- [extension / chatGPT] another option for reading business information using AI [#6275](https://github.com/Waiviogit/waivio/issues/6275)
+
 
 
 
