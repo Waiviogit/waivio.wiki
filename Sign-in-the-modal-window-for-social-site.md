@@ -1,4 +1,5 @@
-![image](https://github.com/Waiviogit/waivio/assets/67378322/286e4618-bba2-4ca2-a4e9-3fc258110988)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/1288ad15-f089-4c4b-90d9-ab8f9507e7c0)
 
 ### Additional information
 - Redesign sign modal window (page) for Sites [#5834](https://github.com/Waiviogit/waivio/issues/5834)
+- [sign in / text] in the sign in dialog the word HiveSigner is misspelled [#6355](https://github.com/Waiviogit/waivio/issues/6355)
