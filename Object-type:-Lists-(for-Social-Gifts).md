@@ -20,3 +20,5 @@ List has /checklist/ in URL.
 ### Additional information
 - [*.social.gifts / lists] presentation of lists on websites [#5138](https://github.com/Waiviogit/waivio/issues/5138)
 - Add title and description for new list on social sites [#5888](https://github.com/Waiviogit/waivio/issues/5888)
+- [social.gifts / editing] By analogy with editing products, you need to allow admins to edit lists. In Edit mode, only the last list is opened without nesting. [#6273](https://github.com/Waiviogit/waivio/issues/6273)
+
