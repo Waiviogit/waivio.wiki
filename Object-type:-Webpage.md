@@ -51,5 +51,7 @@ Example: @wiv01 added webpage (English): Webpage 2023-10-09 15:35:52
 - Add feed header for webpage, widget, newsfeed [#6019](https://github.com/Waiviogit/waivio/issues/6019)
 - [social.gifts / webpages] internal links (lists, pages, other objects) in webpages must be localized for the site, that is, if the link goes to the page, then it opens inside social.gifts, and not on Waivio [#6390](https://github.com/Waiviogit/waivio/issues/6390)
 - [webpage / loading] similar to task 3580 / 6281: loading GIF instead of "no content" message. [#6293](https://github.com/Waiviogit/waivio/issues/6293)
+- [social.gifts / webpage] objects like webpage on websites should be shown in the same way as page (without additional menus, in a wide column in the center) [#5949](https://github.com/Waiviogit/waivio/issues/5949)
+
 
 
