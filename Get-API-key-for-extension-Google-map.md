@@ -59,4 +59,128 @@ Copy the API Key: Once your API key is created, it will be displayed on the scre
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/d4c45f24-449c-42c3-9bde-8d040cba477d)
 
 
+________________
+To import items from Google Maps into Waivio, you'll need a Google API key for the Waivio Chrome extension. Below are step-by-step instructions on how to obtain and configure your Google API key.
+1. Sign in
+- Go to the Google Cloud Platform website: https://cloud.google.com/.
+- Sign in using your Google account.
+- Click on the "Console" link in the header.
+
+
+
+
+
+2. Create a project
+- If you don't have an existing project, create a new one by clicking on the "Select a project" dropdown menu at the top of the page 
+
+
+
+
+
+- Click on "New Project" 
+
+
+
+
+
+- Follow the prompts to create your project, name it, and select the organization if necessary. 
+
+
+
+
+
+3. Enable Billing
+Before using Google Cloud services, you need to enable billing for your project.
+- Go to the created project dashboard (via notification or dropdown menu). 
+
+
+
+- Navigate to "Billing".
+
+
+
+(Depends on which interface will be opened)
+
+
+
+
+
+- Follow the instructions to set up billing for your project. 
+(Note: Sometimes it can take up to 48 hours for Google to approve your billing method, you will see the corresponding text). 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. Enable Places API
+- Once billing is enabled, navigate back to the Cloud Console dashboard.
+- Navigate to "APIs & Services". 
+
+
+
+- Navigate to the "Library" page in the left sidebar.
+
+
+
+- Find and click on "Places API". 
+
+
+
+- Click "Enable".
+
+
+
+
+
+5. Check and enable a new version too
+(If you don't see the list with available apps)
+- Go to the main dashboard.
+- Navigate to "APIs & Services".
+- Find "Place API" (optional step if you encounter a table like that).
+
+
+
+- Find "Places API".
+- Check that the Places API has the "Disable" text on the button; meaning it is active and enabled now. 
+- Find the new version of "Places API (New)". 
+
+
+
+
+
+6. Create API Key
+- After enabling the API, click on the "Keys and Credentials" tab in the left sidebar.
+- Click "Create credentials". 
+- Choose "API key".
+
+
+
+- The API key is now created, and you can copy it. 
+
+
+
+
+
+7. Key usage
+- Update your Waivio extension.
+- Go to Google Maps.
+- Choose an item on the map.
+- Open the extension.
+- Paste the key into the input field.
+- Click "Set API key".
+
+
+
+
+
 
