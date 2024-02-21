@@ -37,6 +37,8 @@ Enable the API: In the API & Services Dashboard, click on the "+ Enable APIs and
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/c512146a-ac2c-4c43-8485-c9a3a6a942f4)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/990ec307-f7da-4a43-bd62-99bafe378e73)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/35218d83-1e29-4056-bff0-e5568b7a7d29)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e0d15925-80e4-4eb7-a9c5-782653e7768b)
+
 
 
 
