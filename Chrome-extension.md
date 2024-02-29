@@ -138,6 +138,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - [extension / business] when forming an address line, the house number comes before the street name (1), you also need to read the name of the province (2), plus the postal code [#6383](https://github.com/Waiviogit/waivio/issues/6383)
 - [extension / chatGPT] another option for reading business information using AI [#6275](https://github.com/Waiviogit/waivio/issues/6275)
 - Move dropdown to before buttons on extension [#6425](https://github.com/Waiviogit/waivio/issues/6425)
+- Add guest information to cookies [#6451](https://github.com/Waiviogit/waivio/issues/6451)
+
 
 
 
