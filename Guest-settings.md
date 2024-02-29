@@ -41,3 +41,9 @@ Guest setting - the page for setting up the connection of the account with the h
 
 
 ![2021-09-22_14-11](https://user-images.githubusercontent.com/67378322/134333567-796868da-73ae-4cfd-9792-d06c0c2d91df.png)
+
+
+### Additional information
+- Hide Withdrawal confirmations section in Guests settings [#6416](https://github.com/Waiviogit/waivio/issues/6416)
+
+
