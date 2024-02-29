@@ -11,8 +11,7 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - Redirect by sitemap for seo bots [#6458](https://github.com/Waiviogit/waivio/issues/6458)
 - Fix Bot limits for non-seo bots (Do it for all social sites) [#6395](https://github.com/Waiviogit/waivio/issues/6395)
 
-
-
+Currently, we are blocking non-SEO bots if they access our sites more than 2500 times in total, or 500 times on a single site. SEO bots are not subject to blocking. Additionally, we implement a 302 redirect to Waivio for all bots if the page they intend to visit is not listed in the site's sitemap.
 
 
 
