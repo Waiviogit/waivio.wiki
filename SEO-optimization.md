@@ -6,4 +6,13 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - [SEO / shop] The text version does not contain descriptions of links; it is also useful to have pictures with alt texts in the full version [#6005](https://github.com/Waiviogit/waivio/issues/6005)
 - [SEO / shop] Cont: 3277 (6036) - 1. link text "name - title"; 2. title; 3. title (from base object); 4. general menu [#6152](https://github.com/Waiviogit/waivio/issues/6152)
 
+"Not-seo" bots blocked:
+- Add mechanism that will block bots [#6339](https://github.com/Waiviogit/waivio/issues/6339)
+- Redirect by sitemap for seo bots [#6458](https://github.com/Waiviogit/waivio/issues/6458)
+- Fix Bot limits for non-seo bots (Do it for all social sites) [#6395](https://github.com/Waiviogit/waivio/issues/6395)
+
+
+
+
+
 
