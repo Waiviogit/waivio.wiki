@@ -85,3 +85,4 @@ After clicking on payout, a modal window is opened
 
 ## Additional information
 - Display the newsfeed feed itself (not the review of this item) [#4828](https://github.com/Waiviogit/waivio/issues/4828)
+- [home / top] on the main page in the third column, you need to clarify the selection algorithms for interesting objects & people - these subsets should be based on new posts, for example, for the last 2 weeks. Otherwise, there are cases when we advertise users who have not written anything for many years. [#4713](https://github.com/Waiviogit/waivio/issues/4713)
