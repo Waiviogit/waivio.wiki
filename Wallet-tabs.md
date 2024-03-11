@@ -236,3 +236,5 @@ If user do undelegation, we show expiring card (without user name)
 - [HIVE exchange rate] rebalancing clients need a higher speed of updating the HIVE rate (once a minute or even more often), otherwise curious situations arise (such as the WAIV rate fell, although it grew by 30%, just not as fast as HIVE) [#4201](https://github.com/Waiviogit/waivio/issues/4201) - requests for data for the current rate are sent every 30 seconds
 - Fix time between sending marketInfo and engine rates on user profile. It should be more than 60 second [#6112](https://github.com/Waiviogit/waivio/issues/6112)
 - [wallet / HIVE] do not show information about Hive Power delegations [#6441](https://github.com/Waiviogit/waivio/issues/6441)
+- [wallet / WAIV] many users complain that WAIV Wallet shows zero values [#6184](https://github.com/Waiviogit/waivio/issues/6184)
+
