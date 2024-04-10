@@ -141,6 +141,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 - Add guest information to cookies [#6451](https://github.com/Waiviogit/waivio/issues/6451)
 - [HiveAuth / extension] The user is not determined when using an extension if it is registered via HiveAuth (HiveSigner works fine). The text of the message can be changed [#6382](https://github.com/Waiviogit/waivio/issues/6382)
 - [extension / text] fix the text on Where to find your API key [#6455](https://github.com/Waiviogit/waivio/issues/6455)
+- Fix ChatGPT prompt for business, not use Nestled [#6516](https://github.com/Waiviogit/waivio/issues/6516)
+
 
 
 
