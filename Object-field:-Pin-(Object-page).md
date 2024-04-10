@@ -37,3 +37,5 @@ After clicking, on Pin in this post, the user will be redirected to Update tab w
 
 ![image](https://user-images.githubusercontent.com/67378322/226330347-a17df7c6-1e63-41e6-a52f-b8226297a60a.png)
 
+### Additional task
+- Pin fix: Don't wait for active votes if a user creates a pin update. [#6517](https://github.com/Waiviogit/waivio/issues/6517)
