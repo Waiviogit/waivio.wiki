@@ -30,3 +30,5 @@
 * [*.social.gifts / domains] If you enter a domain with the prefix "www.", an error occurs. Without the prefix everything works correctly. [#6034](https://github.com/Waiviogit/waivio/issues/6034) -> [Document](https://www.waivio.com/object/ckq-ensuring-smooth-redirects-manual-www-to-apex-domain-setup-on-cloudflare/page)
 * Change social gifts main page [#6299](https://github.com/Waiviogit/waivio/issues/6299)
 * Add Home tab name instead of object name, if base object doesn't have any menu item [#6354](https://github.com/Waiviogit/waivio/issues/6354)
+* [social.gifts / expired] if the site is not paid for, then waivio.com is shown, but the feed does not load [#6363](https://github.com/Waiviogit/waivio/issues/6363)
+
