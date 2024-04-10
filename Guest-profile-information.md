@@ -7,7 +7,21 @@ Once depleted, the user won't be able to perform any actions.
 ### Vote slider
 Disabled by default.
 
+### How Guest Transactions Work
+Bot service, block parser service, authorization service take part.
+
+1. The guest sends a request to the bot service.
+1. The authorization service checks the access token.
+1. The request body is validated.
+1. A transaction on the blockchain is created.
+1. To ensure the user's identity, a signature of the transaction hash is generated using the memo key associated with the application-managing account.
+1. On the block parser service, the transaction hash is recreated to obtain the public key from the signature.
+1. The public key value is extracted from the guest username prefix who initiated the transaction to verify against the account.
+1. If the keys match, the transaction is authentic and considered valid.
+
 ### Additional task
 - Add "guest" mana for guest users + guest fixes [#6397](https://github.com/Waiviogit/waivio/issues/6397)
 - Vote slider for guest should be disabled by default [#6464](https://github.com/Waiviogit/waivio/issues/6464)
+- [guest / security] Improve guest system [#6522](https://github.com/Waiviogit/waivio/issues/6522)
+
 
