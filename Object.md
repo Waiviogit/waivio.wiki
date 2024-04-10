@@ -1513,5 +1513,7 @@ When opening an object, the tab that opens by default may vary:
 
 * [objects / updates] fix message to say "No updates found", no link required. [#6295](https://github.com/Waiviogit/waivio/issues/6295)
 
+* [object / expertise] di: If a post is linked by a comment to an object, then likes within the following 7 days will grant expertise to the author of the post and to those who liked the posts. [#6553](https://github.com/Waiviogit/waivio/issues/6553)
+
 
 
