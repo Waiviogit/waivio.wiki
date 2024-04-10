@@ -23,5 +23,7 @@ Bot service, block parser service, authorization service take part.
 - Add "guest" mana for guest users + guest fixes [#6397](https://github.com/Waiviogit/waivio/issues/6397)
 - Vote slider for guest should be disabled by default [#6464](https://github.com/Waiviogit/waivio/issues/6464)
 - [guest / security] Improve guest system [#6522](https://github.com/Waiviogit/waivio/issues/6522)
+- [guest / websites] Allow guest users to launch websites and add Websites block [#6444](https://github.com/Waiviogit/waivio/issues/6444)
+
 
 
