@@ -31,4 +31,5 @@
 * Change social gifts main page [#6299](https://github.com/Waiviogit/waivio/issues/6299)
 * Add Home tab name instead of object name, if base object doesn't have any menu item [#6354](https://github.com/Waiviogit/waivio/issues/6354)
 * [social.gifts / expired] if the site is not paid for, then waivio.com is shown, but the feed does not load [#6363](https://github.com/Waiviogit/waivio/issues/6363)
+* [social.gifts / moderators] user athleticshive is a moderator on the website athleticshive.com. It muted one of the users, but this user's posts continue to appear in the newsfeed on the site. [#6490](https://github.com/Waiviogit/waivio/issues/6490)
 
