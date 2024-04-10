@@ -32,3 +32,8 @@ Managing the list of moderators is the same as for blacklists.
 
 ![2021-11-16_13-16](https://user-images.githubusercontent.com/67378322/141975953-fb4f53c6-6c48-4c1b-87b8-8f541b02857b.png)
 ![2021-11-16_13-17](https://user-images.githubusercontent.com/67378322/141975956-e19c3620-4ed2-4256-b29d-cf0450c6d145.png)
+
+
+### Additional information
+- [social.gifts / moderators] user athleticshive is a moderator on the website athleticshive.com. It muted one of the users, but this user's posts continue to appear in the newsfeed on the site. [#6490](https://github.com/Waiviogit/waivio/issues/6490)
+
