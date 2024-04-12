@@ -5,6 +5,7 @@
 - [HiveAuth / message] change the text of the pop-up message [#6380](https://github.com/Waiviogit/waivio/issues/6380)
 - [HiveAuth / text] change the text on the QR code page [#6379](https://github.com/Waiviogit/waivio/issues/6379)
 - [HiveAuth / login] It makes sense not to show the message on top of the screen with the QR code, since the instructions are already there. And on a mobile phone it completely hides the text. [#6381](https://github.com/Waiviogit/waivio/issues/6381)
+- [HiveAuth / list] It would be good to remember the list of accounts that were used for sign in. The last item you can add is "Clear history". [#6377](https://github.com/Waiviogit/waivio/issues/6377)
 
 
 
