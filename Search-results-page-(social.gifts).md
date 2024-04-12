@@ -1,4 +1,5 @@
 Search includes various categories. After selecting one, a page displaying the search results appears. On the social.gifts template, this page is presented as follows.
+Search by types: product, book, business, restaurant, list, user.
 
 ### Elements description
 **`CATEGORY_NAME`**: Refers to the name of the category that has been selected.
@@ -18,4 +19,5 @@ ___
 
 ### Additional information 
 - [search / users] the users tab is not shown in the central search, and it is impossible to view the full search results for users [#5927](https://github.com/Waiviogit/waivio/issues/5927)
+- Add restaurant type to main search for social site [#6541](https://github.com/Waiviogit/waivio/issues/6541)
 
