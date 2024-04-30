@@ -20,4 +20,5 @@ ___
 ### Additional information 
 - [search / users] the users tab is not shown in the central search, and it is impossible to view the full search results for users [#5927](https://github.com/Waiviogit/waivio/issues/5927)
 - Add restaurant type to main search for social site [#6541](https://github.com/Waiviogit/waivio/issues/6541)
+- [social.gifts / search] allow searching for list class objects on sites if they are hearted by the listed authorities [#6559](https://github.com/Waiviogit/waivio/issues/6559)
 
