@@ -23,5 +23,6 @@ Feed includes:
 
 ### Additional information
 - [*.social.gifts / newsfeed] presenting newsfeeds and blogs on websites [#5136](https://github.com/Waiviogit/waivio/issues/5136)
+- [seo / newsfeed] Remove the post's button-link and adjust the title structure of newsfeed posts on social sites to match that of Waivio. [#6590](https://github.com/Waiviogit/waivio/issues/6590)
 
 
