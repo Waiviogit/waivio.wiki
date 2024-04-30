@@ -1,4 +1,5 @@
-![image](https://github.com/Waiviogit/waivio/assets/67378322/1288ad15-f089-4c4b-90d9-ab8f9507e7c0)
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/92c5f027-4af3-4b02-bb33-0167d872d44f)
 
 ### Additional information
 - Redesign sign modal window (page) for Sites [#5834](https://github.com/Waiviogit/waivio/issues/5834)
