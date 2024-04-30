@@ -78,7 +78,7 @@ This object serves as a core reference for creating the website's main menu.
 
 **`TITLE`** - Base object:
 
-**`SEARCH`** - Initially displays a user or object card that can be transformed into a search field. The base object can be a product, business object, or users. The site creator is set up by default.
+**`SEARCH`** - Initially displays a user or object card that can be transformed into a search field. The base object can be a product, business, restaurant objects, or users. The site creator is set up by default. If a product or business doesn't have menu items, the site will consist of two tabs: 1 - Home, representing the entity itself, and 2 - Legal. This applies similarly to restaurants; even if a restaurant offers menu items, the site will still have the same two tabs.
 
 **`EDIT`** - "Edit" button to convert the user card into a search field. Once clicked, "Edit" changes to "View".
 
@@ -166,5 +166,6 @@ The "Website Header" section allows users to modify the site name. By default, t
 
 ### Additional information
 - [*.social.gifts / configuration] improve the display of a loaded banner [#5971](https://github.com/Waiviogit/waivio/issues/5971)
+- [base object / restaurant] Allow the restaurant to be chosen as the base object, don't use menu items as the main menu [#6621](https://github.com/Waiviogit/waivio/issues/6621)
 
 
