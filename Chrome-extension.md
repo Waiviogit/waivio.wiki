@@ -115,6 +115,11 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/f6c33c6c-808a-4929-ad0e-9b45c47f9d11)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
 
+## Google map
+It's also possible to download information about businesses and restaurants from Google Maps.
+To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided here.![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
+
+
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
 - Display the necessary buttons for a specific resource: for YouTube - "Create post draft", for Amazon - others, for different sources - "No actions available". [#5445](https://github.com/Waiviogit/waivio/issues/5445)
