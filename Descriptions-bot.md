@@ -145,3 +145,5 @@ The modal window to stop the rewrite.
 - [tools / descriptions bot] this bot goes through all nested lists and rewrites titles & descriptions for all lists, as well as names & descriptions for all objects that are linked from these lists. Running the bot again by one user should only rewrite the fields for newly added lists and objects. [#6067](https://github.com/Waiviogit/waivio/issues/6067)
 - [Bots / Descriptions] Book titles (book type) cannot be changed. Products can be called differently, but book titles are fixed. [#6210](https://github.com/Waiviogit/waivio/issues/6210)
 - Fix count for updated objects for description bot [#6302](https://github.com/Waiviogit/waivio/issues/6302) -> Displaying real added updated number.
+- When rewriting descriptions using Description Bot, there's a risk of losing the brand name [#6605](https://github.com/Waiviogit/waivio/issues/6605)
+
