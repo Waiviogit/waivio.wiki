@@ -1515,5 +1515,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [object / expertise] di: If a post is linked by a comment to an object, then likes within the following 7 days will grant expertise to the author of the post and to those who liked the posts. [#6553](https://github.com/Waiviogit/waivio/issues/6553)
 
+* [sites / object linking] Add custom domain parsing when a post is linked to an object through comments, ensuring successful linking. [#6572](https://github.com/Waiviogit/waivio/issues/6572)
 
 
