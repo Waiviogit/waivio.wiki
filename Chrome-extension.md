@@ -117,7 +117,8 @@ This functionality creates a post based on a YouTube video using ChatGPT.
 
 ## Google map
 It's also possible to download information about businesses and restaurants from Google Maps.
-To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided here.![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
+To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided [here](https://www.waivio.com/object/jiw-google-maps-integration-set-up-an-api-key/page).
+![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
 
 
 ## Additional information:
