@@ -21,6 +21,8 @@ The page "Manage" displays information about campaigns and user balance.
 |`REMAINING`| display the remainder of unreserved and uncompleted reviews. <br>Monthly / Reward = Remaining; - as soon as the company is established. <br>Remaining - (Reserved + Completed) = Remaining - when backing up and completing a recall.|
 |`NOTE_UNDER_TABLE`| "** Only pending campaigns can be edited"|
 
+When campaigns are suspended, all active campaigns transition to the suspended status, with their records remaining in the same table. Entries in the history table remain unaffected.
+
 |`CREATE_NEW_CAMPAIGN_BUTTON`| button "Create new campaign" go to the page for creating a new campaign|
 |------|--------|
 
@@ -42,3 +44,6 @@ The page "Manage" displays information about campaigns and user balance.
 
 
 ![2021-11-05_14-29](https://user-images.githubusercontent.com/67378322/140510330-a92cce46-2789-46a3-9180-8ed4330dffcc.png)
+
+### Additional information
+- [rewards /manage] due to non-payment, the company was suspended, and it disappeared from the list of campaigns altogether. After the debts were cleared, she appeared again. Her status in the table simply had to change. [#6399](https://github.com/Waiviogit/waivio/issues/6399)
