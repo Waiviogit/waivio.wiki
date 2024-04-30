@@ -150,6 +150,8 @@ To accomplish this, users need to obtain a Google API key. Instructions on how t
 - Fix ChatGPT prompt for business, not use Nestled [#6516](https://github.com/Waiviogit/waivio/issues/6516)
 - [extension / business] Improve business description prompt for ChatGPT using user reviews [#6478](https://github.com/Waiviogit/waivio/issues/6478)
 - [Extension / GMaps] upload businesses to the Hive blockchain directly from Google Maps [#6229](https://github.com/Waiviogit/waivio/issues/6229)
+- [extension / google map] The extension should be compatible with all Google domains hosting Google Maps [#6495](https://github.com/Waiviogit/waivio/issues/6495)
+
 
 
 
