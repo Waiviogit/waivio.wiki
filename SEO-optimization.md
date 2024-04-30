@@ -5,6 +5,8 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - Change page caching for SEO (using CDN) [#6285](https://github.com/Waiviogit/waivio/issues/6285)
 - [SEO / shop] The text version does not contain descriptions of links; it is also useful to have pictures with alt texts in the full version [#6005](https://github.com/Waiviogit/waivio/issues/6005)
 - [SEO / shop] Cont: 3277 (6036) - 1. link text "name - title"; 2. title; 3. title (from base object); 4. general menu [#6152](https://github.com/Waiviogit/waivio/issues/6152)
+- [seo / title] Add an updated title to the object page name within the tab title (title tag) on social sites to provide more information to SEO bots. [#6589](https://github.com/Waiviogit/waivio/issues/6589)
+
 
 "Not-seo" bots blocked:
 - Add mechanism that will block bots [#6339](https://github.com/Waiviogit/waivio/issues/6339)
