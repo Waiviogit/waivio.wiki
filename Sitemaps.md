@@ -63,6 +63,7 @@ Sitemap with max 50000 URLs.
 - [*.social.gifts / sitemap] except products, you need to add all nested lists, as well as pages [#6040](https://github.com/Waiviogit/waivio/issues/6040)
 - Add sitemap link to robots.txt for waivio and social sites [#6021](https://github.com/Waiviogit/waivio/issues/6021)
 - Add site posts and user to the sitemap [#6284](https://github.com/Waiviogit/waivio/issues/6284)
+- [social.gifts / sitemap] the owner of the site acceptcryptomap.com has many favorites (restaurants), but they are not in the sitemap of the site [#6634](https://github.com/Waiviogit/waivio/issues/6634)
 
 
 
