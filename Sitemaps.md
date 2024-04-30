@@ -53,7 +53,7 @@ Sitemap with max 50000 URLs.
 </urlset>
 
 ```
-
+The sitemap undergoes daily updates at approximately 5 PM Kyiv time.
 
 ### Additional information
 - [social sites / sitemap] Add sitemap for social site [#5993](https://github.com/Waiviogit/waivio/issues/5993)
