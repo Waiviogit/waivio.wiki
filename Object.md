@@ -1517,4 +1517,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [sites / object linking] Add custom domain parsing when a post is linked to an object through comments, ensuring successful linking. [#6572](https://github.com/Waiviogit/waivio/issues/6572)
 
+* [updates / vote] Ignore negative votes for updates [#6649](https://github.com/Waiviogit/waivio/issues/6649)
+
 
