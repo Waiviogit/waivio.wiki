@@ -39,3 +39,5 @@ After clicking, on Pin in this post, the user will be redirected to Update tab w
 
 ### Additional task
 - Pin fix: Don't wait for active votes if a user creates a pin update. [#6517](https://github.com/Waiviogit/waivio/issues/6517)
+- [social.gifts / pin] Add pin for object posts on social.gifts sites. [#6518](https://github.com/Waiviogit/waivio/issues/6518)
+
