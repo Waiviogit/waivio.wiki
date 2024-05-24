@@ -35,5 +35,6 @@
 * [social sites / list] The hover effect on lists is not functioning properly on the social site [#6535](https://github.com/Waiviogit/waivio/issues/6535)
 * [social.gifts / language] The website https://hivesucre.social.gifts has switched to Spanish. Information about objects in English should not be lost, information in Spanish is simply given priority when it is available. [#6595](https://github.com/Waiviogit/waivio/issues/6595)
 * [social sites / map] See the display of items on the map. Divide the coordinates into 4 parts from the center, and send this in 4 requests. [#6660](https://github.com/Waiviogit/waivio/issues/6660)
+* [social.gifts / muted] the owner of the muted user site and anonymous users do not see it, but the site owner himself continues to see these posts in the news feed. This raises many questions. [#6641](https://github.com/Waiviogit/waivio/issues/6641)
 
 
