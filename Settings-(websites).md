@@ -41,4 +41,5 @@ The Settings page is a centralized location for site-wide configurations. This p
 ### Additional information
 - allow website owners to restrict object edits by users [#5734](https://github.com/Waiviogit/waivio/issues/5734)
 - [site settings / GSC] Add HTML verification tag for social site to site Settings [#5944](https://github.com/Waiviogit/waivio/issues/5944)
+- After saving the settings, if the GSC tag, Google Analytics tag, or Ads 2 fields have been changed, the cache will be reset.[#6658](https://github.com/Waiviogit/waivio/issues/6658)
 
