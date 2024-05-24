@@ -34,4 +34,6 @@
 * [social.gifts / moderators] user athleticshive is a moderator on the website athleticshive.com. It muted one of the users, but this user's posts continue to appear in the newsfeed on the site. [#6490](https://github.com/Waiviogit/waivio/issues/6490)
 * [social sites / list] The hover effect on lists is not functioning properly on the social site [#6535](https://github.com/Waiviogit/waivio/issues/6535)
 * [social.gifts / language] The website https://hivesucre.social.gifts has switched to Spanish. Information about objects in English should not be lost, information in Spanish is simply given priority when it is available. [#6595](https://github.com/Waiviogit/waivio/issues/6595)
+* [social sites / map] See the display of items on the map. Divide the coordinates into 4 parts from the center, and send this in 4 requests. [#6660](https://github.com/Waiviogit/waivio/issues/6660)
+
 
