@@ -6,6 +6,8 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - [SEO / shop] The text version does not contain descriptions of links; it is also useful to have pictures with alt texts in the full version [#6005](https://github.com/Waiviogit/waivio/issues/6005)
 - [SEO / shop] Cont: 3277 (6036) - 1. link text "name - title"; 2. title; 3. title (from base object); 4. general menu [#6152](https://github.com/Waiviogit/waivio/issues/6152)
 - [seo / title] Add an updated title to the object page name within the tab title (title tag) on social sites to provide more information to SEO bots. [#6589](https://github.com/Waiviogit/waivio/issues/6589)
+- [SEO / post] there are no menus, comments, links to hashtags, objects and users are also important (top 30 likes, all re-blogs) [#6006](https://github.com/Waiviogit/waivio/issues/6006)
+
 
 
 "Not-seo" bots blocked:
