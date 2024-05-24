@@ -140,4 +140,4 @@ The modal window with to stop the import.
 
 ## Additional information
 - [tools / claim bot] assisting users in claiming admin ownership for objects referenced from a list [#5526](https://github.com/Waiviogit/waivio/issues/5526)
-- [data import / claim auth] in the Claim Authority bot history you should show statistics on new claims, not the total number. In this case, the last three claims are for the same list. #6668
+- [data import / claim auth] in the Claim Authority bot history you should show statistics on new claims, not the total number. In this case, the last three claims are for the same list. [#6668](https://github.com/Waiviogit/waivio/issues/6668)
