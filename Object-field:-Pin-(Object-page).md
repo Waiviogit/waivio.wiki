@@ -39,7 +39,7 @@ After clicking, on Pin in this post, the user will be redirected to Update tab w
 
 
 ### Easy pin
-There is a pin button for posts in the feed for objects on Waivio and social sites. Similar to hearts, users can easily pin posts on object pages. The four states are:
+There is a pin button for posts in the feed for objects on Waivio and social sites. Similar to hearts, users can easily pin posts on object pages. After clicking on the pin, we create a pin update if the user doesn't have one. If the user already has an update,  we either add a like or reject it accordingly. The four states are:
 - Not pinned - outline icon;
 - Pinned by others - gray icon;
 - Pinned by this user - orange icon.
