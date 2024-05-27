@@ -61,6 +61,7 @@ Object - it is a special construction, as tag but with different types
 * newsfeed
 * widget
 * webpage
+* map
 * shop
 * affiliate program
 * [restaurant](https://github.com/Waiviogit/waivio/wiki/Object-type:-Restaurant)
@@ -1352,6 +1353,87 @@ ABOUT
 
 SHOP
 * Shop filter
+
+REVIEWS
+* Pin
+* Remove
+
+SETTINGS
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Webpage
+(* Webpage)
+* Parent
+
+ABOUT
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+
+REVIEWS
+* Pin
+* Remove
+
+SETTINGS
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+## Map
+MAP
+* Map list
+* Map areas
+* Desktop view
+* Mobile view
+* Object types
+* Map tags
+
+ABOUT
+* Name
+* Description
+* Tag category
+* Tag
+* Gallery item
+* Website
+
+REVIEWS
+* Pin
+* Remove
+
+SETTINGS
+* Avatar
+* Title
+* Background
+* Status
+* Authority
+
+
+## Affiliate program
+* Parent
+
+ABOUT
+* Name
+* Description
+* Ratings
+* Tag category
+* Tag
+* Gallery item
+
+AFFILIATE
+* Affiliate button
+* Product ID type
+* GEO area
+* URL template
+* Affiliate code
 
 REVIEWS
 * Pin
