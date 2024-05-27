@@ -1521,4 +1521,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [system bots / vote power] Add a fix for the system updates bot: If a bot's voice power drops below 75% during import, it should be skipped and not publish updates until the power is restored. For regular users, the threshold is 70%. [#6661](https://github.com/Waiviogit/waivio/issues/6661)
 
+* [updates / min vote] Reduce min vote power by one order of magnitude (to 0.0001 - usual users, and 0.00001 - whitelist users) [#6644](https://github.com/Waiviogit/waivio/issues/6644)
+
 
