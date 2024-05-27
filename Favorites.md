@@ -8,6 +8,11 @@
 |`FEED`| Object cards for each category.|
 |`RIGHT_SIDEBAR`|This is the 'Expertise' block.|
 
+There is an additional setting for Favorites in (Settings)[https://github.com/Waiviogit/waivio/wiki/Settings].
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/32b0e8cc-beeb-4e81-a8eb-607170365c51)
+
+
 
 ### Additional information
 - [profile / favorites] By analogy with shop, you need to add Favorites in user profiles, where all other types of objects will go (display by analogy with search results) [#6177](https://github.com/Waiviogit/waivio/issues/6177)
