@@ -8,7 +8,7 @@
 |`FEED`| Object cards for each category.|
 |`RIGHT_SIDEBAR`|This is the 'Expertise' block.|
 
-There is an additional setting for Favorites in (Settings)[https://github.com/Waiviogit/waivio/wiki/Settings].
+There is an additional setting for Favorites in [Settings](https://github.com/Waiviogit/waivio/wiki/Settings).
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/32b0e8cc-beeb-4e81-a8eb-607170365c51)
 
