@@ -19,12 +19,16 @@ Bot service, block parser service, authorization service take part.
 1. The public key value is extracted from the guest username prefix who initiated the transaction to verify against the account.
 1. If the keys match, the transaction is authentic and considered valid.
 
+### Guest & sites
+Guest users can create sites and have the ability to import objects.
+
 ### Additional task
 - Add "guest" mana for guest users + guest fixes [#6397](https://github.com/Waiviogit/waivio/issues/6397)
 - Vote slider for guest should be disabled by default [#6464](https://github.com/Waiviogit/waivio/issues/6464)
 - [guest / security] Improve guest system [#6522](https://github.com/Waiviogit/waivio/issues/6522)
 - [guest / websites] Allow guest users to launch websites and add Websites block [#6444](https://github.com/Waiviogit/waivio/issues/6444)
 - Add data management tools for guest account [#6414](https://github.com/Waiviogit/waivio/issues/6414)
+- [guest / websites] Allow guest users to launch websites and add Websites block [#6445](https://github.com/Waiviogit/waivio/issues/6445)
 
 
 
