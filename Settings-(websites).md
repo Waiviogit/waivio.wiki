@@ -23,6 +23,14 @@ The Settings page is a centralized location for site-wide configurations. This p
 |`TITLE`|Google Search Console HTML verification tag:|
 |`INPUT`|input for HTML verification tag. Placeholder - "Paste your meta tag here"|
 |`NOTE`|Obtain an HTML verification tag from Google Search Console and enter it here to verify site ownership. This tag will be added to your site's header.|
+||**Outbound config**|
+|`TITLE`|Google Ads Outbound Click Config Command:|
+|`INPUT`|input for config command. Placeholder - "Paste your Config Command here (e.g., gtag('config', 'AW-XXXXX');)"|
+|`NOTE`|To find the 'config' command in Google Ads, navigate to Tools > Conversions > Outbound Click > Tag Setup > Install Tag Yourself > Google Tag > The Google tag is already installed on all pages...|
+||**Ads snippet**|
+|`TITLE`|Google Ads Outbound Click Event Snippet:|
+|`INPUT`|text field for code snippet code. Placeholder - "Paste your Event Snippet for Outbound Click here"|
+|`NOTE`|To find the event snippet in Google Ads, navigate to Tools > Conversions > Outbound Click > Tag Setup > Install Tag Yourself > Event Snippet > Click.|
 ||**Beneficiary**|
 |`TITLE`|Beneficiary|
 |`NOTE`|The website owner may earn a share of the author rewards on posts submitted using their website.|
@@ -35,7 +43,7 @@ The Settings page is a centralized location for site-wide configurations. This p
 |`NOTE_2`|The terms for referral commissions are defined by the Campaign Management Services used by sponsors to launch their campaigns.|
 |`SAVE`|button "Save" to save the changes|
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/7fa997e5-a9de-4ec4-9ea0-8f5a4730d006)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/3067be26-33dc-4dd6-9f62-68e0f4b8aa24)
 
 
 ### Additional information
