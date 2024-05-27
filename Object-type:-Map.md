@@ -1,10 +1,11 @@
 **Map** object type is designed to display a map as a separate object, with its own page for sites.
 "MAP" Block in Edit Mode.
 
-### All fields:
+## All fields:
+```
 Parent
 
-**MAP**
+MAP
 Map list
 Map areas
 Desktop view
@@ -12,7 +13,7 @@ Mobile view
 Object types
 Map tags
 
-**ABOUT**
+ABOUT
 Name
 Description
 Tag category
@@ -20,18 +21,18 @@ Tag
 Gallery item
 Website
 
-**REVIEWS**
+REVIEWS
 Pin
 Remove
 
-**SETTINGS**
+SETTINGS
 Avatar
 Title
 Background
 Status
 Authority
 
-
+```
 
 ## Map fields:
 - **Map list**: (mapList)  Selecting the main list, all objects, including embedded ones, will be displayed on the map.
@@ -44,7 +45,7 @@ Authority
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/47a44af0-0903-4aa2-96bc-62bb32d4a075)
 
 
-### View mode
+## View mode
 There is a "Map" tab that displays the map in the center column.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/e2fd6cf5-b184-470c-bd77-7f5f172c204d)
  
