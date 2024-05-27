@@ -1,3 +1,14 @@
+**Favorites** is a page where all objects that the user has marked with a heart (indicating administrative authority) are displayed by type. Users can add hearts (administrative authority) to any object type. Favorites are displayed in the user profile. This feature is available for both full hive accounts and guests.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/6adc8dea-8d21-4a9e-bdcf-fe0dfd1cb3a6)
+
+||Elements details|
+|---|---|
+|`LEFT_SIDEBAR`|Title: 'Favorites:'. <br> There is a list of tabs with object types. <br> There will not be a hashtag category. <br> This list is sorted by the number of items in each category, from largest to smallest. |
+|`FEED`| Object cards for each category.|
+|`RIGHT_SIDEBAR`|This is the 'Expertise' block.|
+
+
 ### Additional information
 - [profile / favorites] By analogy with shop, you need to add Favorites in user profiles, where all other types of objects will go (display by analogy with search results) [#6177](https://github.com/Waiviogit/waivio/issues/6177)
 - [objects / heart] By analogy with products, add hearts to all other types of objects (Add to favorites) [#6180](https://github.com/Waiviogit/waivio/issues/6180)
