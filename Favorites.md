@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/6adc8dea-8d21-4a9e-bdcf-fe0dfd1cb3a6)
 
-||Elements details|
+|Elements|Details|
 |---|---|
 |`LEFT_SIDEBAR`|Title: 'Favorites:'. <br> There is a list of tabs with object types. <br> There will not be a hashtag category. <br> This list is sorted by the number of items in each category, from largest to smallest. |
 |`FEED`| Object cards for each category.|
