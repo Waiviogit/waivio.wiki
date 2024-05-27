@@ -50,4 +50,8 @@ The Settings page is a centralized location for site-wide configurations. This p
 - allow website owners to restrict object edits by users [#5734](https://github.com/Waiviogit/waivio/issues/5734)
 - [site settings / GSC] Add HTML verification tag for social site to site Settings [#5944](https://github.com/Waiviogit/waivio/issues/5944)
 - After saving the settings, if the GSC tag, Google Analytics tag, or Ads 2 fields have been changed, the cache will be reset.[#6658](https://github.com/Waiviogit/waivio/issues/6658)
+- [social.gifts / outbound click] Outbound Click tracking in Google Ads requires integration of both Google Tag and Event Snippet. You need to add a field to Settings for Google Tag and integrate it into the pages along with the Event Snippet [#6331](https://github.com/Waiviogit/waivio/issues/6331)
+- [social.gifts / Event snippet] Google Ads has a special code for tracking outbound clicks s conversions [#6221](https://github.com/Waiviogit/waivio/issues/6221)
+
+
 
