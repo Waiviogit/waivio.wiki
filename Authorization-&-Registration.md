@@ -12,13 +12,7 @@ For authorization in the Waivio system, you can use a password or private keys.
 ![2021-02-08_17-40](https://user-images.githubusercontent.com/67378322/107242553-c58b0c80-6a34-11eb-9ad6-53dba26246b6.png)
 
 ## Authorization via HiveAuth
-Users can log in using the HiveAuth service via Keychain. Upon clicking the Hiveauth button, the user needs to enter their name and click 'Sign in'. A modal with a QR code opens. The user then accesses the Keychain application on their phone and scans the code and confirms the authorization.
-
 [HiveAuth](https://github.com/Waiviogit/waivio/wiki/HiveAuth-authorization)
-
-![image](https://github.com/Waiviogit/waivio/assets/67378322/2c0079bc-882a-4e6a-905d-14a0be01bad1)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/9f9c00fd-a202-4680-9ba2-cd2ccd866665)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/450c715c-b43c-4c33-9eab-41835392cf86)
 
 
 ## Social authorization
