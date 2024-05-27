@@ -29,6 +29,7 @@ Guest users can create sites and have the ability to import objects.
 - [guest / websites] Allow guest users to launch websites and add Websites block [#6444](https://github.com/Waiviogit/waivio/issues/6444)
 - Add data management tools for guest account [#6414](https://github.com/Waiviogit/waivio/issues/6414)
 - [guest / websites] Allow guest users to launch websites and add Websites block [#6445](https://github.com/Waiviogit/waivio/issues/6445)
+- [guest / post beneficiaries] Allow guest users to add and change post beneficiaries in the editor [#6422](https://github.com/Waiviogit/waivio/issues/6422)
 
 
 
