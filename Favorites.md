@@ -12,6 +12,14 @@ There is an additional setting for Favorites in [Settings](https://github.com/Wa
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/32b0e8cc-beeb-4e81-a8eb-607170365c51)
 
+### Cards
+On cards with hearts, a hint is shown:
+- "Add to favorites" - if the heart is not active.
+- "Remove from favorites" - if the heart is active.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/86382157-92c7-491f-9aa2-53fd2f6215a2)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/47ae3d3b-df2c-4759-a855-fbffd3cab63f)
+
 
 
 ### Additional information
