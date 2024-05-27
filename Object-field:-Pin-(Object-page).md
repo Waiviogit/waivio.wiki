@@ -37,7 +37,23 @@ After clicking, on Pin in this post, the user will be redirected to Update tab w
 
 ![image](https://user-images.githubusercontent.com/67378322/226330347-a17df7c6-1e63-41e6-a52f-b8226297a60a.png)
 
+
+### Easy pin
+There is a pin button for posts in the feed for objects on Waivio and social sites. Similar to hearts, users can easily pin posts on object pages. The four states are:
+- Not pinned - outline icon;
+- Pinned by others - gray icon;
+- Pinned by this user - orange icon.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/78034dba-33ab-4785-811f-b7573d0d5367)
+
+
+
+
+
+
+
 ### Additional task
 - Pin fix: Don't wait for active votes if a user creates a pin update. [#6517](https://github.com/Waiviogit/waivio/issues/6517)
 - [social.gifts / pin] Add pin for object posts on social.gifts sites. [#6518](https://github.com/Waiviogit/waivio/issues/6518)
+- [objects / pinned] on objects when displaying Reviews, replace tag icons with pin. Four states: not pinned, pinned by others, pinned by this user, unpinned by this user [#6176](https://github.com/Waiviogit/waivio/issues/6176)
 
