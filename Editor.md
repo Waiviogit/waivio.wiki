@@ -138,4 +138,6 @@ https://github.com/Waiviogit/waivio/issues/2635
 - [comments / links] in the comment there was a link to pacific.dining.gifts, however, when displayed on Waivio, it was replaced by waivio.com. In this case, there should be no substitution for the local host. [#6190](https://github.com/Waiviogit/waivio/issues/6190)
 - [social.gifts / default hashtag] the hashtag is added by default, but if the user wants to delete it, he must have this option. [#6155](https://github.com/Waiviogit/waivio/issues/6155)
 - Add an empty line and cursor before the links in editor after clicking Write a new review and when writing review [#6249](https://github.com/Waiviogit/waivio/issues/6249)
+- [guest / post beneficiaries] Allow guest users to add and change post beneficiaries in the editor [#6422](https://github.com/Waiviogit/waivio/issues/6422)
+
 
