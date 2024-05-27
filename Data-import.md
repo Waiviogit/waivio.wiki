@@ -192,5 +192,7 @@ The modal window with to stop the import.
 - Add waiv upvoting mana and resource credit to data import page [#5531](https://github.com/Waiviogit/waivio/issues/5531)
 - Add business type to Data import modal [#6338](https://github.com/Waiviogit/waivio/issues/6338)
 - Fix ChatGPT prompt for business, not use Nestled [#6516](https://github.com/Waiviogit/waivio/issues/6516)
+- [updates / min vote] Reduce min vote power by one order of magnitude (to 0.0001 - usual users, and 0.00001 - whitelist users) [#6644](https://github.com/Waiviogit/waivio/issues/6644)
+
 
 
