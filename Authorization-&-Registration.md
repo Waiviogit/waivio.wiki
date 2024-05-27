@@ -18,8 +18,7 @@ Users can log in using the HiveAuth service via Keychain. Upon clicking the Hive
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2c0079bc-882a-4e6a-905d-14a0be01bad1)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9f9c00fd-a202-4680-9ba2-cd2ccd866665)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/439b90ce-ce71-45d7-9a7d-85cd65c2339f)
-
+![image](https://github.com/Waiviogit/waivio/assets/67378322/450c715c-b43c-4c33-9eab-41835392cf86)
 
 
 ## Social authorization
