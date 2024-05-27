@@ -50,6 +50,75 @@ There is a "Map" tab that displays the map in the center column.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/e2fd6cf5-b184-470c-bd77-7f5f172c204d)
  
 
+## Map areas
+Map as seen on the Areas page in the dining.gifts site template
+
+Text:
+Areas
+Press + to add a new area. Click X to remove the area. Zoom in for controls.
+All objects within the specified areas on the map will be displayed.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/686e8f5d-46ee-477f-86a5-373ccf03317e)
+
+## Desktop view
+Map as seen on the Configuration page in the dining.gifts site template.
+Select area button opens a full-screen map, where the user can click OK, to submit the map.
+
+Text:
+Desktop view
+Select the initial map focus for the desktop site.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/c050d05f-0792-4a2e-a847-99a949259ee7)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/d25afebd-c4d4-4855-804d-ca44a925b5f2)
+
+## Mobile view
+Map as seen on the Configuration page in the dining.gifts site template.
+Select area button opens a mobile version of the map, where the user can click OK, to submit the map.
+
+Text:
+Mobile view
+Select the initial map focus for the mobile site.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/da0bce82-efce-493f-8a72-14c21ed33634)
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e89faf0b-ddbf-4fad-9444-f50dd8f787c6)
+
+## Object types
+(Similar to the newsfeed filter list types)
+A search-dropdown menu containing all object types is available. 
+Users have the option to select more than one object type ("and" word in interface). 
+Only one update will be selected as the winner and displayed in the end.
+
+Text:
+Object types
+Select a type
+Filter objects by type to display only selected ones on the map.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e41818a3-55e9-4ed5-b11f-892cdea85c96)
+
+## Map tags
+(Similar to the newsfeed filter rules)
+A search menu by hashtag. 
+Users have the option to select more than one tag ("and" word in interface). 
+Only one update will be selected as the winner and displayed in the end.
+
+Text:
+Map tags
+Find a tag
+Narrow down map content by selecting tags.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/7a6c3a12-c22a-4012-974b-b273be638c99)
+
+
+## Map list
+A search menu by list. 
+
+Text:
+Map list
+Find a list
+By selecting the main list, all objects, including embedded ones, will be displayed on the map.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/47370e96-1eaa-4aa5-9d2b-c7c46e90fbe9)
+
+
+
 ### Additional information
 * [social sites / map] See the display of items on the map. Divide the coordinates into 4 parts from the center, and send this in 4 requests. [#6660](https://github.com/Waiviogit/waivio/issues/6660)
 * [map / hashtags] filter by hashtags shows only one winning tag when it should show all tags (Ethereum, HBD, etc.) [#6625](https://github.com/Waiviogit/waivio/issues/6625)
