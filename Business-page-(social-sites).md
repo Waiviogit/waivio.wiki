@@ -1,5 +1,68 @@
 [Main task](https://github.com/Waiviogit/waivio/issues/6187)
 
+New design look for business and restaurant object type pages on social gifts sites.
+
+## Business, Restaurant
+
+**`BREADCRUMBS`** - This feature displays a path with breadcrumbs that can be built, leading from one list to another, etc.
+
+### Base information
+
+**`NAME`** - Object name.
+
+**`TITLE`** - Object title.
+
+**`FOLLOWING`** - Following/Unfollowing button.
+
+**`EDIT`** - For admins and owners, an Edit button to modify the object directly from the site.
+
+**`BELL`** - Button to receive updates/news about the object.
+
+**`HEART`** - Claim authority.
+
+**`RATINGS`** - Object ratings.
+
+**`PRICE`** - Object price.
+
+**`PHONE`** - Phone number update.
+
+**`EMAIL`** - Object email address.
+
+**`WEBSITE`** - Object website.
+
+**`SOCIAL`** - Social media links.
+
+**`COMPANY_ID`** - Company ID.
+
+**`AVATAR`** - Object avatar.
+
+**`GALLERY`** - Gallery slider located below the avatar.
+
+`ADDRESS`, `MAP`, `HOURS` - Fields grouped together.
+
+**`ADDRESS`** - Object address.
+
+**`MAP`** - Object map.
+
+**`HOURS`** - Object hours.
+
+**`MENU_ITEMS`** - Slider featuring menu items.
+
+**`ABOUT`** - Description with mixed gallery images.
+
+**`EXPERTS`** - List of object's experts.
+
+**`TAGS`** - Object tags.
+
+**`REVIEWS`** - User reviews block.
+
+
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e05afd1e-9b63-4603-8e04-4ab90817f9de)
+
+
+
+
 ### Additional information
 - [social.gifts / business] custom format for presenting business objects on social.gifts websites [#6188](https://github.com/Waiviogit/waivio/issues/6188)
 - [social.gifts / business] 1. add a link to Google directions under the address (if available, then by GPS), if not, then the address 2. About title [#6394](https://github.com/Waiviogit/waivio/issues/6394)
