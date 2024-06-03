@@ -1,6 +1,6 @@
 **Map** object type is designed to display a map as a separate object, with its own page for sites.
 
-## All fields:
+## Update-fields:
 ```
 Parent
 
