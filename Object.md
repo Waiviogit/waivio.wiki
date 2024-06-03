@@ -1490,6 +1490,10 @@ SETTINGS
 |Manufacturer|manufacturer|
 |Brand|brand|
 |Features|features|
+|Gallery album|galleryAlbum|
+|Pin|pin|
+|Remove|remove|
+|Delegation|delegation|
 
 Additional: 
 galleryAlbum
