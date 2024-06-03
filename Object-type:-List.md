@@ -46,7 +46,7 @@ After choosing an object from the search, a modal window to add an update is dis
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/8b5e7b5f-5e40-46f1-b5de-0faf201019b4)
 
 
-### Using create new object
+### Using create link
 After clicking in "Create new object" link, modal window to create new object is created.
 After creating object this way, we create object and the list as parent to this new object.
 
