@@ -61,8 +61,11 @@ After creating object this way, we create object and the list as parent to this 
 ## View mode
 - **Left sidebar**: Basic information about the object.
 - **Central feed**: List of items. Can be sorted by Rank, Recency, A..Z, Z..A, Custom. When navigating through items in the list, pages of certain types of objects should open inside, including pages, newsfeeds, widgets, webpages, maps, and lists. And breadcrumbs lining up. When opening nested lists and adding an item to them, they are correctly added to the last opened object.
-- **Right sidebar**: Includes "Related" and "Experts" blocks.
+- **Right sidebar**: Includes "Related" and "Experts" blocks. 
+- **Object navigation**: About (mobile), List, Reviews, Gallery, Updates, Followers, Experts.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
+
+
 
 ## Edit mode
 - **Left sidebar**: Update-fields that can be added.
