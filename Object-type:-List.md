@@ -1,6 +1,6 @@
 **List** is an object type that allows you to add items and display them.
 
-## All fields:
+## Update-fields:
 ```
 Parent
 
