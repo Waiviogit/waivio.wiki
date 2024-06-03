@@ -33,20 +33,21 @@ Delegation
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/00457f70-56a3-4d34-b6f0-88d80d868c68)
 
-## List item
+### List item
 On the List tab, the user can add items to the list. After clicking "Edit" on the object page, the "Add object" block appears. 
 The user can search for an existing object or create a new one using the "Create new object" link.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/631930bb-609b-4f98-b1ac-f82c1c04499a)
 
-### Using search
-After choosing an object from the search, a modal window to add an update is displayed. There is a text field that is already filled with options like "Update object", "Add new: object", and the object card itself.
+**Using search**
+After choosing an object from the search, a modal window to add an update is displayed. 
+There is a text field that is already filled with options like "Update object", "Add new: object", and the object card itself.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/93a4ca21-4e6b-45aa-ac22-be589da0dc2a)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/8b5e7b5f-5e40-46f1-b5de-0faf201019b4)
 
 
-### Using create link
+**Using create link**
 After clicking in "Create new object" link, modal window to create new object is created.
 After creating object this way, we create object and the list as parent to this new object.
 
@@ -54,9 +55,14 @@ After creating object this way, we create object and the list as parent to this 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/6393ac8f-009c-4003-a296-f2739ce07692)
 
 ## View mode
+- **Left sidebar**: Basic information about the object.
+- **Central feed**: List of items.
+- **Right sidebar**: Includes "Related" and "Experts" blocks.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
 
 ## Edit mode
+- **Left sidebar**: Update-fields that can be added.
+- **Central feed**:  "Add object" block appears with a list of items.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/358e8827-d287-4eca-bcb7-45e81caf5869)
 
