@@ -60,7 +60,7 @@ After creating object this way, we create object and the list as parent to this 
 
 ## View mode
 - **Left sidebar**: Basic information about the object.
-- **Central feed**: List of items. Can be sorted by Rank, Recency, A..Z, Z..A, Custom.
+- **Central feed**: List of items. Can be sorted by Rank, Recency, A..Z, Z..A, Custom. When navigating through items in the list, pages of certain types of objects should open inside, including pages, newsfeeds, widgets, webpages, maps, and lists. And breadcrumbs lining up. When opening nested lists and adding an item to them, they are correctly added to the last opened object.
 - **Right sidebar**: Includes "Related" and "Experts" blocks.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
 
@@ -79,3 +79,9 @@ After creating object this way, we create object and the list as parent to this 
 - [lists / locale] Give opportunity to add the same item to different locale [#6074](https://github.com/Waiviogit/waivio/issues/6074)
 - [lists / loading] when lists load slowly, the message “This list is empty” is displayed, but there should be a loading icon. Otherwise it confuses users. [#6281](https://github.com/Waiviogit/waivio/issues/6281)
 - [lists / locale] on the list 1 list item is in English locale, and 4 list items are in Russian locale, and only English is shown. If English is Reject, then 4 Russian ones will appear. For lists, additional analysis needs to be done - only if two list items point to the same thing, then choose the correct locale. Otherwise, show all links in all languages. This will work with partial translation. [#6033](https://github.com/Waiviogit/waivio/issues/6033)
+- yammer 1109 если в list есть ссылка на page, то эта page должна открыться внутри колонки (без перехода на новую страницу) и соотвествующий шаг должен добавиться к path (хлебным крошкам) 
+![2021-11-01_14-34](https://user-images.githubusercontent.com/67378322/139672229-3d06a96e-441b-4c2c-8aeb-0d5fba8d518e.png)
+- yammer 1108 если внутри page есть ссылки на другие pages или lists, то они должны открываться внутри (как вложенные lists) с добавлением шагов в path (хлебные крошки)
+![2021-11-01_14-36](https://user-images.githubusercontent.com/67378322/139672412-a5786e21-76df-44ed-978e-ef55831ac3d6.png)
+- yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кнопок List/Page в списках нет.
+![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
