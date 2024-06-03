@@ -1,5 +1,4 @@
 **Map** object type is designed to display a map as a separate object, with its own page for sites.
-"MAP" Block in Edit Mode.
 
 ## All fields:
 ```
