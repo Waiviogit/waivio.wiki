@@ -29,7 +29,7 @@ Delegation
 ```
 ## List fields
 - **List item**: (listItem) Added items to the list.
-- **List sorting**: (sortCustom) Sorting all items in a preferred way.
+- **List sorting**: (sortCustom) Sorting all items in a preferred way. "Custom" sort name in central column will be displayed.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/00457f70-56a3-4d34-b6f0-88d80d868c68)
 
@@ -58,7 +58,7 @@ After creating object this way, we create object and the list as parent to this 
 
 ## View mode
 - **Left sidebar**: Basic information about the object.
-- **Central feed**: List of items.
+- **Central feed**: List of items. Can be sorted by Rank, Recency, A..Z, Z..A, Custom.
 - **Right sidebar**: Includes "Related" and "Experts" blocks.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
 
