@@ -64,7 +64,7 @@ After creating object this way, we create object and the list as parent to this 
 
 ## Edit mode
 - **Left sidebar**: Update-fields that can be added.
-- **Central feed**:  "Add object" block appears with a list of items. And a 'reject' link appears for items in the list. Users can reject them, meaning they can remove items from the list right away.
+- **Central feed**:  "Add object" block appears and same list of items. And a 'reject' link appears for items in the list. Users can reject them, meaning they can remove items from the list right away.
 
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/358e8827-d287-4eca-bcb7-45e81caf5869)
