@@ -1539,18 +1539,6 @@ When opening an object, the tab that opens by default may vary:
 
 ## Additional information
 
-* yammer 1109 если в list есть ссылка на page, то эта page должна открыться внутри колонки (без перехода на новую страницу) и соотвествующий шаг должен добавиться к path (хлебным крошкам) 
-
-![2021-11-01_14-34](https://user-images.githubusercontent.com/67378322/139672229-3d06a96e-441b-4c2c-8aeb-0d5fba8d518e.png)
-
-* yammer 1108 если внутри page есть ссылки на другие pages или lists, то они должны открываться внутри (как вложенные lists) с добавлением шагов в path (хлебные крошки)
-
-![2021-11-01_14-36](https://user-images.githubusercontent.com/67378322/139672412-a5786e21-76df-44ed-978e-ef55831ac3d6.png)
-
-* yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кнопок List/Page в списках нет.
-
-![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
-
 * If admin or owner on waivio muted some user, so we should not consider his vote for object updates and this also applies to websites. So the objects look the same on waivio and websites.
 
 * if there is no field in the interface language, then it must be taken from others, starting with English and further according to the popularity of languages. [#4581](https://github.com/Waiviogit/waivio/issues/4581)
