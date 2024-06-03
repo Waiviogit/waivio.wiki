@@ -34,7 +34,9 @@ Delegation
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/00457f70-56a3-4d34-b6f0-88d80d868c68)
 
 ### List item
-On the List tab, the user can add items to the list. After clicking "Edit" on the object page, the "Add object" block appears. 
+On the List tab, the user can add items to the list. Items are locale independent, meaning that even if they are added with different locales, they will all be displayed in the list. 
+
+After clicking "Edit" on the object page, the "Add object" block appears. 
 The user can search for an existing object or create a new one using the "Create new object" link.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/631930bb-609b-4f98-b1ac-f82c1c04499a)
@@ -64,7 +66,7 @@ After creating object this way, we create object and the list as parent to this 
 
 ## Edit mode
 - **Left sidebar**: Update-fields that can be added.
-- **Central feed**:  "Add object" block appears and same list of items. And a 'reject' link appears for items in the list. Users can reject them, meaning they can remove items from the list right away.
+- **Central feed**:  "Add object" block appears and same list of items. And a 'reject' link appears for items in the list. Users can reject them, meaning they can remove items from the list right away. If items have reward campaigns launched for them, reward cards will be displayed for both primary and secondary types of objects in the campaign.
 
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/358e8827-d287-4eca-bcb7-45e81caf5869)
