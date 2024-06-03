@@ -53,9 +53,15 @@ After creating object this way, we create object and the list as parent to this 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2304cdec-a7ba-42d0-93ae-3b3bb07707c5)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/6393ac8f-009c-4003-a296-f2739ce07692)
 
+## View mode
+![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
+
+## Edit mode
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/358e8827-d287-4eca-bcb7-45e81caf5869)
 
 
-### Additional information
+## Additional information
 - if objects in the list have rewards, then they should be shown https://github.com/Waiviogit/waivio/issues/3074
 - [list / items] there is a custom sorting in the list and it looks like new items are not shown after that. If new items appear in addition to the items included in custom sorting, they should be shown at the end of the list. [#4883](https://github.com/Waiviogit/waivio/issues/4883)
 - [lists / reject] in order to simplify the removal of objects from lists, it is proposed to add a link (reject) in edit mode. So users will not need to open the object in a separate tab. [#5524](https://github.com/Waiviogit/waivio/issues/5524)
