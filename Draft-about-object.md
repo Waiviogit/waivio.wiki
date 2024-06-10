@@ -22,11 +22,6 @@ Object types that you can be interested in: product, book, business, restaurant,
 (убрать legacy поля?)
 (перечисления, детали ко каждому полю ниже)
 
-# Add field general payload
-Request – /objects-bot/append-object
-
-
-
 
 
 # Field detailed information
@@ -40,9 +35,10 @@ Request – /objects-bot/append-object
 body - кастомная запись
 
 
-### Request
+# Add field general payload
+Request – /objects-bot/append-object
 
-Template:
+### Template:
 ```
 {
     "author": "string",
@@ -59,6 +55,7 @@ Template:
 }
 ```
 
+### Details:
 
 |Field Name|Example Value (in JSON)|Description|
 |--|--|---|
@@ -77,7 +74,7 @@ Template:
 
 
 
-Example:
+### Example:
 ```
 {
     "author": "wiv01",
