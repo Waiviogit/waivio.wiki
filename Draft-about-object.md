@@ -2,7 +2,8 @@
 An object on Waivio is a user-created entity such as a restaurant, hashtag, business, product, etc.,  which is given a unique URL (permlink) on the Hive blockchain. It serves as a specific reference point that can be linked to posts and contributes to the structured accumulation of knowledge within the Waivio and Hive ecosystem.
 
 # How it works?
-Simplified concept: Наши боты записывают апдейты от имени пользователей. Апдейты это записи, то есть комментарии под определенными постами, все публикуется в блокчейн. Пользователи добавляют апдейты, и голосуют за них, апдейты с голосом посильнее выигривают.
+Simplified concept: Object type это пост, каждый комментарий 1го уровня под ним это объект. Комменты 2го уровня и дальше это его апдейты. Пользователи через наших ботов добавляют апдейты, и голосуют за них, апдейты с голосом посильнее выигривают.
+
 
 # Object types
 Object types that you can be interested in: product, book, business, restaurant, list, page.
@@ -21,47 +22,76 @@ Object types that you can be interested in: product, book, business, restaurant,
 (убрать legacy поля?)
 (перечисления, детали ко каждому полю ниже)
 
+# Add field general payload
+Request – /objects-bot/append-object
+
+
+
+
+
 # Field detailed information
 ...
 
-status
-avatar
-authority
-name
-title
-background
-parent
-tagCategory
-categoryItem
-galleryAlbum
-galleryItem
-listItem
-button
-newsFilter
-sortCustom
-rating
-price
-description
-website
-blog
-form
-productId
-dimensions
-productWeight
-groupId
-options
-departments
-merchant
-manufacturer
-brand
-features
-pin
-remove
-menuItem
-related
-addOn
-similar
-delegation
-menuPage
+
+"permlink": "string", - рандомная стринга, по правилам генерации пермлинков (без специальных символов и т.д.)
+"parentAuthor": "string", - автор объекта
+"parentPermlink": "string", - author_permlink пермлинк объекта
+
+body - кастомная запись
 
 
+### Request
+
+
+|Field Name|Example Value (in JSON)|Description|
+|--|--|---|
+|`author`|`"author": "wiv01"`|Author of comment. <br>Field type: string.|
+|`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of comment with create object) to which the update is added. <br>Field type: string.|
+|`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`|Unique name of comment with create object which append related on. <br>Field type: string.|
+|`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Custom text with update information.Optional. <br>Template: @{username} added {field} ({locale}). Example: @wiv01 added description (English):/n test <br>Field type: string.|
+|`title`|`"title": ""`|Empty because for comments don't need to send title.|
+|`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string, following the rules for generating permalinks (without special characters, etc.). <br>Field type: string.|
+|`field`|`"field": {`<br>`"name": "parent",` <br>`"body": "vuf-test-rest-v6",` <br> `"locale": "en-US"` <br>`}`|Information about update. <br>Field type: object. <br> `name` - name of field. Field type: string; <br>`body` - value of field. Field type: string; <br>`locale` - locale of field using locale identifier (en-US etc.). Field type: string.|
+
+
+Template:
+```
+{
+    "author": "string",
+    "permlink": "string",
+    "parentAuthor": "string",
+    "parentPermlink": "string",
+    "body": "string",
+    "title": "string",
+    "field": {
+        "name": "string",
+        "body": "string",
+        "locale": "string"
+    }
+}
+```
+
+
+
+
+
+
+Example:
+```
+{
+    "author": "wiv01",
+    "parentAuthor": "fgh87",
+    "parentPermlink": "lqd-test-rest-id04071600",
+    "body": "@wiv01 added parent (English):\n vuf-test-rest-v6",
+    "title": "",
+    "field": {
+        "name": "parent",
+        "body": "vuf-test-rest-v6",
+        "locale": "en-US"
+    },
+    "permlink": "wiv01-5bu8lnlxelw",
+}
+```
+
+
+***
