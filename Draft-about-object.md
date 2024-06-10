@@ -66,7 +66,7 @@ Template:
 |`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of comment with create object) to which the update is added. <br>Field type: string.|
 |`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`|Unique name of comment with create object which append related on. <br>Field type: string.|
 |`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Custom text with update information.Optional. <br>Template: @{username} added {field} ({locale}). Example: @wiv01 added description (English):/n test <br>Field type: string.|
-|`title`|`"title": ""`|Empty because for comments don't need to send title.|
+|`title`|`"title": ""`|Should be empty because for comments don't need to send title.|
 |`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string, following the rules for generating permalinks (without special characters, etc.). <br>Field type: string.|
 |`field`|`"field": {`<br>`"name": "parent",` <br>`"body": "vuf-test-rest-v6",` <br> `"locale": "en-US"` <br>`}`|Information about update. <br>Field type: object. <br> `name` - name of field. Field type: string; <br>`body` - value of field. Field type: string; <br>`locale` - locale of field using locale identifier (en-US etc.). Field type: string.|
 
