@@ -61,7 +61,7 @@ Request – /objects-bot/append-object
 |--|--|---|
 |`author`|`"author": "wiv01"`|Author of comment. <br>Field type: string.|
 |`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of comment with create object) to which the update will be added. <br>Field type: string.|
-|`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`| The unique permalink of the object where users want to add related updates. It's the specific object permlink to which the update field will be appended (From author_permlink field for object).  A user wants to add an updated field to "test1" object (https://example.com/test1). In this case, "parentPermlink" would be "test1".<br>Field type: string.|
+|`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`| The unique permalink of the object where users want to add related updates. It's the specific object permlink to which the update field will be appended (From author_permlink field for object).  <br>Example: A user wants to add an updated field to "test1" object (https://example.com/test1). In this case, "parentPermlink" would be "test1".<br>Field type: string.|
 |`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Custom text with update information. <br>Template: @{username} added {field} ({locale}): {details}. <br>Example: @wiv01 added description (English):/n test <br>Field type: string.|
 |`title`|`"title": ""`|Should be empty because for comments don't need to send title.|
 |`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string, following the rules for generating permalinks (without special characters, etc.). <br>Field type: string.|
