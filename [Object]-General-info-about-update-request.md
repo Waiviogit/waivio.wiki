@@ -42,7 +42,7 @@ Request – /objects-bot/append-object
 |Field Name|Example Value (in JSON)|Description|
 |--|--|---|
 |`author`|`"author": "dw38h"`|Author of recently created comment with information about object field. <br>Field type: string.|
-|`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Unique name of recently created comment with append object. <br>Field type: string.|
+|`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string, following the rules for generating permalinks (without special characters, etc.)Unique name of recently created comment with append object. <br>Field type: string.|
 |`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of comment with create object) to which the update is added. <br>Field type: string.|
 |`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`|Unique name of comment with create object which append related on. <br>Field type: string.|
 |`transactionId`|`"transactionId": "fb9e5d5de0d797f56de1af10d45ecaa6c9b2fa6a"`|id of transaction with comment which include append object. <br>Field type: string.|
