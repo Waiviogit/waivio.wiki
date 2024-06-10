@@ -24,16 +24,6 @@ Object types that you can be interested in: product, book, business, restaurant,
 
 
 
-# Field detailed information
-...
-
-
-"permlink": "string", - рандомная стринга, по правилам генерации пермлинков (без специальных символов и т.д.)
-"parentAuthor": "string", - автор объекта
-"parentPermlink": "string", - author_permlink пермлинк объекта
-
-body - кастомная запись
-
 
 # Add field general payload
 Request – /objects-bot/append-object
@@ -93,3 +83,7 @@ Request – /objects-bot/append-object
 
 
 ***
+
+
+# Field detailed information
+...
