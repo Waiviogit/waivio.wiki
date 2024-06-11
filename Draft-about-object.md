@@ -140,7 +140,7 @@ The field to add the avatar for the object.
 
 `body` - the image link.
 
-`id` - album id. **(?)**
+`id` - ID of album.
 
 ```
 "field": {
@@ -194,8 +194,8 @@ const brandBody = JSON.stringify({
 This field is used to add a tag. The tag requires a Tag category (tagCategory) where it will be added, allowing us to categorize tags. Tags are objects with a hashtag type.
 
 `body` - the permalink of the "hashtag" object.
-`id` - tag category ID. **(?)**
-`tagCategory` - tag category name. **(?)**
+`id` - tag category ID.
+`tagCategory` - tag category name.
 
 ```
 "field": {
@@ -343,11 +343,11 @@ This field is used to add album for images.
 
 
 ## galleryitem
-This field is used to add an image.
+This field is used to add an image.  The images are stored within an album.
 
-`body` - an image url.
+`body` - an image URL.
 
-`id` - albume id. **(?)**
+`id` - ID of album.
 
 ```
 "field": {
@@ -391,9 +391,52 @@ This field, "listItem," exists exclusively for objects of type "list." It is uti
 
 
 
-map
-manufacturer
-menuitem
+## map
+The field is used to add a map. Coordinates will include "latitude" and "longitude".
+
+**(?)**
+```
+const mapBody = JSON.stringify({
+        latitude: number[], 
+        longitude: number[],
+    })
+
+"field": {
+  "name": "map",
+  "body": "{\"latitude\":\"53.435451\",\"longitude\":\"14.518846\"}",
+  "locale": "en-US"
+}
+```
+
+
+## manufacturer
+The field to add the brand manufacturer or object.
+
+`body`- stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the manufacturer, with the name taken from the object itself). Both fields type: string. 
+
+```
+const manufacturerBody = JSON.stringify({
+        name: "string", 
+        authorPermlink: "string",
+    })
+
+"field": {
+  "name": "manufacturer",
+  "body": "{\"name\":\"test name\",\"authorPermlink\":\"qpf-test-manufacturer-02021103\"}",
+  "locale": "en-US"
+}
+```
+
+
+## menuItem
+
+
+{
+  "name": "menuItem",
+  "body": "{\"title\":\"test title\",\"style\":\"standard\",\"linkToObject\":\"mor-test-list-not-bad-advice\",\"objectType\":\"list\"}",
+  "locale": "en-US"
+}
+
 merchant
 name
 options
