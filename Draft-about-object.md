@@ -548,19 +548,185 @@ const optionsBody = JSON.stringify({
 ```
 
 
-pagecontent
-parent
-phone
-pin
-price
-productid
-productweight
-rating
-related
-remove
-restaurant
-similar
-sortcustom
+## pageContent
+The field is used to add page content, exists exclusively for objects of type "page".
+
+`body` - a content text.
+
+```
+// example
+{
+  "name": "pageContent",
+  "body": "test 111\n",
+  "locale": "en-US"
+}
+```
+
+## parent
+This field is used to add parent object. One of the way to make connection between objects.
+
+`body` - permlink of the object that will be added as parent.
+
+```
+// example
+{
+  "name": "parent",
+  "body": "ksg-test-product-21031525",
+  "locale": "en-US"
+}
+```
+
+## phone
+This field is used to add phone number.
+
+`body` - phone name (can be empty if a phone name is not needed). 
+
+`number` - value of phone number.
+
+
+```
+// example
+{
+  "name": "phone",
+  "body": "Name1",
+  "locale": "en-US",
+  "number": "11111111"
+}
+```
+
+## pin
+This field is used to pin post at the top of the object reviews feed.
+
+`body` - a string with the structure "author/postPermlink".
+
+```
+// example
+{
+  "name": "pin",
+  "body": "wiv01/embracing-the-journey-overcoming-challenges-in-writing-your-first-book",
+  "locale": "en-US"
+}
+```
+
+
+## price
+This field is used to add price information.
+
+`body` - price information.
+
+```
+{
+  "name": "price",
+  "body": "10-20",
+  "locale": "en-US"
+}
+```
+
+## productId
+The field to add product ID. 
+
+`body` - stringified object, which contains the following fields: 
+- "productId" - a value of the product ID (required). 
+- "productIdType" - a value of the product ID (required).
+- "productIdImage" - an image URL (optional). 
+All fields type: string.
+
+```
+const productIdBody = JSON.stringify({
+        productId: "string",  // required,  
+        productIdType: "string",  // required,  
+        productIdImage: "string",  // new Url() check
+    })
+
+// example
+{
+  "name": "productId",
+  "body": "{\"productIdType\":\"test\",\"productId\":\"123456\",\"productIdImage\":\"https://waivio.nyc3.digitaloceanspaces.com/d5cc755bff705674ef7eecd05d5b3d833d0f2672985d8ba6c9dc369b2cbbb4fb\"}",
+  "locale": "en-US"
+}
+```
+
+
+## productWeight
+The field to add weight information.
+
+`body` - stringified object, which contains the following fields: 
+- "value" - the weight amount, minimum value of 0. Field type: number.
+- "unit" - the unit of measurement, enumeration:  t, kg, gm , mg, mcg, st, lb, oz. Field type: string. 
+
+
+```
+const weightBody = JSON.stringify({
+        value: "number",  // required,  min 0
+        unit: "string",  // required, enum:  t, kg, gm , mg, mcg, st, lb, oz
+    })
+
+// example
+{
+  "name": "productWeight",
+  "body": "{\"value\":\"10\",\"unit\":\"kg\"}",
+  "locale": "en-US"
+}
+```
+
+## rating
+The field to add rating category.
+
+`body` - the rating category name.
+
+```
+// example
+{
+  "name": "rating",
+  "body": "Good",
+  "locale": "en-US"
+}
+```
+
+
+## related
+The field is for including additional objects that are related to the object.
+
+`body` - object permlink of the object that will be added as related.
+
+```
+// example
+{
+  "name": "related",
+  "body": "jhf-test-product-23051329",
+  "locale": "en-US"
+}
+```
+
+## remove
+This field is used to remove (hide) the post from the object reviews feed.
+
+`body` - a string with the structure "author/postPermlink".
+
+```
+// example
+{
+  "name": "remove",
+  "body": "wiv01/how-to-start-writing-a-book-a-journey-from-idea-to-manuscript",
+  "locale": "en-US"
+}
+```
+
+## similar
+The field is for including additional objects that are similar to the object.
+
+`body` - object permlink of the object that will be added as similar.
+
+```
+// example
+{
+  "name": "similar",
+  "body": "tkt-test-product-12031444",
+  "locale": "en-US"
+}
+```
+
+## sortcustom
 status
 tagcategory
 title
