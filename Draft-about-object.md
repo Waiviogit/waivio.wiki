@@ -89,7 +89,7 @@ Field for adding an address.
 `body` - includes information from all fields: address, street, city, state, postalCode, country.
 
 ```
-{
+"field": {
   "name": "address",
   "body": "{\"address\":\"testFullAddress\",\"street\":\"testStreet\",\"city\":\"testCity\",\"state\":\"testState\",\"postalCode\":\"testPostalCode1111\",\"country\":\"testCountry\"}",
   "locale": "en-US"
@@ -104,7 +104,7 @@ The add-on field is for including additional objects that users might find inter
 `body` - object permlink of the object that will be added.
 
 ```
-{
+"field": {
   "name": "addOn",
   "body": "hfa-test-product-14031521",
   "locale": "en-US"
@@ -113,10 +113,26 @@ The add-on field is for including additional objects that users might find inter
 
 
 ## authority
-The authority field is claims rights for the project from user. Has two options: 
-_**- administrative - have a deciding right to approve or reject object updates on the website. If several administrators vote on the same update, only the last vote stands. **_
-_**- ownership - ?**_
+The authority field is claims rights for the object from user. Has two options: administrative, ownership.
+The meaning of this function is that the site owner in the Administrators section can then add users whom he trusts and they automatically have admin rights to the objects they claim.
+For example, a manufacturer posted descriptions of its products on the Hive blockchain and indicated itself as the Ownership authority for these objects. And if the site owner adds this user as a trusted authority, then all his products will automatically appear on the site. And when a trusted authority adds, removes or edits objects, these changes are immediately displayed on the site.
+
+- Administrative means that the fields can be changed by other users, but if the authority account voted Approve or Reject, then this is the final vote.
+
+- Ownership means that only fields that are Approved will be taken into account when composing the object, and all that are not directly approved will be skipped.
+
+
 `body` - has two options: administrative, ownership.
+
+```
+"field": {
+    "name": "authority",
+    "body": "ownership",
+    "locale": "en-US"
+}
+```
+
+
 
 avatar
 background
