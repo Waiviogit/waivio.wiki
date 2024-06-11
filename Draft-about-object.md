@@ -114,6 +114,7 @@ The add-on field is for including additional objects that users might find inter
 
 ## authority
 The authority field is claims rights for the object from user. Has two options: administrative, ownership.
+
 The meaning of this function is that the site owner in the Administrators section can then add users whom he trusts and they automatically have admin rights to the objects they claim.
 For example, a manufacturer posted descriptions of its products on the Hive blockchain and indicated itself as the Ownership authority for these objects. And if the site owner adds this user as a trusted authority, then all his products will automatically appear on the site. And when a trusted authority adds, removes or edits objects, these changes are immediately displayed on the site.
 
