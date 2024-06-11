@@ -1,26 +1,26 @@
 # What is object?
-An object on Waivio is a user-created entity such as a restaurant, hashtag, business, product, etc.,  which is given a unique URL (permlink) on the Hive blockchain. It serves as a specific reference point that can be linked to posts and contributes to the structured accumulation of knowledge within the Waivio and Hive ecosystem.
+An **object** on Waivio is a user-created entity such as a restaurant, hashtag, business, product, etc.,  which is given a unique URL (permlink) on the Hive blockchain. It serves as a specific reference point that can be linked to posts and contributes to the structured accumulation of knowledge within the Waivio and Hive ecosystem.
 
 # How it works?
-Simplified concept: Object type это пост, каждый комментарий 1го уровня под ним это объект. Комменты 2го уровня и дальше это его апдейты. Пользователи через наших ботов добавляют апдейты, и голосуют за них, апдейты с голосом посильнее выигривают.
+Simplified concept: The object type is a post, and each first-level comment under it is an object. Second-level comments and beyond are its updates. Users add updates through our bots and vote for them; updates with the most votes win.
 
 
 # Object types
-Object types that you can be interested in: product, book, business, restaurant, list, page.
-Каждый с этих типов имеет список полей, то есть информация которая может быть добавленна к каждому объекту.
+Object types that you might be interested in include: product, book, business, restaurant, list, and page. 
 
-## Product object type список полей которые может добавить пользователь
+Each of these types has a list of fields, which is the information that can be added to each object.
+
+## List of fields that the user can add for each object type
 
 |Object type|Fields |
 |---|---|
-|product|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, listItem, button, newsFilter, sortCustom, rating, price, description, website, blog, form, productId, dimensions, productWeight, groupId, options, departments, merchant, manufacturer, brand, features, pin, remove, menuItem, related, addOn, similar, delegation, menuPage|
-|business|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, listItem, button, newsFilter, sortCustom, rating, price, description, workTime, address, map, website, phone, email, link, blog, form, companyId, pin, remove, menuItem, walletAddress, delegation, menuPage|
-|restaurant|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, listItem, button, newsFilter, sortCustom, rating, price, description, workTime, address, map, website, phone, email, link, blog, form, companyId, pin, remove, menuItem, walletAddress, delegation, menuPage| 
-|list|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, website, description, listItem, sortCustom, pin, remove, delegation, menuPage|
+|product|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, sortCustom, rating, price, description, website, productId, dimensions, productWeight, groupId, options, departments, merchant, manufacturer, brand, features, pin, remove, menuItem, related, addOn, similar, delegation|
+|business|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, sortCustom, rating, price, description, workTime, address, map, website, phone, email, link, companyId, pin, remove, menuItem, walletAddress, delegation|
+|restaurant|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, sortCustom, rating, price, description, workTime, address, map, website, phone, email, link, companyId, pin, remove, menuItem, walletAddress, delegation| 
+|list|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, website, description, listItem, sortCustom, pin, remove, delegation|
 |page|status, avatar, authority, name, title, background, parent, tagCategory, categoryItem, galleryAlbum, galleryItem, pageContent, website, description, pin, remove, delegation|
 
-(убрать legacy поля?)
-(перечисления, детали ко каждому полю ниже)
+(Details for each field are provided below.)
 
 
 
@@ -49,18 +49,13 @@ Request – /objects-bot/append-object
 
 |Field Name|Example Value (in JSON)|Description|
 |--|--|---|
-|`author`|`"author": "wiv01"`|Author of comment. <br><br>Field type: string.|
-|`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of comment with create object) to which the update will be added. <br><br>Field type: string.|
-|`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`| The unique permalink of the object where users want to add related updates. It's the specific object permlink to which the update field will be appended (From author_permlink field for object).  <br>Example: A user wants to add an updated field to "test1" object (https://example.com/test1). In this case, "parentPermlink" would be "test1".<br><br><br>Field type: string.|
-|`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Custom text with update information. <br>Template: @{username} added {field} ({locale}): {details}. <br>Example: @wiv01 added description (English):/n test <br><br>Field type: string.|
-|`title`|`"title": ""`|Should be empty because for comments don't need to send title.<br><br>Field type: string.|
-|`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string, following the rules for generating permalinks (without special characters, etc.). <br><br>Field type: string.|
-|`field`|`"field": {`<br>`"name": "parent",` <br>`"body": "vuf-test-rest-v6",` <br> `"locale": "en-US"` <br>`}`|Information about update. <br><br>Field type: object: <br> `name` - name of field. Field type: string; <br>`body` - value of field. Field type: string; <br>`locale` - locale of field using locale identifier (en-US etc.). Field type: string.|
-
-
-
-
-
+|`author`|`"author": "wiv01"`|Comment author, user who adds the update field. <br><br>Field type: string.|
+|`parentAuthor`|`"parentAuthor": "fgh87"`|The name of the bot that created the object (author of the comment that created the object) to which the update will be added. <br><br>Field type: string.|
+|`parentPermlink`|`"parentPermlink": "lqd-test-rest-id04071600"`| The unique permalink of the object where users want to add related updates. It's the specific object permlink to which the update field will be appended (from author_permlink field for object).  <br>Example: A user wants to add an updated-field to "test1" object (https://example.com/test1). In this case, "parentPermlink" would be "test1".<br><br><br>Field type: string.|
+|`body`|`"body": "@wiv01 added parent (English):\n vuf-test-rest-v6"`|Custom text containing update information. <br>Template: @{username} added {field} ({locale}): {details}. <br>Example: @wiv01 added description (English):/n test <br><br>Field type: string.|
+|`title`|`"title": ""`|This should be empty because comments do not require a title.<br><br>Field type: string.|
+|`permlink`|`"permlink": "wiv01-5bu8lnlxelw"`|Random string following the rules for generating permalinks (without special characters, etc.). <br><br>Field type: string.|
+|`field`|`"field": {`<br>`"name": "parent",` <br>`"body": "vuf-test-rest-v6",` <br> `"locale": "en-US"` <br>`}`|Information about specific update-field. <br><br>Field type: object: <br> `name` - name of the field. Field type: string; <br>`body` - value of the field. Field type: string; <br>`locale` - locale of the field using locale identifier (en-US etc.). Field type: string.|
 
 
 
@@ -86,4 +81,81 @@ Request – /objects-bot/append-object
 
 
 # Field detailed information
-...
+Now, when you know main details about how to make request to add updates-field, know you can read about each specif field in details.
+
+
+## address
+Field for adding an address.
+`body` - includes information from all fields: address, street, city, state, postalCode, country.
+
+```
+{
+  "name": "address",
+  "body": "{\"address\":\"testFullAddress\",\"street\":\"testStreet\",\"city\":\"testCity\",\"state\":\"testState\",\"postalCode\":\"testPostalCode1111\",\"country\":\"testCountry\"}",
+  "locale": "en-US"
+}
+```
+
+
+
+
+## addon
+The add-on field is for including additional objects that users might find interesting, providing a way to connect one object with another.
+`body` - object permlink of the object that will be added.
+
+```
+{
+  "name": "addOn",
+  "body": "hfa-test-product-14031521",
+  "locale": "en-US"
+}
+```
+
+
+## authority
+The authority field is claims rights for the project from user. Has two options: 
+_**- administrative - have a deciding right to approve or reject object updates on the website. If several administrators vote on the same update, only the last vote stands. **_
+_**- ownership - ?**_
+`body` - has two options: administrative, ownership.
+
+avatar
+background
+brand
+categoryitem
+companyId
+delegation
+description
+dimensions
+departments
+email
+features
+galleryalbum
+galleryitem
+groupid
+link
+listitem
+map
+manufacturer
+menuitem
+merchant
+name
+options
+pagecontent
+parent
+phone
+pin
+price
+productid
+productweight
+rating
+related
+remove
+restaurant
+similar
+sortcustom
+status
+tagcategory
+title
+walletaddress
+website
+worktime
