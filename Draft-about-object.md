@@ -761,7 +761,29 @@ The "sortCustom" field is used to sort menu items. For objects that have a menuI
 }
 ```
 
-status
+## status
+This field is used to add a status mark to the object. 
+
+Statuses: 
+- Unavailable (object could not be found anymore);
+- Relisted (moved to another object, with a provided link);
+- NSFW;
+- Flagged.
+
+`body` -  stringified object, which contains the following fields: 
+- "title" - one of the statuses (Unavailable, Relisted, NSFW, Flagged). Field type: string.
+- "link" - object permlink of the other object. Only applicable for the Relisted status. Field type: string.
+
+```
+// example
+{
+  "name": "status",
+  "body": "{\"title\":\"relisted\",\"link\":\"exh-test-list-27091703\"}",
+  "locale": "en-US"
+}
+```
+
+
 tagcategory
 title
 walletaddress
