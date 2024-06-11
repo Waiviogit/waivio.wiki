@@ -135,9 +135,60 @@ For example, a manufacturer posted descriptions of its products on the Hive bloc
 
 
 
-avatar
-background
-brand
+## avatar
+The field to add the avatar for the object.
+
+`body` - the image link.
+
+`id` - album id. **(?)**
+
+```
+"field": {
+  "name": "avatar",
+  "body": "https://waivio.nyc3.digitaloceanspaces.com/666b0f5e8112c9786543b51f87297537657ab8425e74ff2df2736e9216e99d77",
+  "locale": "en-US",
+  "id": "2v5a7qlew43"
+}
+```
+
+
+## background
+The field to add the background image for the object.
+
+`body` - the image link.
+
+
+```
+"field": {
+  "name": "background",
+  "body": "https://waivio.nyc3.digitaloceanspaces.com/23dec65bb8f56b2979a5c50be6d79cbe59ce39f3466544e0b5af46f72f282568",
+  "locale": "en-US"
+}
+```
+
+
+## brand
+The field to add the brand name or object for the object.
+`body`- stringify object, that has fields: "name" and "authorPermlink". Both field type: string. 
+
+
+
+```
+"field": {
+  "name": "brand",
+  "body": "{\"name\":\"brand name\",\"authorPermlink\":\"fcs-test-brand-02021105\"}",
+  "locale": "en-US"
+}
+
+const brandBody = JSON.stringify({
+        "name" : string
+        "authorPermlink" : string // required
+})
+```
+
+
+
+
 categoryitem
 companyId
 delegation
