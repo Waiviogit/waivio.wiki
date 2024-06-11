@@ -170,21 +170,24 @@ The field to add the background image for the object.
 ## brand
 The field to add the brand name or object for the object.
 
-`body`- stringify object, that has fields: "name" and "authorPermlink". Both fields type: string. 
+`body`- stringify object, that has fields: "name" - optional field and "authorPermlink" - object permlink that would be added as brand, name would be taken from object itself. Both fields type: string. 
 
 
 
 ```
+const brandBody = JSON.stringify({
+        "name" : string
+        "authorPermlink" : string // required
+})
+
+
 "field": {
   "name": "brand",
   "body": "{\"name\":\"brand name\",\"authorPermlink\":\"fcs-test-brand-02021105\"}",
   "locale": "en-US"
 }
 
-const brandBody = JSON.stringify({
-        "name" : string
-        "authorPermlink" : string // required
-})
+
 ```
 
 
