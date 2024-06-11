@@ -726,7 +726,41 @@ The field is for including additional objects that are similar to the object.
 }
 ```
 
-## sortcustom
+## sortCustom
+The "sortCustom" field has two functions: one specific to the "list" object type and another for other object types.
+### For "list" object type  
+This field is used to add sorting for items that were added to a list. Therefore, this field exists only for the "list" object type. Items can be excluded (hidden) from the list.
+
+**(?)**
+`body` - stringified object, which contains the following fields: 
+- "exclude" - a list of permalinks for excluded objects. Field type: array.
+- "include" - a list of permalinks for included objects, arranged in the preferred sorting order. Field type: array.
+
+```
+// example
+{
+  "name": "sortCustom",
+  "body": "{\"exclude\":[\"exh-test-list-27091703\"],\"include\":[\"bev-test-list-not-bad-advice-2\",\"viw-test-test-03061511\"]}",
+  "locale": "en-US"
+}
+```
+
+### For other object types
+The "sortCustom" field is used to sort menu items. For objects that have a menuItems field, this field allows sorting of the menu items in the preferred order. Exclusion of items is not supported; only sorting is permitted.
+
+`body` - stringified object, which contains the following fields: 
+- "exclude" - empty array. Field type: array.
+- "include" - a list of permalinks, arranged in the preferred sorting order. Field type: array.
+
+```
+// example
+{
+  "name": "sortCustom",
+  "body": "{\"include\":[\"waivio-jase-carmel-rez68eawifh\",\"wiv01-2vq0sk91yea\"],\"exclude\":[]}",
+  "locale": "en-US"
+}
+```
+
 status
 tagcategory
 title
