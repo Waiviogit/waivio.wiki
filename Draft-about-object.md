@@ -168,9 +168,9 @@ The field to add the background image for the object.
 
 
 ## brand
-The field to add the brand name or object for the object.
+The field to add the brand name or object.
 
-`body`- stringify object, that has fields: "name" - optional field and "authorPermlink" - object permlink that would be added as brand, name would be taken from object itself. Both fields type: string. 
+`body`- stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the brand, with the name taken from the object itself). Both fields type: string. 
 
 
 
@@ -190,22 +190,207 @@ const brandBody = JSON.stringify({
 
 ```
 
+## categoryitem
+This field is used to add a tag. The tag requires a Tag category (tagCategory) where it will be added, allowing us to categorize tags. Tags are objects with a hashtag type.
+
+`body` - the permalink of the "hashtag" object.
+`id` - tag category ID. **(?)**
+`tagCategory` - tag category name. **(?)**
+
+```
+"field": {
+    "name": "categoryItem",
+    "body": "testing",
+    "locale": "en-US",
+    "id": "62cf6c75-5ab7-4a64-9b0a-174b4122fa5c",
+    "tagCategory": "Test"
+}
+```
+
+### companyId
+The field to add company ID. 
+
+`body` - stringified object, which contains the following fields: "companyId" (the ID value) and "companyIdType" (the type value). Both fields type: string. 
+
+
+```
+const companyIdBody = JSON.stringify({
+        companyId: "string",  // required,  
+        companyIdType: "string",
+    })
+
+"field": {
+  "name": "companyId",
+  "body": "{\"companyIdType\":\"TEST\",\"companyId\":\"11111\"}",
+  "locale": "en-US"
+}
+```
+
+## delegation
+The field to assign a user to delegate exclusive administrative rights limited to the site(s) where the user holds ownership or administrator status for a specific object.
+
+`body` - a username.
+
+```
+"field": {
+  "name": "delegation",
+  "body": "new-way",
+  "locale": "en-US"
+}
+```
+
+## description
+The field to add description.
+
+`body` - the description value.
+
+```
+"field": {
+  "name": "description",
+  "body": "test description...",
+  "locale": "en-US"
+}
+```
+
+## dimensions
+This field is used to add dimensions.
+
+`body` - a stringified object containing the following fields: 
+- "length" - required,  minimum value of 0. Field type: number.  
+- "width" - required,  minimum value of 0. Field type: number.
+- "depth" - required,  minimum value of 0. Field type: number. 
+- "unit" - required, enumeration: km, m, cm, mm, μm, mi, yd, ft, in, nmi. Field type: string. 
+
+```
+const dimensionsBody = JSON.stringify({
+        length: "number",  // required,  min 0
+        width: "number",  // required,  min 0
+        depth: "number",  // required,  min 0
+        unit: "string",  // required, enum: km, m, cm, mm, μm, mi, yd, ft, in, nmi,
+    })
+
+"field": {
+  "name": "dimensions",
+  "body": "{\"length\":\"10\",\"width\":\"5\",\"depth\":\"2\",\"unit\":\"in\"}",
+  "locale": "en-US"
+}
+```
+
+## departments
+This field is used to specify the departments to which the object belongs.
+
+`body` - a depatment name. If the department does not exist, it will be created.
+
+```
+"field": {
+  "name": "departments",
+  "body": "test product",
+  "locale": "en-US"
+}
+```
 
 
 
-categoryitem
-companyId
-delegation
-description
-dimensions
-departments
-email
-features
-galleryalbum
-galleryitem
-groupid
-link
-listitem
+## email
+This field is used to add the email.
+
+`body` - the email value.
+
+```
+"field": {
+  "name": "email",
+  "body": "test@gmail.com",
+  "locale": "en-US"
+}
+```
+
+## features
+This field is used to add features information.
+
+`body` - a stringified object containing the following fields: "key" and "value".
+
+```
+const featuresBody = JSON.stringify({
+        key: "string", 
+        value: "string",
+    })
+
+"field": {
+  "name": "features",
+  "body": "{\"key\":\"TestName\",\"value\":\"TestValue\"}",
+  "locale": "en-US"
+}
+```
+
+
+
+## galleryAlbum
+This field is used to add album for images.
+
+`body` - an album name.
+
+`id` - albume id. **(?)** random string
+
+
+```
+"field": {
+  "name": "galleryAlbum",
+  "body": "test1",
+  "locale": "en-US",
+  "id": "x045ap7o5to"
+}
+```
+
+
+## galleryitem
+This field is used to add an image.
+
+`body` - an image url.
+
+`id` - albume id. **(?)**
+
+```
+"field": {
+  "name": "galleryItem",
+  "body": "https://waivio.nyc3.digitaloceanspaces.com/38a46fc471e30c2f12e5a6aa51ed8f32837837cc0cdbb1a653b699683759a138",
+  "locale": "en-US",
+  "id": "33gpml4k4tr"
+}
+```
+
+## groupId
+The field to add group ID.
+The purpose of this field is to combine descriptions of different options of the same product into one presentation. For example, a product may have a different color, size, configuration, format, etc. In order to best describe each option, each of them can be written as an independent object with its own set of descriptions (title, description, avatar, price, gallery) and options (color, size, package, set, format, etc.). Each of these objects must reference the same Group ID. All objects with the same Group ID are combined into one universal view.
+
+
+`body` - full group ID.
+
+```
+"field": {
+  "name": "groupId",
+  "body": "test111",
+  "locale": "en-US"
+}
+```
+
+## link (?)
+
+
+## listItem
+This field, "listItem," exists exclusively for objects of type "list." It is utilized to add items to the list.
+
+`body` - permlink of the object that will be added to the list.
+
+```
+"field": {
+  "name": "listItem",
+  "body": "exh-test-list-27091703",
+  "locale": "en-US"
+}
+```
+
+
+
 map
 manufacturer
 menuitem
