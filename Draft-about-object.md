@@ -89,7 +89,8 @@ Field for adding an address.
 `body` - includes information from all fields: address, street, city, state, postalCode, country.
 
 ```
-"field": {
+// example
+{
   "name": "address",
   "body": "{\"address\":\"testFullAddress\",\"street\":\"testStreet\",\"city\":\"testCity\",\"state\":\"testState\",\"postalCode\":\"testPostalCode1111\",\"country\":\"testCountry\"}",
   "locale": "en-US"
@@ -99,12 +100,13 @@ Field for adding an address.
 
 
 
-## addon
+## addOn
 The add-on field is for including additional objects that users might find interesting, providing a way to connect one object with another.
 `body` - object permlink of the object that will be added.
 
 ```
-"field": {
+// example
+{
   "name": "addOn",
   "body": "hfa-test-product-14031521",
   "locale": "en-US"
@@ -126,7 +128,8 @@ For example, a manufacturer posted descriptions of its products on the Hive bloc
 `body` - has two options: administrative, ownership.
 
 ```
-"field": {
+// example
+{
     "name": "authority",
     "body": "ownership",
     "locale": "en-US"
@@ -143,7 +146,8 @@ The field to add the avatar for the object.
 `id` - ID of album.
 
 ```
-"field": {
+// example
+{
   "name": "avatar",
   "body": "https://waivio.nyc3.digitaloceanspaces.com/666b0f5e8112c9786543b51f87297537657ab8425e74ff2df2736e9216e99d77",
   "locale": "en-US",
@@ -159,7 +163,8 @@ The field to add the background image for the object.
 
 
 ```
-"field": {
+// example
+{
   "name": "background",
   "body": "https://waivio.nyc3.digitaloceanspaces.com/23dec65bb8f56b2979a5c50be6d79cbe59ce39f3466544e0b5af46f72f282568",
   "locale": "en-US"
@@ -180,8 +185,8 @@ const brandBody = JSON.stringify({
         "authorPermlink" : string // required
 })
 
-
-"field": {
+// example
+{
   "name": "brand",
   "body": "{\"name\":\"brand name\",\"authorPermlink\":\"fcs-test-brand-02021105\"}",
   "locale": "en-US"
@@ -190,7 +195,7 @@ const brandBody = JSON.stringify({
 
 ```
 
-## categoryitem
+## categoryItem
 This field is used to add a tag. The tag requires a Tag category (tagCategory) where it will be added, allowing us to categorize tags. Tags are objects with a hashtag type.
 
 `body` - the permalink of the "hashtag" object.
@@ -198,7 +203,8 @@ This field is used to add a tag. The tag requires a Tag category (tagCategory) w
 `tagCategory` - tag category name.
 
 ```
-"field": {
+// example
+{
     "name": "categoryItem",
     "body": "testing",
     "locale": "en-US",
@@ -219,7 +225,8 @@ const companyIdBody = JSON.stringify({
         companyIdType: "string",
     })
 
-"field": {
+// example
+{
   "name": "companyId",
   "body": "{\"companyIdType\":\"TEST\",\"companyId\":\"11111\"}",
   "locale": "en-US"
@@ -232,7 +239,8 @@ The field to assign a user to delegate exclusive administrative rights limited t
 `body` - a username.
 
 ```
-"field": {
+// example
+{
   "name": "delegation",
   "body": "new-way",
   "locale": "en-US"
@@ -245,7 +253,8 @@ The field to add description.
 `body` - the description value.
 
 ```
-"field": {
+// example
+{
   "name": "description",
   "body": "test description...",
   "locale": "en-US"
@@ -269,7 +278,8 @@ const dimensionsBody = JSON.stringify({
         unit: "string",  // required, enum: km, m, cm, mm, μm, mi, yd, ft, in, nmi,
     })
 
-"field": {
+// example
+{
   "name": "dimensions",
   "body": "{\"length\":\"10\",\"width\":\"5\",\"depth\":\"2\",\"unit\":\"in\"}",
   "locale": "en-US"
@@ -282,7 +292,8 @@ This field is used to specify the departments to which the object belongs.
 `body` - a depatment name. If the department does not exist, it will be created.
 
 ```
-"field": {
+// example
+{
   "name": "departments",
   "body": "test product",
   "locale": "en-US"
@@ -297,7 +308,8 @@ This field is used to add the email.
 `body` - the email value.
 
 ```
-"field": {
+// example
+{
   "name": "email",
   "body": "test@gmail.com",
   "locale": "en-US"
@@ -315,7 +327,8 @@ const featuresBody = JSON.stringify({
         value: "string",
     })
 
-"field": {
+// example
+{
   "name": "features",
   "body": "{\"key\":\"TestName\",\"value\":\"TestValue\"}",
   "locale": "en-US"
@@ -333,7 +346,8 @@ This field is used to add album for images.
 
 
 ```
-"field": {
+// example
+{
   "name": "galleryAlbum",
   "body": "test1",
   "locale": "en-US",
@@ -342,7 +356,7 @@ This field is used to add album for images.
 ```
 
 
-## galleryitem
+## galleryItem
 This field is used to add an image.  The images are stored within an album.
 
 `body` - an image URL.
@@ -350,7 +364,8 @@ This field is used to add an image.  The images are stored within an album.
 `id` - ID of album.
 
 ```
-"field": {
+// example
+{
   "name": "galleryItem",
   "body": "https://waivio.nyc3.digitaloceanspaces.com/38a46fc471e30c2f12e5a6aa51ed8f32837837cc0cdbb1a653b699683759a138",
   "locale": "en-US",
@@ -366,7 +381,8 @@ The purpose of this field is to combine descriptions of different options of the
 `body` - full group ID.
 
 ```
-"field": {
+// example
+{
   "name": "groupId",
   "body": "test111",
   "locale": "en-US"
@@ -382,7 +398,8 @@ This field, "listItem," exists exclusively for objects of type "list." It is uti
 `body` - permlink of the object that will be added to the list.
 
 ```
-"field": {
+// example
+{
   "name": "listItem",
   "body": "exh-test-list-27091703",
   "locale": "en-US"
@@ -401,7 +418,8 @@ const mapBody = JSON.stringify({
         longitude: number[],
     })
 
-"field": {
+// example
+{
   "name": "map",
   "body": "{\"latitude\":\"53.435451\",\"longitude\":\"14.518846\"}",
   "locale": "en-US"
@@ -410,9 +428,9 @@ const mapBody = JSON.stringify({
 
 
 ## manufacturer
-The field to add the brand manufacturer or object.
+The field to add the manufacturer name or object.
 
-`body`- stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the manufacturer, with the name taken from the object itself). Both fields type: string. 
+`body`- a stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the manufacturer, with the name taken from the object itself). Both fields type: string. 
 
 ```
 const manufacturerBody = JSON.stringify({
@@ -420,7 +438,8 @@ const manufacturerBody = JSON.stringify({
         authorPermlink: "string",
     })
 
-"field": {
+// example
+{
   "name": "manufacturer",
   "body": "{\"name\":\"test name\",\"authorPermlink\":\"qpf-test-manufacturer-02021103\"}",
   "locale": "en-US"
@@ -429,17 +448,99 @@ const manufacturerBody = JSON.stringify({
 
 
 ## menuItem
+The field to add buttons. List, page, external link (old button), newsfeed, widget can be added as menu item.
 
+`body` - a stringified object containing the following fields, must have either linkToObject or linkToWeb:
+- "title" - the title of the menu item (required).
+- "style"- the style of the menu item (required).
+- "image" - the image of the menu item.
+- "linkToObject" - the permlink of an existing object if applicable.
+- "objectType" - the type of the linked object if 'linkToObject' is provided.
+- "linkToWeb" - a valid URI for linking to a web page.
+All fields type: string.
 
+```
+const menuItemBody = JSON.stringify({
+        title: string,  //required
+        style: string,  //required
+        image: string, 
+        linkToObject: string, // existing author_permlink
+        objectType: string, // if linkToObject
+        linkToWeb: string, // valid uri
+    })
+    // menuItemBody must have either linkToObject or linkToWeb
+
+// example
 {
   "name": "menuItem",
   "body": "{\"title\":\"test title\",\"style\":\"standard\",\"linkToObject\":\"mor-test-list-not-bad-advice\",\"objectType\":\"list\"}",
   "locale": "en-US"
 }
+```
 
-merchant
-name
-options
+
+
+## merchant
+The field to add the merchant name or object.
+
+`body`- stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the merchant, with the name taken from the object itself). Both fields type: string. 
+
+```
+const merchantBody = JSON.stringify({
+        name: "string", 
+        authorPermlink: "string",
+    })
+
+// example
+{
+  "name": "merchant",
+  "body": "{\"name\":\"test name\",\"authorPermlink\":\"btw-test-merchant-02021106\"}",
+  "locale": "en-US"
+}
+```
+
+## name
+The field to add the name.
+
+`body` - the name.
+
+```
+// example
+{
+  "name": "name",
+  "body": "test name",
+  "locale": "en-US"
+}
+```
+
+
+
+## options
+The field is used to add an option. The Options field works in conjunction with the Group ID field, consolidating all potential options for a given product or service into a single view.
+
+`body` - a stringified object containing the following fields:
+- "category" - a name indicating the category of the option (required). Field type: string.
+- "value" - a value representing the value of the option (required). Field type: string.
+- "position" - a number indicating the position of the option. Field type: number.
+- "image" - an image URL. Field type: string.
+
+```
+const optionsBody = JSON.stringify({
+        category: "string",  // required
+        value: "string",  // required
+        position: "number",
+        image: "string",
+    })
+
+// example
+{
+  "name": "options",
+  "body": "{\"category\":\"Test\",\"value\":\"test1\",\"position\":\"1\",\"image\":\"https://waivio.nyc3.digitaloceanspaces.com/d5cc755bff705674ef7eecd05d5b3d833d0f2672985d8ba6c9dc369b2cbbb4fb\"}",
+  "locale": "en-US"
+}
+```
+
+
 pagecontent
 parent
 phone
