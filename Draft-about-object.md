@@ -86,6 +86,7 @@ Now, when you know main details about how to make request to add updates-field, 
 
 ## address
 Field for adding an address.
+
 `body` - includes information from all fields: address, street, city, state, postalCode, country.
 
 ```
@@ -102,6 +103,7 @@ Field for adding an address.
 
 ## addOn
 The add-on field is for including additional objects that users might find interesting, providing a way to connect one object with another.
+
 `body` - object permlink of the object that will be added.
 
 ```
@@ -199,7 +201,9 @@ const brandBody = JSON.stringify({
 This field is used to add a tag. The tag requires a Tag category (tagCategory) where it will be added, allowing us to categorize tags. Tags are objects with a hashtag type.
 
 `body` - the permalink of the "hashtag" object.
+
 `id` - tag category ID.
+
 `tagCategory` - tag category name.
 
 ```
@@ -450,7 +454,7 @@ const manufacturerBody = JSON.stringify({
 ## menuItem
 The field to add buttons. List, page, external link (old button), newsfeed, widget can be added as menu item.
 
-`body` - a stringified object containing the following fields, must have either linkToObject or linkToWeb:
+`body` - a stringified object containing the following fields, must have either "linkToObject" or "linkToWeb":
 - "title" - the title of the menu item (required).
 - "style"- the style of the menu item (required).
 - "image" - the image of the menu item.
@@ -483,7 +487,10 @@ const menuItemBody = JSON.stringify({
 ## merchant
 The field to add the merchant name or object.
 
-`body`- stringified object, which contains the following fields: "name" (an optional field) and "authorPermlink" (the object permalink that would be added as the merchant, with the name taken from the object itself). Both fields type: string. 
+`body`- stringified object, which contains the following fields: 
+- "name" - custom name, an optional field;
+- "authorPermlink" - the object permlink that would be added as the merchant, with the name taken from the object itself. 
+Both fields type: string. 
 
 ```
 const merchantBody = JSON.stringify({
