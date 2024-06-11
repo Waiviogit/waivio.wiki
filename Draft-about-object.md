@@ -169,6 +169,7 @@ The field to add the background image for the object.
 
 ## brand
 The field to add the brand name or object for the object.
+
 `body`- stringify object, that has fields: "name" and "authorPermlink". Both field type: string. 
 
 
