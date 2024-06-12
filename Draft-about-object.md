@@ -1,6 +1,6 @@
 - [What is an object?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object)
 - [How does it work?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
-- [Object types](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
+- [Object types and general list of fields](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
 
 
 
@@ -14,9 +14,11 @@ Simplified concept: The object type is a post, and each first-level comment unde
 # Object types
 Object types that you might be interested in include: product, book, business, restaurant, list, and page. 
 
-Each of these types has a list of fields, which is the information that can be added to each object.
+Each of these types has a list of fields, which represents the information that can be added to each object.
 
-**List of fields that the user can add for each object type**
+* Field or update (noun), or field-update, the same thing with the same meaning, can be called interchangeably.
+
+**List of fields that the user can add for each object type:**
 
 |Object type|Fields |
 |---|---|
@@ -31,8 +33,11 @@ Each of these types has a list of fields, which is the information that can be a
 
 
 
-# Add field general payload
+# General payload for adding a field
 Request – /objects-bot/append-object
+
+[Here Simplified Document with Requests Only](https://github.com/Waiviogit/objects-bot/blob/dev/docs/objectFields.md)
+
 
 ### Template:
 ```
@@ -86,8 +91,8 @@ Request – /objects-bot/append-object
 ***
 
 
-# Field detailed information
-Now, when you know main details about how to make request to add updates-field, know you can read about each specif field in details.
+# "field" detailed information
+Now, when you know main details about how to make request to add update-field, know you can read about each specif field in details.
 
 
 ## address
