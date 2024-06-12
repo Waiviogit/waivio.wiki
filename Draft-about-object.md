@@ -1,7 +1,7 @@
 - [What is an object?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object)
 - [How does it work?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
 - [Object types and general list of fields](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
-- [General payload for adding a field](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#general-payload-for-adding-a-field)
+- [General payload for adding an update-field](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#general-payload-for-adding-a-field)
   - [Template](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#template)
   - [Details](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#details)
   - [Example](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#example)
@@ -21,7 +21,6 @@ Object types that you might be interested in include: product, book, business, r
 
 Each of these types has a list of fields, which represents the information that can be added to each object.
 
-* Field or update (noun), or field-update, the same thing with the same meaning, can be called interchangeably.
 
 **List of fields that the user can add for each object type:**
 
@@ -38,8 +37,11 @@ Each of these types has a list of fields, which represents the information that 
 
 
 
-# General payload for adding a field
+# General payload for adding an update-field
 Request – /objects-bot/append-object
+
+* Field or update (noun), or field-update, the same thing with the same meaning, can be called interchangeably.
+
 
 [Here Simplified Document with Requests Only](https://github.com/Waiviogit/objects-bot/blob/dev/docs/objectFields.md)
 
