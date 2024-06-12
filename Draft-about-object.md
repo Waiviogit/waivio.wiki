@@ -1,4 +1,10 @@
-# What is object?
+Content
+- What is an object? []()
+
+
+
+
+# What is an object?
 An **object** on Waivio is a user-created entity such as a restaurant, hashtag, business, product, etc.,  which is given a unique URL (permlink) on the Hive blockchain. It serves as a specific reference point that can be linked to posts and contributes to the structured accumulation of knowledge within the Waivio and Hive ecosystem.
 
 # How it works?
