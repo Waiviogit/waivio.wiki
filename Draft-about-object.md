@@ -1,13 +1,12 @@
-Content
-- What is an object? []()
-
+- [What is an object?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object)
+- [How does it work?](How does it work?)
 
 
 
 # What is an object?
 An **object** on Waivio is a user-created entity such as a restaurant, hashtag, business, product, etc.,  which is given a unique URL (permlink) on the Hive blockchain. It serves as a specific reference point that can be linked to posts and contributes to the structured accumulation of knowledge within the Waivio and Hive ecosystem.
 
-# How it works?
+# How does it work?
 Simplified concept: The object type is a post, and each first-level comment under it is an object. Second-level comments and beyond are its updates. Users add updates through our bots and vote for them; updates with the most votes win.
 
 
