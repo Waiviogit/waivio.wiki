@@ -784,8 +784,85 @@ Statuses:
 ```
 
 
-tagcategory
-title
-walletaddress
-website
-worktime
+## tagCategory
+This field is used to add a tag category for tags (categoryItem).
+
+`body` -  tag category name.
+
+```
+// example
+{
+  "name": "tagCategory",
+  "body": "Test",
+  "locale": "en-US",
+  "id": "bfb5e9e9-ed39-46b8-97ca-23764a3f23d8"
+}
+```
+
+## title
+This field is used to add a title text.
+
+`body` -  the title text.
+
+```
+// example
+{
+  "name": "title",
+  "body": "test",
+  "locale": "en-US"
+}
+```
+
+
+## walletAddress
+This field is used to add wallet address information.
+
+`body` -  stringified object, which contains the following fields: 
+- "title" - custom text. 
+- "symbol" - currency (required). Options:  Bitcoin (BTC), Litecoin (LTC), Ethereum (ETH), Lightning Bitcoin (LBTC), HIVE, HBD, WAIV.
+- "address" - the wallet address value (required).
+All fields type: string.
+```
+const walletAddressBody = JSON.stringify({
+        "title" : string
+        "symbol" : string // required
+        "address" : string // required
+   })
+
+// example
+{
+  "name": "walletAddress",
+  "body": "{\"title\":\"support us\",\"symbol\":\"Bitcoin (BTC)\",\"address\":\"bc11111111\"}",
+  "locale": "en-US"
+}
+```
+
+## website
+This field is used to add a website link.
+
+`body` -  stringified object, which contains the following fields: 
+- "title" - custom link text. 
+- "link" - the URL.
+All fields type: string.
+```
+// example
+{
+  "name": "website",
+  "body": "{\"title\":\"site\",\"link\":\"https://example.com\"}",
+  "locale": "en-US"
+}
+```
+
+## worktime
+This field is used to add a working hours information.
+
+`body` - text about working hours.
+
+```
+// example
+{
+  "name": "workTime",
+  "body": "working hours info",
+  "locale": "en-US"
+}
+```
