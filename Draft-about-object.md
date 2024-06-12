@@ -854,7 +854,7 @@ All fields type: string.
 }
 ```
 
-## worktime
+## workTime
 This field is used to add a working hours information.
 
 `body` - text about working hours.
