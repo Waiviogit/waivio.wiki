@@ -217,7 +217,7 @@ This field is used to add a tag. The tag requires a Tag category (tagCategory) w
 }
 ```
 
-### companyId
+## companyId
 The field to add company ID. 
 
 `body` - stringified object, which contains the following fields: "companyId" (the ID value) and "companyIdType" (the type value). Both fields type: string. 
@@ -728,7 +728,8 @@ The field is for including additional objects that are similar to the object.
 
 ## sortCustom
 The "sortCustom" field has two functions: one specific to the "list" object type and another for other object types.
-### For "list" object type  
+
+**For "list" object type ** 
 This field is used to add sorting for items that were added to a list. Therefore, this field exists only for the "list" object type. Items can be excluded (hidden) from the list.
 
 **(?)**
@@ -745,7 +746,7 @@ This field is used to add sorting for items that were added to a list. Therefore
 }
 ```
 
-### For other object types
+**For other object types**
 The "sortCustom" field is used to sort menu items. For objects that have a menuItems field, this field allows sorting of the menu items in the preferred order. Exclusion of items is not supported; only sorting is permitted.
 
 `body` - stringified object, which contains the following fields: 
