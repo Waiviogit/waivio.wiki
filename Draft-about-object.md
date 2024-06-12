@@ -1,5 +1,6 @@
 - [What is an object?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object)
-- [How does it work?](How does it work?)
+- [How does it work?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
+- [Object types](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
 
 
 
@@ -15,7 +16,7 @@ Object types that you might be interested in include: product, book, business, r
 
 Each of these types has a list of fields, which is the information that can be added to each object.
 
-## List of fields that the user can add for each object type
+**List of fields that the user can add for each object type**
 
 |Object type|Fields |
 |---|---|
