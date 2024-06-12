@@ -1,6 +1,11 @@
 - [What is an object?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object)
 - [How does it work?](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
 - [Object types and general list of fields](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#how-does-it-work)
+- [General payload for adding a field](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#general-payload-for-adding-a-field)
+  - [Template](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#template)
+  - [Details](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#details)
+  - [Example](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#example)
+- ["field" detailed information](https://github.com/Waiviogit/waivio/wiki/Draft-about-object#field-detailed-information)
 
 
 
