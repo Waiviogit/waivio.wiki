@@ -20,15 +20,12 @@ Authorization via social networks is also available (guest-user):
 * Google
 
 ## User types
-**Hive-user** - the user has the right to use all the functionality of the application. A hive user is a user registered through hiveSigner.
+**Hive-user** - the user has the right to use all the functionality of the application. A Hive-user is a user registered through HiveSigner and uses HiveSigner or HiveAuth (Hive Keychain) for authorization.
 
-**Guest-user** - the user does not have access to such functionality:
+**Guest-user** - a user authorized through social networks. The user does not have access to the following functionalities:
 * creating campaigns;
-* creating websites;
 * Voting Power = 0.
-
-Guest-user - a user authorized through social networks.
-The guest username is distinguished by the prefix "waivio_" before the name: @waivio_username.
+* The guest username is distinguished by the prefix "waivio_" before the name: @waivio_username.
 
 ### Additional information
 - If an authorization is not successful, there is an empty feed [#6277](https://github.com/Waiviogit/waivio/issues/6277)
