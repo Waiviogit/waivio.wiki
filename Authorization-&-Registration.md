@@ -1,3 +1,5 @@
+To log in to the Waivio platform or related sites, open the website, click the Sign in button in the header, and choose the appropriate authentication method.
+
 ## User types
 **Hive-user** - the user has the right to use all the functionality of the application. A Hive-user is a user registered through HiveSigner and uses HiveSigner or HiveAuth (Hive Keychain) for authorization.
 
