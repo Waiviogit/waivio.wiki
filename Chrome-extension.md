@@ -120,6 +120,22 @@ It's also possible to download information about businesses and restaurants from
 To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided [here](https://www.waivio.com/object/jiw-google-maps-integration-set-up-an-api-key/page).
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
 
+## Show ID
+There is a button to show the ID for objects on Google Maps and OpenStreetMap. The user can then get the ID from Google Maps and add it to previously added objects. After that, they can upload the desired object to ensure that duplicates are not created and new information is retrieved for the object.
+
+After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will appear with the type and ID value.
+
+![image](https://github.com/user-attachments/assets/cfb34d2c-a924-4926-96f7-2ff93992a3e4)
+![image](https://github.com/user-attachments/assets/c01f6da1-e9c2-43c1-a869-409b800ba5ce)
+
+
+![image](https://github.com/user-attachments/assets/d3e33c37-70d0-4e53-803b-6508069f4800)
+![image](https://github.com/user-attachments/assets/f7189b21-f680-41e2-a688-249b63280a71)
+
+
+
+
+
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -152,17 +168,8 @@ To accomplish this, users need to obtain a Google API key. Instructions on how t
 - [Extension / GMaps] upload businesses to the Hive blockchain directly from Google Maps [#6229](https://github.com/Waiviogit/waivio/issues/6229)
 - [extension / google map] The extension should be compatible with all Google domains hosting Google Maps [#6495](https://github.com/Waiviogit/waivio/issues/6495)
 - [extension / guest] 1. error when importing goods/businesses through a guest account 2. Change the message to "The Waivio authorization token is invalid." to understand what exactly the token is. [#6529](https://github.com/Waiviogit/waivio/issues/6529)
-
-
-
-
-
-
-
-
-
-
-
+- [extension / openstreetmap] add show id button for openstreetmap [#6717](https://github.com/Waiviogit/waivio/issues/6717)
+- [extension / google map] add a 'Show Google ID' button and a modal window to display the ID in extension for Google Maps. [#6704](https://github.com/Waiviogit/waivio/issues/6704)
 
 
 
