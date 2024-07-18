@@ -1597,4 +1597,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [updates / min vote] Reduce min vote power by one order of magnitude (to 0.0001 - usual users, and 0.00001 - whitelist users) [#6644](https://github.com/Waiviogit/waivio/issues/6644)
 
+* Add possibility to request objects within site context [#6721](https://github.com/Waiviogit/waivio/issues/6721)
 
