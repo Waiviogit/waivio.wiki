@@ -24,3 +24,7 @@ Template: {user} added delegation ({language}): {user}
 Example: @wiv01 added delegation (English): new-way
 
 ![image](https://github.com/user-attachments/assets/a306273b-9234-4758-80b9-1a290e9dc69b)
+
+
+## Additional information
+- [object / delegation] add a new update-field: Delegation [#6565](https://github.com/Waiviogit/waivio/issues/6565)
