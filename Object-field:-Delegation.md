@@ -6,9 +6,13 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ## Modal Window
 Elements description:
+
 `LABEL`: "User" field label.
+
 `SEARCH`: search by users.
-`NOTE`: "Assign a user to delegate exclusive administrative rights limited to the site(s) where you hold ownership or administrator status.".
+
+`NOTE`: "Assign a user to delegate exclusive administrative rights limited to the site(s) where you hold ownership or administrator status."
+
 ![image](https://github.com/user-attachments/assets/7abbc719-79f0-41de-9eca-47a743aa35d6)
 
 ## Usage
@@ -16,5 +20,7 @@ The site owner added a user using this field for an object. On the owner's site,
 
 ## Post-update
 Template: {user} added delegation ({language}): {user}
+
 Example: @wiv01 added delegation (English): new-way
+
 ![image](https://github.com/user-attachments/assets/a306273b-9234-4758-80b9-1a290e9dc69b)
