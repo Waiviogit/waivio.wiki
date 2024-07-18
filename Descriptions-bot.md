@@ -147,4 +147,6 @@ The modal window to stop the rewrite.
 - Fix count for updated objects for description bot [#6302](https://github.com/Waiviogit/waivio/issues/6302) -> Displaying real added updated number.
 - When rewriting descriptions using Description Bot, there's a risk of losing the brand name [#6605](https://github.com/Waiviogit/waivio/issues/6605)
 - [descriptions bot / product] do not rewrite the product object name, as the brand can be lost [#6715](https://github.com/Waiviogit/waivio/issues/6715)
+- [descriptions bot / business] do not rewrite the business name, as it may not be suitable [#6708](https://github.com/Waiviogit/waivio/issues/6708)
+
 
