@@ -16,11 +16,11 @@ Elements description:
 
 `Cryptocurrency`: dropdown to choose cryptocurrency: <ul><li>BTC - type Bitcoin (BTC) wallet address;</li><li>LTC - type Litecoin (LTC) wallet address;</li><li>ETH - type Ethereum (ETH) wallet addres;</li><li>LBTC - type Lightning Bitcoin (LBTC) wallet address;</li><li>HIVE - search hive user account;</li><li>HBD - search hive user account;</li><li>WAIV - search hive user account.</li></ul>
 
-`Address` - field to enter a public wallet address. Placeholder: Enter address. It will appear if the user selects a cryptocurrency other than HIVE, HBD, WAIV.
+`Address`: field to enter a public wallet address. Placeholder: Enter address. It will appear if the user selects a cryptocurrency other than HIVE, HBD, WAIV.
 
 OR
 
-`Users` - search by user. It will be displayed if the user chooses HIVE, WAIV, HBD.
+`Users`: search by user. It will be displayed if the user chooses HIVE, WAIV, HBD.
 
 `SEARCH`: search by users.
 
