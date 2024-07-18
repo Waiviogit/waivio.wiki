@@ -1,6 +1,7 @@
 Main modal windows details [Add update object modal window. Main template](https://github.com/Waiviogit/waivio/wiki/Add-update-object-modal-window.-Main-template)
 
 **Wallet address** - this field is used to add a wallet address to an object. 
+
 Field applicable for the following object types: business, person, restaurant, place, company, organization, and app.
 It is placed as the last item in the About block.
 
