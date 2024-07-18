@@ -19,4 +19,4 @@ Edit profile - page for editing information about a user.
 
 ### Additional information
 - [comments / signature] if the user has Signature in their profile, then it must be added to comments and posts. It remains outside the editor window and is simply added to Preview. [#6095](https://github.com/Waiviogit/waivio/issues/6095)
-- [edit profile / wallets] add fields for new wallets in edit profile (Litecoin, Lightning Bitcoin, Hive, HBD)  [#6716](https://github.com/Waiviogit/waivio/issues/6716)
+- [edit profile / wallets] add fields for new wallets in edit profile (Litecoin, Lightning Bitcoin, Hive, HBD)  [6706](https://github.com/Waiviogit/waivio/issues/6706)
