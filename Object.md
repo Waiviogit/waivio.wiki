@@ -1599,3 +1599,6 @@ When opening an object, the tab that opens by default may vary:
 
 * Add possibility to request objects within site context [#6721](https://github.com/Waiviogit/waivio/issues/6721)
 
+* [social.gifts / edit] For admins, the Edit button should also be shown on other types of objects, for example, Page, etc. There may be a different consensus on the site (from Waivio.com) and it’s much easier for admins. #6670
+
+
