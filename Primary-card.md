@@ -21,3 +21,14 @@
 ![image](https://user-images.githubusercontent.com/67378322/222456786-75ce152a-3c54-4499-bb0c-326392325681.png)
 
 ![image](https://user-images.githubusercontent.com/67378322/222456881-7f7078f0-9886-43d8-8174-44513af0b967.png)
+
+## Primary Reward Card on Social Sites
+|Element|Description|
+|-------|----------|
+|`TITLE`|Share photos & earn $ {amount}|
+|`SPONSOR`|sponsor's avatar and name, that link to the user profile, and "(sponsor)" mark.|
+|`EARN`|button "Earn {price} {currency}" to go to the list of secondaries of objects.|
+
+![image](https://github.com/user-attachments/assets/cad39d4a-61d0-4326-a5f0-16bd338bb0f0)
+
+
