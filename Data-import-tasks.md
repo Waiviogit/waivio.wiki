@@ -57,3 +57,5 @@
 - [extension / books] When importing books, not only the selected option is transferred, but also the names of all others [#6174](https://github.com/Waiviogit/waivio/issues/6174)
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681) - it is for all images. A checksum is always created when we upload an image on Waivio, not only during import.
 - Don't load waivio images again, during data import [#6677](https://github.com/Waiviogit/waivio/issues/6677)
+- [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
+
