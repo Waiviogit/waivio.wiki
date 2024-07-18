@@ -31,4 +31,6 @@
 
 ![image](https://github.com/user-attachments/assets/cad39d4a-61d0-4326-a5f0-16bd338bb0f0)
 
+## Additional information
+- [social.gifts / rewards] There are rewards on the object, but they are not on the object page. [#6684](https://github.com/Waiviogit/waivio/issues/6684)
 
