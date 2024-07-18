@@ -37,6 +37,7 @@
 * [social sites / map] See the display of items on the map. Divide the coordinates into 4 parts from the center, and send this in 4 requests. [#6660](https://github.com/Waiviogit/waivio/issues/6660)
 * [social.gifts / muted] the owner of the muted user site and anonymous users do not see it, but the site owner himself continues to see these posts in the news feed. This raises many questions. [#6641](https://github.com/Waiviogit/waivio/issues/6641)
 * [guest / websites] Allow guest users to launch websites and add Websites block [#6445](https://github.com/Waiviogit/waivio/issues/6445)
+* [social.gifts / edit] For admins, the Edit button should also be shown on other types of objects, for example, Page, etc. There may be a different consensus on the site (from Waivio.com) and it’s much easier for admins. #6670
 
 
 
