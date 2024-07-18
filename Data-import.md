@@ -193,6 +193,8 @@ The modal window with to stop the import.
 - Add business type to Data import modal [#6338](https://github.com/Waiviogit/waivio/issues/6338)
 - Fix ChatGPT prompt for business, not use Nestled [#6516](https://github.com/Waiviogit/waivio/issues/6516)
 - [data import / $0.0001] on this screen you need to specify new limits, also correct the link to the data schema [#6656](https://github.com/Waiviogit/waivio/issues/6656)
+- [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
+
 
 
 
