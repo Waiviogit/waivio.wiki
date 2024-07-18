@@ -19,7 +19,8 @@ Elements description:
 `Address` - field to enter a public wallet address. Placeholder: Enter address. It will appear if the user selects a cryptocurrency other than HIVE, HBD, WAIV.
 
 OR
-`Users` - search by user field. It will be displayed if the user chooses HIVE, WAIV, HBD.
+
+`Users` - search by user. It will be displayed if the user chooses HIVE, WAIV, HBD.
 
 `SEARCH`: search by users.
 
