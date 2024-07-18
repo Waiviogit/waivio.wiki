@@ -58,4 +58,6 @@
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681) - it is for all images. A checksum is always created when we upload an image on Waivio, not only during import.
 - Don't load waivio images again, during data import [#6677](https://github.com/Waiviogit/waivio/issues/6677)
 - [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
+- [data import / company ID] added Company ID (googleMaps) to the business, then initiated Upload to Waivio via Extension. A number of fields were added correctly (the import recognized the object), however, the Company ID was duplicated. [#6727](https://github.com/Waiviogit/waivio/issues/6727)
+
 
