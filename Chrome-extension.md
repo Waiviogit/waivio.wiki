@@ -120,6 +120,10 @@ It's also possible to download information about businesses and restaurants from
 To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided [here](https://www.waivio.com/object/jiw-google-maps-integration-set-up-an-api-key/page).
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
 
+There is a warning pop-up, if the selected type in the extension is different from the type of the object they want to upload.
+![image](https://github.com/user-attachments/assets/2bb51639-8dcd-49f4-a5b1-98e3fe03dbe1)
+
+
 ## Show ID
 There is a button to show the ID for objects on Google Maps and OpenStreetMap. The user can then get the ID from Google Maps and add it to previously added objects. After that, they can upload the desired object to ensure that duplicates are not created and new information is retrieved for the object.
 
@@ -170,6 +174,7 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 - [extension / guest] 1. error when importing goods/businesses through a guest account 2. Change the message to "The Waivio authorization token is invalid." to understand what exactly the token is. [#6529](https://github.com/Waiviogit/waivio/issues/6529)
 - [extension / openstreetmap] add show id button for openstreetmap [#6717](https://github.com/Waiviogit/waivio/issues/6717)
 - [extension / google map] add a 'Show Google ID' button and a modal window to display the ID in extension for Google Maps. [#6704](https://github.com/Waiviogit/waivio/issues/6704)
+- [extension / google map] Warn the user if the selected type in the extension is different from the type of the object they want to upload. [#6705](https://github.com/Waiviogit/waivio/issues/6705)
 
 
 
