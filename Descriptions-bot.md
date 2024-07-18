@@ -1,4 +1,4 @@
-**Descriptions Bot** - This bot goes through all nested lists and rewrites the titles and descriptions for all lists, as well as the names and descriptions for all objects linked from these lists.
+**Descriptions Bot** - This bot goes through all nested lists and rewrites the titles and descriptions for all lists, as descriptions for all objects linked from these lists.
 Location: Tools -> Data management -> Descriptions bot.
 
 ## Element description
@@ -146,4 +146,5 @@ The modal window to stop the rewrite.
 - [Bots / Descriptions] Book titles (book type) cannot be changed. Products can be called differently, but book titles are fixed. [#6210](https://github.com/Waiviogit/waivio/issues/6210)
 - Fix count for updated objects for description bot [#6302](https://github.com/Waiviogit/waivio/issues/6302) -> Displaying real added updated number.
 - When rewriting descriptions using Description Bot, there's a risk of losing the brand name [#6605](https://github.com/Waiviogit/waivio/issues/6605)
+- [descriptions bot / product] do not rewrite the product object name, as the brand can be lost [#6715](https://github.com/Waiviogit/waivio/issues/6715)
 
