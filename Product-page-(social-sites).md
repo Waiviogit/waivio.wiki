@@ -73,4 +73,5 @@ The product page has been updated with a new implementation, adopting the classi
 - [*.social.gifts / products] presentation of products on websites [#5142](https://github.com/Waiviogit/waivio/issues/5142)
 - Implement Schema.org for new product page [#5856](https://github.com/Waiviogit/waivio/issues/5856)
 - [product / brand] Move the brand to the top of the social site product page [#6746](https://github.com/Waiviogit/waivio/issues/6746)
+- [product / brand] The brand link must be entered into the search page, even if it has been added as an object for the social site product page. [#6772](https://github.com/Waiviogit/waivio/issues/6772)
 
