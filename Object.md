@@ -52,7 +52,9 @@ Object - it is a special construction, as tag but with different types
 
 # Backend documentaion
 Swagger Object Bot https://waivio.com/objects-bot/docs/#/object/post_objects_bot_append_object
+
 Swagger API https://waivio.com/api/docs/#/wobject
+
 Document with detailed information https://github.com/Waiviogit/objects-bot/blob/dev/docs/DetailsObjectFields.md
 
 # OBJECT TYPES:
