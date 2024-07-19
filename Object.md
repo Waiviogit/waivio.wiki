@@ -1,4 +1,5 @@
 **Content:**
+- [Backend documentaion]()
 - [Object types](https://github.com/Waiviogit/waivio/wiki/Object#object-types)
 - [How to create an object?](https://github.com/Waiviogit/waivio/wiki/Object#how-to-create-an-object)
 - ["Create new object" modal window](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window)
@@ -48,6 +49,11 @@
 -  the post was linked to another object via a comment. The author hides this comment, however, the linking hasn't been lost [#2864](https://github.com/Waiviogit/waivio/issues/2864)
 
 Object - it is a special construction, as tag but with different types 
+
+# Backend documentaion
+Swagger Object Bot https://waivio.com/objects-bot/docs/#/object/post_objects_bot_append_object
+Swagger API https://waivio.com/api/docs/#/wobject
+Document with detailed information https://github.com/Waiviogit/objects-bot/blob/dev/docs/DetailsObjectFields.md
 
 # OBJECT TYPES:
 
@@ -1600,5 +1606,7 @@ When opening an object, the tab that opens by default may vary:
 * Add possibility to request objects within site context [#6721](https://github.com/Waiviogit/waivio/issues/6721)
 
 * [social.gifts / edit] For admins, the Edit button should also be shown on other types of objects, for example, Page, etc. There may be a different consensus on the site (from Waivio.com) and it’s much easier for admins. #6670
+
+* Create documentation for objects [#6720](https://github.com/Waiviogit/waivio/issues/6720)
 
 
