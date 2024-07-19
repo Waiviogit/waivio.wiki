@@ -1,4 +1,4 @@
-**Descriptions Bot** - This bot goes through all nested lists and rewrites the titles and descriptions for all lists, as descriptions for all objects linked from these lists.
+**Descriptions Bot** - This bot goes through all nested lists and rewrites the titles and descriptions for all lists, as descriptions for all objects linked from these lists
 Location: Tools -> Data management -> Descriptions bot.
 
 ## Element description
@@ -104,9 +104,9 @@ The modal window to choose a list to rewrite.
 
 **`TITLE`**: `Descriptions bot`.
 
-**`FIELD_LABEL`**: `Select list:`.
+**`FIELD_LABEL`**: `Select list or map:`.
 
-**`SEARCH`**: The search to find the list. Placeholder - Find object. 
+**`SEARCH`**: The search to find the list or map. Placeholder - Find object. 
 
 **`EMBEDDED_LISTS`**: Checkbox ` Process embedded lists` that signal the bot to include objects from embedded lists as well. Active by default.
 
@@ -114,9 +114,8 @@ The modal window to choose a list to rewrite.
 
 **`SUBMIT`**: "Submit" button to confirm the action and start rewrite.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/4f5e920f-f3fe-42b2-bf54-df80468780c8)
-
-![image](https://github.com/Waiviogit/waivio/assets/67378322/17c28670-2279-48b3-b786-d63ff118def0)
+![image](https://github.com/user-attachments/assets/649be0f6-cea7-4a01-a659-42736678b9a0)
+![image](https://github.com/user-attachments/assets/4d5c71ae-44af-482b-8ed7-09f3ab3bade4)
 
 
 ## Object list modal window
@@ -148,5 +147,6 @@ The modal window to stop the rewrite.
 - When rewriting descriptions using Description Bot, there's a risk of losing the brand name [#6605](https://github.com/Waiviogit/waivio/issues/6605)
 - [descriptions bot / product] do not rewrite the product object name, as the brand can be lost [#6715](https://github.com/Waiviogit/waivio/issues/6715)
 - [descriptions bot / business] do not rewrite the business name, as it may not be suitable [#6708](https://github.com/Waiviogit/waivio/issues/6708)
+- [bots / descriptions] allow the use of map types to select a subset of objects for the bot's Descriptions [#6691](https://github.com/Waiviogit/waivio/issues/6691)
 
 
