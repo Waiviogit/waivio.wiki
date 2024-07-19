@@ -6,7 +6,7 @@ The product page has been updated with a new implementation, adopting the classi
 
 **`NAME`** - The complete name of the product is displayed here.
 
-**`BRAND`** - Directs to a search by this brand.
+**`BRAND`** - Directs to a search by the brand.
 
 **`TITLE`** - This is the title of the product.
 
