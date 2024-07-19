@@ -71,9 +71,15 @@ Elements description:
 ![image](https://github.com/user-attachments/assets/f30f1c80-4def-4928-9b24-8017d14d2860)
 
 
+## Reviews
+Business object post feed includes posts that mention the Hive account specified in the Hive or HBD wallet address field.
+![image](https://github.com/user-attachments/assets/cddd0313-1efe-4470-88a9-ca7df95419d3)
+
+
 ## Additional information
 - [object field / wallet address] add a new field wallet address to business, person, restaurant, place, company, organization, app object types [#6493](https://github.com/Waiviogit/waivio/issues/6493)
 - [wallet address / hive, hbd] add qr-code for hive, hbd wallet address [#6606](https://github.com/Waiviogit/waivio/issues/6606)
 - Fix wallet address qr-code modal window [#6747](https://github.com/Waiviogit/waivio/issues/6747)
+- [business / posts] Business object post feed should include posts that mention the Hive account specified in the Hive or HBD wallet address field. [#6767](https://github.com/Waiviogit/waivio/issues/6767)
 
 
