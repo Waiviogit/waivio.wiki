@@ -102,9 +102,9 @@ The modal window to choose a list to claim.
 
 **`TITLE`**: `Claim administrative authority`.
 
-**`FIELD_LABEL`**: `Select list:`.
+**`FIELD_LABEL`**: `Select list or map:`.
 
-**`SEARCH`**: The search to find the list with objects to be claimed. Placeholder - Find object. 
+**`SEARCH`**: The search to find the list or map with objects to be claimed. Placeholder - Find object. 
 
 **`EMBEDDED_LISTS`**: Checkbox `Include objects from embedded lists` that signal the bot to include objects from embedded lists as well. Active by default.
 
@@ -112,16 +112,16 @@ The modal window to choose a list to claim.
 
 **`SUBMIT`**: "Submit" button to confirm the action and start claim.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/b3a5a756-47aa-4606-adea-a4465e8b5a73)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/9b9683a9-9bf2-48c3-aa63-d76bb9ac1e15)
+![image](https://github.com/user-attachments/assets/69ec4fd0-1141-4dfc-87bf-dfc36c4e0b6e)
+![image](https://github.com/user-attachments/assets/7211b3c8-590f-48f4-9e2f-ebc925d2a9aa)
 
 
-## Object list modal window
-The modal window with an base list that was claimed.
+## Link modal window
+The modal window with a base list or map that was claimed.
 
 **`CROSS`**: The button to close the modal window.
 
-**`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
+**`LINK`**: Consist of the name of the permlink, this is a link to the page of the object.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
@@ -142,3 +142,5 @@ The modal window with to stop the import.
 - [tools / claim bot] assisting users in claiming admin ownership for objects referenced from a list [#5526](https://github.com/Waiviogit/waivio/issues/5526)
 - [data import / claim auth] in the Claim Authority bot history you should show statistics on new claims, not the total number. In this case, the last three claims are for the same list. [#6668](https://github.com/Waiviogit/waivio/issues/6668)
 - [data import / claim bot] you need to claim not only the objects listed in the lists, but also the lists themselves (we have allowed searching for them on websites and this is now in demand) [#6669](https://github.com/Waiviogit/waivio/issues/6669)
+- [bots / claim auth] allow the use of map types to select a subset of objects for the Claim Authority bot [#6689](https://github.com/Waiviogit/waivio/issues/6689)
+
