@@ -33,4 +33,4 @@ For a seamless and uninterrupted user experience, we also recommend checking and
 - [affiliate / search] When you search for Amazon, not all of their affiliate programs show up in the search results. Apparently our list of results is limited in quantity. The number of results from such a search should be significantly increased. [#5990](https://github.com/Waiviogit/waivio/issues/5990)
 - The site's affiliate code must be rejected if the user deletes the site. And then if the user adds the site again (exactly the same) and the code is the one that already existed, then you need to send approve. To make this code work again. [#5919](https://github.com/Waiviogit/waivio/issues/5919)
 - Vote should be 1% for affiliate code update if it was added via Affiliate codes pages (user and sites) [#5988](https://github.com/Waiviogit/waivio/issues/5988)
-
+- [social.gifts / profile] if the user has a store, but has not specified personal affiliate codes, then on social.gifts sites the affiliate codes of the site should be inserted there [#6740](https://github.com/Waiviogit/waivio/issues/6740)
