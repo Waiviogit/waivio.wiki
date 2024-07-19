@@ -37,7 +37,7 @@ First display those added by the user, and then our collection related (by paren
 ![image](https://user-images.githubusercontent.com/67378322/235602896-578a965f-08b2-4837-8378-66a4c69c634a.png)
 
 # Add-on
-
+Add-ons block at the top in the right column.
 ![image](https://user-images.githubusercontent.com/67378322/216319990-913fc276-148d-47f1-9713-6ffa2dc6b8a2.png)
 
 ### View mode
@@ -57,3 +57,4 @@ First display those added by the user, and then our collection related (by paren
 - For these new lists (group id, departments, related, similar, add-on, show all on options), you need to add the display of rewards cards (both primary and secondary) if they are (as in lists, for example) [#5243](https://github.com/Waiviogit/waivio/issues/5243)
 - Add additional objects for Similar and Related lists, via departments [#5272](https://github.com/Waiviogit/waivio/issues/5272): objects are added based on departments of the object: Related - medium-sized departments; Similar - small.
 - Remove expertise from right sidebar, for all blocks (with objects) and expand name with that place [#5312](https://github.com/Waiviogit/waivio/issues/5312)
+- [product / add-on] Move the Add-ons block to the top in the right column, it requires maximum visibility [#6724](https://github.com/Waiviogit/waivio/issues/6724)
