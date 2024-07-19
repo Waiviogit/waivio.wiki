@@ -118,12 +118,12 @@ The modal window to choose a list to rewrite.
 ![image](https://github.com/user-attachments/assets/4d5c71ae-44af-482b-8ed7-09f3ab3bade4)
 
 
-## Object list modal window
-The modal window with a base list.
+## Link modal window
+The modal window with a base link to object list or map.
 
 **`CROSS`**: The button to close the modal window.
 
-**`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
+**`LINK`**: Consist of the name of the permlink, this is a link to the page of the object.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
