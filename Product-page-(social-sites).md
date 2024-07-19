@@ -6,6 +6,8 @@ The product page has been updated with a new implementation, adopting the classi
 
 **`NAME`** - The complete name of the product is displayed here.
 
+**`BRAND`** - Directs to a search by this brand.
+
 **`TITLE`** - This is the title of the product.
 
 **`RATINGS`** - A visual representation of the product's quality, shown through a star system and accompanied by a label indicating the aspect of the product being rated (e.g., Quality, Value).
@@ -25,7 +27,6 @@ The product page has been updated with a new implementation, adopting the classi
 **`MENU_ITEM`** - The menu items are presented as expandable buttons resembling a menu. The first item is expanded by default. If the item type does not support expansion within the page (not a page, list, newsfeed, or widget), the plus button will not be displayed.
 
 **`DETAILS`** - The essence of this product is captured in its detailed specifications, which provide a comprehensive overview for the discerning customer.
-- `BRAND` - Directs to the brand's page or conducts a search by this brand when a specific brand page does not exist.
 - `MANUFACTURER` - Leads to the manufacturer's page or initiates a search by this manufacturer if a dedicated page does not exist.
 - `MERCHANT` - Connects to the merchant's page or searches by this merchant in the absence of a merchant page.
 - `PARENT` - Link to the parent object's page.
@@ -71,3 +72,5 @@ The product page has been updated with a new implementation, adopting the classi
 - [Main task description](https://github.com/Waiviogit/waivio/issues/5127)
 - [*.social.gifts / products] presentation of products on websites [#5142](https://github.com/Waiviogit/waivio/issues/5142)
 - Implement Schema.org for new product page [#5856](https://github.com/Waiviogit/waivio/issues/5856)
+- [product / brand] Move the brand to the top of the social site product page [#6746](https://github.com/Waiviogit/waivio/issues/6746)
+
