@@ -29,7 +29,9 @@ Delegation
 ```
 
 ## Link field
-- **URL**: a field to enter a URL. It can be added only once and cannot be rejected or approved.
+- **URL**: a field to enter a URL. It can be added only once and cannot be rejected or approved. The URL for the object link has two states:
+  - Full Match - the URL must be an exact match. The post must include the complete, exact URL.
+  - Initial - using an asterisk (*), any continuation of the URL after the asterisk is acceptable. Any post that begins with the specified URL will be relevant.
 Text:
 Link
 Enter the URL
@@ -51,4 +53,6 @@ Reviews will include all posts where the URL was added. The link object won't be
 ### Additional information
 - [object / link] We plan to use direct links to external sites in mentions campaigns. To do this, it makes sense to create a new type of object - link, which, in addition to the URL itself, will contain all the other information (name, avatar, descriptions, votes, tags, etc.). This object will collect reviews of this object and simply posts with links to the site. This object is also needed to display rewards campaigns. [#6735](https://github.com/Waiviogit/waivio/issues/6735)
 - [link / posts] The link object posts feed should include posts that contain the URL. [#6765](https://github.com/Waiviogit/waivio/issues/6765)
+- [link / url] The URL for the object link should have two states: full match and initial (using *, which means that after the asterisk there can be any continuation of the URL) [#6766](https://github.com/Waiviogit/waivio/issues/6766) [6771](https://github.com/Waiviogit/waivio/issues/6771)
+
 
