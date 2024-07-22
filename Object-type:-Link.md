@@ -47,3 +47,4 @@ In View mode, there is a link with an icon.
 
 
 ### Additional information
+- [object / link] We plan to use direct links to external sites in mentions campaigns. To do this, it makes sense to create a new type of object - link, which, in addition to the URL itself, will contain all the other information (name, avatar, descriptions, votes, tags, etc.). This object will collect reviews of this object and simply posts with links to the site. This object is also needed to display rewards campaigns. [#6735](https://github.com/Waiviogit/waivio/issues/6735)
