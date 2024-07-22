@@ -45,6 +45,10 @@ In View mode, there is a link with an icon.
 ## Edit mode
 ![image](https://github.com/user-attachments/assets/a0e50d2f-ff65-4e68-9d7c-e006c92d56b4)
 
+## Review
+Reviews will include all posts where the URL was added. The link object won't be added as "an attachment" to the post. Instead, there is a filter on the Reviews tab that helps display all posts containing the required URL.
 
 ### Additional information
 - [object / link] We plan to use direct links to external sites in mentions campaigns. To do this, it makes sense to create a new type of object - link, which, in addition to the URL itself, will contain all the other information (name, avatar, descriptions, votes, tags, etc.). This object will collect reviews of this object and simply posts with links to the site. This object is also needed to display rewards campaigns. [#6735](https://github.com/Waiviogit/waivio/issues/6735)
+- [link / posts] The link object posts feed should include posts that contain the URL. [#6765](https://github.com/Waiviogit/waivio/issues/6765)
+
