@@ -10,7 +10,7 @@ Sorting:
 
 * Over 15 days - the sponsor gets stuck in front of the recipient for more than 15 days
 * Over 30 days - the sponsor's congestion in front of the recipient is more than 30 days
-* Over 20 HIVE - the sponsor's mortgage in front of the recipient is more than 20 WAIV
+* Over 20 WAIV - the sponsor's mortgage in front of the recipient is more than 20 WAIV
 
 ![image](https://user-images.githubusercontent.com/67378322/223230948-5700ffe0-0160-4b92-b89e-7f273dea853e.png)
 
