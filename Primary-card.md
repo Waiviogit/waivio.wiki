@@ -1,4 +1,4 @@
-**Primary card** - it is the card for an object which has a campaign. And for this campaign, this object is the primary object.
+**Primary card** - This card represents an object that serves as the main focus of a campaign. Examples of primary objects include a restaurant, brand, or business. The primary card has a broader and more comprehensive scope.
 |Element|Description|
 |-------|----------|
 |`AVATAR`| object avatar, after clicking - the object page is opened. |
