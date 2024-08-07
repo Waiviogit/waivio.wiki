@@ -1,4 +1,4 @@
-**Secondary card** - it is the card for an object which has a campaign. And for this campaign, this object is the secondary object.
+**Secondary card** - This card represents a specific object within the context of a campaign, where the object is secondary to the primary focus. Examples include a dish from a restaurant or a product from a brand. The secondary card is more detailed and specific.
 
 |Element|Description|
 |-------|----------|
