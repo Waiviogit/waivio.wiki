@@ -2,28 +2,27 @@
 
 |Element|Description|
 |-------|----------|
-|`TITLE`| title "Reward for reviews"|
-|`EARN`| information about the rewards for the review. How much will the performer of the campaign receive for the review. The price is in dollars.
-|`USER AVATAR`| user avatar who is the sponsor of the campaign, after clicking - the object page is opened. |
-|`USERNAME`| username who is the sponsor of the campaign, after clicking - the sponsor page is opened. |
-|`WAIVIO USERNAME`| username on waivio, after clicking - the object page is opened.|
-|`AVATAR`| object avatar. If the object's secondary does not have an avatar, then the parent's avatar is pulled by default. After clicking - the object page is opened. |
-|`PRIMARY NAME`| parent's name. If present, it displays above the object name, in gray letters. After clicking - the object page is opened |
-|`NAME`| object name, after clicking - the object page is opened. |
-|`RATING`| object rating. There is an opportunity to vote on stars. |
-|`OBJECT TYPE`| object type. Not clickable.|
-|`PRICE`| object price. Not clickable.|
-|`TAGS`| object tags. Display the 2 with the highest weight. Not clickable. |
-|`ADDRESS`| object address. Not clickable. |
-|`TITLE OR DESCRIPTION`| if the object has a title, then it is displayed, if there is no title, but there is a description, the description is displayed. If there is no title and description, nothing is displayed. Not clickable. |
-|`RESERVE`| button for booking a campaign, after clicking a modal booking window opens.
-|`DAYS`| "for {number} days" - the inscription displays the number of days that this campaign will be available for reservation. Not clickable.
-|`DETAILS`| link, after clicking on which a modal window for booking opens. |
-|`HEART`| button to add to shop. If primary object is book or product type.|
+| `Title` | Title "Share {amount} photos of the {type} and earn crypto". |
+| `You Earn` | Information about the rewards for the review. How much the performer of the campaign will receive for the review. The price is in user currency (USD, CAD etc.). |
+| `User Avatar` | User avatar of the campaign sponsor. After clicking, the object page is opened. |
+| `Username` | Username of the campaign sponsor. After clicking, the sponsor page is opened. |
+| `Avatar` | Object avatar. If the object's secondary does not have an avatar, the parent's avatar is used by default. After clicking, the object page is opened. |
+| `Rarent Name` | Parent's name. If present, it displays above the object name in gray letters. After clicking, the object page is opened. |
+| `Name` | Object name. After clicking, the object page is opened. |
+| `Rating` | Object rating. There is an opportunity to vote with stars. |
+| `Object Type` | Object type. Not clickable. |
+| `Price` | Object price. Not clickable. |
+| `Tags` | Object tags. Displays the 2 with the highest weight. Not clickable. |
+| `Address` | Object address. Not clickable. |
+| `Title or Description` | If the object has a title, it is displayed. If there is no title but there is a description, the description is displayed. If there is no title and no description, nothing is displayed. Not clickable. |
+| `Submit photos button` | Button "Submit photos" for booking a campaign. After clicking, a modal reservation window opens where the user can read all campaign requirements. Clicking on "Submit Photos" allows the user to directly write and complete the review and publish the post.|
+| `Days` | "For {number} days" - displays the number of days the campaign will be available for keeping a reservation. Not clickable. Available after reward reservation. |
+| `Details` | Link that, after clicking, opens a modal reservation window. After clicking, a modal reservation window opens where the user can read all campaign requirements. Clicking on "Submit Photos" allows the user to directly write and complete the review and publish the post. |
+| `Heart` | Button to add the object to user shop. |
 
+---
 
-
-> Everything that is displayed on the card, regulated, edited, added to the object page.
+> Everything that is displayed on the card can be regulated, edited, and added to the object page.
 
 ![image](https://user-images.githubusercontent.com/67378322/222457522-2b8c5ef4-9a8c-4691-b862-8cfe880a8014.png)
 
