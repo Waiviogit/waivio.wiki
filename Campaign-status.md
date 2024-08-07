@@ -1,4 +1,4 @@
-Campaign statuses change depending on the actions of the sponsor and executors, as well as on the data of the campaign itself. The campaign status is displayed in the “Manage” tab, in the “Active and pending campaigns” table, in the “Status” column.
+Campaign statuses change depending on the actions of the sponsor and executors, as well as on the campaign's data. The campaign status is displayed in the "Manage" tab, in the "Active and pending campaigns" table, within the "Status" column, and on the secondary card type.
 
 |Status|Description|Comments|
 |--|--|--|
