@@ -1,7 +1,7 @@
 # Reservation modal window
 The modal window for reservation opens after clicking:
 - firstly, on the "Earn button" on the primary card, and after that "Submit photos" button on the secondary card;
-- on the "Submit photos" button on the secondary card;
+- on the "Submit photos" or "Mention Now!" buttons on the secondary card;
 - on the "Details" link on the secondary card.
 
 ![image](https://user-images.githubusercontent.com/67378322/224985999-30b21958-5918-403b-8836-f4af6483d426.png)
