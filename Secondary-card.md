@@ -2,7 +2,7 @@
 
 |Element|Description|
 |-------|----------|
-| `Title` | Title "Share {amount} photos of the {type} and earn crypto". |
+| `Title` | Title for review campaign type: "Share {amount} photos of the {type} and earn crypto". Title for mention campaign type: "Mention {object} and earn crypto".|
 | `You Earn` | Information about the rewards for the review. How much the performer of the campaign will receive for the review. The price is in user currency (USD, CAD etc.). |
 | `User Avatar` | User avatar of the campaign sponsor. After clicking, the object page is opened. |
 | `Username` | Username of the campaign sponsor. After clicking, the sponsor page is opened. |
@@ -14,8 +14,8 @@
 | `Price` | Object price. Not clickable. |
 | `Tags` | Object tags. Displays the 2 with the highest weight. Not clickable. |
 | `Address` | Object address. Not clickable. |
-| `Title or Description` | If the object has a title, it is displayed. If there is no title but there is a description, the description is displayed. If there is no title and no description, nothing is displayed. Not clickable. |
-| `Submit photos button` | Button "Submit photos" for booking a campaign. After clicking, a modal reservation window opens where the user can read all campaign requirements. Clicking on "Submit Photos" allows the user to directly write and complete the review and publish the post.|
+| `Title or Description` | If the object has a title, it is displayed. If there is no title, but there is a description, the description is displayed. If there is no title and no description, nothing is displayed. Not clickable. |
+| `Submit` | Button "Submit photos" for booking a campaign, for review campaign type. After clicking, a modal reservation window opens where the user can read all campaign requirements. Clicking on "Submit Photos" allows the user to directly write and complete the review and publish the post. <br> Button "Mention Now!" for mentions campaign type.|
 | `Days` | "For {number} days" - displays the number of days the campaign will be available for keeping a reservation. Not clickable. Available after reward reservation. |
 | `Details` | Link that, after clicking, opens a modal reservation window. After clicking, a modal reservation window opens where the user can read all campaign requirements. Clicking on "Submit Photos" allows the user to directly write and complete the review and publish the post. |
 | `Heart` | Button to add the object to user shop. |
