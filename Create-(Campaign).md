@@ -8,7 +8,7 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 | Element|  Description |
 |------ | ------ |
 |`NAME` | - the name of the new campaign being created by the sponsor. <br>Campaign names are used only for internal reports (Manage tab) the field cannot be empty. <br>Also used for the type of notification when the user sends a comment in the object's secondary card. <br>"Campaign name" inscription above the field. <br>"Campaign names are used only for internal reports" - inscription under the field. <br>Required field| 
-|`TYPE`| - drop-down, at the moment one type is available - reviews campaign parameters depend on the type of campaign. <br>"Campaign type" inscription above the field. By default, the field is empty. <br>"The campaign parameters are specific to the type of campaign" - inscription under the field. <br>Required field|
+|`TYPE`| - drop-down, with two options for campaign type: 1. reviews - A campaign with a reservation, where the user must manually find and complete the campaign. 2. mentions - A campaign type where eligibility is automatically checked after post creation, with no reservation needed. <br>"Campaign type" inscription above the field. By default, the field is empty. <br>"The campaign parameters are specific to the type of campaign" - inscription under the field. <br>Required field|
 |`REACH`| - drop-down with list of reach options for campaign. <br>"Campaign reach" inscription above the field. By default, the field with placeholder "Select campaign reach". <br>"If the campaign has a local reach, make sure that the primary object has both longitude and latitude specified." - inscription under the field. <br>Required field. <br>Options: <br>- Global - campaign does not depend on location; <br>- Local - campaign varies by location.|
 |`DISPLAY_CURRENCY`| - drop-down with list of currency <br>"Display currency:" inscription above the field. By default - USD or currency what user chose in settings. [List of currencies](https://github.com/Waiviogit/waivio/wiki/Currencies). <br>"Disclaimer: Exchange rates are provided by third parties and may not be accurate." - inscription under the field. <br>Required field|
 |`PAYMENT_CURRENCY`| - dropdown to select the currency for payments, at the moment one type is available - WAIV. <br>"All payment obligations will be calculated in that currency based on the exchange rates at the time of the transactions." - inscription under the field. <br>Required field|
@@ -28,11 +28,7 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 |`SLIDER`| - slider "I agree to pay the specified commission to Waivio and partners". <ul><li>not less than 5% (available for editing)</li><li>commissions and rewards to users must be paid in full within 14 days</li><li>from the date of payment obligations</li><li>the created campaign can be activated on the Campaigns /</li><li>Management tab.</li></ul> |
 |`STAR`| - required fields are marked with a star|
 
-![image](https://user-images.githubusercontent.com/67378322/223369990-3f1ce92f-65db-4fd4-ae26-1d37fe28da9a.png)
-![image](https://user-images.githubusercontent.com/67378322/223370084-4e5d4359-3fae-4ba5-b338-75f9d7a1b716.png)
-![image](https://user-images.githubusercontent.com/67378322/223370159-50297a4f-aef7-40c7-8b9e-a43eebe2ef95.png)
-![image](https://user-images.githubusercontent.com/67378322/223370220-75bf0217-58bf-48b0-a136-5e61b5637db9.png)
-![image](https://user-images.githubusercontent.com/67378322/223370296-08a6ca14-4da5-473a-ad8f-fc6233449de2.png)
+![image](https://github.com/user-attachments/assets/d964e37d-9014-428e-9078-bdc322edce7c)
 
 
 
