@@ -27,7 +27,7 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 |`Agreement checkbox`| - mandatory checkbox for agreeing to the terms and conditions for creating a campaign. <br>I agree to the Terms of Service for the service and acknowledge that this campaign does not violate any laws of British Columbia, Canada. With link "https://waiviodev.com/object/xrj-terms-and-conditions/page" on "Terms and Conditions"|
 |`Campaign expiry date`| -  Selection of the campaign end date. The date must be set using the calendar (mandatory).|
 |`Commissions field`| - A field labeled "I agree to pay the specified commission to Waivio and partners" where the user can enter the commission percentage from the reward. <ul><li>The commission must be no less than 5% (this value is editable).</li><li>Text under field: Commissions and rewards to users must be paid in full within 14 days from the date of payment obligations</li></ul> |
-|`STAR`| - Required fields are marked with a star.|
+|`Star`| - Required fields are marked with a star.|
 |`Create button`| A button to create the campaign. If the campaign is filled with valid data, it will be created, and the user will be redirected to the Manage tab, where they can activate it. Text: Once created, the campaign can be activated in the Campaigns/Manage tab.|
 
 
