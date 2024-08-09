@@ -25,9 +25,11 @@ CREATE CAMPAIGN is the starting point for using the Rewards feature as a sponsor
 |`Legal note`| - "Legal notice to users (optional)" - text field for entering additional review conditions."This note may be used to draw users attention to the specific terms and conditions of the agreement." - inscription under the field. Optional|
 |`WAIV eligibility checkbox`| - Optional checkbox for ensuring that only posts meeting the criteria for a WAIV token reward are included in the campaign.<br>Text: Only posts eligible to receive a WAIV token reward will be considered qualified for participation in the campaign.|
 |`Agreement checkbox`| - mandatory checkbox for agreeing to the terms and conditions for creating a campaign. <br>I agree to the Terms of Service for the service and acknowledge that this campaign does not violate any laws of British Columbia, Canada. With link "https://waiviodev.com/object/xrj-terms-and-conditions/page" on "Terms and Conditions"|
-|`Campaign expiry date`| - selection of the end date of the campaign. Mandatory setting of the date using the calendar|
-|`Commissions field`| - field "I agree to pay the specified commission to Waivio and partners" to enter commision percent amout from reward <ul><li>not less than 5% (available for editing)</li><li>commissions and rewards to users must be paid in full within 14 days</li><li>from the date of payment obligations</li><li>the created campaign can be activated on the Campaigns /</li><li>Management tab.</li></ul> |
-|`STAR`| - required fields are marked with a star|
+|`Campaign expiry date`| -  Selection of the campaign end date. The date must be set using the calendar (mandatory).|
+|`Commissions field`| - A field labeled "I agree to pay the specified commission to Waivio and partners" where the user can enter the commission percentage from the reward. <ul><li>The commission must be no less than 5% (this value is editable).</li><li>Text under field: Commissions and rewards to users must be paid in full within 14 days from the date of payment obligations</li></ul> |
+|`STAR`| - Required fields are marked with a star.|
+|`Create button`| A button to create the campaign. If the campaign is filled with valid data, it will be created, and the user will be redirected to the Manage tab, where they can activate it. Text: Once created, the campaign can be activated in the Campaigns/Manage tab.|
+
 
 ![image](https://github.com/user-attachments/assets/d964e37d-9014-428e-9078-bdc322edce7c)
 
