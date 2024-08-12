@@ -8,6 +8,8 @@ The page "Manage" displays information about campaigns and user balance.
 |`Reserved`| the payment amount for the reserved review is displayed|
 |`Remaining`| the balance of the balance is displayed (Balance - Payables - Reserved = Remaining)|
 |`Note`| "* All campaigns will be suspended if accounts payable exceed 30 days"|
+![image](https://github.com/user-attachments/assets/32ad0948-d84b-4612-8508-b93ad61a4485)
+
 
 |`Campaign`|table with active and pending campaigns|
 |-----|-----|
@@ -25,6 +27,8 @@ When campaigns are suspended, all active campaigns transition to the suspended s
 
 |`Create new campaign button`| button "Create new campaign" go to the page for creating a new campaign|
 |------|--------|
+![image](https://github.com/user-attachments/assets/817dde3b-fd14-434d-a05e-98ad36e1a622)
+
 
 |`History`| all user campaigns|
 |-----|-----|
@@ -38,6 +42,8 @@ When campaigns are suspended, all active campaigns transition to the suspended s
 |`Currency`| campaign currency|
 |`Reviews`| number of completed reviews|
 |`Paid`| paid (WAIV) payment for reviews|
+![image](https://github.com/user-attachments/assets/16fb3611-07cb-4653-83d5-f04c0f2ad597)
+
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/77ee9167-8194-4705-bc0e-05fc0592482f)
 
