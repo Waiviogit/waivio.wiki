@@ -1,6 +1,6 @@
 Main task [#2197](https://github.com/Waiviogit/waivio/issues/2197)
 
-> Authors match bot monitors the publication of new posts by the specified authors and, after 5 minutes, votes for them if the Voting Power at that moment is not less than the specified one (upvote mana). This parameter is different for each author.
+**Authors match bot** monitors the publication of new posts by the specified authors and, after 5 minutes, votes for them if the Voting Power at that moment is not less than the specified one (upvote mana). This parameter is different for each author.
 
 
 The strength of the voice can range from + 0.1% to + 100% (max upvote).
@@ -16,83 +16,83 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 ## Page
 |Element|Description|
 |---|--|
-|`TITLE`|Authors match bot|
-|`SWITCH`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
-|`DESCRIPTION`|The Authors match bot automatically upvotes posts published by the specified authors. It does not upvote comments or re-blogs. <br><br> For each author, please specify the upvoting power in the range from +1% to +100% (maximum upvote). Actual value of the upvote depends on the current upvoting mana on the account at the time of the action.<br><br> Important: The Authors match bot only publishes upvotes with estimated combined value of 0.01 HBD or more.<br><br> Votes will be processed as long as the mana (voting power) on the account remains above the threshold as specified for each author.|
-|`AUTH_BLOCK`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br> The authorization is completed via HiveSigner and can be revoked at any time.** <br> <br> **Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
-|`LINK`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
-|`ADD`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
+|`Title`|Authors match bot|
+|`Switch`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
+|`Description`|The Authors match bot automatically upvotes posts published by the specified authors. It does not upvote comments or re-blogs. <br><br> For each author, please specify the upvoting power in the range from +1% to +100% (maximum upvote). Actual value of the upvote depends on the current upvoting mana on the account at the time of the action.<br><br> Important: The Authors match bot only publishes upvotes with estimated combined value of 0.01 HBD or more.<br><br> Votes will be processed as long as the mana (voting power) on the account remains above the threshold as specified for each author.|
+|`Auth Block`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br> The authorization is completed via HiveSigner and can be revoked at any time.** <br> <br> **Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
+|`Link`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
+|`Add`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
 
 * "Authorize now" changes to "Remove authorization" in `AUTH_BLOCK`, if bot is active.
 
 ### Table
 |Column|Description|
 |----|------|
-|`CHECKBOX`|"Active" checkbox for activating and deactivating authors for which the bot will like|
-|`AUTHOR`|"Author" the name of the author who will receive likes|
-|`UPVOTE`|"Upvote" the strength of bot's like|
-|`MANA`|"Min VP" minimum mana value the bot will like and according to what currency|
-|`ACTION`|"Action" column include "Edit" link for opening a modal window for editing a rule|
-|`DATE`|"Expiry date:" the date until which the likes will be put. If no date has been selected, "termless" is displayed|
-|`NOTES`|"Notes" comments|
+|`Checkbox`|"Active" checkbox for activating and deactivating authors for which the bot will like|
+|`Author`|"Author" the name of the author who will receive likes|
+|`Upvote`|"Upvote" the strength of bot's like|
+|`Mana`|"Min VP" minimum mana value the bot will like and according to what currency|
+|`Action`|"Action" column include "Edit" link for opening a modal window for editing a rule|
+|`Date`|"Expiry date:" the date until which the likes will be put. If no date has been selected, "termless" is displayed|
+|`Notes`|"Notes" comments|
 
 
 ## Add new author (modal window)
 |Element|Description|
 |---|--|
-|`TITLE`|Add new author|
-|`CLOSE`|button to close the modal window|
-|`AUTHOR`| "Author" user search field. Placeholder - "Find author". Starred as a required field|
-|`VALUE_TEXT`|Specify the value for the vote:|
-|`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
-|`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
-|`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
-|`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
-|`DATE`|"Expiry date:" the date until which the likes will be put|
-|`NOTES`|textarea for comments, maxlength="255"|
-|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
-|`CONFIRM`|"Add author" button to confirm the action|
+|`Title`|Add new author|
+|`Close`|button to close the modal window|
+|`Author`| "Author" user search field. Placeholder - "Find author". Starred as a required field|
+|`Value Text`|Specify the value for the vote:|
+|`Value Slider`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
+|`Mana Text`|Min. Voting Power (mana):|
+|`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
+|`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
+|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`Date`|"Expiry date:" the date until which the likes will be put|
+|`Notes`|textarea for comments, maxlength="255"|
+|`Cancel`|"Cancel" button to cancel the action and close the modal window|
+|`Confirm`|"Add author" button to confirm the action|
 
 
 ## Edit (modal window)
 |Element|Description|
 |---|--|
-|`TITLE`|Edit match bot rules for author {@username}|
-|`CLOSE`|button to close the modal window|
-|`VALUE_TEXT`|Specify the value for the vote:|
-|`VALUE_SLIDER`|slider for choosing the strength of the bot's like voice. Default 100%|
-|`VALUE_NOTE`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
-|`MANA_TEXT`|Min. Voting Power (mana):|
-|`MANA_DROPDOWN`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
-|`MANA_SLIDER`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`MANA_NOTE`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
-|`DATE`|"Expiry date:" the date until which the likes will be put|
-|`NOTES`|textarea for comments, maxlength="255"|
-|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
-|`SAVE`|"Save changes" button to confirm the action, after clicking, a modal window opens to confirm the action "Confirm changes" |
-|`DELETE_TEXT`|To remove the match bot rule, click the delete button:|
-|`DELETE_BUTTON`| "Delete rule" delete button, after clicking, a modal window opens to confirm the action "Delete confirmation" |
+|`Title`|Edit match bot rules for author {@username}|
+|`Close`|button to close the modal window|
+|`Value Text`|Specify the value for the vote:|
+|`Value Slider`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
+|`Mana Text`|Min. Voting Power (mana):|
+|`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
+|`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
+|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`Date`|"Expiry date:" the date until which the likes will be put|
+|`Notes`|textarea for comments, maxlength="255"|
+|`Cancel`|"Cancel" button to cancel the action and close the modal window|
+|`Save`|"Save changes" button to confirm the action, after clicking, a modal window opens to confirm the action "Confirm changes" |
+|`Delete text`|To remove the match bot rule, click the delete button:|
+|`Delete button`| "Delete rule" delete button, after clicking, a modal window opens to confirm the action "Delete confirmation" |
 
 
 
 ## Delete confirmation (modal window)
 |Element|Description|
 |---|--|
-|`TITLE`|Delete confirmation|
-|`CLOSE`|button to close the modal window|
-|`TEXT`|Do you want to delete author match bot rule for @{username}?|
-|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
-|`DELETE`|"Delete" button to confirm the delete action|
+|`Title`|Delete confirmation|
+|`Close`|button to close the modal window|
+|`Text`|Do you want to delete author match bot rule for @{username}?|
+|`Cancel`|"Cancel" button to cancel the action and close the modal window|
+|`Delete`|"Delete" button to confirm the delete action|
 
 ## Confirm changes (modal window)
 |Element|Description|
 |---|--|
-|`TITLE`|Confirm changes|
-|`CLOSE`|button to close the modal window|
-|`TEXT`|Do you want to save the changes for @{username}?|
-|`CANCEL`|"Cancel" button to cancel the action and close the modal window|
+|`Title`|Confirm changes|
+|`Close`|button to close the modal window|
+|`Text`|Do you want to save the changes for @{username}?|
+|`Cancel`|"Cancel" button to cancel the action and close the modal window|
 |`OK`|"OK" button to confirm the save action|
 
 
