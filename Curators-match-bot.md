@@ -10,6 +10,12 @@ If the estimated value of the vote is less than 0.01 HBD, then such a vote will 
 
 Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot
 
+## How it works (simplified version)
+1. User adds an curator
+2. The curator puts likes and dislikes.
+3. User's like and dislikes have appeared on the post automatically.
+
+
 ## Page
 |Element|Description|
 |---|--|
