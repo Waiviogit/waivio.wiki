@@ -28,10 +28,10 @@ At the moment, the check is carried out as follows:
 
 ||Page elements|
 |---|---|
-|`TITLE`|"Fraud detection assistant"|
-|`DESCRIPTION`| "**Disclaimer**: It is an experimental service with a limited scope and is provided "as is" with no guarantee of applicability for the detection of probable fraud attempts. All submissions must always be manually verified and confirmed by the campaign sponsor."|
-|`SORT`|Sort by <ul><li>Reservation</li><li>Action (date)</li></ul>|
-|`CARD`| [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card) with status "Completed" are displayed|
-|`CODES`|codes with the reason for suspicion of fraud are displayed, under the comment field|
+|`Title`|"Fraud detection assistant"|
+|`Description`| "**Disclaimer**: It is an experimental service with a limited scope and is provided "as is" with no guarantee of applicability for the detection of probable fraud attempts. All submissions must always be manually verified and confirmed by the campaign sponsor."|
+|`Sorting`|Sort by <ul><li>Reservation</li><li>Action (date)</li></ul>|
+|`Cards`| [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card) with status "Completed" are displayed.|
+|`Codes`|codes with the reason for suspicion of fraud are displayed, under the comment field.|
 
 ![image](https://user-images.githubusercontent.com/67378322/224935974-59400359-a848-4086-8ca8-b70b0539b69e.png)
