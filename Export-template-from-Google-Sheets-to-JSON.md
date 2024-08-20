@@ -1,4 +1,4 @@
-**This information explains how to create a JSON file to export a Product object type from Google Sheets for importing into Waivio.**
+This information explains how to create a JSON file to export a **Product object type** from Google Sheets for importing into Waivio.
 
 - [Set up script to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
 
