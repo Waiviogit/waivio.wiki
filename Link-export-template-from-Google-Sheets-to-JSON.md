@@ -1,21 +1,21 @@
-**This information explains how to create a JSON file to export a Link object type from Google Sheets for importing into Waivio.**
+This information explains how to create a JSON file to export a **Link object type** from Google Sheets for importing into Waivio.
 
-- [Set up script to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
+- [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
 
-- [Add fields template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#add-template-to-google-sheets)
+- [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#add-template-to-google-sheets)
 
-- [Give permissions to execute the script](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#permission)
+- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#permission)
 
-- [About Exported JSON modal window](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#exported-json)
+- [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#exported-json)
 
-- [About table fields](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#table-fields)
+- [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#table-fields)
 
 - [Recommendation](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#recommendation)
 
 - [Links](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#links) 
 
-# Set up
-1. Create or open table in Google Sheets https://drive.google.com/
+# Set Up Script in Google Sheets
+1. Create or open a table in Google Sheets by visiting https://drive.google.com/
 2. Click on Extensions tab in top menu 
 
 ![image](https://user-images.githubusercontent.com/67378322/213699748-83c625df-c4d2-419a-92bf-fd608d728789.png)
@@ -50,20 +50,20 @@
 
 ![image](https://user-images.githubusercontent.com/67378322/213702671-14b60de1-f475-4a56-8b15-5431be5b9f3b.png)
 
-if the new tab does not appear. Refresh page one more time or you can try to return to the script, add some comment(// comment), save again, return to the table and refresh page. Usually, when the page loads, the new tab appears later.
+If the new tab does not appear, refresh the page once more. Alternatively, you can return to the script, add a comment (e.g., // comment), save it, then return to the table and refresh the page. Typically, the new tab will appear after the page loads.
 
 ![image](https://user-images.githubusercontent.com/67378322/213703154-de03fcee-8a44-41dc-9e0c-6344e76c452f.png)
 
 
-# Add template to Google Sheets
-1. Open [google template](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing) with fields and copy to your table.
+# Add Fields Template to Google Sheets
+1. Open [Google template](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing) with fields and copy to your table.
 
 2. You need to freeze the first row (View -> Freeze -> 1 row).
 This is important as this is the name of the fields to be exported.
 
 ![image](https://user-images.githubusercontent.com/67378322/213704121-e711629f-0e2f-4308-912f-5390145b68d6.png)
 
-# Permission
+# Grant Permissions to Execute the Script
 1st time after clicking on "Export JSON for this sheet" you need to give permission to the script.
 
 1. Click Export JSON
@@ -86,7 +86,7 @@ This is important as this is the name of the fields to be exported.
 
 
 
-# Exported JSON 
+# About the Exported JSON Modal Window 
 "Exported JSON" modal window has: 
 - direct link to download the file, leads to your google drive;
 - json - that was created by script.
@@ -97,7 +97,7 @@ This is important as this is the name of the fields to be exported.
 
 
 
-# Table fields
+# About Table Fields
 1st line of the table - these are the names of the fields, each next is a separate object:
 
 2nd - object #1
@@ -129,10 +129,9 @@ Pay attention to fields:
 
 
 # Recommendation
-- Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
-- In order to successfully import objects such as a book, the relevant department must be in the list of `categories` (Books).
-- Don't change field names in first row, because there are correct field names.
-- Don't change field order and don't delete columns, because the script is guided by the location index.
+- Use a Google account when you don't have important files stored there. Each time the script runs, it creates a file on your Google Drive, so you'll need to clear space periodically (the script runs after you click "Export JSON for this sheet").
+- Do not change the field names in the first row, as they are already correct.
+- Do not change the field order or delete columns, as the script relies on the location index.
 - It is not necessary to fill in all cells. Empty cells will be skipped.
 
 # Links
