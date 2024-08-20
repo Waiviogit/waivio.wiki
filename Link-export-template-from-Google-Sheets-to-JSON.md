@@ -92,8 +92,7 @@ The "Exported JSON" modal window contains:
 
 **Each time the script runs, a new file is created in your Google Drive.** Even if you edit the same table, a new file will be generated. Be sure to delete unnecessary files from your Google Drive periodically to manage your storage.
 
-![image](https://user-images.githubusercontent.com/67378322/213723060-33179063-084e-4b90-8c04-3fe04fac3722.png)
-
+![image](https://github.com/user-attachments/assets/51d10176-d7cc-4b40-9d9b-bf6818af0203)
 
 
 # About Table Fields
