@@ -119,24 +119,26 @@ Pay attention to fields:
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
-|`descriptions`|![image](https://user-images.githubusercontent.com/67378322/227526082-3efa80cf-0920-4eca-a8f3-75b2785d7518.png)|The description for this product. <br>Field type: nested |
-|`imageURLs`|![image](https://user-images.githubusercontent.com/67378322/227925089-c20f57b4-3d59-4db3-9ac6-5468296910d9.png)|A list of image URLs for this product. <br>**Each url must be separated by ";"**. <br>There is no need to put a ";" after the last url.<br>Field type: array|
-|`name`|![image](https://user-images.githubusercontent.com/67378322/227925813-224a03a5-6a66-4dbd-9694-04c7b6a1a9e2.png)|The product's name.<br>Field type: string|
-|`primaryImageURLs`|![image](https://user-images.githubusercontent.com/67378322/227925750-49398b44-3afa-441d-b54f-f2ec01fd6daa.png)|The product's avatar. <br>Field type: array|
-
+|`primaryImageURLs`|![image](https://github.com/user-attachments/assets/5fed8cbe-3525-4f98-b587-b78359204947)|The link's avatar. <br>Field type: array|
+|`fieldDescription`|![image](https://github.com/user-attachments/assets/a3524fa5-8a68-4f07-8cc7-596fbd6c87c8)|The description for this link. <br>Field type: nested |
+|`imageURLs`|![image](https://github.com/user-attachments/assets/8603d528-c3e8-4baa-84d9-bf236693d129)|A list of image URLs for this link. <br>**Each URL must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array|
+|`name`|![image](https://user-images.githubusercontent.com/67378322/227925813-224a03a5-6a66-4dbd-9694-04c7b6a1a9e2.png)|The link's name.<br>Field type: string|
+|`fieldTitle`|![image](https://github.com/user-attachments/assets/b69ae550-00bf-465c-b25d-4cf619a62fca)|The title for this link.|
+|`fieldUrl`|![image](https://github.com/user-attachments/assets/84e88ac0-9d80-49ef-8b54-81d202e2fbdc)|The URL value for URL link field.|
 
 
 
 # Recommendation
 - Use Google account when you don't have important files - because, every time when script is running, a file is created on your Google Drive. So from time to time you will need to clear the space. (Script running after you click "Export JSON for this sheet").
-- In order to successfully import objects such as a book and a restaurant, the relevant department must be in the list of `categories` (Books, Restaurant).
-- Do not use ";" as a value in the field, if its `categories`, `colors`, `features`, `sizes`, `waivio_tags` because it is a separator for these fields. Use only as separator.
-- Do not use "*" as a value in the field, if its `features`, `waivio_tags` because it is a separator for these fields. Use only as separator.
+- In order to successfully import objects such as a book, the relevant department must be in the list of `categories` (Books).
 - Don't change field names in first row, because there are correct field names.
 - Don't change field order and don't delete columns, because the script is guided by the location index.
 - It is not necessary to fill in all cells. Empty cells will be skipped.
 
 # Links
-- [Export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON)
-- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing)
+- [Link export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Link-export-template-script-from-Google-Sheets-to-JSON)
+- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing)
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
+Export **product** type:
+- [Product export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON)
+- [Product export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON)
