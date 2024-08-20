@@ -1,14 +1,14 @@
 This information explains how to create a JSON file to export a **Link object type** from Google Sheets for importing into Waivio.
 
-- [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#set-up)
+- [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#set-up-script-in-google-sheets)
 
-- [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#add-template-to-google-sheets)
+- [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#add-fields-template-to-google-sheets)
 
-- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#permission)
+- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#grant-permissions-to-execute-the-script)
 
-- [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#exported-json)
+- [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#about-the-exported-json-modal-window)
 
-- [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#table-fields)
+- [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#about-table-fields)
 
 - [Recommendation](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#recommendation)
 
