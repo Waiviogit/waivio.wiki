@@ -119,12 +119,12 @@ Pay attention to fields:
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
-|`primaryImageURLs`|![image](https://github.com/user-attachments/assets/5fed8cbe-3525-4f98-b587-b78359204947)|The link's avatar. <br>Field type: array|
-|`fieldDescription`|![image](https://github.com/user-attachments/assets/a3524fa5-8a68-4f07-8cc7-596fbd6c87c8)|The description for this link. <br>Field type: nested |
-|`imageURLs`|![image](https://github.com/user-attachments/assets/8603d528-c3e8-4baa-84d9-bf236693d129)|A list of image URLs for this link. <br>**Each URL must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array|
-|`name`|![image](https://user-images.githubusercontent.com/67378322/227925813-224a03a5-6a66-4dbd-9694-04c7b6a1a9e2.png)|The link's name.<br>Field type: string|
-|`fieldTitle`|![image](https://github.com/user-attachments/assets/b69ae550-00bf-465c-b25d-4cf619a62fca)|The title for this link.|
-|`fieldUrl`|![image](https://github.com/user-attachments/assets/84e88ac0-9d80-49ef-8b54-81d202e2fbdc)|The URL value for URL link field.|
+|`primaryImageURLs`|![image](https://github.com/user-attachments/assets/5fed8cbe-3525-4f98-b587-b78359204947)|The link's avatar. <br>Field type: array.|
+|`fieldDescription`|![image](https://github.com/user-attachments/assets/a3524fa5-8a68-4f07-8cc7-596fbd6c87c8)|The description for this link. <br>Field type: nested. |
+|`imageURLs`|![image](https://github.com/user-attachments/assets/8603d528-c3e8-4baa-84d9-bf236693d129)|A list of image URLs for this link. <br>**Each URL must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|`name`|![image](https://user-images.githubusercontent.com/67378322/227925813-224a03a5-6a66-4dbd-9694-04c7b6a1a9e2.png)|The link's name.<br>Field type: string.|
+|`fieldTitle`|![image](https://github.com/user-attachments/assets/b69ae550-00bf-465c-b25d-4cf619a62fca)|The title for this link. <br>Field type: string.|
+|`fieldUrl`|![image](https://github.com/user-attachments/assets/84e88ac0-9d80-49ef-8b54-81d202e2fbdc)|The URL value for URL link field. <br>Field type: string.|
 
 
 
