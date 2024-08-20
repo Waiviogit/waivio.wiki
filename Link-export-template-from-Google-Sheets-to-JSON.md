@@ -80,10 +80,9 @@ The first time you click "Export JSON for this sheet," you'll need to grant perm
 6. Click **Export JSON** again.
 7. You should see a notification indicating that the script is running, followed by a modal window displaying the JSON.
 
-![image](https://user-images.githubusercontent.com/67378322/213132930-e4bf4bc1-44fa-4eb1-8e04-02b4f5987fc3.png)
+![image](https://github.com/user-attachments/assets/c083f388-76a7-4928-8dd4-0f304c421a74)
 
-![image](https://user-images.githubusercontent.com/67378322/213133031-5172896b-fdae-4754-a368-db8bdf958b32.png)
-
+![image](https://github.com/user-attachments/assets/2a024bbe-259f-44ce-b125-dc518412b447)
 
 
 # About the Exported JSON Modal Window 
