@@ -10,9 +10,9 @@ This information explains how to create a JSON file to export a **Link object ty
 
 - [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#about-table-fields)
 
-- [Recommendation](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#recommendation)
+- [Recommendation](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#recommendation)
 
-- [Links](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON#links) 
+- [Links](https://github.com/Waiviogit/waivio/wiki/Link-export-template-from-Google-Sheets-to-JSON#links) 
 
 # Set Up Script in Google Sheets
 1. Create or open a table in Google Sheets by visiting https://drive.google.com/
