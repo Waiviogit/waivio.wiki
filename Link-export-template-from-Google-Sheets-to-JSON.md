@@ -56,7 +56,7 @@ if the new tab does not appear. Refresh page one more time or you can try to ret
 
 
 # Add template to Google Sheets
-1. Open [google template](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing) with fields and copy to your table.
+1. Open [google template](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing) with fields and copy to your table.
 
 2. You need to freeze the first row (View -> Freeze -> 1 row).
 This is important as this is the name of the fields to be exported.
