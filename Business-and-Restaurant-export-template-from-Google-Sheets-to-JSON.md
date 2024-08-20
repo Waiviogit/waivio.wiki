@@ -82,7 +82,7 @@ The first time you click "Export JSON for this sheet," you'll need to grant perm
 
 ![image](https://github.com/user-attachments/assets/c083f388-76a7-4928-8dd4-0f304c421a74)
 
-![image](https://github.com/user-attachments/assets/2a024bbe-259f-44ce-b125-dc518412b447)
+![image](https://github.com/user-attachments/assets/8124203c-bb61-4318-8939-8ebc5722cb19)
 
 
 # About the Exported JSON Modal Window 
@@ -92,7 +92,7 @@ The "Exported JSON" modal window contains:
 
 **Each time the script runs, a new file is created in your Google Drive.** Even if you edit the same table, a new file will be generated. Be sure to delete unnecessary files from your Google Drive periodically to manage your storage.
 
-![image](https://github.com/user-attachments/assets/51d10176-d7cc-4b40-9d9b-bf6818af0203)
+![image](https://github.com/user-attachments/assets/d3825e6b-0de6-43f5-9155-039368b52201)
 
 
 # About Table Fields
@@ -102,12 +102,14 @@ The first row of the table contains the field names. Each subsequent row represe
 - The 4th row corresponds to Object #3.
 and so on.
 
-![image](https://github.com/user-attachments/assets/4fc805c6-cbf4-4710-9fce-af4fce61b8e8)
+![image](https://github.com/user-attachments/assets/cfc7acdd-83b2-4974-9865-8bd62cad600e)
 
 Below is a table of all fields from the template.
 
-Pay special attention to the field `imageURLs`, as different items should be separated by a semicolon (;).
-
+Quick summary: Pay attention to fields:
+- `emails`, `imageURLs`, `websites` - because different items should be separated by ";".
+- `companyIds`, `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each line must be separated by "*".
+- socialLinks - key from value must be separated by ";"
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
