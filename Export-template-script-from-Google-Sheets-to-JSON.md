@@ -1,3 +1,4 @@
+**Product type**
 ```
 // Includes functions for exporting active sheet or all sheets as JSON object (also Python object syntax compatible).
 // Tweak the makePrettyJSON_ function to customize what kind of JSON to export.
