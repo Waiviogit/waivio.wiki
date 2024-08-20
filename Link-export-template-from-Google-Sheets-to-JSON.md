@@ -104,7 +104,7 @@ The first row of the table contains the field names. Each subsequent row represe
 - The 4th row corresponds to Object #3.
 and so on.
 
-![image](https://user-images.githubusercontent.com/67378322/213713413-427b73c2-bfdf-43da-8f28-0b13cbdd8ec5.png)
+![image](https://github.com/user-attachments/assets/4fc805c6-cbf4-4710-9fce-af4fce61b8e8)
 
 Below is a table of all fields from the template.
 
