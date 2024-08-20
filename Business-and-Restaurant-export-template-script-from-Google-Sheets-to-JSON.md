@@ -244,7 +244,7 @@ function getObjects_(data, keys) {
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 5 || j === 6 || j === 12 || j === 17)
+        (j === 5 || j === 6 || j === 12 || j === 16)
       ) {
         // array fields
         object[keys[j]] = cellData
