@@ -32,7 +32,7 @@ This information explains how to create a JSON file to export a **Link object ty
 
 ![image](https://user-images.githubusercontent.com/67378322/213700694-320d64ed-5152-42be-a13d-cf15a44ce132.png)
 
-6. Copy the script code from [here](https://github.com/Waiviogit/waivio/wiki/Link-export-template-script-from-Google-Sheets-to-JSON) 
+6. Copy the script code from [here](https://github.com/Waiviogit/waivio/wiki/Link-export-template-script-from-Google-Sheets-to-JSON). 
 
 ![image](https://github.com/user-attachments/assets/89c07402-ac40-40ed-9ed8-5d1051aac0dd)
 
