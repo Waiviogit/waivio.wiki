@@ -108,17 +108,17 @@ Below is a table of all fields from the template.
 
 Quick summary,pay attention to fields:
 - **emails:** Different email addresses should be separated by a semicolon (";"). 
-Example: `email1@example.com; email2@example.com`.
+<br>Example: `email1@example.com; email2@example.com`.
 - **imageURLs:** Multiple image URLs should be separated by a semicolon (";"). 
-Example: `https://example.com/image1.jpg; https://example.com/image2.jpg`.
+<br>Example: `https://example.com/image1.jpg; https://example.com/image2.jpg`.
 - **websites:** Different website URLs should be separated by a semicolon (";"). 
-Example: `https://example1.com; https://example2.com`.
+<br>Example: `https://example1.com; https://example2.com`.
 - **companyIds:** The format for recording company tags is as follows: `companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`. The ID and its type must be separated by a semicolon (";"). Each company ID must be separated by an asterisk ("*"). 
-Example: `companyId: 123; companyIdType: ABC* companyId: 456; companyIdType: XYZ`.
+<br>Example: `companyId: 123; companyIdType: ABC* companyId: 456; companyIdType: XYZ`.
 - **waivio_tags:** The format for recording tags is: `key: Tag category; value: Tag*`. The key and value must be separated by a semicolon (";"), and each tag must be separated by an asterisk ("*"). 
-Example: `key: Cuisine; value: Italian* key: Service; value: Delivery`.
+<br>Example: `key: Cuisine; value: Italian* key: Service; value: Delivery`.
 - **socialLinks:** Each social link field must be separated by a semicolon (";"). 
-Example: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.
+<br>Example: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.
 
 
 |Field Name|Example Value| Description|
