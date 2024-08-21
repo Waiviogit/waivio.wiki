@@ -106,10 +106,10 @@ and so on.
 
 Below is a table of all fields from the template.
 
-Quick summary: Pay attention to fields:
-- `emails`, `imageURLs`, `websites` - because different items should be separated by ";".
-- `companyIds` - format for recording tags: `companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`. ID from type must be separated by "; Each company ID must be separated by "*".
-- `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each line must be separated by "*".
+Quick summary,pay attention to fields:
+- `emails`, `imageURLs`, `websites` - different items should be separated by ";".
+- `companyIds` - format for recording tags: `companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`. ID from type must be separated by ";". Each company ID must be separated by "*".
+- `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each tag must be separated by "*".
 - `socialLinks` - each field must be separated by ";". Example: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.
 
 |Field Name|Example Value| Description|
@@ -128,7 +128,7 @@ Quick summary: Pay attention to fields:
 |`postalCode`|![image](https://github.com/user-attachments/assets/aa51ef35-7876-4b69-8eff-f37bfd270139)|The postal code (as part of the address details). <br>Field type: string.|
 |`primaryImageURLs`|![image](https://github.com/user-attachments/assets/f267015c-278b-482f-9712-85f3b5d505f2)|The object's avatar. <br>Field type: array.|
 |`province`|![image](https://github.com/user-attachments/assets/5ae459cd-0648-4434-b4da-8cdff8c8ed57)|The province (as part of the address details). <br>Field type: string.|
-|`socialLinks`||The social link identifiers for platforms like Facebook (linkFacebook), X (linkTwitter), YouTube (linkYouTube), Instagram (linkInstagram), GitHub (linkGitHub). In this field, you should only enter the unique identifier for these profiles, such as a permalink or username. There is no need to enter the full URL, only the unique part. <br> Format: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.|
+|`socialLinks`|![image](https://github.com/user-attachments/assets/c0db4b1d-f95a-475e-990f-306993035fe0)|The social link identifiers for platforms like Facebook (linkFacebook), X (linkTwitter), YouTube (linkYouTube), Instagram (linkInstagram), GitHub (linkGitHub). In this field, you should only enter the unique identifier for these profiles, such as a permalink or username. There is no need to enter the full URL, only the unique part. <br> Format: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.|
 |`waivio_tags`|![image](https://github.com/user-attachments/assets/789a0c8f-ff1d-4349-86dc-8637e6cd2a88)|A list of tags with tag categories associated with this object. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 |`websites`|![image](https://github.com/user-attachments/assets/97240015-6974-421a-824d-e9efedb7c3f5)|A list of websites for this object. <br>**Each website must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
 |workingHours|![image](https://github.com/user-attachments/assets/bdffbf3c-cb0c-4760-a15b-62cac5763cf6)|The information regarding working hours.<br>Field type: string.|
