@@ -108,7 +108,7 @@ Below is a table of all fields from the template.
 
 Quick summary: Pay attention to fields:
 - `emails`, `imageURLs`, `websites` - because different items should be separated by ";".
-- `companyIds` - format for recording tags: <br>`companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`<br><br>**ID from type must be separated by ";"**.<br>**Each company ID must be separated by "*"**. <br> Field type: nested.
+- `companyIds` - format for recording tags: `companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`. ID from type must be separated by "; Each company ID must be separated by "*".
 - `waivio_tags` - format for recording: `key: Tag category; value: Tag*`, key from value must be separated by ";", each line must be separated by "*".
 - `socialLinks` - each field must be separated by ";". Example: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.
 
