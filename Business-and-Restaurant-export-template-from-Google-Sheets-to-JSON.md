@@ -106,7 +106,7 @@ and so on.
 
 Below is a table of all fields from the template.
 
-Quick summary,pay attention to fields:
+Quick summary, pay attention to fields:
 - **emails:** Different email addresses should be separated by a semicolon (";"). 
 <br>Example: `email1@example.com; email2@example.com`.
 - **imageURLs:** Multiple image URLs should be separated by a semicolon (";"). 
