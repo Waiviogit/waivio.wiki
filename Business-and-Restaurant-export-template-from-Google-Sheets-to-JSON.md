@@ -113,12 +113,28 @@ Quick summary: Pay attention to fields:
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
-|`primaryImageURLs`|![image](https://github.com/user-attachments/assets/5fed8cbe-3525-4f98-b587-b78359204947)|The link's avatar. <br>Field type: array.|
-|`fieldDescription`|![image](https://github.com/user-attachments/assets/a3524fa5-8a68-4f07-8cc7-596fbd6c87c8)|The description for this link. <br>Field type: nested. |
-|`imageURLs`|![image](https://github.com/user-attachments/assets/8603d528-c3e8-4baa-84d9-bf236693d129)|A list of image URLs for this link. <br>**Each image URLs must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
-|`name`|![image](https://user-images.githubusercontent.com/67378322/227925813-224a03a5-6a66-4dbd-9694-04c7b6a1a9e2.png)|The link's name.<br>Field type: string.|
-|`fieldTitle`|![image](https://github.com/user-attachments/assets/b69ae550-00bf-465c-b25d-4cf619a62fca)|The title for this link. <br>Field type: string.|
-|`fieldUrl`|![image](https://github.com/user-attachments/assets/84e88ac0-9d80-49ef-8b54-81d202e2fbdc)|The URL value for URL link field. <br>Field type: string.|
+|`address`|![image](https://github.com/user-attachments/assets/a331a0be-fac5-42bc-9b7e-ab145fb93b8f)|The full address text. <br>Field type: string.|
+|`city`|![image](https://github.com/user-attachments/assets/b07d5ccf-9f61-428e-8c2a-92dc05dfba9a)|The city name (as part of the address details). <br>Field type: string.|
+|`companyIds`|![image](https://github.com/user-attachments/assets/3708a279-b3c0-4a66-b634-af73bc88b487)|A list of company IDs with value associated with this business / restaurant. Format for recording tags: <br>`companyId: TestID; companyIdType: TestIDType*`<br><br>**ID from type must be separated by ";"**.<br>**Each company ID must be separated by "*"**. <br> Field type: nested.|
+|`country`|![image](https://github.com/user-attachments/assets/df32b609-c76a-438b-ac24-c28375633620)|The country name (as part of the address details). <br>Field type: string.|
+|descriptions|![image](https://github.com/user-attachments/assets/7c543adb-1791-4b93-98a1-9d4e4cdd58ab)|The description for this object. <br>Field type: nested.|
+|`emails`|![image](https://github.com/user-attachments/assets/a284e07a-2c23-4287-b712-272a438fd750)|A list of emails for this object. <br>**Each email must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|`imageURLs`|![image](https://github.com/user-attachments/assets/5c266908-c588-4f00-9016-21b2de9c982d)|A list of image URLs (gallery items) for this link. <br>**Each image URLs must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|`latitude`|![image](https://github.com/user-attachments/assets/ca0e6005-5aa5-4eff-a5a5-9065373ba0e3)|The value of latitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
+|`longitude`|![image](https://github.com/user-attachments/assets/527419c3-5e4e-4169-861c-ccd4a2a65784)|The value of longitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
+|`name`|![image](https://github.com/user-attachments/assets/91f66e25-8df8-4b85-99b2-b8160a76a46a)|The object's name.<br>Field type: string.|
+|`phone`|![image](https://github.com/user-attachments/assets/6287a1df-5e11-4101-b4c6-ae04c575da99)|The phone number. <br>Field type: string.|
+|`postalCode`|![image](https://github.com/user-attachments/assets/aa51ef35-7876-4b69-8eff-f37bfd270139)|The postal code (as part of the address details). <br>Field type: string.|
+|`primaryImageURLs`|![image](https://github.com/user-attachments/assets/f267015c-278b-482f-9712-85f3b5d505f2)|The object's avatar. <br>Field type: array.|
+|`province`|![image](https://github.com/user-attachments/assets/5ae459cd-0648-4434-b4da-8cdff8c8ed57)|The province (as part of the address details). <br>Field type: string.|
+|`socialLinks`||The social link identifiers for platforms like Facebook (linkFacebook), X (linkTwitter), YouTube (linkYouTube), Instagram (linkInstagram), GitHub (linkGitHub). In this field, you should only enter the unique identifier for these profiles, such as a permalink or username. There is no need to enter the full URL, only the unique part. Format: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.|
+|`waivio_tags`|![image](https://github.com/user-attachments/assets/789a0c8f-ff1d-4349-86dc-8637e6cd2a88)|A list of tags with tag categories associated with this object. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
+|`websites`|![image](https://github.com/user-attachments/assets/97240015-6974-421a-824d-e9efedb7c3f5)|A list of websites for this object. <br>**Each website must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|workingHours|![image](https://github.com/user-attachments/assets/bdffbf3c-cb0c-4760-a15b-62cac5763cf6)|The information regarding working hours.<br>Field type: string.|
+
+
+
+
 
 
 
