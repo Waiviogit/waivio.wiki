@@ -127,7 +127,7 @@ Pay special attention to the field `imageURLs`, as different items should be sep
 - It is not necessary to fill in all cells. Empty cells will be skipped.
 
 # Links
-- [Link export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Link-export-template-script-from-Google-Sheets-to-JSON)
+- [Link export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Link-export-template-script-from-Google-Sheets-to-JSON) 
 - [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing)
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
 
