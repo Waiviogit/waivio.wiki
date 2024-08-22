@@ -107,8 +107,6 @@ and so on.
 Below is a table of all fields from the template.
 
 Quick summary, pay attention to fields:
-- **emails:** Different email addresses should be separated by a semicolon (";"). 
-<br>Example: `email1@example.com; email2@example.com`.
 - **imageURLs:** Multiple image URLs should be separated by a semicolon (";"). 
 <br>Example: `https://example.com/image1.jpg; https://example.com/image2.jpg`.
 - **websites:** Different website URLs should be separated by a semicolon (";"). 
@@ -128,7 +126,7 @@ Quick summary, pay attention to fields:
 |`companyIds`|![image](https://github.com/user-attachments/assets/3708a279-b3c0-4a66-b634-af73bc88b487)|A list of company IDs with value associated with this business / restaurant. Format for recording tags: <br>`companyId: TestID; companyIdType: TestIDType*`<br><br>**ID from type must be separated by ";"**.<br>**Each company ID must be separated by "*"**. <br> Field type: nested.|
 |`country`|![image](https://github.com/user-attachments/assets/df32b609-c76a-438b-ac24-c28375633620)|The country name (as part of the address details). <br>Field type: string.|
 |descriptions|![image](https://github.com/user-attachments/assets/7c543adb-1791-4b93-98a1-9d4e4cdd58ab)|The description for this object. <br>Field type: nested.|
-|`emails`|![image](https://github.com/user-attachments/assets/a284e07a-2c23-4287-b712-272a438fd750)|A list of emails for this object. <br>**Each email must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|`emails`|![image](https://github.com/user-attachments/assets/a284e07a-2c23-4287-b712-272a438fd750)|The email for this object. <br>Field type: array.|
 |`imageURLs`|![image](https://github.com/user-attachments/assets/5c266908-c588-4f00-9016-21b2de9c982d)|A list of image URLs (gallery items) for this link. <br>**Each image URLs must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
 |`latitude`|![image](https://github.com/user-attachments/assets/ca0e6005-5aa5-4eff-a5a5-9065373ba0e3)|The value of latitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
 |`longitude`|![image](https://github.com/user-attachments/assets/527419c3-5e4e-4169-861c-ccd4a2a65784)|The value of longitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
