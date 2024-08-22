@@ -215,7 +215,7 @@ function getColumnsData_(sheet, range, rowHeadersColumnIndex) {
 13. province - string
 14. socialLinks - {"": ""}
 15. waivio_tags - [{"":""}, {"": ""}]
-16. website - [""]
+16. websites - [""]
 17. workingHours - string
  */
 function getObjects_(data, keys) {
