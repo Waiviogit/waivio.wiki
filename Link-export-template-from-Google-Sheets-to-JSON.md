@@ -132,5 +132,11 @@ Pay special attention to the field `imageURLs`, as different items should be sep
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
 
 Export **product** type:
-- [Product export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON)
-- [Product export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON)
+- [Export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-from-Google-Sheets-to-JSON)
+- [Export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Export-template-script-from-Google-Sheets-to-JSON)
+- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1Z-8Hz8xGU45A7nKeMJWFsKGzx5WT5oat7SSLqFLGsSU/edit?usp=sharing)
+
+Export **business** or **Restaurant** type
+- [Business and Restaurant export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON)
+- [Business and Restaurant export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON)
+- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing)
