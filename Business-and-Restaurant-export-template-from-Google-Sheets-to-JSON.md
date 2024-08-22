@@ -56,7 +56,7 @@ If the new tab does not appear, refresh the page once more. Alternatively, you c
 
 
 # Add Fields Template to Google Sheets
-1. Open the [Google template](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing) containing the fields, and copy them to your table.
+1. Open the [Google template](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing) containing the fields, and copy them to your table.
 
 2. Freeze the first row by going to View -> Freeze -> 1 row.
 This is important because the first row contains the field names that will be exported.
@@ -156,7 +156,7 @@ Quick summary, pay attention to fields:
 
 # Links
 - [Business and Restaurant export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON)
-- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1qzHBeC86zdIHD9mdzcHVyJtIQ3bKwO1dFW3V2XpdcvI/edit?usp=sharing)
+- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing)
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
 
 Export **product** type:
