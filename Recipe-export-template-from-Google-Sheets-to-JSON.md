@@ -30,9 +30,9 @@
 
 ![image](https://user-images.githubusercontent.com/67378322/213700694-320d64ed-5152-42be-a13d-cf15a44ce132.png)
 
-6. Copy the script code from [here](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON). 
+6. Copy the script code from [here](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-script-from-Google-Sheets-to-JSON). 
 
-![image](https://github.com/user-attachments/assets/89c07402-ac40-40ed-9ed8-5d1051aac0dd)
+![image](https://github.com/user-attachments/assets/6acc6552-f018-45b7-80bc-fc7e45ac1c23)
 
 7. Paste the code into the script editor.
 
@@ -54,7 +54,7 @@ If the new tab does not appear, refresh the page once more. Alternatively, you c
 
 
 # Add Fields Template to Google Sheets
-1. Open the [Google template](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing) containing the fields, and copy them to your table.
+1. Open the [Google template](https://docs.google.com/spreadsheets/d/1uSAQ3Ai3tTyqLw7Z2jK7_CVwJzCVZRqM5FBjLCoYx0M/edit?usp=sharing) containing the fields, and copy them to your table.
 
 2. Freeze the first row by going to View -> Freeze -> 1 row.
 This is important because the first row contains the field names that will be exported.
@@ -107,39 +107,24 @@ Below is a table of all fields from the template.
 Quick summary, pay attention to fields:
 - **imageURLs:** Multiple image URLs should be separated by a semicolon (";"). 
 <br>Example: `https://example.com/image1.jpg; https://example.com/image2.jpg`.
-- **websites:** Different website URLs should be separated by a semicolon (";"). 
-<br>Example: `https://example1.com; https://example2.com`.
-- **companyIds:** The format for recording company tags is as follows: `companyId: ID; companyIdType: IDType* companyId: ID2; companyIdType: IDType2`. The ID and its type must be separated by a semicolon (";"). Each company ID must be separated by an asterisk ("*"). 
-<br>Example: `companyId: 123; companyIdType: ABC* companyId: 456; companyIdType: XYZ`.
+- **fieldRecipeIngredients:** different items should be separated by a semicolon (";"). 
+<br>Example: `apples; 5 eggs`.
 - **waivio_tags:** The format for recording tags is: `key: Tag category; value: Tag*`. The key and value must be separated by a semicolon (";"), and each tag must be separated by an asterisk ("*"). 
 <br>Example: `key: Cuisine; value: Italian* key: Service; value: Delivery`.
-- **socialLinks:** Each social link field must be separated by a semicolon (";"). 
-<br>Example: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.
 
 
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
-|`address`|![image](https://github.com/user-attachments/assets/a331a0be-fac5-42bc-9b7e-ab145fb93b8f)|The full address text. <br>Field type: string.|
-|`city`|![image](https://github.com/user-attachments/assets/b07d5ccf-9f61-428e-8c2a-92dc05dfba9a)|The city name (as part of the address details). <br>Field type: string.|
-|`companyIds`|![image](https://github.com/user-attachments/assets/3708a279-b3c0-4a66-b634-af73bc88b487)|A list of company IDs with value associated with this business / restaurant. Format for recording tags: <br>`companyId: TestID; companyIdType: TestIDType*`<br><br>**ID from type must be separated by ";"**.<br>**Each company ID must be separated by "*"**. <br> Field type: nested.|
-|`country`|![image](https://github.com/user-attachments/assets/df32b609-c76a-438b-ac24-c28375633620)|The country name (as part of the address details). <br>Field type: string.|
-|descriptions|![image](https://github.com/user-attachments/assets/7c543adb-1791-4b93-98a1-9d4e4cdd58ab)|The description for this object. <br>Field type: nested.|
-|`emails`|![image](https://github.com/user-attachments/assets/a284e07a-2c23-4287-b712-272a438fd750)|The email for this object. <br>Field type: array.|
-|`imageURLs`|![image](https://github.com/user-attachments/assets/5c266908-c588-4f00-9016-21b2de9c982d)|A list of image URLs (gallery items) for this link. <br>**Each image URLs must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
-|`latitude`|![image](https://github.com/user-attachments/assets/ca0e6005-5aa5-4eff-a5a5-9065373ba0e3)|The value of latitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
-|`longitude`|![image](https://github.com/user-attachments/assets/527419c3-5e4e-4169-861c-ccd4a2a65784)|The value of longitude for the map field (both latitude and longitude are required to add a map update for the object). <br>Field type: string.|
+|`fieldBudget`|![image](https://github.com/user-attachments/assets/8781d063-c026-41b7-ba21-0c84c43f083a)|The recipe budget information. <br>Field type: string. |
+|`fieldCalories`|![image](https://github.com/user-attachments/assets/9a94d21f-0110-4c8f-8d70-16b73878a1d7)|The recipe calories information. <br>Field type: string.|
+|`fieldCookingTime`|![image](https://github.com/user-attachments/assets/c20fca21-4afb-4ada-a3ce-8d4cf8a8226a)|The recipe cooking time information. <br>Field type: string.|
+|`fieldDescription`|![image](https://github.com/user-attachments/assets/b27e8522-e7e8-44af-8b19-49dcf7426697)|The description for this object. <br>Field type: string.|
+|`fieldRecipeIngredients`|![image](https://github.com/user-attachments/assets/7091a653-5973-48ad-8ddb-dabad12d3ab0)|A list of recipe ingredients.  <br>**Each ingredient information must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
+|`imageURLs`|![image](https://github.com/user-attachments/assets/46e5e3aa-45bd-44e1-9830-ab5f179bab4d)|A list of image URLs (gallery items) for this link. <br>**Each image URLs must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
 |`name`|![image](https://github.com/user-attachments/assets/91f66e25-8df8-4b85-99b2-b8160a76a46a)|The object's name.<br>Field type: string.|
-|`phone`|![image](https://github.com/user-attachments/assets/6287a1df-5e11-4101-b4c6-ae04c575da99)|The phone number. <br>Field type: string.|
-|`postalCode`|![image](https://github.com/user-attachments/assets/aa51ef35-7876-4b69-8eff-f37bfd270139)|The postal code (as part of the address details). <br>Field type: string.|
 |`primaryImageURLs`|![image](https://github.com/user-attachments/assets/f267015c-278b-482f-9712-85f3b5d505f2)|The object's avatar. <br>Field type: array.|
-|`province`|![image](https://github.com/user-attachments/assets/5ae459cd-0648-4434-b4da-8cdff8c8ed57)|The province (as part of the address details). <br>Field type: string.|
-|`socialLinks`|![image](https://github.com/user-attachments/assets/c0db4b1d-f95a-475e-990f-306993035fe0)|The social link identifiers for platforms like Facebook (linkFacebook), X (linkTwitter), YouTube (linkYouTube), Instagram (linkInstagram), GitHub (linkGitHub). In this field, you should only enter the unique identifier for these profiles, such as a permalink or username. There is no need to enter the full URL, only the unique part. <br> Format: `linkFacebook: facebook-link; linkTwitter: user-test; linkYouTube: permalink; linkInstagram: username`.|
-|`waivio_tags`|![image](https://github.com/user-attachments/assets/4228d513-ece4-45eb-9550-4405a91c4e0a)|A list of tags with tag categories associated with this object. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
-|`websites`|![image](https://github.com/user-attachments/assets/97240015-6974-421a-824d-e9efedb7c3f5)|A list of websites for this object. <br>**Each website must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
-|`workingHours`|![image](https://github.com/user-attachments/assets/bdffbf3c-cb0c-4760-a15b-62cac5763cf6)|The information regarding working hours.<br>Field type: string.|
-
-
-
+|`waivio_product_ids`|![image](https://github.com/Waiviogit/waivio/assets/67378322/630178be-f15e-403c-9eec-514c71986462)|A list of product IDs with value associated with this recipe. Format for recording tags: <br>`key: Product ID type; value: Value*`<br><br>**Key from value must be separated by ";"**.<br>**Each product ID must be separated by "*"**. <br> Value can have only one option. <br> Field type: nested|
+|`waivio_tags`|![image](https://user-images.githubusercontent.com/67378322/227885818-ef5e2c8c-7e48-4e09-b33d-11a7bd218357.png)|A list of tags with tag categories associated with this recipe. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 
 
 
@@ -152,8 +137,8 @@ Quick summary, pay attention to fields:
 
 # Links
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
-- [Recipe export template script from Google Sheets to JSON]() (Script)
-- [Recipe fields template Google Sheets]() (Example)
+- [Recipe export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-script-from-Google-Sheets-to-JSON) (Script)
+- [Recipe fields template Google Sheets](https://docs.google.com/spreadsheets/d/1uSAQ3Ai3tTyqLw7Z2jK7_CVwJzCVZRqM5FBjLCoYx0M/edit?usp=sharing) (Example)
 
 Export **business** or **restaurant** type:
 - [Business and Restaurant export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON) (Instruction)
