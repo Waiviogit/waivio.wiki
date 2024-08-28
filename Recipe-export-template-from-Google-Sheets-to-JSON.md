@@ -104,15 +104,6 @@ and so on.
 
 Below is a table of all fields from the template.
 
-Quick summary, pay attention to fields:
-- **imageURLs:** Multiple image URLs should be separated by a semicolon (";"). 
-<br>Example: `https://example.com/image1.jpg; https://example.com/image2.jpg`.
-- **fieldRecipeIngredients:** different items should be separated by a semicolon (";"). 
-<br>Example: `apples; 5 eggs`.
-- **waivio_tags:** The format for recording tags is: `key: Tag category; value: Tag*`. The key and value must be separated by a semicolon (";"), and each tag must be separated by an asterisk ("*"). 
-<br>Example: `key: Cuisine; value: Italian* key: Service; value: Delivery`.
-
-
 |Field Name|Example Value| Description|
 |:---:|:---:|--|
 |`fieldBudget`|![image](https://github.com/user-attachments/assets/8781d063-c026-41b7-ba21-0c84c43f083a)|The recipe budget information. <br>Field type: string. |
