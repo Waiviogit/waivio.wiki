@@ -2,7 +2,7 @@
 
 - [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-from-Google-Sheets-to-JSON#add-fields-template-to-google-sheets)
 
-- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#grant-permissions-to-execute-the-script)
+- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-from-Google-Sheets-to-JSON#grant-permissions-to-execute-the-script)
 
 - [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-from-Google-Sheets-to-JSON#about-the-exported-json-modal-window)
 
