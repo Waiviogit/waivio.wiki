@@ -155,5 +155,5 @@ Quick summary, pay attention to fields:
 # Links
 - [Manual Object Import to Waivio Using Google Sheets: Main Document, Including Different Types](https://github.com/Waiviogit/waivio/wiki/Manual-Object-Import-to-Waivio-Using-Google-Sheets)
 - [Additional set up script instruction](https://thenewstack.io/how-to-convert-google-spreadsheet-to-json-formatted-text/)
-- - [Business or Restaurant export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON) (Script)
+- [Business or Restaurant export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON) (Script)
 - [Business or Restaurant fields template Google Sheets](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing) (Example)
