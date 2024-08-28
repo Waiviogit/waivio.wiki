@@ -12,3 +12,8 @@
 - [Business and Restaurant export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON) (Instruction)
 - [Business and Restaurant export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-script-from-Google-Sheets-to-JSON) (Script)
 - [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1eCzux7hUGcRlQFxogAA5vSueYxk-Kvo7FnrSdLOEeds/edit?usp=sharing) (Example)
+
+**Recipe**:
+- [Recipe export template from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-from-Google-Sheets-to-JSON) (Instruction)
+- [Recipe export template script from Google Sheets to JSON](https://github.com/Waiviogit/waivio/wiki/Recipe-export-template-script-from-Google-Sheets-to-JSON) (Script)
+- [Fields template Google Sheets](https://docs.google.com/spreadsheets/d/1uSAQ3Ai3tTyqLw7Z2jK7_CVwJzCVZRqM5FBjLCoYx0M/edit?usp=sharing) (Example)
