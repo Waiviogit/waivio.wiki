@@ -127,7 +127,10 @@ Currently, there are 3 types available:
 * book;
 * product;
 * business;
-* restaurant.
+* restaurant;
+* link;
+* recipe;
+* person.
 
 **`LOCAL_LABEL`**: `Select locale:`
 
@@ -195,6 +198,7 @@ The modal window with to stop the import.
 - [data import / $0.0001] on this screen you need to specify new limits, also correct the link to the data schema [#6656](https://github.com/Waiviogit/waivio/issues/6656)
 - [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681)
+- [data import / link] Add link object type to data import dropdown [#6883](https://github.com/Waiviogit/waivio/issues/6883)
 
 
 
