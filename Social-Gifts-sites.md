@@ -39,7 +39,8 @@
 * [guest / websites] Allow guest users to launch websites and add Websites block [#6445](https://github.com/Waiviogit/waivio/issues/6445)
 * [social.gifts / edit] For admins, the Edit button should also be shown on other types of objects, for example, Page, etc. There may be a different consensus on the site (from Waivio.com) and it’s much easier for admins. #6670
 * [social.gifts / profile] if the user has a store, but has not specified personal affiliate codes, then on social.gifts sites the affiliate codes of the site should be inserted there [#6740](https://github.com/Waiviogit/waivio/issues/6740)
-- Add recipe type to search on social sites [#6902](https://github.com/Waiviogit/waivio/issues/6902)
+* Add recipe type to search on social sites [#6902](https://github.com/Waiviogit/waivio/issues/6902)
+* [social.gifts / edit] in edit mode you need to enable searching for all objects, and not just those that are included in the search on the social.gifts website. Otherwise, administrators will not be able to add new objects if they do not have authority rights on the site. [#6846](https://github.com/Waiviogit/waivio/issues/6846)
 
 
 
