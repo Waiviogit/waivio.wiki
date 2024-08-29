@@ -139,6 +139,9 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 ![image](https://github.com/user-attachments/assets/f7189b21-f680-41e2-a688-249b63280a71)
 
 
+## Warning "Object already exists"
+"Warn the user if the object already exists in Waivio, and provide an option to open it immediately. After clicking the extension button, a warning modal window will appear with a 'Go to Object' button.
+![image](https://github.com/user-attachments/assets/4445928f-7c85-4467-b49c-6c81ad3c9ff5)
 
 
 
@@ -177,6 +180,8 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 - [extension / openstreetmap] add show id button for openstreetmap [#6717](https://github.com/Waiviogit/waivio/issues/6717)
 - [extension / google map] add a 'Show Google ID' button and a modal window to display the ID in extension for Google Maps. [#6704](https://github.com/Waiviogit/waivio/issues/6704)
 - [extension / message] change the message text to account for the type of imported object [#6714](https://github.com/Waiviogit/waivio/issues/6714)
+- [extension / warning] Warn the user if the object already exists in Waivio, and provide an option to open it right away. [6867](https://github.com/Waiviogit/waivio/issues/6867)
+
 
 
 
