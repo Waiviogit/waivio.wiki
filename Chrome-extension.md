@@ -143,7 +143,18 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 "Warn the user if the object already exists in Waivio, and provide an option to open it immediately. After clicking the extension button, a warning modal window will appear with a 'Go to Object' button.
 ![image](https://github.com/user-attachments/assets/4445928f-7c85-4467-b49c-6c81ad3c9ff5)
 
+## Upload link object type
+The user can upload a link object type. To do this, open a site, click on the extension, and then select either 'Create Exact Link' or 'Create * Link'. After clicking one of these buttons, the 'import' of the link object to Waivio will begin, and a record will be added to the import table. Data will be extracted from the metadata, including the avatar, title, description, and link. The description can also be generated using ChatGPT.
+- 'Create Exact Link' means that the URL will be exactly the same as the original.
+- 'Create * Link' means that the URL will represent the main site, and all subdirectories will be acceptable.
 
+
+![image](https://github.com/user-attachments/assets/ec3416ff-24a6-4ab0-a3a0-9b462c4d363a)
+
+## Create recipe draft
+On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles.
+
+![image](https://github.com/user-attachments/assets/8c754301-5602-4e31-9053-c7ddd6f6fcfe)
 
 
 ## Additional information:
@@ -182,6 +193,7 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 - [extension / message] change the message text to account for the type of imported object [#6714](https://github.com/Waiviogit/waivio/issues/6714)
 - [extension / warning] Warn the user if the object already exists in Waivio, and provide an option to open it right away. [6867](https://github.com/Waiviogit/waivio/issues/6867)
 - [extension / link object] Upload link object via extension [#6866](https://github.com/Waiviogit/waivio/issues/6866)
+- [extension / youtube] Add options to create recipe draft [#6758](https://github.com/Waiviogit/waivio/issues/6758)
 
 
 
