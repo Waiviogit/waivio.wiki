@@ -1,2 +1,3 @@
 ### Additional information
 - [newsfeed / feed header] Now the newsfeed itself displays the “Write review” invitation, however, it does not ensure that the post gets into the news stream. In addition, when displaying newsfeed in nested form, a button to open the object in a new tab (like list, page) is very necessary. [#6018](https://github.com/Waiviogit/waivio/issues/6018)
+- [newsfeed / blog] if the filter is configured for a user, then you need to include not only the posts of this user, but also the re-blogs that he makes. This is an easy way for the user to control what goes into the newsfeed. [#6813](https://github.com/Waiviogit/waivio/issues/6813)
