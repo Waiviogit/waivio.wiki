@@ -17,7 +17,9 @@ Search by field:
 - groupId.
 
 You can search without:. %? + * | {} [] () <> “” ^ '"\ - _ =! & $:
-But if you enter with sumbols  Nando's (West Vancouver) - it should find too.
+But if you enter with symbols  Nando's (West Vancouver) - it should find too.
+
+Search by several permalinks in URL.
 
 ### Additional information
 - [object / indexing] when importing data, fields like author/publisher and brand/manufacturer/merchant are sometimes filled out as text rather than links and must be included in the search index so that objects can be found by author names, brands, etc. [#4746](https://github.com/Waiviogit/waivio/issues/4746)
@@ -25,4 +27,6 @@ But if you enter with sumbols  Nando's (West Vancouver) - it should find too.
 - Increase search view results for general search on waivio and sites (user to 5, object 15) [#6090](https://github.com/Waiviogit/waivio/issues/6090)
 - Increase search limit for all searches (expect general) #6012
 - [search / list] The list in search must be shown at the top of the search results on social gifts sites and waivio; otherwise, it will be difficult to find. [#6672](https://github.com/Waiviogit/waivio/issues/6672)
+- [search / multiple] Improve the search to display all objects when a link with several permalinks is pasted into the general search (Waivio and Social sites) [#6818](https://github.com/Waiviogit/waivio/issues/6818)
+
 
