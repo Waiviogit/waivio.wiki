@@ -28,7 +28,7 @@ On cards with hearts, a hint is shown:
 - [settings / favorites] Add favorites checkbox to the Settings to enable users to display linked objects in their posts in Favorites [#6316](https://github.com/Waiviogit/waivio/issues/6316)
 - Remove hashtags categories from favorites and sort left sidebar items by amount [#6412](https://github.com/Waiviogit/waivio/issues/6412)
 - [guests / favorites] add shop and favorites to guest profiles. Guests should also be able to see hearts in the object shortcuts so they can easily add them [#6366](https://github.com/Waiviogit/waivio/issues/6366)
-- Add recipe to Favorites [#6895](https://github.com/Waiviogit/waivio/issues/6895)
+- Add recipe, link, map to Favorites [#6895](https://github.com/Waiviogit/waivio/issues/6895)
 
 
 
