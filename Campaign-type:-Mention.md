@@ -6,3 +6,5 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [mentions / card] in the card the call on the button is changed to “Mention Now!”, also in the Details screen, there is also a similar button there. [#6826](https://github.com/Waiviogit/waivio/issues/6826)
 - [mentions / confirmation] changes to the text on the screen with campaign details [#6828](https://github.com/Waiviogit/waivio/issues/6828)
 - [mentions / messaging] revise the text of comments placed under user posts [#6831](https://github.com/Waiviogit/waivio/issues/6831)
+- [campaigns / mentions] In the Create dialog, you need to improve the search for objects. "@" should be taken as a filter for users, and "#" - hashtags. You also need to check the stability of search and navigation through the results. [#6814](https://github.com/Waiviogit/waivio/issues/6814)
+
