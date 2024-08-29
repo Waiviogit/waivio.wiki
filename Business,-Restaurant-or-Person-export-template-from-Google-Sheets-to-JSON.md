@@ -1,18 +1,18 @@
 This information explains how to create a JSON file to export a **Business**, **Restaurant** or **Person** object types from Google Sheets for importing into Waivio.
 
-- [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#set-up-script-in-google-sheets)
+- [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#set-up-script-in-google-sheets)
 
-- [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#add-fields-template-to-google-sheets)
+- [Add Fields Template to Google Sheets](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#add-fields-template-to-google-sheets)
 
-- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#grant-permissions-to-execute-the-script)
+- [Grant Permissions to Execute the Script](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#grant-permissions-to-execute-the-script)
 
-- [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#about-the-exported-json-modal-window)
+- [About the Exported JSON Modal Window](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#about-the-exported-json-modal-window)
 
-- [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#about-table-fields)
+- [About Table Fields](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#about-table-fields)
 
-- [Recommendation](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#recommendation)
+- [Recommendation](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#recommendation)
 
-- [Links](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#links) 
+- [Links](https://github.com/Waiviogit/waivio/wiki/Business,-Restaurant-or-Person-export-template-from-Google-Sheets-to-JSON#links) 
 
 # Set Up Script in Google Sheets
 1. Create or open a table in Google Sheets by visiting [Google Drive](https://drive.google.com/).
