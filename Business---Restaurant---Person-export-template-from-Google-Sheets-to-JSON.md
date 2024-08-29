@@ -1,4 +1,4 @@
-This information explains how to create a JSON file to export a **Business** or **Restaurant object type** from Google Sheets for importing into Waivio.
+This information explains how to create a JSON file to export a **Business**, **Restaurant** or **Person** object types from Google Sheets for importing into Waivio.
 
 - [Set Up Script in Google Sheets](https://github.com/Waiviogit/waivio/wiki/Business-and-Restaurant-export-template-from-Google-Sheets-to-JSON#set-up-script-in-google-sheets)
 
