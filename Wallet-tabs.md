@@ -110,6 +110,8 @@ Delay > 100 - will be display the delay.
 |`tokens_transferFee`|fee for executing the action.|
 |`witnesses_proposeRound`|witness rewards for proposing a new round.|
 
++ WAIV Token Fund transaction.
+
 ** exports.HISTORY_API_OPS 
 https://github.com/hive-engine/ssc_tokens_history/tree/hive
 
@@ -237,4 +239,6 @@ If user do undelegation, we show expiring card (without user name)
 - Fix time between sending marketInfo and engine rates on user profile. It should be more than 60 second [#6112](https://github.com/Waiviogit/waivio/issues/6112)
 - [wallet / HIVE] do not show information about Hive Power delegations [#6441](https://github.com/Waiviogit/waivio/issues/6441)
 - [wallet / WAIV] many users complain that WAIV Wallet shows zero values [#6184](https://github.com/Waiviogit/waivio/issues/6184)
+- [WAIV / token fund] accruals from WAIV Token Fund are not included in the wallet history [#6858](https://github.com/Waiviogit/waivio/issues/6858)
+
 
