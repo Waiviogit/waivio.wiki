@@ -181,6 +181,8 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 - [extension / google map] add a 'Show Google ID' button and a modal window to display the ID in extension for Google Maps. [#6704](https://github.com/Waiviogit/waivio/issues/6704)
 - [extension / message] change the message text to account for the type of imported object [#6714](https://github.com/Waiviogit/waivio/issues/6714)
 - [extension / warning] Warn the user if the object already exists in Waivio, and provide an option to open it right away. [6867](https://github.com/Waiviogit/waivio/issues/6867)
+- [extension / link object] Upload link object via extension [#6866](https://github.com/Waiviogit/waivio/issues/6866)
+
 
 
 
