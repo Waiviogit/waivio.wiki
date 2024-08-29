@@ -1,0 +1,7 @@
+Add a new campaign type: Mention.
+
+The sponsor creates campaigns with the mention type, where there can be links to objects, users, and external links.
+Users do not need to reserve a campaign. The user writes a post with campaign requirements. We automatically parse the posts and determine if the post is eligible for the campaign, then the post receives the reward promised by the campaign.
+
+### Additional information
+- Add a new campaign type: Mention [#6580](https://github.com/Waiviogit/waivio/issues/6580)
