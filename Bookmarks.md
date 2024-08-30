@@ -1,9 +1,8 @@
-Bookmarks - page displayed posts which were added to bookmarks. Posts are displayed by type of all news feed. The new bookmark is displayed at the top.
+The **Bookmarks** page displays posts that have been added to user bookmarks. Posts are shown in the same format as the news feed, with the newest bookmark appearing at the top. The right sidebar features blocks for "Interesting Objects" and "Interesting People."
  
-## Add to bookmarks:
-1. On the post, click on button three points
-2. Click "Add to bookmarks"
+## How to add to bookmarks:
+1. On the post, click on button three points.
+2. Click "Add to bookmarks".
 
-![2021-09-21_18-14](https://user-images.githubusercontent.com/67378322/134198246-69dabfd7-4d30-4995-92bc-008d03349a07.png)
-
+![image](https://github.com/user-attachments/assets/211be3c0-79e5-4e52-b052-b942b09812ef)
 
