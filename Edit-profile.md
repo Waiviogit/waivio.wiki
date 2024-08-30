@@ -1,11 +1,11 @@
 The **Edit Profile** page allows users to update their personal information.
 Edit Profile page details:
-- **Title:** Edit Profile
-- **Name:** "Name" - Field to add your name. Placeholder: "Name to display on your profile"
-- **About:** "About Me" - Field to add a description about yourself. Placeholder: "A few words about you"
-- **Location:** "Location (Public)" - Field to add your location information. Placeholder: "Your location"
-- **Email:** "Email (Public)" - Field to add your email. Placeholder: "Your email"
-- **Website:** "Website (Public)" - Field to add your website URL. Placeholder: "Your website URL"
+- **Title:** Edit Profile.
+- **Name:** "Name" - Field to add your name. Placeholder: "Name to display on your profile".
+- **About:** "About Me" - Field to add a description about yourself. Placeholder: "A few words about you".
+- **Location:** "Location (Public)" - Field to add your location information. Placeholder: "Your location".
+- **Email:** "Email (Public)" - Field to add your email. Placeholder: "Your email".
+- **Website:** "Website (Public)" - Field to add your website URL. Placeholder: "Your website URL".
 - **Avatar:** Block titled "Profile Picture" for adding an avatar. Consists of:
   - Icon - A preview of the avatar; after adding a picture, it appears in the icon.
   - Button "Change Avatar" - Button to upload a new avatar. Clicking this opens a modal window.
