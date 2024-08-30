@@ -1,7 +1,5 @@
 The **Invite** page provides users with a referral link that they can share to invite new users to Waivio. The page is tailored for both Hive-users and guest-users, with slightly different messaging and reward structures.
 
----
-
 #### **Hive-User Invite Page:**
 
 - **Title:** Invite Friends Now!
