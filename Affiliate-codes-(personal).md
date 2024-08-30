@@ -1,4 +1,4 @@
-Affiliate codes - this page allows users to enter their affiliate codes. By doing so, they can earn commissions from sales of products that are linked or mentioned in their profile, shop, posts, and comments. The user's affiliate code is given priority when used on various sites.
+The **Affiliate Codes** page allows users to enter their affiliate codes. By doing so, they can earn commissions from sales of products that are linked or mentioned in their profile, shop, posts, and comments. The user's affiliate code is given priority when used on various sites.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/fca6ece3-af9f-4c93-8db2-67318220401c)
 
@@ -22,6 +22,17 @@ For a seamless and uninterrupted user experience, we also recommend checking and
 **`CODES_TITLE`**: Affiliate codes:
 
 **`CODES_LIST`**: list of affiliate programs that the user added. Affiliate cards include name, code, and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approved vote.
+
+## Add Affiliate Code Modal Window
+When a user finds an affiliate program, they must specify a code value. To do this, a modal window will open.
+- **Title:** Affiliate Program: {name}
+- **Code Field:** A field where the user can enter the affiliate code value.
+- **Context:** Explanation that in the user's shop, this code will be implemented for the specified affiliate program.
+- **Submit/Cancel:**
+  - **Submit:** Action button to add the code. Upon clicking "Submit," the update will be published and added to the affiliate program object.
+  - **Cancel:** Action button to cancel the action.
+
+![image](https://github.com/user-attachments/assets/66b70870-38f7-4d3a-97a4-7de05b046ea2)
 
 
 ### Additional information
