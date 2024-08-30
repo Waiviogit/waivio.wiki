@@ -18,3 +18,4 @@
 * [Websites](https://github.com/Waiviogit/waivio/wiki/Websites)
 * [Object](https://github.com/Waiviogit/waivio/wiki/Object)
 * [Token](https://github.com/Waiviogit/waivio/wiki/About-token)
+* [Manual Object Import to Waivio Using Google Sheets](https://github.com/Waiviogit/waivio/wiki/Manual-Object-Import-to-Waivio-Using-Google-Sheets)
