@@ -1,56 +1,53 @@
-**Settings** a page for configuring user settings. Tools -> Settings.
+The **Settings** page allows you to configure various user preferences. Access it through Tools -> Settings.
 
-
-|||
-|-|-|
-|`TITLE`|Settings|
-|**VOTING_POWER**|Block responsible for displaying the voting power slider.|
-|`TITLE`|Voting Power|
-|`DESCRIPTION`|You can enable Voting Power slider to specify exact percentage of your Voting Power to use for like.|
-|`DISABLE`| By default, if the checkbox is active, the slider is not displayed.|
-|`ENABLE`|If the checkbox is active, the slider is displayed.|
-|**PERCENT**|Block responsible for displaying the default voting power.|
-|`TITLE`|Default vote percent|
-|`DESCRIPTION`|You can select your default vote value. It will be used as default value in voting slider and as value used for vote when voting slider is disabled.|
-|`SLIDER`|By default 100%, you can change the values by dragging on the slider, or by selecting a certain percentage at the bottom.|
-|**LANGUAGE**| Language selection.|
-|`TITLE`|Interface language|
-|`DESCRIPTION`|Select the preferred language of the website and objects|
-|`DROPDOWN`|Placeholder "Select your language" or the language you have chosen, dropdown with [languages](https://github.com/Waiviogit/waivio/wiki/Languages)|
-|**CONTENT_LANG**| |
-|`TITLE`|Content language preferences|
-|`DESCRIPTION`|Content from the blockchain (posts, comments) will be filtered according to these preferences|
-|`FIELD`|Field to select languages.|
-|**BASE_CURRENCY**|Block for selecting the currency in which the content will be displayed.|
-|`TITLE`|Base currency:|
-|`DROPDOWN`|Dropdown with [currencies](https://github.com/Waiviogit/waivio/wiki/Currencies). |
-|`DESCRIPTION`|Base currency is used for displaying rewards, vote value and post earnings.|
-|**NSFW**|If the content is marked as not safe, it will be displayed minimized, with a link indicating that the content is not safe.|
-|`TITLE`|NSFW Posts|
-|`DESCRIPTION`|You can enable all posts tagged with NSFW to be shown as default.|
-|`CHECKBOX`| Checkbox "Display NSFW Posts" by default inactive.|
-|**SHOP**|By default, the Shop section also displays objects linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
-|`TITLE`|Shop|
-|`DESCRIPTION`|You can manage your public shopping list in the profile.|
-|`CHECKBOX`| Checkbox "Do not show objects linked in posts" by default inactive.|
-|**FAVORITES**|By default, the Favorites section also displays objects linked from the user's posts (or linked to objects through first-level comments). An option is needed in Settings to not show such objects.|
-|`TITLE`|Favorites|
-|`DESCRIPTION`|You can manage your public favorites list in the profile.|
-|`CHECKBOX`| Checkbox "Do not show objects linked in posts" by default inactive.|
-|**NIGHTMODE**|Dark version of the app.|
-|`TITLE`|Nightmode|
-|`DESCRIPTION`|You can enable this option for a more eye-friendly experience at night.|
-|`CHECKBOX`| Checkbox "Use Nightmode" by default inactive.|
-|**LIKE**|Automatically add your like to your post.|
-|`TITLE`|Like my posts|
-|`DESCRIPTION`|Enable this option to automatically like your own posts.|
-|`CHECKBOX`| Checkbox "Like my posts" by default inactive.|
-|**EXIT_PAGE**|Option to use an exit page when clicking on an external link.|
-|`TITLE`|Enable exit page|
-|`DESCRIPTION`|Enable this option to use the exit page when clicking on an external link.|
-|`CHECKBOX`| Checkbox "Enable exit page" by default inactive.|
-|_________|_________|
-|`SAVE`|"Save" button to save changes, after clicking the profile page opens|
+- **Title:** Settings
+- **Voting Power**
+  - **Title:** Voting Power
+  - **Description:** Enable the Voting Power slider to specify the exact percentage of your Voting Power used for likes.
+  - **Disable:** If the checkbox is active, the slider is not displayed by default.
+  - **Enable:** If the checkbox is active, the slider is displayed.
+- **Default Vote Percent**
+  - **Title:** Default Vote Percent
+  - **Description:** Select your default voting percentage. This value will be used as the default in the voting slider and as the vote value when the slider is disabled.
+  - **Slider:** Defaults to 100%. You can adjust values by dragging the slider or selecting a percentage at the bottom.
+- **Language**
+  - **Title:** Interface Language
+  - **Description:** Select your preferred language for the website and its objects.
+  - **Dropdown:** Placeholder "Select your language" or the language you have chosen, with a dropdown menu listing [languages](https://github.com/Waiviogit/waivio/wiki/Languages).
+- **Content Language Preferences**
+  - **Title:** Content Language Preferences
+  - **Description:** Content from the blockchain (posts, comments) will be filtered according to these language preferences.
+  - **Field:** Field to select preferred languages.
+- **Base Currency**
+  - **Title:** Base Currency
+  - **Description:** Choose the currency in which content will be displayed. This currency is used for displaying rewards, vote values, and post earnings.
+  - **Dropdown:** Dropdown menu with [currencies](https://github.com/Waiviogit/waivio/wiki/Currencies).
+- **NSFW Posts**
+  - **Title:** NSFW Posts
+  - **Description:** Enable this option to show all posts tagged with NSFW by default, with a minimized view and a link indicating that the content is not safe.
+  - **Checkbox:** Checkbox "Display NSFW Posts," inactive by default.
+- **Shop**
+  - **Title:** Shop
+  - **Description:** Manage your public shopping list in your profile. By default, the Shop section displays objects linked from your posts (or first-level comments). You can choose not to show these objects.
+  - **Checkbox:** Checkbox "Do not show objects linked in posts," inactive by default.
+- **Favorites**
+  - **Title:** Favorites
+  - **Description:** Manage your public favorites list in your profile. By default, the Favorites section displays objects linked from your posts (or first-level comments). You can choose not to show these objects.
+  - **Checkbox:** Checkbox "Do not show objects linked in posts," inactive by default.
+- **Nightmode**
+  - **Title:** Nightmode
+  - **Description:** Enable this option for a more eye-friendly experience at night with a dark version of the app.
+  - **Checkbox:** Checkbox "Use Nightmode," inactive by default.
+- **Like My Posts**
+  - **Title:** Like My Posts
+  - **Description:** Enable this option to automatically like your own posts.
+  - **Checkbox:** Checkbox "Like my posts," inactive by default.
+- **Enable Exit Page**
+  - **Title:** Enable Exit Page
+  - **Description:** Enable this option to use an exit page when clicking on an external link.
+  - **Checkbox:** Checkbox "Enable exit page," inactive by default.
+- **Save**
+  - **Button:** "Save" - Click to save changes. After clicking, the profile page will open.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/7d31bfe7-7b82-4528-8b3c-f9f45c1a8263)
 
