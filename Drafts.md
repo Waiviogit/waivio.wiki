@@ -17,4 +17,4 @@
 - **Confirm:** "Confirm" button to submit actions
 - **Cancel:** "Cancel" button to cancel actions
 
-![2021-11-29_13-51](https://user-images.githubusercontent.com/67378322/143863250-11422365-9f5f-4489-9f0c-489d9c9a94b0.png)
+![image](https://github.com/user-attachments/assets/c6b8923f-4e16-407e-8886-f240b5ec7e89)
