@@ -1,18 +1,30 @@
-Edit profile - page for editing information about a user.
-
-|||
-|-|-|
-|`TITLE`|Edit profile|
-|`NAME`|"Name" - field to add name. Placeholder: "Name to display on your profile"|
-|`ABOUT`|"About me" - field to add description about a user. Placeholder: "Few words about you"|
-|`LOCATION`|"Location (public)" - field to add test information about user location. Placeholder: "Your location"|
-|`EMAIL`|"Email (public)" - field to add user email. Placeholder: "Your email"|
-|`WEBSITE`|"Website (public)" - field to add user website. Placeholder: "Your website URL"|
-|`AVATAR`| block "Profile picture" to add an avatar for user profile. Consist of: <ol><li>icon - like preview for avatar, after adding a picture, it is displayed in the icon</li><li>button "Change avatar" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
-|`COVER`|block "Cover picture" to add an cover for user profile. Consist of: <ol><li>icon - like preview for cover, after adding a picture, it is displayed in the icon</li><li>button "Change cover" - button to add avatar, after clicking "Change avatar" modal window is opened</li></ol>|
-|`SOCIAL`|fields for entering links to social profiles, such as: <ol><li>Facebook</li><li>Twitter</li><li>LinkedIn</li><li>YouTube</li><li>Instagram</li><li>GitHub</li><li>Bitcoin</li><li>Litecoin</li><li>Ethereum</li><li>Lightning Bitcoin</li></ol> <br> The view for the wallet address is the same as for the [object wallet address](https://github.com/Waiviogit/waivio/wiki/Object-field:-Wallet-address#view).|
-|`SIGNATURE`|field for adding signature for comments|
-|`SAVE`|button to save, if there is no change, the button is blocked|
+The **Edit Profile** page allows users to update their personal information.
+Edit Profile page details:
+- **Title:** Edit Profile
+- **Name:** "Name" - Field to add your name. Placeholder: "Name to display on your profile"
+- **About:** "About Me" - Field to add a description about yourself. Placeholder: "A few words about you"
+- **Location:** "Location (Public)" - Field to add your location information. Placeholder: "Your location"
+- **Email:** "Email (Public)" - Field to add your email. Placeholder: "Your email"
+- **Website:** "Website (Public)" - Field to add your website URL. Placeholder: "Your website URL"
+- **Avatar:** Block titled "Profile Picture" for adding an avatar. Consists of:
+  - Icon - A preview of the avatar; after adding a picture, it appears in the icon.
+  - Button "Change Avatar" - Button to upload a new avatar. Clicking this opens a modal window.
+- **Cover:** Block titled "Cover Picture" for adding a cover photo. Consists of:
+  - Icon - A preview of the cover; after adding a picture, it appears in the icon.
+  - Button "Change Cover" - Button to upload a new cover photo. Clicking this opens a modal window.
+- **Social:** Fields for entering links to your social profiles, including:
+  - Facebook
+  - Twitter
+  - LinkedIn
+  - YouTube
+  - Instagram
+  - GitHub
+  - Bitcoin
+  - Litecoin
+  - Ethereum
+  - Lightning Bitcoin  
+- **Signature:** Field for adding a signature for comments.
+- **Save:** Button to save changes. If no changes are made, the button is disabled.
 
 ![image](https://github.com/user-attachments/assets/ec597353-0582-45be-8a3e-614e5251be14)
 
