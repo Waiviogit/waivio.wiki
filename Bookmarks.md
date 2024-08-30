@@ -4,4 +4,4 @@ The **Bookmarks** page displays posts that have been added to user bookmarks. Po
 1. On the post, click on button three points.
 2. Click "Add to bookmarks".
 
-![image](https://github.com/user-attachments/assets/9987b5ca-a4e7-4cfb-aa58-d98ef1b39a7f)
+![image](https://github.com/user-attachments/assets/c96f5808-3f43-47a1-bb7f-94b42d25aa80)
