@@ -1,61 +1,65 @@
 Main task [#2138](https://github.com/Waiviogit/waivio/issues/2138)
 
-New accounts - in order for users to easily create new accounts, as well as invite friends, it is proposed to use the VIP tickets system, which is supported by the HiveOnBoard.com project.
+**New Accounts** - page to make it easy for users to create new accounts or invite friends, the VIP tickets system supported by HiveOnBoard.com is proposed.
+![image](https://github.com/user-attachments/assets/4dcc54fe-1bd3-482e-b1de-81bfa1abb1a0)
+New Accounts Page details:
+- **Title:** Create New Hive Accounts
 
-|||
-|----|---|
-|`TITLE`|Create new Hive accounts|
-|`DESCRIPTION`|In order to protect Hive from spam, the blockchain witnesses have introduced a small one-time fee for new Hive accounts.<br><br>When you open your first Hive account, you can do so **for free** by confirming your mobile phone. But if you prefer an anonymous account or need additional accounts, you can do so by purchasing HiveOnBoard VIP tickets.<br><br>You can also help your friends open Hive accounts by giving them VIP tickets.<br><br>VIP tickets can be securely shared via email or other digital means, as they are valid for the activation of a single new account via **HiveOnBoard.com**.<br><br>Once the VIP ticket has been used, it will no longer be valid and will be archived in the second table. <br>_______<br>Where **for free** link to https://hiveonboard.com/create-account, and **HiveOnBoard.com** - https://hiveonboard.com/|
-|**BUY**|block to buy VIP tickets|
-|`TITLE`|Buy VIP tickets|
-|`QUANTITY`|quantity input field. Placeholder - "# of tickets"|
-|`CALCULATION`|`QUANTITY` X 5 HIVE = {sum} HIVE <br>______<br>Where {sum} dynamically generated depending on the entered number in the `QUANTITY` field|
-|`BUTTON`|"Pay now" button opens "Transfer funds" modal window|
+- **Description:**
+  In order to protect Hive from spam, blockchain witnesses have introduced a small one-time fee for new Hive accounts.
+  When creating your first Hive account, you can do so [for free](https://hiveonboard.com/create-account) by confirming your mobile phone. If you prefer an anonymous account or need additional accounts, you can purchase HiveOnBoard VIP tickets.
+  You can also help your friends open Hive accounts by giving them VIP tickets.
+  VIP tickets can be securely shared via email or other digital means and are valid for activating a single new account via [HiveOnBoard.com](https://hiveonboard.com/). Once a VIP ticket has been used, it will no longer be valid and will be archived in the second table.
+- **Buy VIP Tickets:**
+  - **Title:** Buy VIP Tickets
+  - **Quantity:** Input field for the number of tickets. Placeholder: "# of tickets"
+  - **Calculation:** `{QUANTITY} X 5 HIVE = {sum} HIVE`
+    - `{sum}` is dynamically generated based on the entered quantity.
+  - **Button:** "Pay Now" button opens the "Transfer Funds" modal window.
 
-|||
-|-|-|
-|**ACTIVE_TABLE**|table for displaying new VIP tickets that are not activated|
-|`TITLE`|Active VIP tickets|
-|`PURCHASED`|"Purchased" creation data|
-|`TICKET`|"VIP ticket" column includes unique id ticket and link to "(add note)". If the note is already there, then the word "edit" is displayed instead of add. After clicking "Share VIP ticket" modal window is opened.|
-|`LINK`|"Link" column with "apply" link to directly create account|
-|`SHARE`|"Share" column includes "details" link to "Share VIP ticket" modal window|
+![image](https://github.com/user-attachments/assets/a3e69aa1-6464-4f40-ab79-ab0abb23b5a9)
 
-|||
-|--|--|
-|**USED_TABLE**|table for displaying used VIP tickets that are activated|
-|`TITLE`|Used VIP tickets|
-|`PURCHASED`|"Purchased" creation data|
-|`TICKET`|"VIP ticket" column includes unique id ticket and link to "(add note)". If the note is already there, then the word "edit" is displayed instead of add. After clicking "Share VIP ticket" modal window is opened.|
+**Tables for VIP Tickets:**
+1. **Active VIP Tickets Table:**
+   - **Title:** Active VIP Tickets
+   - **Purchased:** Displays the creation date of the ticket.
+   - **VIP Ticket:** Displays the unique ID of the ticket with a link to "(add note)" or "edit" if a note already exists. Clicking opens the "Share VIP Ticket" modal window.
+   - **Link:** Displays an "apply" link for directly creating an account.
+   - **Share:** Displays a "details" link to the "Share VIP Ticket" modal window.
+![image](https://github.com/user-attachments/assets/59f37547-5145-4ff2-9041-cbd200809caa)
 
-![2021-09-22_15-26](https://user-images.githubusercontent.com/67378322/134343261-84481917-9024-46c2-b0de-2f2957aa306e.png)
-![2021-09-22_15-47](https://user-images.githubusercontent.com/67378322/134346203-e43276cc-622a-4f48-8191-4ddb25d74f0a.png)
+2. **Used VIP Tickets Table:**
+   - **Title:** Used VIP Tickets
+   - **Purchased:** Displays the creation date of the ticket.
+   - **VIP Ticket:** Displays the unique ID of the ticket with a link to "(add note)" or "edit" if a note already exists. Clicking opens the "Share VIP Ticket" modal window.
+
+![image](https://github.com/user-attachments/assets/8bbb48f9-10a1-41f1-b251-ad1ad1f0eecc)
+
+### Share VIP Ticket Modal Window:
+- **Title:** Share VIP Ticket
+- **Close:** Button to close the modal window.
+- **VIP Ticket:** Displays "VIP ticket: {id}" where `{id}` is the ticket's unique ID.
+- **Copy ID:** Button to copy the ticket ID.
+- **Link:** Displays "VIP ticket link: {link}" where `{link}` is the HiveOnBoard link.
+- **Copy Link:** Button to copy the link.
+- **Note:** Textarea to enter a note. Placeholder: "Note to self".
+- **Save:** Button to save changes, active if there are changes.
+- **Cancel:** Button to cancel the action and close the modal window.
+
+![image](https://github.com/user-attachments/assets/46c4a92f-180b-44e4-a7eb-f6117c231a92)
 
 
-# "Share VIP ticket" modal window
-|||
-|--|---|
-|`TITLE`|Share VIP ticket|
-|`CLOSE`|button to close modal window|
-|`VIP_TICKET`|"VIP ticket:" {id}   - id for new account|
-|`COPY_ID`|button near {id} to copy it|
-|`LINK`|"VIP ticket link:" {link}  - link to hiveonboard|
-|`COPY_LINK`|button near {link} to copy it|
-|`NOTE`|"Note:"  - textarea to enter text. Placeholder "Note to self"|
-|`SAVE`|"Save" button to save changes. The button is active if there are changes|
-|`CANCEL`|"Cancel" button to cancel action and close modal window|
+### Transfer Funds Modal Window
+When the user clicks on "Pay now," a transfer modal window appears. The user must review the payment details and click "Continue" to confirm the transaction.
+- The recipient is pre-selected as `waivio.vip`.
+- The quantity is automatically adjusted based on the number of tickets selected for purchase.
+- The currency is defaulted and locked to WAIV.
+- Your balance is displayed and locked.
+- The memo field is also locked.
 
-![2021-09-22_15-36](https://user-images.githubusercontent.com/67378322/134344696-cdce56f6-4963-4068-97d9-f3395ffb8ffb.png)
+![image](https://github.com/user-attachments/assets/866e7647-fb15-4db5-b6b4-1671710ccce4)
 
-# "Transfer funds" modal window
-Like a normal modal for transactions but:
-- recipient has already been selected -> waivio.vip
-- the quantity is automatically adjusted depending on the quantity selected for the purchase
-- by default, the hive is selected and blocked
-- "Your balance: {balance} HIVE" blocked too
-- "Memo" also blocked
 
-![2021-09-22_15-38](https://user-images.githubusercontent.com/67378322/134345526-b148eb92-cae7-4e69-a2df-3057d1f30025.png)
 
 ### Additional information
 - [VIP tickets / WAIV] change payment for VIP tickets from HIVE to WAIV. The price should be calculated dynamically based on 3 HIVE per ticket and at the rate of USD in WAIV. [#4709](https://github.com/Waiviogit/waivio/issues/4709)
