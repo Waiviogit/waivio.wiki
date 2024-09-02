@@ -1,12 +1,12 @@
 ## User Profile Header
 The header contains the Cover Picture, Avatar, Service Name, Total Payout, Edit Profile Button, Username, and User's Level:
-- Cover Picture: A background image in the user's profile header. Size limit: ≤ 30 MB (JPG, GIF, or PNG)
-- Avatar: An image uploaded via a link on the Edit Profile page, serving as the main photo of the user's profile. Size limit: ≤ 30 MB (JPG, GIF, or PNG)
-- Service Name: The user's name, entered in the Name Field on the Edit Profile page.
-- Total Payout: The total amount of payouts, in USD, for all related posts, excluding bots and like services (Also serves as a measure of user expertise).
-- Edit Profile Button: Allows the user to navigate to the Edit Profile page to update their profile information.
-- Username: The name entered during the registration of the user's account.
-- User's Level: A system that tracks the user's level based on their activity on the platform. User's Level: 1. Plankton; 2. Minnow; 3. Whale; 4. Dolphin; 5. Orca.
+- **Cover Picture**: A background image in the user's profile header. Size limit: ≤ 30 MB (JPG, GIF, or PNG)
+- **Avatar**: An image uploaded via a link on the Edit Profile page, serving as the main photo of the user's profile. Size limit: ≤ 30 MB (JPG, GIF, or PNG)
+- **Service Name**: The user's name, entered in the Name Field on the Edit Profile page.
+- **Total Payout**: The total amount of payouts, in USD, for all related posts, excluding bots and like services (Also serves as a measure of user expertise).
+- **Edit Profile Button**: Allows the user to navigate to the Edit Profile page to update their profile information.
+- **Username**: The name entered during the registration of the user's account.
+- **User's Level**: A system that tracks the user's level based on their activity on the platform. User's Level: 1. Plankton; 2. Minnow; 3. Whale; 4. Dolphin; 5. Orca.
 ![image](https://github.com/user-attachments/assets/62bcd95b-4b0d-4d47-aa4c-5f758be45939)
 
 
