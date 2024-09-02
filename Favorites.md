@@ -1,18 +1,16 @@
-**Favorites** is a page where all objects that the user has marked with a heart (indicating administrative authority) are displayed by type. Users can add hearts (administrative authority) to any object type. Favorites are displayed in the user profile. This feature is available for both full hive accounts and guests.
+**Favorites** is a page where all objects that the user has marked with a heart (indicating administrative authority) are displayed by type. Users can add hearts (administrative authority) to any object type. Favorites are displayed in the user profile and are available to both full Hive accounts and guests. The Favorites left sidebar is sorted by items within each object type category.
+
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/6adc8dea-8d21-4a9e-bdcf-fe0dfd1cb3a6)
+Favorites page details:
+- Favorites left sidebar: Title: "Favorites." Contains a list of tabs with object types. There is no hashtag category. The list is sorted by the number of items in each category, from largest to smallest.
+- Feed: Displays object cards for each category.
+- Right sidebar: Contains the "Expertise" block.
 
-|Elements|Details|
-|---|---|
-|`LEFT_SIDEBAR`|Title: 'Favorites:'. <br> There is a list of tabs with object types. <br> There will not be a hashtag category. <br> This list is sorted by the number of items in each category, from largest to smallest. |
-|`FEED`| Object cards for each category.|
-|`RIGHT_SIDEBAR`|This is the 'Expertise' block.|
-
-There is an additional setting for Favorites in [Settings](https://github.com/Waiviogit/waivio/wiki/Settings).
-
+There is an additional setting for Favorites in [Settings](https://github.com/Waiviogit/waivio/wiki/Settings) which allows user to manage your public favorites list in your profile. By default, the Favorites section displays objects linked from your posts (or first-level comments). However, you can choose not to show these objects by selecting the checkbox "Do not show objects linked in posts" in the Favorites section of the settings.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/32b0e8cc-beeb-4e81-a8eb-607170365c51)
 
-### Cards
+### Favorites cards
 On cards with hearts, a hint is shown:
 - "Add to favorites" - if the heart is not active.
 - "Remove from favorites" - if the heart is active.
