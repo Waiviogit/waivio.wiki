@@ -41,6 +41,7 @@ The transfer functionality allows users to send money to one another. When a use
   - "Amount has to be higher than 0."
   - "Amount is required."
   - "Insufficient funds."
+
 ![image](https://github.com/user-attachments/assets/2de1111a-15be-4ebb-b463-dda943b4f011)
 
 # Power Up
@@ -72,6 +73,7 @@ The power-up functionality allows users to stake liquid tokens for themselves. W
 - "Amount has to be higher than 0."
 - "Amount is required."
 - "Insufficient funds."
+
 ![image](https://github.com/user-attachments/assets/054654e7-3fa9-419f-af40-aac097bc2848)
 
 # Power Down
@@ -103,6 +105,7 @@ The power-down functionality allows users to unstake their tokens. When a user c
 - "Amount has to be higher than 0."
 - "Amount is required."
 - "Insufficient funds."
+
 ![image](https://github.com/user-attachments/assets/72442558-726b-4db8-91f4-a434962f707b)
 
 # Manage Delegations
@@ -121,6 +124,7 @@ The "Manage Delegations" functionality allows users to delegate their staked tok
   - Edit button to modify the delegation
 - **Edit Button:** Opens the "Edit Delegation" modal window.
 - **Delegate Button:** Opens the "Delegate" modal window.
+
 ![image](https://github.com/user-attachments/assets/f1ecca53-092d-4743-8685-4ddedd4505fe)
 
 ### Delegate Modal Window Components:
@@ -146,6 +150,7 @@ The "Manage Delegations" functionality allows users to delegate their staked tok
   - "Click the button below to be redirected to HiveSigner to complete your transaction."
 - **Delegate Button:** Clicking this button redirects the user to HiveSigner. The button is inactive if the user or amount fields are empty.
 - **Cancel Button:** Cancels the transaction and closes the modal window.
+
 ![image](https://github.com/user-attachments/assets/82cc1107-7441-4547-9779-67e39dce265a)
 
 ### Edit Delegation Modal Window Components:
@@ -166,6 +171,7 @@ The "Manage Delegations" functionality allows users to delegate their staked tok
 - **Delegation Note:** Provides information on how to remove the delegation.
   - "To remove delegation, click undelegate."
 - **Undelegate Button:** Allows the user to undelegate (return the delegation to the authorized user).
+
 ![image](https://github.com/user-attachments/assets/37961ffc-b8ca-451c-9183-cfc5a5d058a0)
 
 ### Additional Information:
@@ -176,14 +182,14 @@ The "Manage Delegations" functionality allows users to delegate their staked tok
   - For Hive tokens, editing the delegation replaces the previous amount with the new amount (combines undelegation and new delegation). Example: If the original amount was 1 and the new amount is 2, the total delegation becomes 2.
   - For Hive Engine tokens, the new amount is added to the previous delegation. Example: If the original amount was 1 and the new amount is 2, the total delegation becomes 3.
 
-
-
 # Claim Rewards Functionality
 The "Claim Rewards" functionality allows users to add the rewards they have earned to their general balance. 
 ### How It Works:
 - **Button:** Users click the "Claim Rewards" button to initiate the process.
 - **Purpose:** This action transfers the rewards that the user has accumulated into their general balance, making the funds available for use.
-- **Applicable Token:** This functionality is specifically for the HIVE token. For WAIV, rewards are automatically credited without requiring manual claiming.![Claim Rewards Interface](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
+- **Applicable Token:** This functionality is specifically for the HIVE token. For WAIV, rewards are automatically credited without requiring manual claiming.
+
+![image](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
 
 # Swap
 The "Swap" functionality allows users to exchange one token for another.
@@ -214,6 +220,7 @@ The "Swap" functionality allows users to exchange one token for another.
   - "Click the button below to be redirected to HiveSigner to complete your transaction."
 - **Submit Button:** Redirects the user to HiveSigner to complete the transaction.
 - **Cancel Button:** Cancels the transaction and closes the modal window.
+
 ![image](https://github.com/user-attachments/assets/38b957ad-d5e5-4588-8fab-7fb5791f51d4)
 
 # Deposit
@@ -237,6 +244,7 @@ The "Deposit" functionality provides instructions for bringing tokens into the H
 - **Done Button:** For some tokens, after clicking "Done," the user is redirected to HiveSigner, where a record of the deposit instruction is broadcast to the blockchain. This transaction will appear in the account history of the Hive Engine wallet.
 - **Continue Button:** For HIVE and HBD, instead of a "Done" button, there is a "Continue" button. Clicking this button redirects the user to the Transfer page with the fields pre-filled.
 - **Cancel Button:** Cancels the transaction and closes the modal window.
+
 ![image](https://github.com/user-attachments/assets/4bb0f1f5-cd74-4f0d-b7db-a2d8a0061d7a)
 
 ### Additional Instructions Based on Token Type:
@@ -259,6 +267,7 @@ Here is the improved and proofread text:
 
 # Withdraw 
 The "Withdraw" functionality allows users to withdraw tokens from the Hive and Hive Engine systems. Clicking the "Withdraw" button opens the "Withdraw" modal window.
+
 ![2022-03-01_15-18](https://user-images.githubusercontent.com/67378322/156176265-0b4620bb-164e-4147-aef3-327cbdfe3e22.png)
 
 ### Withdraw Modal Window Components
@@ -283,6 +292,7 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 - **QR Code:** For tokens that require an address, users can scan the QR code using a web camera.
 - **Note:** "Click the button below to be redirected to HiveSigner to complete your transaction."
 - **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
+
 ![image](https://github.com/user-attachments/assets/43fc74b9-aadc-41f3-ab74-8ea5ad6c9263)
 
 ### Withdrawal Pairs
