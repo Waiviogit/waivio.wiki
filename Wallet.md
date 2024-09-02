@@ -265,8 +265,6 @@ The "Deposit" functionality provides instructions for bringing tokens into the H
 
 This comprehensive guide ensures users can successfully deposit their tokens into the Hive or Hive-Engine system, while also informing them of important details like fees and the necessity of using the correct memo or address.
 
-Here is the improved and proofread text:
-
 # Withdraw 
 The "Withdraw" functionality allows users to withdraw tokens from the Hive and Hive Engine systems. Clicking the "Withdraw" button opens the "Withdraw" modal window.
 
