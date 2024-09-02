@@ -11,235 +11,282 @@ Main action in wallet:
 ![2022-02-28_10-58](https://user-images.githubusercontent.com/67378322/155954042-5418f09c-5642-4414-bfb4-718002bf4dc8.png)
 
 # Transfer 
-Functionality to send money. From one user to another.
-After clicking on "Transfer" button, "Transfer funds" modal window is opened.
+The transfer functionality allows users to send money to one another. When a user clicks the "Transfer" button, a "Transfer Funds" modal window opens.
+### Transfer Modal Window Components:
+- **Title:** "Transfer Funds"
+- **Close Button:** A cross icon to close the modal window.
+- **To Field:** A search field to find a user. 
+  - **Placeholder:** "Find users"
+  - After selecting a user, a button to clear the selection appears.
+- **Amount Field:** A field where the user enters the amount they want to send.
+- **Currency Drop-Down:** A drop-down menu to select the currency to send. 
+  - The menu displays currencies that the user has, sorted as follows:
+    - The first three currencies are WAIV, HIVE, and HBD.
+    - The rest are sorted by price, with currencies having a balance of 0 sorted alphabetically.
+  - If the user clicks the "Transfer" button from the Waiv wallet tab, WAIV is selected by default. If clicked from the Hive or Hive Engine wallet, HIVE is selected by default.
+  - Changing the currency updates the displayed balance accordingly.
+- **Balance Display:** Shows the user's balance for the selected currency.
+  - **Format:** "Your balance: {amount} {currency}"
+  - The balance amount is clickable, automatically populating the amount field with the maximum available balance. The cursor changes to a pointer when hovering over the balance.
+- **Estimated Value:** Shows the estimated transaction value in USD.
+  - **Format:** "Estimated transaction value: {number} USD"
+- **Memo Field:** An optional textarea to leave a comment for the transaction.
+  - **Placeholder:** "Additional message to include in this payment"
+- **Note:** A message informing the user that clicking the button below will redirect them to HiveSigner to complete the transaction.
+- **Continue Button:** Clicking "Continue" redirects the user to HiveSigner.
+- **Cancel Button:** Clicking "Cancel" cancels the transaction and closes the modal window.
+### Hover and Error Messages:
+- The following fields are highlighted in orange when hovered over: "To", "Amount", "Currency", and "Memo".
+- Error messages:
+  - "Amount has to be higher than 0."
+  - "Amount is required."
+  - "Insufficient funds."
+![image](https://github.com/user-attachments/assets/2de1111a-15be-4ebb-b463-dda943b4f011)
 
-![2022-02-28_11-03](https://user-images.githubusercontent.com/67378322/155954760-5c2198db-82bf-459c-bd1e-4561fe84f9fc.png)
+# Power Up
+The power-up functionality allows users to stake liquid tokens for themselves. When a user clicks the "Power Up" button, a "Power Up" modal window opens.
+### Power Up Modal Window Components:
+- **Title:** "Power Up"
+- **Close Button:** A cross icon to close the modal window.
+- **Amount Field:** A field where the user enters the amount they want to stake.
+- **Max Button:** A button to set the maximum amount the user can stake.
+- **Currency Drop-Down:** A drop-down menu to select the currency to stake.
+  - The menu displays currencies that the user has, sorted as follows:
+    - The first two currencies are WAIV and HIVE.
+    - The rest are sorted by price.
+    - Currencies with a balance of 0 are not shown.
+  - If the user clicks the "Power Up" button from the Waiv wallet tab, WAIV is selected by default. If clicked from the Hive or Hive Engine wallet, HIVE is selected by default.
+  - Changing the currency updates the displayed balance accordingly.
+- **Balance Display:** Shows the user's balance for the selected currency.
+  - **Format:** "Your balance: {amount} {currency}"
+  - The balance amount is clickable, automatically populating the amount field with the maximum available balance. The cursor changes to a pointer when hovering over the balance.
+- **Notice:** Information about the staking and unstaking process:
+  - "Please note that Power Up (staking) is instant, while Power Down (unstaking) takes time:
+    - 4 weeks for Waiv Power (WP);
+    - 13 weeks for Hive Power (HP).
+  - Staked funds are released each week for the specified period in equal amounts."
+- **Note:** A message informing the user that clicking the button below will redirect them to HiveSigner to complete the transaction.
+- **Continue Button:** Clicking "Continue" redirects the user to HiveSigner.
+- **Cancel Button:** Clicking "Cancel" cancels the transaction and closes the modal window.
+### Error Messages:
+- "Amount has to be higher than 0."
+- "Amount is required."
+- "Insufficient funds."
+![image](https://github.com/user-attachments/assets/054654e7-3fa9-419f-af40-aac097bc2848)
 
-|||
-|---|---|
-|`TITLE`|Transfer funds|
-|`CLOSE`|cross button to close the window|
-|`TO`|field to find a user. <br> Placeholder: Find users <br> After chosen a user, button to clear is opened <br>![2022-02-28_13-26](https://user-images.githubusercontent.com/67378322/155975925-03759cac-c1e4-4721-beeb-d48a8081cda0.png)|
-|`AMOUNT`|field to enter amount that user wants to send|
-|`CURRENCY`|drop-down to choose the currency that user wants to send. Displays the currencies that the user has. Sorting - First the first three WAIV, HIVE, HBD, after them the rest by price, if currency == 0 then this currencies sorting by alphabet. <br> If user click on Transfer button on Waiv wallet tab, waiv - by default. If on Hive or Hive Engine wallet - hive by default. When the user changes the currency, "Your balance" `BALANCE` change too, depending on currency|
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`VALUE`|estimated transaction value in usd <br>Estimated transaction value: {number} USD|
-|`MEMO`|additional textarea to leave a comment for transaction <br> Placeholder: Additional message to include in this payment|
-|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
-|`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
-|`CANCEL`|button to cancel transaction and close the modal window|
+# Power Down
+The power-down functionality allows users to unstake their tokens. When a user clicks the "Power Down" button, a "Power Down" modal window opens.
+### Power Down Modal Window Components:
+- **Title:** "Power Down"
+- **Close Button:** A cross icon to close the modal window.
+- **Amount Field:** A field where the user enters the amount they want to unstake.
+- **Max Button:** A button to set the maximum amount the user can unstake.
+- **Currency Drop-Down:** A drop-down menu to select the currency to unstake.
+  - The menu displays currencies that the user has, sorted as follows:
+    - The first three currencies are WP and HIVE.
+    - The rest are sorted by price.
+    - Currencies with a balance of 0 are not shown.
+  - If the user clicks the "Power Down" button from the Waiv wallet tab, WP is selected by default. If clicked from the Hive or Hive Engine wallet, HP is selected by default.
+  - Changing the currency updates the displayed balance accordingly.
+- **Balance Display:** Shows the user's balance for the selected currency.
+  - **Format:** "Your balance: {amount} {currency}"
+  - The balance amount is clickable, automatically populating the amount field with the maximum available balance. The cursor changes to a pointer when hovering over the balance.
+- **Notice:** Information about the staking and unstaking process:
+  - "Please note that Power Up (staking) is instant, while Power Down (unstaking) takes time:
+    - 4 weeks for Waiv Power (WP);
+    - 13 weeks for Hive Power (HP).
+  - Staked funds are released each week for the specified period in equal amounts."
+- **Note:** A message informing the user that clicking the button below will redirect them to HiveSigner to complete the transaction.
+- **Continue Button:** Clicking "Continue" redirects the user to HiveSigner.
+- **Cancel Button:** Clicking "Cancel" cancels the transaction and closes the modal window.
+### Error Messages:
+- "Amount has to be higher than 0."
+- "Amount is required."
+- "Insufficient funds."
+![image](https://github.com/user-attachments/assets/72442558-726b-4db8-91f4-a434962f707b)
 
-** Highlighted in orange after hovering over: `TO`, `AMOUNT`, `CURRENCY`, `MEMO`.
-Error messages:
-- Amount has to be higher than 0.
-- Amount is required.
-- Insufficient funds.
+# Manage Delegations
+The "Manage Delegations" functionality allows users to delegate their staked tokens to another user. Upon clicking the "Manage Delegations" button, a "Manage Delegations" modal window opens.
+### Manage Delegations Modal Window Components:
+- **Title:** "Manage Delegations"
+- **Close Button:** A cross icon to close the modal window.
+- **Token Information:** Displays information about the specific token.
+  - **Format:** "Token: {token}"
+- **Available Voting Power:** Displays the available voting power for delegations.
+  - **Format:** "Available voting power for delegations: {price} {token}P"
+- **User List:** A list of users who have received delegations from the authorized user. Each entry includes:
+  - User avatar
+  - Username
+  - Delegation amount (displayed in orange)
+  - Edit button to modify the delegation
+- **Edit Button:** Opens the "Edit Delegation" modal window.
+- **Delegate Button:** Opens the "Delegate" modal window.
+![image](https://github.com/user-attachments/assets/f1ecca53-092d-4743-8685-4ddedd4505fe)
 
+### Delegate Modal Window Components:
+- **Title:** "Delegate"
+- **Notice:** Information about the delegation process.
+  - "Please enter the name of the account that you wish to delegate a portion of your voting power to."
+- **Target Account Field:** A field to search for the user to delegate to.
+  - **Placeholder:** "Find users"
+- **Amount Field:** A field to enter the amount to delegate.
+- **Max Button:** A button to set the maximum amount the user can delegate.
+- **Currency Drop-Down:** A drop-down menu to select the currency for delegation.
+  - Displays available currencies, sorted as follows:
+    - The first two currencies are WAIV and HIVE.
+    - The rest are sorted by price.
+    - Currencies with a balance of 0 are not shown unless a delegation exists. In such cases, the delegation is displayed, but the "Delegate" button is disabled.
+- **Balance Display:** Shows the user's balance for the selected currency.
+  - **Format:** "Your balance: {amount} {currency}"
+  - The balance amount is clickable, automatically populating the amount field with the maximum available balance. The cursor changes to a pointer when hovering over the balance.
+- **Estimated Value:** Displays the estimated value of the delegation.
+  - **Format:** "Est. amount: {NUMBER} {userCurrency (USD / CAD / ...)}"
+- **Notes:** Information about the delegation process.
+  - "Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation."
+  - "Click the button below to be redirected to HiveSigner to complete your transaction."
+- **Delegate Button:** Clicking this button redirects the user to HiveSigner. The button is inactive if the user or amount fields are empty.
+- **Cancel Button:** Cancels the transaction and closes the modal window.
+![image](https://github.com/user-attachments/assets/82cc1107-7441-4547-9779-67e39dce265a)
 
-# Power up
-Functionality to stake liquid token. User can power up only for himself.
-After clicking on "Power up" button, "Power up" modal window is opened.
+### Edit Delegation Modal Window Components:
+- **Title:** "Edit Delegation"
+- **Notice:** Information about the delegation process.
+  - "Please enter the name of the account that you wish to delegate a portion of your voting power to."
+- **User Card:** Displays the selected user's avatar and name. The user cannot choose another account.
+- **Amount Field:** A field to enter the new amount to delegate.
+- **Max Button:** A button to set the maximum amount the user can delegate.
+- **Currency Drop-Down:** A drop-down menu to select the currency for delegation, with the same sorting and display rules as in the Delegate modal.
+- **Balance Display:** Shows the user's balance for the selected currency, similar to the Delegate modal.
+- **Estimated Value:** Displays the estimated value of the delegation.
+- **Notes:** Information about the delegation process.
+  - "Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation."
+  - "Click the button below to be redirected to HiveSigner to complete your transaction."
+- **Submit Button:** Clicking this button redirects the user to HiveSigner. The button is inactive if the amount field is empty.
+- **Cancel Button:** Cancels the action and closes the modal window.
+- **Delegation Note:** Provides information on how to remove the delegation.
+  - "To remove delegation, click undelegate."
+- **Undelegate Button:** Allows the user to undelegate (return the delegation to the authorized user).
+![image](https://github.com/user-attachments/assets/37961ffc-b8ca-451c-9183-cfc5a5d058a0)
 
-![2022-02-28_13-36](https://user-images.githubusercontent.com/67378322/155977329-1f5aecba-d107-42eb-adde-f5a227eab9aa.png)
-
-|||
-|---|---|
-|`TITLE`|Power up|
-|`CLOSE`|cross button to close the window|
-|`AMOUNT`|field to enter amount that user wants to stake|
-|`MAX`|button to set max amount that user can stake|
-|`CURRENCY`|drop-down to choose the currency that user wants to stake. Displays the currencies that the user has. Sorting - First the first two WAIV, HIVE, after them the rest by price, if currency == 0 we don't show this currencies <br> If user click on Power up button on Waiv wallet tab, waiv - by default. If on Hive or Hive Engine wallet - hive by default.  When the user changes the currency, "Your balance" `BALANCE` change too, depending on currency |
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`NOTICE`|Notice:<BR>Please note that Power Up (staking) is instant, while Power Down (unstaking) takes time:<br>- 4 weeks for Waiv Power (WP);<br>- 13 weeks for Hive Power (HP). <br>Staked funds are released each week for the specified period in equal amounts.|
-|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
-|`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
-|`CANCEL`|button to cancel transaction and close the modal window|
-
-Error messages:
-- Amount has to be higher than 0.
-- Amount is required.
-- Insufficient funds.
-
-
-# Power down
-Functionality to unstake token. User can power up only for himself.
-After clicking on "Power down" button, "Power down" modal window is opened.
-
-![2022-02-28_14-06](https://user-images.githubusercontent.com/67378322/155980889-2721c28d-76ac-4c08-809e-0e3fe99562e0.png)
-
-|||
-|---|---|
-|`TITLE`|Power down|
-|`CLOSE`|cross button to close the window|
-|`AMOUNT`|field to enter amount that user wants to unstake|
-|`MAX`|button to set max amount that user can unstake|
-|`CURRENCY`|drop-down to choose the currency that user wants to unstake. Displays the currencies that the user has. Sorting - First the first three WP, HIVE, after them the rest by price, if currency == 0 we don't show this currencies <br> If user click on Power down button on Waiv wallet tab, WP - by default. If on Hive or Hive Engine wallet - HP by default.  When the user changes the currency, "Your balance" `BALANCE` change too, depending on currency |
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`NOTICE`|Notice:<BR>Please note that Power Up (staking) is instant, while Power Down (unstaking) takes time:<br>- 4 weeks for Waiv Power (WP);<br>- 13 weeks for Hive Power (HP). <br>Staked funds are released each week for the specified period in equal amounts.|
-|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
-|`CONTINUE`|after clicking "Continue" - redirect to HiveSigner|
-|`CANCEL`|button to cancel transaction and close the modal window|
-
-Error messages:
-- Amount has to be higher than 0.
-- Amount is required.
-- Insufficient funds.
-
-# Manage delegations
-Functionality to delegate staked token to another user. 
-After clicking on "Manage delegations" button, "Manage delegations" modal window is opened.
-
-![2022-02-28_14-36](https://user-images.githubusercontent.com/67378322/155985159-ce7ef285-e671-493f-826a-8645deb5c8b1.png)
-
-
-|||
-|----|----|
-|`TITLE`|Manage delegations|
-|`CLOSE`|cross button to close the window|
-|TOKEN|Token: {token} <br>show info about specific token|
-|POWER|Available voting power for delegations: {price} {token}P <br> Show the amount of stake for a specific token|
-|LIST|user list - here users which have a delegation from authorized user. Each user has: avatar, username, delegation amount (color text - orange), edit button|
-|EDIT|open Edit delegation modal window|
-|DELEGATE|open Delegate modal window|
-
-||Delegate modal window|
-|---|---|
-|`TITLE`|Delegate|
-|`NOTICE`|Please enter the name of the account that you wish to delegate a portion of your voting power to.|
-|`ACCOUNT`|"Target account:" field to find a user. Placeholder: Find users|
-|`AMOUNT`|"Amount to delegate:" field to enter amount that user wants to delegate|
-|`MAX`|button to set max amount that user can delegate|
-|`CURRENCY`|drop-down to choose the currency that user wants to delegate. Displays the currencies that the user has. Sorting - First the first two WAIV, HIVE, after them the rest by price, if currency == 0 we don't show this currencies, but if user delegated to another, and now he has 0 balance, we show this delegation, but "Delegate" button is blocked |
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`VALUE`|Est. amount: {NUMBER} {userCurrency(USD / CAD / ...}|
-|`NOTES`|Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation. <br>Click the button below to be redirected to HiveSinger to complete your transaction.|
-|`DELEGATE`|after clicking "Delegate" - redirect to HiveSigner. Not active if user or amount is empty|
-|`CANCEL`|button to cancel transaction and close the modal window|
-
-
-![2022-02-28_15-53](https://user-images.githubusercontent.com/67378322/155994873-71bbab58-0e21-4803-95b0-07f2ba0581e8.png)
+### Additional Information:
+- **Undelegation:**
+  - When a user undelegates Hive, a transaction with 0 vest is sent.
+  - When a user undelegates Hive Engine tokens, all delegated amounts are returned. Hive Engine also allows partial undelegation.
+- **Editing Delegation:**
+  - For Hive tokens, editing the delegation replaces the previous amount with the new amount (combines undelegation and new delegation). Example: If the original amount was 1 and the new amount is 2, the total delegation becomes 2.
+  - For Hive Engine tokens, the new amount is added to the previous delegation. Example: If the original amount was 1 and the new amount is 2, the total delegation becomes 3.
 
 
-||Edit delegation modal window|
-|---|---|
-|`TITLE`|Edit delegation|
-|`NOTICE`|Please enter the name of the account that you wish to delegate a portion of your voting power to.|
-|`ACCOUNT`|user card with avatar and name. User can't choose another account|
-|`AMOUNT`|"Amount to delegate:" field to enter amount that user wants to delegate|
-|`MAX`|button to set max amount that user can delegate|
-|`CURRENCY`|drop-down to choose the currency that user wants to delegate. Displays the currencies that the user has. Sorting - First the first two WAIV, HIVE, after them the rest by price, if currency == 0 we don't show this currencies, but if user delegated to another, and now he has 0 balance, we show this delegation, but "Delegate" button is blocked |
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`VALUE`|Est. amount: {NUMBER} {userCurrency(USD / CAD / ...)}|
-|`NOTES`|Please note that delegations are instant, but it will take 7 days for the amount to be returned to your account after undelegation. <br>Click the button below to be redirected to HiveSinger to complete your transaction.|
-|`SUBMIT`|after clicking "Submit" - redirect to HiveSigner. Not active if amount is empty|
-|`CANCEL`|button to cancel action and close the modal window|
-|`NOTE`|To remove delegation, click undelegate. - info about delegation |
-|`UNDELEGATE`|action to undelegate (return delegation to authorized user)|
- 
-![2022-02-28_16-07](https://user-images.githubusercontent.com/67378322/155996949-dca8f148-cbca-4101-9036-78c5a014c6ad.png)
 
-About undelegation:
-- when user undelegated hive we sent 0 vest;
-- when user undelegated hive engine tokens we sent all amount what user has delegated; hive engine has the functionality undelegate not all amount, but some part.
-About edit:
-- when user edit delegation for hive, what he enters in amount field it will be replaced to the previous delegation; how would 2 operations happen undelegation + new delegation; example: 1(original amount) + 2 (set amount when edit) = 2; 
-- when user edit delegation for hive engine tokens, what he enters in amount field it will be added to the previous delegation; example: 1 + 2 = 3;
+# Claim Rewards Functionality
+The "Claim Rewards" functionality allows users to add the rewards they have earned to their general balance. 
+### How It Works:
+- **Button:** Users click the "Claim Rewards" button to initiate the process.
+- **Purpose:** This action transfers the rewards that the user has accumulated into their general balance, making the funds available for use.
+- **Applicable Token:** This functionality is specifically for the HIVE token. For WAIV, rewards are automatically credited without requiring manual claiming.![Claim Rewards Interface](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
 
-
-# Claim rewards
-Button to add rewards that user earned to his general balance
-
-![2022-03-01_10-02](https://user-images.githubusercontent.com/67378322/156128961-05328b99-8f26-4815-b474-b499485716a4.png)
-
-# Swap 
-Functionality to change (swap) one token to another.
-After clicking on "Swap" button, "Swap tokens" modal window is opened.
-
-![2022-03-01_10-06](https://user-images.githubusercontent.com/67378322/156129592-9aff17ec-2d99-46de-842c-9a4e7de1cb63.png)
-
-|||
-|---|---|
-|`TITLE`|Swap tokens|
-|`CLOSE`|cross button to close the window|
-|`FROM`|field to enter amount that user wants to swap|
-|`TO`|field to show how many tokens user will recieve|
-|`MAX`|button to set max amount that user can swap|
-|`AMOUNT`|field to enter amount that user wants to swap|
-|`CURRENCY`|drop-down to choose the currency that user wants to send. Displays the currencies that the user has. WAIV -> SWAP.HIVE by default. If user chose currency in From, fields in To and Your balance are empty|
-|`ARROW`|button to change currency place|
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`VALUE`|estimated transaction value in usd <br>Estimated transaction value: {number} USD|
-|`IMPACT`|Estimated price impact: {number}%|
-|`SLIDER`|Max price impact: 0.5%, 1%, 5%, 10%, 25%, 49% <br> slider depends on `IMPACT`|
-|`IMPACT_NOTE`|Large transactions may have an impact on the exchange rate. If this impact is greater than the set value, the transaction will be cancelled.|
-|`NOTE`|Click the button below to be redirected to HiveSigner to complete your transaction.|
-|`SUBMIT`|after clicking "Submit" - redirect to HiveSigner|
-|`CANCEL`|button to cancel transaction and close the modal window|
+# Swap
+The "Swap" functionality allows users to exchange one token for another.
+### How It Works:
+- **Button:** Users initiate the token exchange process by clicking the "Swap" button.
+- **Modal Window:** Upon clicking, a "Swap Tokens" modal window opens, where users can specify the tokens they wish to swap and configure the transaction details.
+### Swap Tokens Modal Window Components:
+- **Title:** "Swap Tokens"
+- **Close Button:** A cross icon to close the modal window.
+- **From Field:** An input field where users enter the amount they want to swap.
+- **To Field:** Displays the amount of tokens the user will receive after the swap.
+- **Max Button:** A button that sets the maximum amount the user can swap.
+- **Amount Field:** Another input field for users to enter the amount they wish to swap.
+- **Currency Drop-Down:** A drop-down menu to select the currency the user wants to send. It displays the currencies that the user has, with "WAIV -> SWAP.HIVE" set by default. If the user selects a currency in the "From" field, the "To" field and the "Your balance" field are cleared.
+- **Arrow Button:** A button to swap the positions of the selected currencies in the "From" and "To" fields.
+- **Balance Display:** Shows the user's balance for the chosen currency.
+  - **Format:** "Your balance: {amount} {currency}"
+  - The balance amount is clickable, automatically populating the amount field with the maximum available balance. The cursor changes to a pointer when hovering over the balance.
+- **Estimated Value:** Displays the estimated value of the transaction in USD.
+  - **Format:** "Estimated transaction value: {number} USD"
+- **Estimated Price Impact:** Shows the estimated impact of the transaction on the exchange rate.
+  - **Format:** "Estimated price impact: {number}%"
+- **Price Impact Slider:** Allows users to set the maximum price impact they are willing to accept for the transaction. The slider options are:
+  - 0.5%, 1%, 5%, 10%, 25%, 49%
+  - The slider's position depends on the estimated price impact.
+- **Impact Note:** Informs users that large transactions may affect the exchange rate. If the impact exceeds the selected value, the transaction will be canceled.
+- **Note:** Provides instructions for completing the transaction via HiveSigner.
+  - "Click the button below to be redirected to HiveSigner to complete your transaction."
+- **Submit Button:** Redirects the user to HiveSigner to complete the transaction.
+- **Cancel Button:** Cancels the transaction and closes the modal window.
+![image](https://github.com/user-attachments/assets/38b957ad-d5e5-4588-8fab-7fb5791f51d4)
 
 # Deposit
-In general, it is instructions for how to bring tokens in hive / hive-engine system.
-After clicking on "Deposit" button, "Deposit" modal window is opened.
+The "Deposit" functionality provides instructions for bringing tokens into the Hive or Hive-Engine system.
+![image](https://user-images.githubusercontent.com/67378322/156137938-1b6dab04-86fd-48c0-9d87-3145699420b5.png)
+### How It Works:
+- **Button:** Users click the "Deposit" button to start the deposit process.
+- **Modal Window:** Upon clicking, a "Deposit" modal window opens, providing step-by-step instructions for depositing tokens.
+### Deposit Modal Window Components:
+- **Title:** "Deposit"
+- **Info:** 
+  - Explanation that all crypto deposits are processed by Hive-Engine.com.
+  - Upon depositing, the user will receive an equivalent amount of the SWAP version of the deposited token, which can be exchanged on the Hive-Engine blockchain.
+  - A 0.75% fee is applied to deposits (with a minimum fee of 0.001 for HIVE).
+  - Users are also informed about the standard network fees when sending cryptocurrencies.
+- **Step 1: Select the Crypto Token to Deposit**
+  - **Token Dropdown:** A drop-down menu with a placeholder "Select the crypto token" where users can choose the token they wish to deposit.
+- **Step 2: Follow the Deposit Instructions**
+  - Before selecting a token, the instructions prompt the user to "Please select the crypto token first."
+  - After selecting a token, users are prompted to send any amount of the selected token to a specific address. Once the transaction receives the required confirmations, the user will receive an equivalent amount of SWAP.{token} in their account.
+- **Done Button:** For some tokens, after clicking "Done," the user is redirected to HiveSigner, where a record of the deposit instruction is broadcast to the blockchain. This transaction will appear in the account history of the Hive Engine wallet.
+- **Continue Button:** For HIVE and HBD, instead of a "Done" button, there is a "Continue" button. Clicking this button redirects the user to the Transfer page with the fields pre-filled.
+- **Cancel Button:** Cancels the transaction and closes the modal window.
+![image](https://github.com/user-attachments/assets/4bb0f1f5-cd74-4f0d-b7db-a2d8a0061d7a)
 
-![2022-03-01_10-53](https://user-images.githubusercontent.com/67378322/156137938-1b6dab04-86fd-48c0-9d87-3145699420b5.png)
+### Additional Instructions Based on Token Type:
+- **For Tokens with an Account and Memo:**
+  - **Account Field:** A blocked (read-only) field displaying a specific username for the transaction.
+  - **Memo Field:** A blocked (read-only) field displaying a specific memo that must be used.
+  - **Memo Note:** A warning that failure to specify the memo will result in a loss of funds.
+  - **Copy Button:** Allows users to copy the content from the Account and Memo fields.
+  - **Tokens Requiring Account and Memo**: BLURT, BTS, EOS, GOLOS, HBD, HIVE, SBD, STEEM, ENG, TLOS, WAX.
+  - ![2022-03-01_14-32](https://user-images.githubusercontent.com/67378322/156169791-1cbc2593-4c34-4c0e-a318-f6aa7f895c8a.png)
+- **For Tokens with an Address:**
+  - **Address Field:** A blocked (read-only) field displaying a specific address.
+  - **QR Code:** A wallet QR code for easier scanning and copying of the address.
+  - **Copy Button:** Allows users to copy the address.
+  - **Tokens Requiring Address**: BTC, BCH, DOGE, LTC, SWIFT.
+  - ![2022-03-01_14-33](https://user-images.githubusercontent.com/67378322/156169799-d600c9b1-97d7-4558-9010-8ad977a0fb2f.png)
+This comprehensive guide ensures users can successfully deposit their tokens into the Hive or Hive-Engine system, while also informing them of important details like fees and the necessity of using the correct memo or address.
 
-|||
-|---|---|
-|`TITLE`|Deposit|
-|`INFO`|All crypto deposits are processed by Hive-Engine.com. Once the deposit is made, you will receive an equal amount of the SWAP version of the deposited token, which can be exchanged for other tokens on the Hive-Engine blockchain. <br>There is a 0.75% fee on deposits (minimum fee 0.001 for HIVE). <br> Please note that you will also have to pay standard network fees when sending cryptos.|
-|`STEP_1`|Step 1:<br>Select the crypto token to deposit:<br> Step 1 has `TOKEN_DROPDOWN`|
-|`TOKEN_DROPDOWN`|Placeholder: "Select the crypto token"|
-|`STEP_2`|Step 2: <br>Follow the deposit instructions: <br>Please select the crypto token first. <br> Or <br> Please send any amount of {token} to the following address and you will receive an equal amount of SWAP.{token} in the @{username} account once the transaction has received the required number of confirmations on the external chain.|
-|`DONE`|after clicking "Submit" - redirect to HiveSigner and in broadcast we sent record about deposit instruction to write it in blockchain, and after that show in account-history in HIVE ENGINE WALLET <br>![2022-03-01_13-36](https://user-images.githubusercontent.com/67378322/156162401-800d9d5b-3c8f-48ef-8836-678f6dfe1ddc.png)|
-|`CONTINUE`| instead of `DONE` button for Hive and HBD we have "Continue", after clicking, redirect to Transfer with filled fields|
-|`CANCEL`|button to cancel transaction and close the modal window|
+Here is the improved and proofread text:
 
-
-ACCOUNT: BLURT BTS EOS GOLOS HBD HIVE SBD STEEM ENG TLOS WAX |11
-ADDRESS: BTC BCH DOGE LTC SWIFT |5
-|||
-|--|--|
-||STEP_2 For tokens with account and memo |
-|`ACCOUNT`|"Account" blocked field with specific username|
-|`MEMO`|"Memo (required field):" blocked field with specific memo|
-|`MEMO_NOTE`|Attention: Failure to specify the memo will result in loss of funds!|
-|`COPY`|button to copy content from fields|
-
-|||
-|--|--|
-||STEP_2 For tokens with address|
-|`ADDRESS`|"Address" blocked field with specific Address|
-|`QR`|wallet qr code|
-|`COPY`|button to copy content|
-
-![2022-03-01_14-32](https://user-images.githubusercontent.com/67378322/156169791-1cbc2593-4c34-4c0e-a318-f6aa7f895c8a.png)
-![2022-03-01_14-33](https://user-images.githubusercontent.com/67378322/156169799-d600c9b1-97d7-4558-9010-8ad977a0fb2f.png)
-
-# Withdraw
-Functionality to withdraw token from hive and hive engine system.
-After clicking on "Withdraw" button, "Withdraw" modal window is opened.
-
+# Withdraw 
+The "Withdraw" functionality allows users to withdraw tokens from the Hive and Hive Engine systems. Clicking the "Withdraw" button opens the "Withdraw" modal window.
 ![2022-03-01_15-18](https://user-images.githubusercontent.com/67378322/156176265-0b4620bb-164e-4147-aef3-327cbdfe3e22.png)
 
+### Withdraw Modal Window Components
+- **Title:** Withdraw
+- **Info:** 
+  - All crypto withdrawals are processed by Hive-Engine.com. 
+  - A 0.75% fee is applied to withdrawals. 
+  - Please note that standard network transfer fees will also be deducted from the amount. 
+  - [Hive-Engine.com](https://hive-engine.com/) is the platform handling these transactions.
+- **Amount:** "Withdraw:" field for entering the amount to withdraw.
+- **Max Button:** Sets the maximum amount that the user can withdraw.
+- **Currency:** Drop-down menu to select the currency for withdrawal. Displays the available currencies that the user can withdraw.
+- **Balance:** 
+  - Displays the user's balance for the chosen currency.
+  - Example: "Your balance {amount} {currency}"
+  - The {amount} {currency} text is clickable and represents the maximum amount that the user can withdraw. Clicking it populates the amount field with this value. Cursor changes to a pointer.
+- **Receive:** Field showing the amount of tokens the user will receive.
+- **Receive Currency:** Field showing the currency the user will receive.
+- **Estimated Amount:** Displays the estimated amount in the user's local currency (e.g., USD, CAD).
+- **Minimum Amount:** The minimum withdrawal amount is 0.0075.
+- **Address:** "Destination address:" field where the user can enter or already see a filled account name.
+- **QR Code:** For tokens that require an address, users can scan the QR code using a web camera.
+- **Note:** "Click the button below to be redirected to HiveSigner to complete your transaction."
+- **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
+![image](https://github.com/user-attachments/assets/43fc74b9-aadc-41f3-ab74-8ea5ad6c9263)
 
-|||
-|---|---|
-|`TITLE`|Withdraw|
-|INFO|All crypto withdrawals are processed by Hive-Engine.com. <br>There is a 0.75% fee on withdrawals. <br>Please note that standard network transfer fees will also be subtracted from the amount.<br><br> Where "Hive-Engine.com" - link to https://hive-engine.com/|
-|`AMOUNT`|"Withdraw:" field to enter amount|
-|`MAX`|button to set max amount that user can swap|
-|`CURRENCY`|drop-down to choose the currency that user wants to withdraw. Displays the currencies that user can withdraw|
-|`BALANCE`|user balance for the chosen currency <br>Your balance {amount} {currency} <br>{amount} {currency} - clickable, it is as max price what user can send. After clicking, the amount is delivered in the amount field. Cursor - pointer|
-|`RECEIVE`|field show amount of token that user will receive|
-|`RECEIVE_CURRENCY`|field show currency that user will receive|
-|`EST`|Est.amount: {number} {userCurrency(USD, CAD or ...)}|
-|`MIN_AMOUNT`|Minimal withdraw amount: 0.0075|
-|`ADDRESS`|"Destination address:" can be field to enter address or already filled account name |
-|`QR`|for tokens which have address, user can scan qr code via web-camera|
-|`NOTE`|Click the button below to be redirected to HiveSinger to complete your transaction.|
-|`WITHDRAW`|submit action, redirect to hivesigner|
-
-## Withdraw pairs (hive account)
+### Withdrawal Pairs
+**For Hive Accounts:**
 - WAIV - HIVE
 - WAIV - ETH
 - WAIV - BTC
@@ -251,13 +298,14 @@ After clicking on "Withdraw" button, "Withdraw" modal window is opened.
 - SWAP.HBD - HBD
 - SWAP.SAVVA - SAVVA
 
-## Withdraw pairs (guest account)
+**For Guest Accounts:**
 - WAIV - HIVE
 - WAIV - ETH
 - WAIV - BTC
 - WAIV - LTC
 
-Additional warning for BTC: Minimum withdrawal amount: 0.01 SWAP.BTC
+**Additional Warning for BTC:** Minimum withdrawal amount: 0.01 SWAP.BTC
+
 
 ### Additional information 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
