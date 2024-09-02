@@ -34,3 +34,17 @@ Contains basic information about the user in the left sidebar:
 ![image](https://github.com/user-attachments/assets/46e890e7-9b96-44ce-a908-37656dd502b4)
 
 
+## User Profile Navigation Menu
+The user profile includes a navigation menu with the following sections and sub-items:
+- **Posts**: Posts, Threads, Comments, Mentions, Activity. https://github.com/Waiviogit/waivio/wiki/User-profile:-Posts
+- **Shop**
+- **Favorites**
+- **Map**
+- **Wallet**: WAIV, HIVE, Hive Engine, Rebalancing.
+- **Followers**: Followers, Following, Objects.
+- **Expertise**: Hashtags, Objects.
+
+
+
+
+
