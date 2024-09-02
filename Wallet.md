@@ -255,12 +255,14 @@ The "Deposit" functionality provides instructions for bringing tokens into the H
   - **Copy Button:** Allows users to copy the content from the Account and Memo fields.
   - **Tokens Requiring Account and Memo**: BLURT, BTS, EOS, GOLOS, HBD, HIVE, SBD, STEEM, ENG, TLOS, WAX.
   - ![2022-03-01_14-32](https://user-images.githubusercontent.com/67378322/156169791-1cbc2593-4c34-4c0e-a318-f6aa7f895c8a.png)
+
 - **For Tokens with an Address:**
   - **Address Field:** A blocked (read-only) field displaying a specific address.
   - **QR Code:** A wallet QR code for easier scanning and copying of the address.
   - **Copy Button:** Allows users to copy the address.
   - **Tokens Requiring Address**: BTC, BCH, DOGE, LTC, SWIFT.
   - ![2022-03-01_14-33](https://user-images.githubusercontent.com/67378322/156169799-d600c9b1-97d7-4558-9010-8ad977a0fb2f.png)
+
 This comprehensive guide ensures users can successfully deposit their tokens into the Hive or Hive-Engine system, while also informing them of important details like fees and the necessity of using the correct memo or address.
 
 Here is the improved and proofread text:
