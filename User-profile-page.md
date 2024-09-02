@@ -30,6 +30,7 @@ Contains basic information about the user in the left sidebar:
   - **Downvoting Mana**: Indicates the percentage of voting power available for downvoting.
   - **Resource Credits**: Shows the available resource credits for performing various actions on the platform.
   - **HIVE Vote**: The value of the vote in the user's currency (e.g., USD).
+
 ![image](https://github.com/user-attachments/assets/46e890e7-9b96-44ce-a908-37656dd502b4)
 
 
