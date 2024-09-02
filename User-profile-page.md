@@ -43,6 +43,7 @@ The user profile includes a navigation menu with the following sections and sub-
 - **Wallet**: WAIV, HIVE, Hive Engine, Rebalancing.
 - **Followers**: Followers, Following, Objects.
 - **Expertise**: Hashtags, Objects.
+![image](https://github.com/user-attachments/assets/f6c855f6-e5c5-41f1-ab5e-7cca90ee3ebe)
 
 
 
