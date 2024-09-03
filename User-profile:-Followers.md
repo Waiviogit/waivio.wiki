@@ -14,7 +14,7 @@ The **Followers** and **Following** tabs include sorting options to help users o
 - **Followers:** Sorts users by the number of followers they have.
 - **Recency:** Sorts users by the most recent follow actions.
 
-### List View Details
+### User Profile Followers List View Details
 For users:
 - **Avatar:** Displays the profile picture.
 - **Name:** The username.
