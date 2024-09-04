@@ -1,7 +1,7 @@
 **Data import** - automation tool for object importing/updating objects on the Hive blockchain. Location: Tools -> Data management -> Data import. This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema). Import file type: .txt, .json. Max size 50 mb. Import download data is updated automatically.
 
 
-## Element description Data import page:
+## Data import page elements description:
 
 **Title**: Data import bot
 
