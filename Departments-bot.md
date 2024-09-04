@@ -1,8 +1,6 @@
-**Departments Update Bot** - This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists. The department bot now lets users vote on updates. This allows users to vote on updates even if they have already been submitted by other users.
+**Departments Update Bot** - This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists from list or map object types. The department bot lets users vote on updates. This allows users to vote on updates even if they have already been submitted by other users. Location: Tools -> Data Management -> Departments Bot.
 
-Location: Tools -> Data Management -> Departments Bot.
-
-## Element Description
+## Elements Description
 
 **Title**: Departments Update Bot
 
@@ -51,9 +49,9 @@ The table with active claims.
 
 **Date**: Column - "Start date". Start date of the update.
 
-**Objects number**: Column - "Number of objects". Displays the number of objects found during the initial list scan.
+**Objects number**: Column - "Number of objects". Displays the number of objects found during the initial list or map scan.
 
-**Claimed objects**: Column - "Updated objects". Displays the number of objects that have already been updated. The number is clickable and links to an Object list modal window with the list link.
+**Claimed objects**: Column - "Updated objects". Displays the number of objects that have already been updated. The number is clickable and links to an Object list modal window with the list or map link.
 
 **Actions**: Column - "Actions". Provides options to completely stop the update. After clicking the "stop" link, a Stop modal window is opened. Once the update is stopped, the record will be displayed in the "History" table.
 
@@ -72,9 +70,9 @@ The table with completed or stopped updates.
 
 **End date**: Column - "Finish date". End date of the update.
 
-**Base list**: Column - "Base list". Displays the main list. The number is clickable and links to an Object list modal window.
+**Base object**: Column - "Base object". Displays the main list or map. The number is clickable and links to an Object list modal window.
 
-**Number of objects**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the list.
+**Number of objects**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the list or map.
 
 **Claimed objects**: Column - "Updated objects". Displays the number of objects that have been updated.
 
@@ -98,13 +96,13 @@ The modal window with a slider to select the minimum threshold for the WAIV vote
 ![image](https://user-images.githubusercontent.com/67378322/229374454-5707210e-0ce3-4545-b39b-f085d9eb2c41.png)
 
 ## Department Update Bot Modal Window
-The modal window to choose a list to update.
+The modal window to choose a list or map to update.
 
 **Title**: Department Update Bot
 
-**Field label**: Select list:
+**Field label**: Select list or map:
 
-**Search**: The search field to find the list with objects to be updated. Placeholder - Find object.
+**Search**: The search field to find the list or map with objects to be updated. Placeholder - Find an object.
 
 **Embedded lists**: Checkbox Process embedded lists that signals the bot to process embedded lists as well. Active by default.
 
@@ -112,17 +110,17 @@ The modal window to choose a list to update.
 
 **Submit**: "Submit" button to confirm the action and start the update.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/3020bc6d-14bf-400c-9ed8-a6cbf48b48bb)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/9e0c2a79-6bfb-4da5-8396-437cca7b4cef)
+![image](https://github.com/user-attachments/assets/7727f76d-92ab-4658-9ea2-69bb1e4883ce)
+![image](https://github.com/user-attachments/assets/32b91031-89b1-4ee9-830c-8e73cf360e1d)
 
 
 
 ## Object List Modal Window
-The modal window with a base list that was claimed.
+The modal window with a base list or map that was claimed.
 
 **Cross**: The button to close the modal window.
 
-**List**: Contains the name of the permalink, which is a link to the page of the object.
+**Object**: Contains the name of the permalink, which is a link to the page of the object.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
