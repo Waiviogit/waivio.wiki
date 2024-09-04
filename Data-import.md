@@ -1,16 +1,13 @@
-**Data import** - automation tool for object importing/updating objects on the Hive blockchain.
-Location: Tools -> Data management -> Data import.
-This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema).
-Import file type: .txt, .json. Max size 50 mb.
-Import download data is updated automatically.
+**Data import** - automation tool for object importing/updating objects on the Hive blockchain. Location: Tools -> Data management -> Data import. This tool allows users to upload data files that they may have created using Datafiniti.io or made from the data schema used by Datafiniti (https://developer.datafiniti.co/docs/product-data-schema). Import file type: .txt, .json. Max size 50 mb. Import download data is updated automatically.
 
-## Element description:
 
-**`TITLE`**: `Data import bot`
+## Element description Data import page:
 
-**`SWITCH`**: The switch that shows authorization status, red - user is not authorized for import, green - authorized. After clicking, the HiveSigner page is opened, in order to give authorization or revoke it. 
+**Title**: Data import bot
 
-**`TEXT`**: 
+**Switch**: The switch that shows authorization status, red - user is not authorized for import, green - authorized. After clicking, the HiveSigner page is opened, in order to give authorization or revoke it.
+
+**Text**: 
 ```
 The data import bot automatically creates or updates objects on the Hive blockchain using the JSON data files generated 
 in accordance with the following data schema. (https://developer.datafiniti.co/docs/product-data-schema). Product, 
@@ -24,25 +21,25 @@ If the WAIV power on the account is insufficient to cast a $0.001 USD vote, or i
 threshold, the data import process will continue at a slower pace.
 ```
 
-**`AUTH`**: text with the link "Authorize now / Remove authorization", which leads to HiveSigner page in order to give authorization (Authorize now) or revoke it (Remove authorization). 
+**Auth**: text with the link "Authorize now / Remove authorization", which leads to HiveSigner page in order to give authorization (Authorize now) or revoke it (Remove authorization). 
 ```
 The Data import bot requires authorization to upvote data updates on your behalf: Authorize now
 The authorization is completed via HiveSigner and can be revoked at any time.
 ```
-**`THRESHOLD_NOTE`**: `WAIV voting power threshold: 70% (change)`
+**Threshold Note**: `WAIV voting power threshold: 70% (change)`
 
-**`VOTE_SLIDER`**: "change" - the link, which opens a `VOTE_MODAL_WINDOW` to choose the vote power.
+**Vote Slider**: "change" - the link, which opens a `Vote modal window` to choose the vote power.
 
-**`NOTE`**: `The data import bot will pause if WAIV voting power on the account drops below the set threshold.`
+**Note**: The data import bot will pause if WAIV voting power on the account drops below the set threshold.
 
-**`STATUS`**: Block that displays the amount of user resources. <br> Text:
-<br>`Status of the user account:`
-<br>`WAIV upvoting mana: {amount}%`
-<br>`Resource credits: {amount}%`
+**Status**: Block that displays the amount of user resources. <br> Text:
+<br>Status of the user account:
+<br>WAIV upvoting mana: {amount}%
+<br>Resource credits: {amount}%
 
-**`DISCLAIMER`**: `Disclaimer: The Data import bot service is provided on as-is / as-available basis.`
+**Disclaimer**: Disclaimer: The data import bot service is provided on as-is / as-available basis.
 
-**`UPLOAD_BTN`**: "Upload new file" button, which opens a `UPLOAD_MODAL_WINDOW` to upload the import file.
+**Upload button**: "Upload new file" button, which opens a UPLOAD_MODAL_WINDOW to upload the import file.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/42bcd348-9467-4473-9133-9caa8b9a9fc6)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/66fec54b-c70b-4853-92f8-014e4c000b58)
@@ -51,25 +48,25 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 ## Active table
 The table with active imports. 
 
-**`ACTIVE`**: Column - "Active". Activation checkbox. If active - import is active, if not - not active.
+**Active checkbox**: Column - "Active". Activation checkbox. If active - import is active, if not - not active.
 
-**`DATE`**: Column - "Start date". Import start date.
+**Date**: Column - "Start date". Import start date.
 
-**`TYPE`**: Column - "Object type". Object type selected when creating the import.
+**Type**: Column - "Object type". Object type selected when creating the import.
 
-**`AUTHORITY`**: Column - "Claimed authority". Claimed authority type selected when creating the import.
+**Authority**: Column - "Claimed authority". Claimed authority type selected when creating the import.
 
-**`OBJECTS_NUMBER`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
+**Objects number**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
 
-**`UPDATES_NUMBER`**: Column - "Number of updates". Displays the number of updates found during the initial parsing of the import file.
+**Updates number**: Column - "Number of updates". Displays the number of updates found during the initial parsing of the import file.
 
-**`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have already been posted.
+**Posted updates**: Column - "Posted updates". Displays the number of updates that have already been posted.
 
-**`POSTED_OBJECTS`**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
+**Posted objects**: Column - "Posted objects". Displays the number of objects that have already been posted. The number is clickable, it is a link to open a Object list modal window with object links that were imported.
 
-**`ACTIONS`**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the import is stopped, the import record will be displayed in the "History" table.
+**Actions**: Column - "Actions". Having actions to completely stop the import. After clicking on "stop" link, Stop modal window is opened. After the import is stopped, the import record will be displayed in the "History" table.
 
-**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
+**Show more**: A "Show More" button will appear if there are more than 30 records.
 
 ![image](https://user-images.githubusercontent.com/67378322/229489471-e252b592-9731-43fd-ae58-0158c6fab3fb.png)
 ![image](https://user-images.githubusercontent.com/67378322/229489920-1cc0601a-d81e-482c-a1f3-910ec8ab06a3.png)
@@ -77,25 +74,25 @@ The table with active imports.
 
 
 ## History table
-The table with completed or stopped imports. 
+The table with completed or stopped imports.
 
-**`TITLE`**: `History`
+**Title**: History
 
-**`DATE`**: Column - "Start date". Import start date.
+**Date**: Column - "Start date". Import start date.
 
-**`END_DATE`**: Column - "Finish date". Import end date.
+**End date**: Column - "Finish date". Import end date.
 
-**`TYPE`**: Column - "Object type". Object type selected when creating the import.
+**Type**: Column - "Object type". Object type selected when creating the import.
 
-**`AUTHORITY`**: Column - "Claimed authority". Claimed authority type selected when creating the import.
+**Authority**: Column - "Claimed authority". Claimed authority type selected when creating the import.
 
-**`SUBMITTED_OBJECTS`**: Column - "Submitted objects". Displays the number of objects that have been posted. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with object links that were imported.
+**Submitted objects**: Column - "Submitted objects". Displays the number of objects that have been posted. The number is clickable, it is a link to open a Object list modal window with object links that were imported.
 
-**`SUBMITTED_UPDATES`**: Column - "Submitted updates". Displays the number of objects found during the initial parsing of the import file.
+**Submitted updates**: Column - "Submitted updates". Displays the number of objects found during the initial parsing of the import file.
 
-**`POSTED_UPDATES`**: Column - "Posted updates". Displays the number of updates that have been posted.
+**Posted updates**: Column - "Posted updates". Displays the number of updates that have been posted.
 
-**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
+**Show more**: A "Show More" button will appear if there are more than 30 records.
 
 
 ![image](https://user-images.githubusercontent.com/67378322/229490498-ec5ecaf9-93c5-490f-bfb7-06dfabe7be5c.png)
@@ -104,24 +101,24 @@ The table with completed or stopped imports.
 ## Vote modal window
 The modal window with a slider to select the minimum threshold for the WAIV vote power, up to which the import will work.
 
-**`CROSS`**: The button to close the modal window.
+**Cross**: The button to close the modal window.
 
-**`SLIDER`**: The slider to choose. By default - 70%.
+**Slider**: The slider to choose. By default - 70%.
 
-**`SUBMIT`**: "OK" button to submit/save the selection.
+**Submit**: "OK" button to submit/save the selection.
 
-**`CANCEL`**: "Cancel" button to cancel the selection and close the window.
+**Cancel**: "Cancel" button to cancel the selection and close the window.
 
 ![image](https://user-images.githubusercontent.com/67378322/229374454-5707210e-0ce3-4545-b39b-f085d9eb2c41.png)
 
 ## Upload new file modal window
 The modal window to download a file to import.
 
-**`TITLE`**: `Upload new file`.
+**Title**: Upload new file.
 
-**`TYPE_LABEL`**: `Select object type:`.
+**Type label**: Select object type:.
 
-**`TYPE_DROPDOWN`**: The dropdown to select the type of objects to be imported. Placeholder - Select. 
+**Type dropdown**: The dropdown to select the type of objects to be imported. Placeholder - Select.
 
 Currently, there are 3 types available:
 * book;
@@ -132,35 +129,31 @@ Currently, there are 3 types available:
 * recipe;
 * person.
 
-**`LOCAL_LABEL`**: `Select locale:`
+**Local label**: Select locale:
 
-**`LOCAL_DROPDOWN`**: The language dropdown. By default, the user language is set.
+**Local dropdown**: The language dropdown. By default, the user language is set.
 
-**`TAGS_CHECKBOX`**: Checkbox for enabling translating tags for the selected locale. Works only for restaurant type. Text: `Translate tags to the selected locale`
+**Tags checkbox**: Checkbox for enabling translating tags for the selected locale. Works only for restaurant type. Text: Translate tags to the selected locale
 
-**`DESCRIPTION_CHECKBOX`**: Checkbox for enabling description optimization with ChatGPT. The result will be text in 3 paragraphs. Text: `Optimize description with ChatGPT`
+**Description checkbox**: Checkbox for enabling description optimization with ChatGPT. The result will be text in 3 paragraphs. Text: Optimize description with ChatGPT
 
-**`FILE_LABEL`**: `Upload JSON file:`
+**File label**: Upload JSON file:
 
-**`FILE`**: "Upload file" button to download the import file from user's device.
+**File**: "Upload file" button to download the import file from user's device.
 
-**`FILE_PREVIEW`**: After the file was loaded, "Upload file" button is changed to the file name with the cross button. 
+**File preview**: After the file is loaded, the "Upload file" button is changed to the file name with the cross button.
 
-**`FILE_NOTE`**: `The JSON file must be created according to the Datafiniti.io data schema.`
+**File note**: The JSON file must be created according to the Datafiniti.io data schema.
 
-**`AUTHORITY_NOTE`**: `Claim authority:`
+**Authority note**: Claim authority:
 
-**`AUTHORITY_DROPDOWN`**: The dropdown to choose the authority type for the imported objects from the user.
+**Authority dropdown**: The dropdown to choose the authority type for the imported objects from the user. 2 types: 1. Administrative - by default; 2. Ownership.
 
-2 types:
-* administrative - by default;
-* ownership.
+**Authority note**: Administrative authority indicates that other non-competing object updates posted by other users are allowed. Ownership authority indicates that all updates by other users must be ignored.
 
-**`AUTHORITY_NOTE`**: `Administrative authority indicates that other non-competing object updates posted by other users are allowed. Ownership authority indicates that all updates by other users must be ignored.`
+**Cancel**: "Cancel" button to cancel the action and close the modal window.
 
-**`CANCEL`**: "Cancel" button to cancel action and close the modal window.
-
-**`SUBMIT`**: "Submit" button to confirm the action and start import.
+**Submit**: "Submit" button to confirm the action and start the import.
 
 ![image](https://user-images.githubusercontent.com/67378322/235421268-91158783-e210-44f4-aca1-7db0cd516463.png)
 
