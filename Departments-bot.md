@@ -1,139 +1,141 @@
-**Departments update bot** - this tool designed to automatically categorize products into departments using hierarchical structure of connected lists.
+**Departments Update Bot** - This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists.
 
-Location: Tools -> Data management -> Departments bot.
+Location: Tools -> Data Management -> Departments Bot.
 
-## Element description
+## Element Description
 
-**`TITLE`**: `Departments update bot`
+**Title**: Departments Update Bot
 
-**`SWITCH`**: The switch that shows authorization status, red - user is not authorized for import, green - authorized. After clicking, the HiveSigner page is opened, in order to give authorization or revoke it. 
+**Switch**: A switch that shows the authorization status: red means the user is not authorized for import, green means authorized. Clicking the switch opens the HiveSigner page to grant or revoke authorization.
 
-**`TEXT`**: 
+**Text**:  
 ```
-This tool designed to automatically categorize products into departments using hierarchical structure of connected lists. This bot uses the names of the lists and sub-lists within them and assigns these names as departments for all products referenced in these lists.
+This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists. The bot uses the names of the lists and sub-lists within them to assign these names as departments for all products referenced in these lists.
 
 Each update must be approved on behalf of the user with an upvote equivalent to $0.001 in WAIV power.
 
 If the account's WAIV power drops below $0.001 USD, or if the WAIV power reaches the predetermined threshold, the bot will proceed at a slower speed.
 ```
 
-**`AUTH`**: text with the link "Authorize now / Remove authorization", which leads to HiveSigner page in order to give authorization (Authorize now) or revoke it (Remove authorization). 
+**Auth**: Text with the link "Authorize now / Remove authorization," which leads to the HiveSigner page to grant (Authorize now) or revoke (Remove authorization) authorization.  
 ```
-The Departments update bot requires authorization to upvote data updates on your behalf: Authorize now
+The Departments Update Bot requires authorization to upvote data updates on your behalf: Authorize now.
 The authorization is completed via HiveSigner and can be revoked at any time.
 ```
-**`THRESHOLD_NOTE`**: `WAIV voting power threshold: {amount}% (change)`
 
-**`VOTE_SLIDER`**: "change" - the link, which opens a `VOTE_MODAL_WINDOW` to choose the vote power.
+**Threshold note**: WAIV voting power threshold: {amount}% (change)
 
-**`NOTE`**: `The claim authority bot will pause if WAIV voting power on the account drops below the set threshold.`
+**Vote slider**: "Change" is a link that opens a VOTE_MODAL_WINDOW to choose the vote power.
 
-**`STATUS`**: Block that displays the amount of user resources. <br> Text:
+**Note**: The Departments Update Bot will pause if WAIV voting power on the account drops below the set threshold.
+
+**Status**: Block that displays the amount of user resources.  
+Text:  
 ```
-Status of the user account:
-WAIV upvoting mana: {amount}%
+Status of the user account:  
+WAIV upvoting mana: {amount}%  
 Resource credits: {amount}%
 ```
 
-**`DISCLAIMER`**: `The Departments update bot service is provided on as-is / as-available basis.`
+**Disclaimer**: The Departments Update Bot service is provided on an as-is / as-available basis.
 
-**`UPLOAD_BTN`**: "Update departments" button, which opens a `MODAL_WINDOW` to select the list.
+**Upload button**: "Update departments" button, which opens a MODAL_WINDOW to select the list.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0f31a68b-2adb-4beb-a93d-c0d5775b3399)
 
 
-## Active table
-The table with active claim. 
+## Active Table
+The table with active claims.
 
-**`ACTIVE`**: Column - "Active". Activation checkbox. If active - deparmnets update is active, if not - not active.
+**Active**: Column - "Active". Activation checkbox. If active, the departments update is active; if not, it is inactive.
 
-**`DATE`**: Column - "Start date". Start date.
+**Date**: Column - "Start date". Start date of the update.
 
-**`OBJECTS_NUMBER`**: Column - "Number of objects". Displays the number of objects found during the initial list scan.
+**Objects number**: Column - "Number of objects". Displays the number of objects found during the initial list scan.
 
-**`CLAIMED_OBJECTS`**: Column - "Updated objects". Displays the number of objects that have already been updates. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW` with list link.
+**Claimed objects**: Column - "Updated objects". Displays the number of objects that have already been updated. The number is clickable and links to an Object list modal window with the list link.
 
-**`ACTIONS`**: Column - "Actions". Having actions to completely stop the update. After clicking on "stop" link, `STOP_MODAL_WINDOW` is opened. After the update is stopped, the update record will be displayed in the "History" table.
+**Actions**: Column - "Actions". Provides options to completely stop the update. After clicking the "stop" link, a Stop modal window is opened. Once the update is stopped, the record will be displayed in the "History" table.
 
-**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
+**Show more**: A "Show More" button will appear if there are more than 30 records.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/8e3e8bf0-233b-484a-b9a0-61b47e7327d9)
 
 
 
-## History table
-The table with completed or stopped updates. 
+## History Table
+The table with completed or stopped updates.
 
-**`TITLE`**: `History`
+**Title**: History
 
-**`DATE`**: Column - "Start date". Start date.
+**Date**: Column - "Start date". Start date of the update.
 
-**`END_DATE`**: Column - "Finish date". End date.
+**End date**: Column - "Finish date". End date of the update.
 
-**`BASE_LIST`**: Column - "Base list". Displays the main list. The number is clickable, it is a link to open a `OBJECT_LIST_MODAL_WINDOW`.
+**Base list**: Column - "Base list". Displays the main list. The number is clickable and links to an OBJECT_LIST_MODAL_WINDOW.
 
-**`NUMBER_OF_OBJECTS`**: Column - "Number of objects". Displays the number of objects found during the initial parsing of list.
+**Number of objects**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the list.
 
-**`CLAIMED_OBJECTS`**: Column - "Updated objects". Displays the number of objects that have been updated.
+**Claimed objects**: Column - "Updated objects". Displays the number of objects that have been updated.
 
-**`SHOW_MORE`**: A "Show More" button will appear if there are more than 30 records.
+**Show more**: A "Show More" button will appear if there are more than 30 records.
 
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/f4ad127f-a547-4e37-bc77-ca99d6da6ad0)
 
 
-## Vote modal window
-The modal window with a slider to select the minimum threshold for the WAIV vote power, up to which the import will work.
+## Vote Modal Window
+The modal window with a slider to select the minimum threshold for the WAIV vote power, below which the import will pause.
 
-**`CROSS`**: The button to close the modal window.
+**Cross**: The button to close the modal window.
 
-**`SLIDER`**: The slider to choose. By default - 70%.
+**Slider**: The slider to choose the threshold. By default, it is set to 70%.
 
-**`SUBMIT`**: "OK" button to submit/save the selection.
+**Submit**: "OK" button to submit/save the selection.
 
-**`CANCEL`**: "Cancel" button to cancel the selection and close the window.
+**Cancel**: "Cancel" button to cancel the selection and close the window.
 
 ![image](https://user-images.githubusercontent.com/67378322/229374454-5707210e-0ce3-4545-b39b-f085d9eb2c41.png)
 
-## Department update bot modal window
+## Department Update Bot Modal Window
 The modal window to choose a list to update.
 
-**`TITLE`**: `Department update bot`.
+**Title**: Department Update Bot
 
-**`FIELD_LABEL`**: `Select list:`.
+**Field label**: Select list:
 
-**`SEARCH`**: The search to find the list with objects to be claimed. Placeholder - Find object. 
+**Search**: The search field to find the list with objects to be updated. Placeholder - Find object.
 
-**`EMBEDDED_LISTS`**: Checkbox `Process embedded lists` that signal the bot to process embedded lists as well. Active by default.
+**Embedded lists**: Checkbox Process embedded lists that signals the bot to process embedded lists as well. Active by default.
 
-**`CANCEL`**: "Cancel" button to cancel action and close the modal window.
+**Cancel**: "Cancel" button to cancel the action and close the modal window.
 
-**`SUBMIT`**: "Submit" button to confirm the action and start claim.
+**Submit**: "Submit" button to confirm the action and start the update.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/3020bc6d-14bf-400c-9ed8-a6cbf48b48bb)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9e0c2a79-6bfb-4da5-8396-437cca7b4cef)
 
 
 
-## Object list modal window
-The modal window with an base list that was claimed.
+## Object List Modal Window
+The modal window with a base list that was claimed.
 
-**`CROSS`**: The button to close the modal window.
+**Cross**: The button to close the modal window.
 
-**`LIST`**: Consist of the name of the permlink, this is a link to the page of the object.
+**List**: Contains the name of the permalink, which is a link to the page of the object.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/be666581-6b98-4d76-8f20-ee336e77a8cd)
 
-## Stop modal window
-The modal window with to stop the import.
+## Stop Modal Window
+The modal window to stop the import.
 
-**`TITLE`**: `Stop update department`
+**Title**: Stop Update Department
 
-**`TEXT`**: `Once stopped, the update department cannot be resumed. To temporarily suspend/resume the update department, please consider using the Active checkbox.`
+**Text**: Once stopped, the update department cannot be resumed. To temporarily suspend or resume the update department, please consider using the Active checkbox.
 
-**`SUBMIT`**: "Stop update" button to submit the stop action.
+**Submit**: "Stop update" button to submit the stop action.
 
-**`CANCEL`**: "Cancel" button to cancel action and close the window.
+**Cancel**: "Cancel" button to cancel the action and close the window.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/428f3095-a282-4eb6-92b1-aa166de28e26)
 
