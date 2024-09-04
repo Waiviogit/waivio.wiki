@@ -1,5 +1,5 @@
 ## General information
-
+The Chrome extension page provides details on how to use the Waivio Chrome Extension.
 The **Waivio Chrome Extension** is a browser extension designed to efficiently scrape Amazon, Sephora, and Walmart pages and extract crucial information tailored to Waivio's requirements. Currently working for Chrome and Brave browsers.
 
 Location: Tools -> Data management -> Chrome extension.
@@ -53,11 +53,8 @@ Create post draft: tool can create a post based on a YouTube video using chatGPT
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/7999f476-e08b-448c-b79f-5409813a4210)
 
 
-
-![image](https://github.com/Waiviogit/waivio/assets/67378322/ad55554f-2769-4697-9da6-878004f68cb0)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/b5544b85-4c13-4d6e-9b00-dd7d59f1e37e)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/870bc1ba-0319-46ab-86a1-fc6bc8eda698)
-
+![Extension on Retails sites image example](https://github.com/user-attachments/assets/28f7d02c-6c4e-4b62-9d53-a12855197634)
+![Extension on YouTube sites image example](https://github.com/user-attachments/assets/e12c0f03-41b0-4bf4-b6f5-aaba5b31c499)
 
 
 
