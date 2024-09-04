@@ -26,7 +26,7 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 
 **Threshold note**: WAIV voting power threshold: {amount}% (change)
 
-**Vote slider**: "Change" is a link that opens a VOTE_MODAL_WINDOW to select the vote power.
+**Vote slider**: "Change" is a link that opens a Vote modal window to select the vote power.
 
 **Note**: The Claim authority bot will pause if WAIV voting power on the account drops below the set threshold.
 
@@ -57,7 +57,7 @@ The table with active claims.
 
 **Claimed objects**: Column - "Claimed objects". Displays the number of objects that have already been claimed. The number is clickable and links to a OBJECT_LIST_MODAL_WINDOW with the claimed object links.
 
-**Actions**: Column - "Actions". Provides actions to completely stop the claim. After clicking on the "stop" link, a STOP_MODAL_WINDOW is opened. Once the claim is stopped, the record will be displayed in the "History" table.
+**Actions**: Column - "Actions". Provides actions to completely stop the claim. After clicking on the "stop" link, a Stop modal window is opened. Once the claim is stopped, the record will be displayed in the "History" table.
 
 **Show more**: A "Show More" button will appear if there are more than 30 records.
 
@@ -75,7 +75,7 @@ The table with completed or stopped claims.
 
 **End date**: Column - "Finish date". Claim end date.
 
-**Base list**: Column - "Base list". Displays the list that has been claimed. The number is clickable and links to an OBJECT_LIST_MODAL_WINDOW.
+**Base list**: Column - "Base list". Displays the list that has been claimed. The number is clickable and links to an Object list modal window.
 
 **Number of objects**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the import file.
 
