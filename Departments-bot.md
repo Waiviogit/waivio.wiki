@@ -25,7 +25,7 @@ The authorization is completed via HiveSigner and can be revoked at any time.
 
 **Threshold note**: WAIV voting power threshold: {amount}% (change)
 
-**Vote slider**: "Change" is a link that opens a VOTE_MODAL_WINDOW to choose the vote power.
+**Vote slider**: "Change" is a link that opens a Vote modal window to choose the vote power.
 
 **Note**: The Departments Update Bot will pause if WAIV voting power on the account drops below the set threshold.
 
@@ -72,7 +72,7 @@ The table with completed or stopped updates.
 
 **End date**: Column - "Finish date". End date of the update.
 
-**Base list**: Column - "Base list". Displays the main list. The number is clickable and links to an OBJECT_LIST_MODAL_WINDOW.
+**Base list**: Column - "Base list". Displays the main list. The number is clickable and links to an Object list modal window.
 
 **Number of objects**: Column - "Number of objects". Displays the number of objects found during the initial parsing of the list.
 
