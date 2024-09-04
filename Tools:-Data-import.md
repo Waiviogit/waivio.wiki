@@ -120,7 +120,7 @@ The modal window to download a file to import.
 
 **Type dropdown**: The dropdown to select the type of objects to be imported. Placeholder - Select.
 
-Currently, there are 3 types available:
+Currently, there are 7 types available:
 * book;
 * product;
 * business;
