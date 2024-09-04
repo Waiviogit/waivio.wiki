@@ -1,4 +1,4 @@
-**Departments Update Bot** - This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists.
+**Departments Update Bot** - This tool is designed to automatically categorize products into departments using a hierarchical structure of connected lists. The department bot now lets users vote on updates. This allows users to vote on updates even if they have already been submitted by other users.
 
 Location: Tools -> Data Management -> Departments Bot.
 
@@ -39,7 +39,7 @@ Resource credits: {amount}%
 
 **Disclaimer**: The Departments Update Bot service is provided on an as-is / as-available basis.
 
-**Upload button**: "Update departments" button, which opens a MODAL_WINDOW to select the list.
+**Upload button**: "Update departments" button, which opens a modal window to select the list.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0f31a68b-2adb-4beb-a93d-c0d5775b3399)
 
