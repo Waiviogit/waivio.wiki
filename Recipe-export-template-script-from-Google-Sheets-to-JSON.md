@@ -205,10 +205,11 @@ function getColumnsData_(sheet, range, rowHeadersColumnIndex) {
 3. fieldDescription
 4. fieldRecipeIngredients
 5. imageURLs
-6. name
-7. primaryImageURLs
-8. waivio_product_ids
-9. waivio_tags
+6. listAssociations
+7. name
+8. primaryImageURLs
+9. waivio_product_ids
+10. waivio_tags
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -225,20 +226,20 @@ function getObjects_(data, keys) {
         j === 1 ||
         j === 2 ||
         j === 3 ||
-        j === 6 
+        j === 7 
       ) {
         // string fields
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 4 || j === 5 || j === 7)
+        (j === 4 || j === 5 || j === 6 || j === 8)
       ) {
         // array fields
         object[keys[j]] = cellData
           .toString()
           .split(";")
           .map((item) => item.trim());
-      } else if (j === 8 || j === 9) {
+      } else if (j === 9 || j === 10) {
         object[keys[j]] = processString_(cellData);
       }
       else {
