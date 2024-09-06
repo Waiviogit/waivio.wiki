@@ -217,6 +217,7 @@ function getColumnsData_(sheet, range, rowHeadersColumnIndex) {
 15. waivio_tags - [{"":""}, {"": ""}]
 16. websites - [""]
 17. workingHours - string
+18. listAssociations - [""]
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -244,7 +245,7 @@ function getObjects_(data, keys) {
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 5 || j === 6 || j === 12 || j === 16)
+        (j === 5 || j === 6 || j === 12 || j === 16 || j === 18)
       ) {
         // array fields
         object[keys[j]] = cellData
