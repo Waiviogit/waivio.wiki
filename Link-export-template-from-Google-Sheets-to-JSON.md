@@ -117,6 +117,7 @@ Pay special attention to the field `imageURLs`, as different items should be sep
 |`name`|![image](https://github.com/user-attachments/assets/a530f6f5-9ace-4ec8-9d28-02bb34ed58af)|The link's name.<br>Field type: string.|
 |`fieldTitle`|![image](https://github.com/user-attachments/assets/b69ae550-00bf-465c-b25d-4cf619a62fca)|The title for this link. <br>Field type: string.|
 |`fieldUrl`|![image](https://github.com/user-attachments/assets/84e88ac0-9d80-49ef-8b54-81d202e2fbdc)|The URL value for URL link field. <br>Field type: string.|
+|`listAssociations`|![image](https://github.com/user-attachments/assets/ccb861d5-d68d-415c-bdf0-acd459c46a37)|Permlinks of lists where the user wants to add the imported object. <br> A permlink is a unique part of the list URL, typically found between /object and the page part of the URL. For example, in the URL https://www.waivio.com/object/34mfdx-essentials/list, the permalink is 34mfdx-essentials). <br>**Each permlink must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
 
 
 
