@@ -225,16 +225,10 @@ Indexes (j) - fields name:
 21 - primaryImageURLs 
 22 - sizes
 23 - waivio_options
-24 - waivio_tags 
-25 - weight 
-26 - emails 
-27 - latitude (only for restaurant) 
-28 - longitude (only for restaurant) 
-29 - address (only for restaurant) 
-30 - city (only for restaurant) 
-31 - province (only for restaurant) 
-32 - postalCode (only for restaurant) 
-33 - country (only for restaurant) 
+24 - waivio_product_ids
+25 - waivio_tags
+26 - weight
+27 - listAssociations
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -262,20 +256,13 @@ function getObjects_(data, keys) {
         j === 18 ||
         j === 19 ||
         j === 20 ||
-        j === 25 ||
-        j === 27 ||
-        j === 28 ||
-        j === 29 ||
-        j === 30 ||
-        j === 31 ||
-        j === 32 ||
-        j === 33
+        j === 26
       ) {
         // string fields
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 3 || j === 12 || j === 21 || j === 22 || j === 4 || j === 26)
+        (j === 3 || j === 12 || j === 21 || j === 22 || j === 4 || j === 27)
       ) {
         // array fields
         object[keys[j]] = cellData
@@ -285,7 +272,7 @@ function getObjects_(data, keys) {
       } else if (j === 10) {
         var flagValueArray = true;
         object[keys[j]] = processString_(cellData, flagValueArray);
-      } else if (j === 23 || j === 24) {
+      } else if (j === 23 || j === 24 || j === 25) {
         object[keys[j]] = processString_(cellData);
       } else if (j === 7) {
         object[keys[j]] = [{value: cellData}];
@@ -442,5 +429,4 @@ function arrayTranspose_(data) {
 
   return ret;
 }
-
 ```
