@@ -148,7 +148,7 @@ Pay attention to fields:
 |`waivio_product_ids`|![image](https://github.com/Waiviogit/waivio/assets/67378322/630178be-f15e-403c-9eec-514c71986462)|A list of product IDs with value associated with this product. Format for recording tags: <br>`key: Product ID type; value: Value*`<br><br>**Key from value must be separated by ";"**.<br>**Each product ID must be separated by "*"**. <br> Value can have only one option. <br> Field type: nested|
 |`waivio_tags`|![image](https://user-images.githubusercontent.com/67378322/227885818-ef5e2c8c-7e48-4e09-b33d-11a7bd218357.png)|A list of tags with tag categories associated with this product. Format for recording tags: <br>`key: Category Tag Name; value: Tag*`<br><br>**Key from value must be separated by ";"**.<br>**Each tag must be separated by "*"**. <br> Value can have only one option. Therefore, in order to add several tags to one category tag, they need to be recorded separately.<br> Field type: nested|
 |`weight`|![image](https://user-images.githubusercontent.com/67378322/227925967-ba229049-0dba-4f3b-998d-44702298ff25.png)|The weight of the product. Units included.<br>Field type: string|
-
+|`listAssociations`|![image](https://github.com/user-attachments/assets/ccb861d5-d68d-415c-bdf0-acd459c46a37)|Permlinks of lists where the user wants to add the imported object. <br> A permlink is a unique part of the list URL, typically found between /object and the page part of the URL. For example, in the URL https://www.waivio.com/object/34mfdx-essentials/list, the permalink is 34mfdx-essentials). <br>**Each permlink must be separated by ";"**. <br>There is no need to put a ";" after the last URL.<br>Field type: array.|
 
 
 # Recommendation
