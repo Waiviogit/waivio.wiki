@@ -206,6 +206,7 @@ Indexes (j) - fields name:
 3 - name
 4 - title
 5 - URL
+6 - listAssociations
  */
 function getObjects_(data, keys) {
   var objects = [];
@@ -227,7 +228,7 @@ function getObjects_(data, keys) {
         object[keys[j]] = cellData;
       } else if (
         cellData.toString().includes(";") &&
-        (j === 0 || j == 2)
+        (j === 0 || j == 2 || j === 6)
       ) {
         // array fields
         object[keys[j]] = cellData
@@ -387,5 +388,4 @@ function arrayTranspose_(data) {
 
   return ret;
 }
-
 ```
