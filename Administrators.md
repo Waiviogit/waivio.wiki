@@ -32,5 +32,4 @@ In **Administrators Mode**, the website owner can add or remove administrators a
 2. **List of Website Administrators**:
    - The **Administrator List** displays all users who have been assigned administrative privileges.
    - Each entry includes a delete button, allowing the removal of an administrator if necessary.
-
-
+Text: Hive is a public blockchain and any user can post updates to any object. The Hive community then approves or rejects these updates. But sometimes it is essential that certain objects appear on the website exactly as intended by the site operators. To do this, the website owner may grant administrative privileges to some Hive users. Administrators have a deciding right to approve or reject object updates on the website. If several administrators vote on the same update, only the last vote stands.
