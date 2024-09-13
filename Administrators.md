@@ -1,3 +1,4 @@
+Original task description:
 Hive is a public blockchain and any user can publish updates to objects. Then the community votes for these proposals.
 
 However, within a site, it is sometimes important that objects appear in a certain way. There is an administrator role to manage this process. Approve or reject is the governing vote of the administrator. If several administrators voted for one update, then only the last vote in time is taken into account.
@@ -15,7 +16,8 @@ The logic for working with a list is identical to working with a blacklist.
 
 ---
 
-**Website Administrators**
+## Website Administrators
+
 Hive is a public blockchain where any user can publish updates to objects. These updates are then subject to community voting for approval or rejection. However, on individual websites, there may be a need for certain objects to appear in a specific way as defined by the site operators.
 To manage this, the website owner can assign administrative privileges to certain Hive users, giving them the authority to govern the appearance and updates of objects. Administrators play a key role in deciding which updates to approve or reject.
 ![Administrator Management UI](https://user-images.githubusercontent.com/42100432/93951599-a4cb5000-fcfb-11ea-8414-5c95ada36549.png)
