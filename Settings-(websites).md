@@ -4,7 +4,6 @@ The **Settings** page (website) provides centralized control over settings that 
 
 ## Language Preferences
 This section allows users to select the default language for the website interface. The default language is set to English, but users can choose from other available languages via a dropdown menu. Note that individual users can customize their language preferences through personal settings.
-
 Title: "Default language:".
 
 Dropdown: drop-down with languages supported by platform. By default - English.
