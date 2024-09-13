@@ -1,12 +1,12 @@
-**Affiliate codes** - this page allows users to enter their affiliate codes for the site. 
+The **Affiliate Codes** (website) page allows users to enter and manage their affiliate codes for the website. These codes enable users to earn commissions from affiliate programs such as Amazon, Walmart, and others by automatically integrating them into 'Buy Now' links across the site’s product listings.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/9a7154ec-897b-444c-a59b-05f26778330b)
 
 
 ### Element description
-**`TITLE`**: Affiliate codes for {site}
+Title: Affiliate codes for {site}
 
-**`TEXT`**:
+Text:
 ```
 Enter your affiliate program codes from various platforms, including Amazon.com, Walmart.com, and others. These codes will be automatically integrated into the 'Buy Now' links across your website's product listings. This ensures you earn affiliate commissions from all sales initiated by your website visitors.
 
@@ -15,13 +15,21 @@ Take advantage of the geo-targeting feature by entering affiliate codes for loca
 For a seamless and uninterrupted user experience, we also recommend checking and confirming the Product IDs on your products.
 ```
  
-**`FIND_TITLE`**: Find affiliate program
+Find: "Find affiliate program"
 
-**`FIEND_FIELD`**: search field by affiliate programs object type.
+Find field: search field by affiliate programs object type.
 
-**`CODES_TITLE`**: Affiliate codes:
+Codes title: "Affiliate codes:"
 
-**`CODES_LIST`**: list of affiliate programs that user added. Affiliate card include name, code and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approve vote.
+Codes list: list of affiliate programs that user added. Affiliate card include name, code and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approve vote.
+
+Here’s a more refined and clearer version of the features section:
+
+**Affiliate Code Features:**
+- If a user has not provided a region-specific affiliate code, the system will default to the next available code in the country-region-global hierarchy. Button links for the missing region will redirect to the code that is set.
+- If a user deletes a site, the corresponding affiliate code will be invalidated. However, if the user re-adds the same site with the same affiliate code, the system will automatically approve the code to make it active again.
+- When an affiliate code is updated via the **Affiliate Codes** page (for both users and sites), it will automatically receive a 1% approval vote.
+- If a user owns a store but hasn’t provided personal affiliate codes, the system will insert the website’s default affiliate codes on the **social.gifts** sites.
 
 
 ### Additional information
