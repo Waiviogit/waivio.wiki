@@ -11,27 +11,24 @@ In Administrators mode, the site owner can assign administrators.
 
 The logic for working with a list is identical to working with a blacklist.
 
-------
-
-> Website administrators
-> 
-> Hive is a public blockchain and any user can post updates to any object. The Hive community then approves or rejects these updates. 
-> But sometimes it is essential that certain objects appear on the website exactly as intended by the site operators. To do this, the website owner may grant administrative privileges to some Hive users.
-> Administrators have a deciding right to approve or reject object updates on the website. If several administrators vote on the same update, only the last vote stands. 
-> 
-> Grant administrative privileges:
-> Find users
-> 
-> Administrators:
 
 
+---
 
-***
-|TITLE|Website administrators|
-|--|--|
-|`TEXT`|Hive is a public blockchain and any user can post updates to any object. The Hive community then approves or rejects these updates.<br><br> But sometimes it is essential that certain objects appear on the website exactly as intended by the site operators. To do this, the website owner may grant administrative privileges to some Hive users. <br><br>Administrators have a deciding right to approve or reject object updates on the website. If several administrators vote on the same update, only the last vote stands.|
-|`FIND`|"Grant administrative privileges:" - field to find a user|
-|`ADD`|"Add" button to add the user. By default - disable. When a user is chosen - active.|
-|`LIST`|"Website administrators:" list of administrators for a site. User card has a delete button.|
+**Website Administrators**
+Hive is a public blockchain where any user can publish updates to objects. These updates are then subject to community voting for approval or rejection. However, on individual websites, there may be a need for certain objects to appear in a specific way as defined by the site operators.
+To manage this, the website owner can assign administrative privileges to certain Hive users, giving them the authority to govern the appearance and updates of objects. Administrators play a key role in deciding which updates to approve or reject.
+![Administrator Management UI](https://user-images.githubusercontent.com/42100432/93951599-a4cb5000-fcfb-11ea-8414-5c95ada36549.png)
+### Administrator Voting and Object Ownership:
+- **Voting Power**: Administrators have the final say in whether an update is accepted or rejected for the site. If several administrators vote on the same update, only the last vote is considered.
+- **Object Ownership**: If an administrator claims ownership over an object, only the updates that are explicitly approved by that administrator (or other approved administrators) will be displayed for the object.
+### Managing Administrators:
+In **Administrators Mode**, the website owner can add or remove administrators as needed. The process for managing the administrator list is similar to managing a blacklist. 
+1. **Grant Administrative Privileges**:
+   - Use the "Find User" field to search for and select a Hive user to assign as an administrator.
+   - The "Add" button will become active once a user is selected.
+2. **List of Website Administrators**:
+   - The **Administrator List** displays all users who have been assigned administrative privileges.
+   - Each entry includes a delete button, allowing the removal of an administrator if necessary.
 
-![2021-11-16_11-52](https://user-images.githubusercontent.com/67378322/141962958-945ab0b2-c2b4-48ee-9707-3740e84ab724.png)
+
