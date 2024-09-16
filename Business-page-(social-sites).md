@@ -42,7 +42,11 @@ New design look for business and restaurant object type pages on social gifts si
 
 **`ADDRESS`** - Object address.
 
-**`MAP`** - Object map.
+**`MAP`** - Object map. After clicking on any location on the map, a user will be redirected to the corresponding map object, and the object will be displayed on that map. Consider the following:
+  - If the object is part of a map, the correct map will be opened (if there are multiple maps on the site).
+  - If the object is part of several maps, the first map will be opened.
+  - If the object is not part of any map, there will be no redirection to a map; instead, a full-screen modal window will open.
+  - If the object does not have a map, a full-screen modal window will be displayed.
 
 **`HOURS`** - Object hours.
 
@@ -70,6 +74,7 @@ New design look for business and restaurant object type pages on social gifts si
 - [sites / restaurant] Present restaurant in a new business interface for social sites [#6420](https://github.com/Waiviogit/waivio/issues/6420)
 - [social.gifts/business] For now, we need to remove the display of the Parent field from businesses and restaurants. This will make it difficult to reuse objects between projects. [#6562](https://github.com/Waiviogit/waivio/issues/6562)
 - The description is displayed differently depending on whether there is one picture or many [#6688](https://github.com/Waiviogit/waivio/issues/6688)
+- [social.gifts / maps] It would be nice if a click on an integrated map inside an object would lead to the opening of the main map with the given object highlighted. Perhaps there is a solution for this. [#6696](https://github.com/Waiviogit/waivio/issues/6696)
 
 
 
