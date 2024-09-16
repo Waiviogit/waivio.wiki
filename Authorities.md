@@ -13,8 +13,6 @@ The authorities list is managed in the same way as blacklist.
 
 The authority of the votes of the site administrators is higher than the votes of the authorities. This can be useful, for example, when the website administrator can reassign the link on the Buy button to include the affiliate code of that site.
 
-------
-
 > Website authorities
 > 
 > Any Hive user can declare that they are responsible for the accuracy of an object by claiming authority over it. They exercise their authority by approving or rejecting object updates. If full ownership authority has been claimed, then user assumes that only approved updates will be processed.
@@ -26,7 +24,6 @@ The authority of the votes of the site administrators is higher than the votes o
 > Trusted authorities
 > 
 
-***
 The **Authorities page** is a management interface where website owners can assign and oversee trusted users (authorities) who are responsible for maintaining the accuracy of object data on the site. It provides tools to:
 - Add Hive users as **trusted authorities**, allowing them to approve or reject updates to specific objects.
 - View and manage the list of authorities, ensuring that only approved updates from trusted users are displayed.
