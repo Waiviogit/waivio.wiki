@@ -1,4 +1,4 @@
-Original description:
+Original task description:
 
 Any Hive user may declare that he will monitor the accuracy of the entity through the claim authority procedure. Next, he votes Approve or Reject on object updates. The user can also claim ownership authority over the entity, indicating that only approved updates should be considered.
 
