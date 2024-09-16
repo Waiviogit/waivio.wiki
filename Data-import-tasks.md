@@ -59,5 +59,6 @@
 - Don't load waivio images again, during data import [#6677](https://github.com/Waiviogit/waivio/issues/6677)
 - [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
 - [data import / company ID] added Company ID (googleMaps) to the business, then initiated Upload to Waivio via Extension. A number of fields were added correctly (the import recognized the object), however, the Company ID was duplicated. [#6727](https://github.com/Waiviogit/waivio/issues/6727)
+- [data import / tags] Add hashtags for objects while importing (5 tags will be added from the suggested ones if we have them) [#6781](https://github.com/Waiviogit/waivio/issues/6781)
 
 
