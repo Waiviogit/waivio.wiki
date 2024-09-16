@@ -105,3 +105,6 @@ And confirmation of the action in the "Confirm rule inactivation" modal window
 | `Title` | Do you want to create rule with sponsor @username and with upvote ...%? |
 | `Cancel` | cancel rule creation |
 | `OK` | add a rule to a table |
+
+### Additional information
+- Table has skip / limit (#6920)[https://github.com/Waiviogit/waivio/issues/6920]
