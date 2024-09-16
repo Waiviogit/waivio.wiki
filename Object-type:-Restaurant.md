@@ -54,3 +54,6 @@ ________
 ![image](https://user-images.githubusercontent.com/67378322/218743013-abb57404-4508-49d5-be90-55a5b53e94a6.png)
 
 
+### Additional information
+- [restaurant / wallet address] Restaurant object post feed should include posts that mention the Hive account specified in the Hive or HBD wallet address field. [#6817](https://github.com/Waiviogit/waivio/issues/6817)
+
