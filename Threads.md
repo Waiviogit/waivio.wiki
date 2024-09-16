@@ -13,3 +13,5 @@ Threads can be edited in the post modal window mode and full-screen. After click
 - [threads / notification] Add notifications for newly published threads, if a user activates the notification bell on objects. [#6031](https://github.com/Waiviogit/waivio/issues/6031) {username} published thread to {object}
 - [threads / objects] threads should be excluded from the mechanism for linking posts to objects based on comments [#6513](https://github.com/Waiviogit/waivio/issues/6513)
 - [threads / edit] When trying to edit a thread post, an incomprehensible transition occurs [#6512](https://github.com/Waiviogit/waivio/issues/6512)
+- [threads / unauthorized] Display writing field on Threads for Unauthorized Users, triggering authorization modal on interaction [#6775](https://github.com/Waiviogit/waivio/issues/6775)
+
