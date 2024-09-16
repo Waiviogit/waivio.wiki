@@ -41,6 +41,8 @@
 * [social.gifts / profile] if the user has a store, but has not specified personal affiliate codes, then on social.gifts sites the affiliate codes of the site should be inserted there [#6740](https://github.com/Waiviogit/waivio/issues/6740)
 * Add recipe type to search on social sites [#6902](https://github.com/Waiviogit/waivio/issues/6902)
 * [social.gifts / edit] in edit mode you need to enable searching for all objects, and not just those that are included in the search on the social.gifts website. Otherwise, administrators will not be able to add new objects if they do not have authority rights on the site. [#6846](https://github.com/Waiviogit/waivio/issues/6846)
+- [social.gifts / non existent] if the site does not exist or has been deleted (demo.social.gifts), then simply transfer it to https://social.gifts/ the main domain. [#6799](https://github.com/Waiviogit/waivio/issues/6799)
+
 
 
 
