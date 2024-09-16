@@ -22,4 +22,6 @@ List has /checklist/ in URL.
 - Add title and description for new list on social sites [#5888](https://github.com/Waiviogit/waivio/issues/5888)
 - [social.gifts / editing] By analogy with editing products, you need to allow admins to edit lists. In Edit mode, only the last list is opened without nesting. [#6273](https://github.com/Waiviogit/waivio/issues/6273)
 - [social.gifts / descriptions] increase the amount of allowed text by 2 times before the rest is hidden under Show more [#6481](https://github.com/Waiviogit/waivio/issues/6481)
+- [sites / list ] Change the word checklist to object for page and list on social site [](https://github.com/Waiviogit/waivio/issues/6819)
+
 
