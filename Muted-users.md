@@ -34,7 +34,7 @@ Both tabs allow website owners to maintain control over user content and ensure 
 ![image](https://github.com/user-attachments/assets/e7aac475-fcbf-4bb8-8c94-0e5551e4719f)
 
 
-### Muted Tab:
+### Muted Tab
 The **Muted** section displays a list of users who have been muted by website moderators or the site owner. Muted users' posts, comments, and profile information are hidden from the website. Website owners can mute users, but only the moderator who applied the mute can unmute them. If the site owner muted the user, they have the ability to unmute them.
 Moderators can mute users and admins can add them to blacklists and even link to other users and their blacklists. In such a situation, it is important for the site owner to understand why the privileges of a particular user are suspended and by whom. In the case of blacklists, the site owner can restore the user's privileges to edit objects by adding him to his whitelist.
 In the Muted section, all users who are muted by any moderator are collected in one list. The site owner can also mute users and on such users he sees the Unmute button. For everyone else - just a link to the moderator/ s who muted this user.
@@ -46,8 +46,7 @@ If the user is muted, then his posts and comments are not shown, and only his us
 - **Text**: Website moderators can mute users. Posts, comments, and the profile content of muted users are not accessible on the website. The website owner can also mute users, but only the moderator who has muted a user can unmute them.
 ![Muted users page image](https://user-images.githubusercontent.com/67378322/141988499-ac1f0d58-1420-4c08-bf73-523e75b643ce.png)
 
-
-### Blacklisted Tab:
+### Blacklisted Tab
 The **Blacklisted** section allows website administrators to blacklist users, which prevents any updates or votes from those users from being counted. Administrators can manage the blacklist and whitelist through the Rewards section, allowing for control over which users' contributions are ignored or restored.
 - **Features**:
   - Displays a list of blacklisted users, sourced from the Rewards section.
