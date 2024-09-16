@@ -36,9 +36,12 @@ Both tabs allow website owners to maintain control over user content and ensure 
 
 ### Muted Tab
 The **Muted** section displays a list of users who have been muted by website moderators or the site owner. Muted users' posts, comments, and profile information are hidden from the website. Website owners can mute users, but only the moderator who applied the mute can unmute them. If the site owner muted the user, they have the ability to unmute them.
+
 Moderators can mute users and admins can add them to blacklists and even link to other users and their blacklists. In such a situation, it is important for the site owner to understand why the privileges of a particular user are suspended and by whom. In the case of blacklists, the site owner can restore the user's privileges to edit objects by adding him to his whitelist.
+
 In the Muted section, all users who are muted by any moderator are collected in one list. The site owner can also mute users and on such users he sees the Unmute button. For everyone else - just a link to the moderator/ s who muted this user.
 If the user is muted, then his posts and comments are not shown, and only his username is shown on the profile page. This mode can be used to partially satisfy the "right to be forgotten" when the user requires the site owner to keep information about him unavailable.
+
 - **Features**:
   - Shows a list of all muted users, with a link to the moderator(s) responsible for muting each user.
   - Muted users only have their username displayed on their profile.
