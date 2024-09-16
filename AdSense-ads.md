@@ -1,6 +1,6 @@
 The **AdSense advertisements** page is a user interface designed to help website owners integrate Google AdSense ads into their website. This ensures ads are displayed across all pages of the site, providing a consistent and seamless ad experience for visitors.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/0b226890-fbf5-4562-a9fa-96fefb8dbd64)
+![image](https://github.com/user-attachments/assets/e8421016-6588-45ff-8e42-7b65c1bb1bbd)
 
 Unfortunately, the 'AdSense ads' program does not seem to work as expected. After completing all the steps, there is still a high probability that Google AdSense will not approve the domain unless the site meets AdSense policy criteria. We are currently investigating the reasons for this.
 
@@ -12,7 +12,7 @@ When integrating the AdSense code into your website, you can choose the level of
 - **Ads.txt**: This section is used to input the `.txt` content needed for Google AdSense’s ads.txt file, which is required for ad verification and transparency.
 - **Level**: This dropdown menu allows users to control how frequently ads are displayed on their site, balancing user experience with potential ad revenue.
 - **Save**: This button applies any changes made to the AdSense configuration.
-![image](https://github.com/Waiviogit/waivio/assets/67378322/0b226890-fbf5-4562-a9fa-96fefb8dbd64)
+![image](https://github.com/user-attachments/assets/e8421016-6588-45ff-8e42-7b65c1bb1bbd)
 
 ### AdSense Code Section
 This section allows users to add their AdSense code, which will be embedded in the site's header, ensuring ads are displayed properly across all pages.
