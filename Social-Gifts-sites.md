@@ -42,6 +42,8 @@
 * Add recipe type to search on social sites [#6902](https://github.com/Waiviogit/waivio/issues/6902)
 * [social.gifts / edit] in edit mode you need to enable searching for all objects, and not just those that are included in the search on the social.gifts website. Otherwise, administrators will not be able to add new objects if they do not have authority rights on the site. [#6846](https://github.com/Waiviogit/waivio/issues/6846)
 - [social.gifts / non existent] if the site does not exist or has been deleted (demo.social.gifts), then simply transfer it to https://social.gifts/ the main domain. [#6799](https://github.com/Waiviogit/waivio/issues/6799)
+- [social.gifts / related] We have added photos from all albums to the slideshow and descriptions. However, many photos that are automatically included in Related do not always match and it is not very clear what to do with them. At this stage, you need to exclude photos from the Related album. [#6793](https://github.com/Waiviogit/waivio/issues/6793)
+
 
 
 
