@@ -24,5 +24,6 @@ Feed includes:
 ### Additional information
 - [*.social.gifts / newsfeed] presenting newsfeeds and blogs on websites [#5136](https://github.com/Waiviogit/waivio/issues/5136)
 - [seo / newsfeed] Remove the post's button-link and adjust the title structure of newsfeed posts on social sites to match that of Waivio. [#6590](https://github.com/Waiviogit/waivio/issues/6590)
+[social.gifts / newsfeed] If the pictures in posts have a white background, then the entire presentation merges. We need to add borders around the pictures to make it look better. Perhaps in the site colors. [#6854](https://github.com/Waiviogit/waivio/issues/6854) -> There is a shadow around posts.
 
 
