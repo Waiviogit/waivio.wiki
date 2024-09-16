@@ -192,6 +192,7 @@ The modal window with to stop the import.
 - [data import / white list] allow import of products (JSON & Chrome Extension) without voting for updates and check the correctness of updates processing by primary authorship, and not by vote [#6693](https://github.com/Waiviogit/waivio/issues/6693)
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681)
 - [data import / link] Add link object type to data import dropdown [#6883](https://github.com/Waiviogit/waivio/issues/6883)
+- [data import / tags] Add hashtags for objects while importing (5 tags will be added from the suggested ones if we have them) [#6781](https://github.com/Waiviogit/waivio/issues/6781)
 
 
 
