@@ -32,13 +32,15 @@ The **Authorities page** is a management interface where website owners can assi
 - View and manage the list of authorities, ensuring that only approved updates from trusted users are displayed.
 - Assign **ownership authority**, which limits object updates to those explicitly approved by the designated authority.
 The page also allows site administrators to override authority votes, ensuring key decisions like affiliate link updates align with site goals.
-Authority Roles:
+
+**Authority Roles:**
 - Claiming Authority: Any user can claim authority over an entity, enabling them to monitor and approve updates for accuracy.
 - Trusted Authorities: The website owner can specify which authorities are trusted, ensuring that only updates approved by these users are applied to the site.
 - Administrator Override: The votes of site administrators take precedence over authorities, allowing website operators to make key decisions like including affiliate codes on product links.
 This mechanism can help ensure that object descriptions remain accurate while allowing controlled lists of objects to be added to the website.
 For instance, a manufacturer can oversee the accuracy of their product descriptions, and a website can automatically add the manufacturer’s products to its catalog by including them in the trusted authority list.
-Managing Authorities:
+
+**Managing Authorities:**
 1. Add Authorities:
   - Use the "Find User" field to search for and add a user as a trusted authority.
   - The "Add" button will be enabled once a user is selected.
