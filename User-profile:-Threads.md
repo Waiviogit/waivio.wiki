@@ -19,10 +19,14 @@ Threads can be edited in the post modal window mode and full-screen. After click
 ![image](https://github.com/user-attachments/assets/0d83dcce-4d08-4e5f-95a8-4106c7f42d97) 
 ![image](https://github.com/user-attachments/assets/a618dd7c-0eeb-485a-b0f4-92675696a30b)
 
+### Unauthorized user
+The field for writing a thread is visible to unauthorized users. However, after clicking in the field, a modal window prompting the user to sign in will open.![image](https://github.com/user-attachments/assets/5f75ad48-57f9-487e-9244-78c9d14cefad)
+
+
 ### Additional information
 - [profile / threads] the idea to add Threads not only to objects, but also to user profiles. By launching a new Thread, you can publicly communicate with this user. The new Thread must contain the name of the user to whom the question is addressed [#6048](https://github.com/Waiviogit/waivio/issues/6048)
 - [profile / threads] Now in threads on the user profile only those where the user is mentioned are shown. It is also proposed to add all threads initiated by this user there. [#6271](https://github.com/Waiviogit/waivio/issues/6271)
 - [notification / user threads] add notification and checkbox to Notifications for threads by followed users [#6313](https://github.com/Waiviogit/waivio/issues/6313)
 - [threads / edit] When trying to edit a thread post, an incomprehensible transition occurs [#6512](https://github.com/Waiviogit/waivio/issues/6512)
-
+- [threads / unauthorized] Display writing field on Threads for Unauthorized Users, triggering authorization modal on interaction [#6775](https://github.com/Waiviogit/waivio/issues/6775)
 
