@@ -117,6 +117,9 @@ By selecting the main list, all objects, including embedded ones, will be displa
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/47370e96-1eaa-4aa5-9d2b-c7c46e90fbe9)
 
+## Map on social sites
+The map is displayed in full-screen format. In the left sidebar, there are Object Cards, similar to the dining gifts feature.
+![image](https://github.com/user-attachments/assets/8b9dc10d-5952-4403-b3d8-d2af475f719e)
 
 
 ### Additional information
@@ -125,5 +128,6 @@ By selecting the main list, all objects, including embedded ones, will be displa
 * [map / menu item] The map should open within an object like a nested one when selected from the menu items. [#6627](https://github.com/Waiviogit/waivio/issues/6627)
 * [map / desktop] after selecting desktop view, in update the map is shown strangely, also incorrectly on Waivio in Map View, but on Social.Gifts the map is shown as specified. [#6610](https://github.com/Waiviogit/waivio/issues/6610)
 * [object / map] Add map implementation for object map on Waivio [#6504](https://github.com/Waiviogit/waivio/issues/6504)
+* [social sites / map] Add map object implementation for social sites (1 version, without search and filters) [6552](https://github.com/Waiviogit/waivio/issues/6552)
 
 
