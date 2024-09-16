@@ -74,4 +74,5 @@ The product page has been updated with a new implementation, adopting the classi
 - Implement Schema.org for new product page [#5856](https://github.com/Waiviogit/waivio/issues/5856)
 - [product / brand] Move the brand to the top of the social site product page [#6746](https://github.com/Waiviogit/waivio/issues/6746)
 - [product / brand] The brand link must be entered into the search page, even if it has been added as an object for the social site product page. [#6772](https://github.com/Waiviogit/waivio/issues/6772)
+- [social.gifts / product] 1. pictures in nested lists are distorted 2. By default, expand not only the first, but also the remaining menu items [#6860](https://github.com/Waiviogit/waivio/issues/6860)
 
