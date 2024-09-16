@@ -1,4 +1,5 @@
 Original description:
+
 Any Hive user may declare that he will monitor the accuracy of the entity through the claim authority procedure. Next, he votes Approve or Reject on object updates. The user can also claim ownership authority over the entity, indicating that only approved updates should be considered.
 
 The website owner can indicate the authorities he trusts.
@@ -23,7 +24,7 @@ The authority of the votes of the site administrators is higher than the votes o
 > Find users
 > Trusted authorities
 > 
-
+____________
 The **Authorities page** is a management interface where website owners can assign and oversee trusted users (authorities) who are responsible for maintaining the accuracy of object data on the site. It provides tools to:
 - Add Hive users as **trusted authorities**, allowing them to approve or reject updates to specific objects.
 - View and manage the list of authorities, ensuring that only approved updates from trusted users are displayed.
