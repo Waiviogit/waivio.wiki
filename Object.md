@@ -1612,3 +1612,6 @@ When opening an object, the tab that opens by default may vary:
 * Create documentation for objects [#6720](https://github.com/Waiviogit/waivio/issues/6720)
 
 * [business / posts] Business object post feed should include posts that mention the Hive account specified in the Hive or HBD wallet address field. [#6767](https://github.com/Waiviogit/waivio/issues/6767)
+
+* [images / border] Add borders to images in the descriptions of products, businesses, restaurants, lists and posts [#6899](https://github.com/Waiviogit/waivio/issues/6899)
+
