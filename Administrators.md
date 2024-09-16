@@ -20,7 +20,7 @@ The logic for working with a list is identical to working with a blacklist.
 
 Hive is a public blockchain where any user can publish updates to objects. These updates are then subject to community voting for approval or rejection. However, on individual websites, there may be a need for certain objects to appear in a specific way as defined by the site operators.
 To manage this, the website owner can assign administrative privileges to certain Hive users, giving them the authority to govern the appearance and updates of objects. Administrators play a key role in deciding which updates to approve or reject.
-![Administrator Management UI](https://user-images.githubusercontent.com/42100432/93951599-a4cb5000-fcfb-11ea-8414-5c95ada36549.png)
+![Administrator Management UI](https://github.com/user-attachments/assets/c453b00e-4c9c-43ad-8ff2-f6a11dd52f74)
 ### Administrator Voting and Object Ownership:
 - **Voting Power**: Administrators have the final say in whether an update is accepted or rejected for the site. If several administrators vote on the same update, only the last vote is considered.
 - **Object Ownership**: If an administrator claims ownership over an object, only the updates that are explicitly approved by that administrator (or other approved administrators) will be displayed for the object.
