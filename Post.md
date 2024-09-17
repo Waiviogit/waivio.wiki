@@ -1,43 +1,53 @@
-Posts are displayed in the same form throughout the platform waivio (and dining.gifts).
-|||
-|----|-----|
-|`AUTHOR`|post author name|
-|`AVATAR`|author avatar|
-|`EXPERTISE`|author expertise on waivio|
-|`TIME`|time - when the post was published|
-|`PLATFORM`|platform through which the post was published|
-|`OBJECTS`|objects that are attached to the post. The last 4 are displayed|
-|`TITLE`|post title|
-|`IMAGE`|post image. The first are displayed|
-|`TEXT_PREVIEW`|the part of the text is displayed|
-|`LIKE`|button to add like for post. By default, it has gray color, after clicking - orange|
-|`LIKE_COUNTER`|the counter displays the number of likes. When a user hover, tooltip is displayed and counter in orange color<br> ![2021-12-07_13-59](https://user-images.githubusercontent.com/67378322/145025292-c7a86cd4-611e-41bb-b444-8a442fc11518.png) <br> А vote less than 0.01 doesn't display. After clicking the modal window is opened with users, the voting power that users have voted on in USD and percent <br> ![2021-12-07_14-32](https://user-images.githubusercontent.com/67378322/145030264-a3072998-4cdc-4c65-a53c-39c4a49a6da1.png)|
-|`COMMENTS`|button to expand comments under the post|
-|`COMMENTS_COUNTER`|the counter displays the number of comments|
-|`REBLOG`|button to share the post on user own page|
-|`REBLOG_COUNTER`|the counter displays the number of reblogs. After clicking the modal window is opened with users ![2021-12-07_14-43](https://user-images.githubusercontent.com/67378322/145031241-efe35ee5-97f5-4020-83a2-7fbb17979098.png)|
-|`ACTIONS`|<ul><li>Follow {authorName}</li><li>Hide post - the user hides post for himself</li><li>Mute {authorName} - the user muted other user for himself. That user can't be able to see posts (tab Post) and comments (tab Comments) from the muted user.  </li><li>Add to bookmarks</li><li>Flag post - that dislike</li><li>Share to Facebook</li><li>Share to X</li><li>Delete post - user can delete post, but if post doesn't have likes and comments</li><li>Reject rewards - this is only for sponsor with his sponsored posts, he can reject rewards for the review;</li><li>Add {user} to blacklist - this is only for sponsor with his sponsored posts, he can add the user to blacklist;</li></ul>|
-|`PAYOUT`|Payout displayed in orange and with waivio icon, when post is available for waiv rewards (post has one of hashtags - waivio, waiv, palnet, neoxian, food). When you hover over the payouts, a tooltip is displayed with information about potential payout in Hive, HBD, Waiv. <br> ![2022-01-13_16-15](https://user-images.githubusercontent.com/67378322/149346290-0cf0e086-6b1c-41b2-a848-d941193e6ae1.png) <br> After clicking on payout, a modal window is opened <br> ![2022-01-13_15-46](https://user-images.githubusercontent.com/67378322/149341646-abcfe49a-5bea-4d3b-ae2a-9a65f0d9d712.png)<br> If post is older than 7 days, we display information with author and curators <br> ![2022-01-13_15-45](https://user-images.githubusercontent.com/67378322/149341644-9ccd0853-6315-4fe7-8d9d-11f4c2b72c26.png)|
+As a social media platform, Waivio plays a crucial role in content sharing and interaction. **Posts** are a fundamental component of Waivio and its associated sites, providing users with a way to share, engage with, and discover content. The presentation of posts is designed to be consistent across the platform, ensuring a seamless user experience. Each post includes the following elements:
+- **Author**: The name of the post's author.
+- **Avatar**: The author's avatar image.
+- **Expertise**: The author's expertise on Waivio.
+- **Time**: The publication time of the post.
+- **Platform**: The platform through which the post was published.
+- **Objects**: Attached objects in the post. The last four objects are displayed.
+- **Title**: The title of the post.
+- **Image**: The post's image. The first image is displayed.
+- **Text Preview**: A preview of the post's text.
+- **Like**: A button to like the post. It defaults to gray and turns orange when clicked.
+- **Like Counter**: Displays the number of likes. When hovered over, a tooltip shows the counter in orange. Votes less than 0.01 are not displayed. Clicking the counter opens a modal with details on who voted, their voting power in USD, and the percentage.
+- **Comments**: A button to expand comments under the post.
+- **Comments Counter**: Displays the number of comments.
+- **Reblog**: A button to share the post on the user's own page.
+- **Reblog Counter**: Shows the number of reblogs. Clicking it opens a modal with user details.
+- **Actions**: Includes:
+  - Follow {authorName}
+  - Hide post: Hides the post for the user.
+  - Mute {authorName}: Prevents the user from seeing posts and comments from the muted author.
+  - Add to bookmarks
+  - Flag post: Indicates dislike.
+  - Share to Facebook
+  - Share to X
+  - Delete post: Allows deletion if the post has no likes or comments.
+  - Reject rewards: Available for sponsors to reject rewards for a review.
+  - Add {user} to blacklist: Allows sponsors to blacklist users.
+- **Payout**: Displayed in orange with the Waivio icon when the post is eligible for Waiv rewards (has hashtags like waivio, waiv, palnet, neoxian, food). Hovering over the payout shows potential payout information in Hive, HBD, and Waiv. Clicking it opens a modal window. For posts older than 7 days, information about the author and curators is displayed.
+![Post UI image](https://user-images.githubusercontent.com/67378322/145022501-e417125b-b0a0-4e59-98a6-0bd6958152f2.png)
 
-We have 3 modes for post:
-1. in feed;
-2. modal window - after clicking on post in feed;
-3. full-screen - after refresh page on modal window mode, or after clicking on full-screen button.
+There are three modes for viewing a post:
+1. In feed.
+2. Modal window: Accessed by clicking on the post in the feed.
+3. Full-screen: Accessible by refreshing the page in modal window mode or clicking the full-screen button.
 
-![2021-12-07_13-37](https://user-images.githubusercontent.com/67378322/145022501-e417125b-b0a0-4e59-98a6-0bd6958152f2.png)
-
-When we are publishing review we add "This review was sponsored in part by Waivio Service (@{sponsorName})" via waivio.com and dining.gifts
-![2022-03-14_09-44](https://user-images.githubusercontent.com/67378322/158127607-064a750a-57cf-4354-9abe-3aca43a4adf9.png)
+When publishing a review, include the message: "This review was sponsored in part by Waivio Service (@{sponsorName})" via Waivio.com and sites.  ![image](https://github.com/user-attachments/assets/c84f07a4-693f-471f-ad27-706e94683c82)
 
 
-Sorting in tooltip and like modal window from the biggest upvoute to the smallest.
+**Sorting**: In the tooltip and like modal window, sort from the largest upvote to the smallest.
+![Image sorting example on like button](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
+![Image sorting example on like modal window](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
 
-![2022-05-20_14-13](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
+Post features:
+- Post Visibility Control: Moderators and site owners can now hide posts on their sites, enhancing content management and moderation capabilities.
+- Enhanced Tools for Sponsors: Sponsors viewing their sponsored posts now have access to additional tools: Reject Review and Add [user] to Blacklist. These features streamline the management of sponsored content, eliminating the need to search through reservations in the Earn / Reservations section.
+- Linked Objects Display: Linked objects in posts are now separated into two distinct blocks, improving readability and organization.
+- Direct Image Link Requests: If images from images.hive are unavailable, the system will now request image links directly, ensuring content continuity. 
+- Image Borders: Borders have been added to images in descriptions of products, businesses, restaurants, lists, and posts, enhancing visual distinction and presentation.
 
-![2022-05-20_14-14](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
-
-
-## Additional information
+### Additional information
 - Add the ability to hide posts for the moderators, owners on their sites [#5011](https://github.com/Waiviogit/waivio/issues/5011)
 - [posts / sponsors] when a sponsor looks at a sponsored post, he needs to be shown two additional tools: Reject review and Add [user] to blacklist - this is much more convenient than looking for reservations in Earn / Reservations [#5180](https://github.com/Waiviogit/waivio/issues/5180)
 - [posts / share] It's time to change Twitter to X, and open the Share to X (and Share to Facebook) link in a new tab. This should work for both Waivio and *.Social.Gifts [#5787](https://github.com/Waiviogit/waivio/issues/5787)
@@ -46,4 +56,3 @@ Sorting in tooltip and like modal window from the biggest upvoute to the smalles
 - [social.gifts / post] The internal link from the comment on Waivio works correctly, but the social.gifts site opens to a blank page. [#6260](https://github.com/Waiviogit/waivio/issues/6260)
 - [social.gifts / posts] Post text and pictures are shown incorrectly. Waivio also has a bug. [#6318](https://github.com/Waiviogit/waivio/issues/6318)
 - [images / border] Add borders to images in the descriptions of products, businesses, restaurants, lists and posts [#6899](https://github.com/Waiviogit/waivio/issues/6899)
-
