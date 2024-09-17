@@ -1,4 +1,6 @@
-As a social media platform, Waivio plays a crucial role in content sharing and interaction. **Posts** are a fundamental component of Waivio and its associated sites, providing users with a way to share, engage with, and discover content. The presentation of posts is designed to be consistent across the platform, ensuring a seamless user experience. Each post includes the following elements:
+As a social media platform, Waivio plays a crucial role in content sharing and interaction. 
+
+**Posts** are a fundamental component of Waivio and its associated sites, providing users with a way to share, engage with, and discover content. The presentation of posts is designed to be consistent across the platform, ensuring a seamless user experience. Each post includes the following elements:
 - **Author**: The name of the post's author.
 - **Avatar**: The author's avatar image.
 - **Expertise**: The author's expertise on Waivio.
