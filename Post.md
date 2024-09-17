@@ -42,7 +42,7 @@ When publishing a review, include the message: "This review was sponsored in par
 ![Image sorting example on like button](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
 ![Image sorting example on like modal window](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
 
-Post features:
+### Post Additional Features:
 - Post Visibility Control: Moderators and site owners can now hide posts on their sites, enhancing content management and moderation capabilities.
 - Enhanced Tools for Sponsors: Sponsors viewing their sponsored posts now have access to additional tools: Reject Review and Add [user] to Blacklist. These features streamline the management of sponsored content, eliminating the need to search through reservations in the Earn / Reservations section.
 - Linked Objects Display: Linked objects in posts are now separated into two distinct blocks, improving readability and organization.
