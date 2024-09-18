@@ -1,6 +1,6 @@
 For the WAIV advanced report, there are two tabs:
-- Standard: This is the current report generated gradually in the user’s browser.
-- Generated: A new report where generation takes place on our side. The user sets parameters, we generate it, and the user receives a link to the entire table for export.
+- **Standard**: This is the current report generated gradually in the user’s browser.
+- **Generated**: A new report where generation takes place on our side. The user sets parameters, we generate it, and the user receives a link to the entire table for export.
 ![image](https://github.com/user-attachments/assets/1caf603e-ae81-4c3e-ada4-d02bf64abec7)
 
 # Standard
