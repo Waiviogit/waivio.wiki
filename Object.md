@@ -1617,4 +1617,6 @@ When opening an object, the tab that opens by default may vary:
 
 * [person / wallet address] Person object post feed should include posts that mention the Hive account specified in the Hive or HBD wallet address field. (and for restaurant, business)
 
+* [object / updates] All updates (Supposed updates: Tag categories, Ratings) should be made by a user, not the default account, when the user manually creates an object [#6950](https://github.com/Waiviogit/waivio/issues/6950)
+
 
