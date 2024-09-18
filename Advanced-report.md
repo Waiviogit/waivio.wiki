@@ -58,8 +58,8 @@ Designation D/W in the table:
 * **Deposit** - these are all transactions related to what the user received from others.
 * **Withdrawals** - these are all transactions related to what the user has sent to other users.
 * if the column is empty, it means that the transaction is internal and does not affect the total amount
-
-
+_________
+## Standard table information
 <table> 
 <tr>
 <th>Name of row</th>
@@ -128,7 +128,7 @@ Designation D/W in the table:
 
 </ul>
 
-
+________
 
 
 
