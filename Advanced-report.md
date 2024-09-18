@@ -1,3 +1,9 @@
+For the WAIV advanced report, there are two tabs:
+- Standard: This is the current report generated gradually in the user’s browser.
+- Generated: A new report where generation takes place on our side. The user sets parameters, we generate it, and the user receives a link to the entire table for export.
+![image](https://github.com/user-attachments/assets/1caf603e-ae81-4c3e-ada4-d02bf64abec7)
+
+# Standard
 You can make a report on all transactions in which the user participates. It is possible to generate reports for several users, exclude transactions from the total withdrawal of the amount.
 
 ![2021-07-21_17-16](https://user-images.githubusercontent.com/67378322/126504366-7611c22a-c45a-4f00-8503-b88bb85392c1.png)
@@ -171,3 +177,78 @@ User can export report to csv. (hive and waiv)
 - we do not display **Swap** - because it is internal transaction. For us, external transactions are important.
 - we do not display deposit and withdraw transactions hive->swap.hive and vice versa from hive advanced report. https://github.com/Waiviogit/waivio/issues/4072
 - we do not display exchange (bought/sold), Power up (if this is the user himself).
+
+# Generated
+
+It turns out that only an authorized user on their profile can see this tab and generate a report.
+
+Introduction text:
+```
+Here, reports are generated on our end. You can initiate report generation, and we'll seamlessly handle the processing in the background. In the History table, you'll find links to view all records and export them to .CSV format. 
+Additionally, please note that only 12 reports can be actively generated at a time. To load another, you'll need to either pause some reports or stop them completely.
+```
+
+
+User can generate up to 12 reports simultaneously. Therefore, we should disable the "Generate report" button under these conditions:
+- If 12 reports have been added and are in active generation status, we disable the button to prevent the user from generating more reports.
+- If reports in the active table have been paused (checkbox deactivated in the Active table), we enable the button, allowing the user to add more reports.
+- Similarly, if reports in the active table have been stopped, we also enable the button.
+
+## Generate report form
+The "Generate report" button opens a modal with a form for filling out report details, similar to the current setup:
+- Title: Advanced report
+- Fields: Accounts, From, Till, Currency. 
+- Buttons: Submit, Cancel.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/4c23cfbe-cbcc-489b-819b-ca70b9787880)
+
+
+## Active Table
+This table displays active reports currently in the generation process. 
+Progress can be tracked using the "Current deposits" and "Current withdrawals" fields, dynamically updated via socket.
+
+- **Active**: Checkbox to activate/deactivate (pause) generation.
+- **Start date**: Report's start date.
+- **End date**: Report's end date.
+- **Accounts**: Names of accounts for which the report is generated.
+- **Currency**: Selected report currency.
+- **Current deposits** and **Current withdrawals**: Dynamically updating fields to track generation progress, similar to Totals in a standard report.
+- **Actions**: "stop" button to halt generation completely, or "resume" button to resume report generation due to error.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/e1695999-daed-41d7-ac42-ae8d2c7f04b4)
+
+### Stop modal window
+'Stop' link in Active table leads to a modal window to confirm the action. 
+Title: Stop report generation. 
+Text: Once stopped, the report generation cannot be resumed. To temporarily suspend/resume the report generation, please consider using the Active checkbox. 
+Buttons: Cancel, Stop.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/77093698-ebbe-4ae5-a842-6fae3284b07c)
+
+### Resume modal window
+'Resume' link in Active table leads to a modal window to confirm the action. This link will appear instead of the 'Stop' button if an error occurs during report generation.
+Title: Resume report generation. 
+Text: An error occurred while generating the report, stopping the process. To continue report generation where it was left off, please click 'Resume'. 
+Buttons: Cancel, Resume.
+![image](https://github.com/Waiviogit/waivio/assets/67378322/33f993fb-d015-4090-889f-a0ef0d7a9b76)
+
+
+
+## History Table
+Title: History
+This table displays past reports.
+
+- **Start date**: Report's start date.
+- **End date**: Report's end date.
+- **Accounts**: Names of accounts for which the report was generated.
+- **Currency**: Selected report currency.
+- **Total deposits**: Final amount of deposits.
+- **Total withdrawals**: Final amount of withdrawals.
+- **Table**: "details" link to open a page with the downloaded report starting with TOTAL, followed by the table itself.
+- **CSV**: "export" link to save the report in CSV format.
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/49bd1236-78cb-496d-a9b3-cfcbe85d4692)
+
+
+![image](https://github.com/Waiviogit/waivio/assets/67378322/b03fcd6c-67ad-4b93-becc-319f28d739d3)
+
+
+
