@@ -166,14 +166,14 @@ The calendar close after clicking on the button "Account creation"
 
 ***
 
-# Export to CSV
+### Export to CSV
 User can export report to csv. (hive and waiv)
 ![image](https://user-images.githubusercontent.com/67378322/180731684-5c32125e-edaf-43c2-bd80-7720819080ec.png)
 
 - On the first visit, when the dates are not selected, but only the last 10 entries and "Show more" button are displayed, then "Export to .CSV" link is active, and after export, these last 10 entries will be in the table;
 - after choosing dates, while report is loading, "Export to .CSV" link isn't active.
 
-# waiv report. Notes
+### waiv report. Notes
 - we do not display **Swap** - because it is internal transaction. For us, external transactions are important.
 - we do not display deposit and withdraw transactions hive->swap.hive and vice versa from hive advanced report. https://github.com/Waiviogit/waivio/issues/4072
 - we do not display exchange (bought/sold), Power up (if this is the user himself).
