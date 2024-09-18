@@ -249,4 +249,6 @@ This table displays past reports.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/b03fcd6c-67ad-4b93-becc-319f28d739d3)
 
 
+### Additional information
+- [waiv / advanced report] Add generated advanced report tab [#6637](https://github.com/Waiviogit/waivio/issues/6637) [#6636](https://github.com/Waiviogit/waivio/issues/6636)
 
