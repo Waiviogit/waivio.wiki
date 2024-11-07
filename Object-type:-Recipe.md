@@ -1,0 +1,2 @@
+### Additional information
+- [recipe / background] The green Instacart button is hard to see on a black background. Apparently, for recipes, the background should be gray (but so that the heart doesn't blend in) [#7029](https://github.com/Waiviogit/waivio/issues/7029)
