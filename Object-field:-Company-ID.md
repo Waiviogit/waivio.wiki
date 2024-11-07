@@ -8,9 +8,9 @@ Company IDs have been added to the search index so that users can quickly find o
 |--|--|
 |`TYPE`|field to enter email address.<br> Placeholder: Company ID type.|
 |`TYPE_NOTE`|Text: <br>There are many global and national databases of companies and they use different types of identification numbers, for example DUNS, UBI, Easynumber, EBR, LEI and many more.|
-|`ID`|field to enter email address.<br> Placeholder: Company ID.|
+|`ID`|field to enter an ID.<br> Placeholder: Company ID.|
 |`ID_NOTE`|Text: <br> Company identifiers are often alphanumeric, but there are no limitations on this text field.|
-|`GENERATE_ID`| "Need an ID?" link to generate random ID number.|
+|`GENERATE_ID`| "Need an ID?" link to generate a random ID number. After clicking the link, a new ID will appear in the ID field.|
 
 ![image](https://github.com/user-attachments/assets/c78aa4d5-e622-4790-80d2-59d1d07d149f)
 
