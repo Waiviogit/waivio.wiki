@@ -55,3 +55,5 @@ Style and pictures can be chosen.
 * Title for menu item isn't a required field if our object was chosen [#5448](https://github.com/Waiviogit/waivio/issues/5448)
 * [object / menu] if the object has a menu, then it should open on the first item, and not in Reviews [#5432](https://github.com/Waiviogit/waivio/issues/5432)
 * [menu items / language] there are 4 buttons on the object, but when you select Spanish, only one remains (there are two entries for this button). The rest should be shown, and their names should be taken from the objects (there are Spanish options there). [#6596](https://github.com/Waiviogit/waivio/issues/6596)
+* [business / menu] the order of the buttons (menu items) should not change when switching to edit mode
+[#7031](https://github.com/Waiviogit/waivio/issues/7031)
