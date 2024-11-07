@@ -59,3 +59,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [social.gifts / posts] Post text and pictures are shown incorrectly. Waivio also has a bug. [#6318](https://github.com/Waiviogit/waivio/issues/6318)
 - [images / border] Add borders to images in the descriptions of products, businesses, restaurants, lists and posts [#6899](https://github.com/Waiviogit/waivio/issues/6899)
 - The default links we're adding to the editor does not have the original site host on external resources after clicking "Write Review" and publishing a post on sites and Waivio [#7010](https://github.com/Waiviogit/waivio/issues/7010)
+- [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
