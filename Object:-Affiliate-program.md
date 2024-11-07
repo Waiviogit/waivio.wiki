@@ -61,3 +61,4 @@ Tag groups: Tags
 ### Additional information
 - [object type / affiliate program] new object to integrate 3rd party affiliate programs [#5318](https://github.com/Waiviogit/waivio/issues/5318)
 - Original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
+- [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
