@@ -121,3 +121,5 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 
 ### Additional information
 - [matchbot / author] the user edited the old post, and it was upvoted in a new way by the author's bots. You need to add verification and not vote for post edits. [#6037](https://github.com/Waiviogit/waivio/issues/6037)
+- Should work with guest users. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
+- Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
