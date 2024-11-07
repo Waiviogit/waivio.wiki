@@ -119,5 +119,7 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 ### Additional information
 - [Bots / Curator] there were 3 accounts that repeated coffee.time's votes, but only shoppingguide voted. VP on bookguide and localguide 100%. [#6253](https://github.com/Waiviogit/waivio/issues/6253)
 - Check the engine of the node for lags; if it lags behind by more than 100 blocks, do not request data from it. [#6574](https://github.com/Waiviogit/waivio/issues/6574)
+- Should work with guest users. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
+- Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 
 
