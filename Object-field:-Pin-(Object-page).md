@@ -56,4 +56,5 @@ There is a pin button for posts in the feed for objects on Waivio and social sit
 - Pin fix: Don't wait for active votes if a user creates a pin update. [#6517](https://github.com/Waiviogit/waivio/issues/6517)
 - [social.gifts / pin] Add pin for object posts on social.gifts sites. [#6518](https://github.com/Waiviogit/waivio/issues/6518)
 - [objects / pinned] on objects when displaying Reviews, replace tag icons with pin. Four states: not pinned, pinned by others, pinned by this user, unpinned by this user [#6176](https://github.com/Waiviogit/waivio/issues/6176)
-
+- [objects / pin] You need to check and put a heart if there is none, if the user pins the post on the recipe (or other objects).
+[#6994](https://github.com/Waiviogit/waivio/issues/6994)
