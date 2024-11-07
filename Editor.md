@@ -140,4 +140,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - Add an empty line and cursor before the links in editor after clicking Write a new review and when writing review [#6249](https://github.com/Waiviogit/waivio/issues/6249)
 - [guest / post beneficiaries] Allow guest users to add and change post beneficiaries in the editor [#6422](https://github.com/Waiviogit/waivio/issues/6422)
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681) - it is for all images. A checksum is always created when we upload an image on Waivio, not only during import.
-
+- The default links we're adding to the editor does not have the original site host on external resources after clicking "Write Review" and publishing a post on sites and Waivio [#7010](https://github.com/Waiviogit/waivio/issues/7010)
