@@ -1621,3 +1621,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [business / menu] the order of the buttons (menu items) should not change when switching to edit mode [#7031](https://github.com/Waiviogit/waivio/issues/7031)
 
+* [objects / pin] You need to check and put a heart if there is none, if the user pins the post on the recipe (or other objects).
+[#6994](https://github.com/Waiviogit/waivio/issues/6994)
