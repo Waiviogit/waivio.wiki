@@ -62,4 +62,4 @@
 - [data import / tags] Add hashtags for objects while importing (5 tags will be added from the suggested ones if we have them) [#6781](https://github.com/Waiviogit/waivio/issues/6781)
 - [import / categories] There is no need to include more than 10 departments (categories) if the object already has 10, when re-importing
 [#7015](https://github.com/Waiviogit/waivio/issues/7015)
-
+- [import / votes] Add votes to updates on objects if the object already exists on Waivio. During the import process, user votes should be added if the user is not the author of the update and has not already liked it [#7021](https://github.com/Waiviogit/waivio/issues/7021)
