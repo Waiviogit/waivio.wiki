@@ -1619,4 +1619,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [object / updates] All updates (Supposed updates: Tag categories, Ratings) should be made by a user, not the default account, when the user manually creates an object [#6950](https://github.com/Waiviogit/waivio/issues/6950)
 
+* [business / menu] the order of the buttons (menu items) should not change when switching to edit mode [#7031](https://github.com/Waiviogit/waivio/issues/7031)
 
