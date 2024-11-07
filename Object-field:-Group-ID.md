@@ -4,3 +4,4 @@
 - [search / group ID] if the objects have the same Group ID, then only one option should be shown in the search results (preferably the one that satisfies the query as much as possible) [#4511](https://github.com/Waiviogit/waivio/issues/4511)
 - [product / group id] two products have a common Group ID, but one of the products shows the other, while the other does not [#4997](https://github.com/Waiviogit/waivio/issues/4997)
 - [objects / Group ID] make Group IDs clickable so that you can quickly see all objects with the same ID (display - similar to Departments inside objects) [#5018](https://github.com/Waiviogit/waivio/issues/5018)
+- [updates / generate ID] Fix the styles for the Generate ID button for Product ID, Group ID, and Company ID. The button should be less noticeable. [#7020](https://github.com/Waiviogit/waivio/issues/7020)
