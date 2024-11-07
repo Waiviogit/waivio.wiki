@@ -8,5 +8,6 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [mentions / messaging] revise the text of comments placed under user posts [#6831](https://github.com/Waiviogit/waivio/issues/6831)
 - [campaigns / mentions] In the Create dialog, you need to improve the search for objects. "@" should be taken as a filter for users, and "#" - hashtags. You also need to check the stability of search and navigation through the results. [#6814](https://github.com/Waiviogit/waivio/issues/6814)
 - [profile / reward] If the user has a mention campaign, display both the primary and secondary reward cards in their Posts, as on objects. [#6785](https://github.com/Waiviogit/waivio/issues/6785)
-
+- [mentions / messages] Add the ability for messaging between the sponsor and the user for the mention campaign type 
+[#6884](https://github.com/Waiviogit/waivio/issues/6884)
 
