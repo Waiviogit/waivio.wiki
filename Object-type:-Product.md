@@ -76,6 +76,7 @@ ____
 ___
 ![image](https://user-images.githubusercontent.com/67378322/220096652-e268ccc3-a523-4e56-8a93-e62ed87037ce.png)
 
-
+### Additional information
+- [updates / generate ID] Fix the styles for the Generate ID button for Product ID, Group ID, and Company ID. The button should be less noticeable. [#7020](https://github.com/Waiviogit/waivio/issues/7020)
 
 
