@@ -1,4 +1,16 @@
+The AI Assistant is composed of different agents, each responsible for a specific block of information:
+
+* **UserTools**: Questions related to user tools, including account settings, notifications, profile management, wallet, WAIV token, drafts, bookmarks, user affiliate codes, new accounts (VIP tickets), inviting other users, managing user shops, and favorites.
+* **ObjectSearch**: Searches for specific products, books, people, recipes, businesses, restaurants, or user accounts; customer support contacts; and contacting owners.
+* **CampaignManagement**: Questions related to the creation and management of campaigns.
+* **EarnCampaign**: Questions about creating review posts to earn crypto.
+* **ObjectImport**: Questions related to importing objects to Waivio.
+* **SitesManagement**: Questions about creating and managing sites, including information about social site views, features, peculiarities, and structure.
+* **WaivioObjects**: Questions on how objects work, how to create objects, how to populate them with information, and the types of objects.
+* **WaivioGeneral**: General questions related to Waivio, such as how it works, what it is, and topics about posts, newsfeeds, shops, and Hive accounts.
+
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
 - [social.gifts / AI] If a user asks for contact, he can be invited to the threads page on the site owner's profile [#7012](https://github.com/Waiviogit/waivio/issues/7012)
+- [social sites / ai assistant] AI assistant for social sites [#6804](https://github.com/Waiviogit/waivio/issues/6804)
