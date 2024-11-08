@@ -36,16 +36,18 @@ Contains basic information about the user in the left sidebar:
 
 ## User Profile Navigation Menu
 The user profile includes a navigation menu with the following sections and sub-items:
-- **Posts**: Posts, Threads, Comments, Mentions, Activity. https://github.com/Waiviogit/waivio/wiki/User-profile:-Posts
-- **Shop**
-- **Favorites**
+- **Posts**: [Posts](https://github.com/Waiviogit/waivio/wiki/User-profile:-Posts), Threads, Comments, Mentions, Activity. 
 - **Map**
+- **Shop**
+- **Recipes*
+- **Favorites**
 - **Wallet**: WAIV, HIVE, Hive Engine, Rebalancing.
 - **Followers**: Followers, Following, Objects.
 - **Expertise**: Hashtags, Objects.
-![image](https://github.com/user-attachments/assets/f6c855f6-e5c5-41f1-ab5e-7cca90ee3ebe)
+![image](https://github.com/user-attachments/assets/16dfe535-4b0e-49c3-98b9-c2a6a305067b)
 
 
-
+### Additional information
+- [profile / menu] It is most likely that it will not be possible to combine our items into a sub-menu, since they all require control over all columns. For now, it is proposed to simply change the order of the links in the menu. [#6962](https://github.com/Waiviogit/waivio/issues/6962)
 
 
