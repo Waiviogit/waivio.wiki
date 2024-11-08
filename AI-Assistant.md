@@ -14,3 +14,4 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
 - [social.gifts / AI] If a user asks for contact, he can be invited to the threads page on the site owner's profile [#7012](https://github.com/Waiviogit/waivio/issues/7012)
 - [social sites / ai assistant] AI assistant for social sites [#6804](https://github.com/Waiviogit/waivio/issues/6804)
+- [social.gifts / AI] It finds businesses by name, but not by address, and cannot analyze their geolocation. [#6988](https://github.com/Waiviogit/waivio/issues/6988)
