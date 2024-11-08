@@ -4,9 +4,9 @@ Main modal windows details [Add update object modal window. Main template](https
 
 |||
 |--|--|
-|`FACEBOOK`|field to enter facebook name. With logo at the beginning. <br> Placeholder: Facebook.|
+|`FACEBOOK`|field to enter facebook name. With logo at the beginning. <br> Placeholder: Facebook. <br> Facebook external link example: https://www.facebook.com/profile.php?id=%7Buservalue%7D|
 |`TWITTER`|field to enter twitter name. With logo at the beginning. <br> Placeholder: Twitter.|
-|`YOUTUBE`|field to enter youtube name. With logo at the beginning. <br> Placeholder: YouTube.|
+|`YOUTUBE`|field to enter youtube name. With logo at the beginning. <br> Placeholder: YouTube. <br> YouTube external link example: https://www.youtube.com/@%7Buservalue%7D|
 |`INSTAGRAM`|field to enter instagram name. With logo at the beginning. <br> Placeholder: Instagram.|
 |`GITHUB`|field to enter github name. With logo at the beginning. <br> Placeholder: GitHub.|
 
@@ -31,3 +31,6 @@ ________________
 ### Page displays (example):
 
 ![image](https://user-images.githubusercontent.com/67378322/220357716-513a2a82-4aa1-4da0-9fcd-8343fb6de763.png)
+
+### Additional information
+- Fix social links [#6953](https://github.com/Waiviogit/waivio/issues/6953)
