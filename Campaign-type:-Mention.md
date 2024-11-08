@@ -10,4 +10,5 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [profile / reward] If the user has a mention campaign, display both the primary and secondary reward cards in their Posts, as on objects. [#6785](https://github.com/Waiviogit/waivio/issues/6785)
 - [mentions / messages] Add the ability for messaging between the sponsor and the user for the mention campaign type 
 [#6884](https://github.com/Waiviogit/waivio/issues/6884)
+- Fix rewards if one post was completed as mention and review for same sponsor. [#7030](https://github.com/Waiviogit/waivio/issues/7030)
 
