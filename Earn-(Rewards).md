@@ -67,3 +67,4 @@ An unauthorized user only sees Global and Local tabs.
 - [cards / format] remove object weight from cards [#4986](https://github.com/Waiviogit/waivio/issues/4986)
 - [rewards / create] today the secondary object is mandatory. It must be optional and campaigns can be created with for one object (one link, etc.) [#4756](https://github.com/Waiviogit/waivio/issues/4756)
 - [payable / self] it is impossible to pay yourself on Hive Engine, and therefore we have introduced a number of restrictions (the sponsor does not see his own campaigns, etc.). But situations still arise (beneficiary payments). Apparently, it will be easier to simply not show payments to yourself, and restore everything else. [#5049](https://github.com/Waiviogit/waivio/issues/5049)
+- [mute / campaign] Improve mute: When a user mutes a sponsor, they should no longer see the sponsor's campaigns across all sections (e.g., Earn, objects page, etc.). [#6591](https://github.com/Waiviogit/waivio/issues/6591)
