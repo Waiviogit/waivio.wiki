@@ -4,3 +4,4 @@ The Map section in the user profile displays all favorite (hearted) objects that
 
 ### Additional information
 - [user profile / map] Add new tab Map, that will display all business and restaurant object from user's Favorites [#6778](https://github.com/Waiviogit/waivio/issues/6778)
+- [map / left sidebar] Improve the appearance of the cards in the left panel of the map, making them more compact. [#6930](https://github.com/Waiviogit/waivio/issues/6930)
