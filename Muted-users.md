@@ -58,3 +58,5 @@ The **Blacklisted** section allows website administrators to blacklist users, wh
 If the administrator added someone to the blacklist, then all updates initiated by this user and votes for updates are no longer counted. Only those updates remain for which there are other votes. In fact, all of this user's contribution to the creation and enhancement of objects should be ignored. Administrators do not have access to site configuration and they use a standard tool - (campaigns) blacklist.
 ![Blacklisted in Muted users page image](https://user-images.githubusercontent.com/67378322/141988498-8b185bf1-17da-45cb-a388-9fea2338e480.png)
 
+### Additional information
+- [mute / campaign] Improve mute: When a user mutes a sponsor, they should no longer see the sponsor's campaigns across all sections (e.g., Earn, objects page, etc.). [#6591](https://github.com/Waiviogit/waivio/issues/6591)
