@@ -111,3 +111,4 @@ At the bottom of the page, a "Save" button allows the website owner to apply any
 - After saving the settings, if the GSC tag, Google Analytics tag, or Ads 2 fields have been changed, the cache will be reset.[#6658](https://github.com/Waiviogit/waivio/issues/6658)
 - [social.gifts / outbound click] Outbound Click tracking in Google Ads requires integration of both Google Tag and Event Snippet. You need to add a field to Settings for Google Tag and integrate it into the pages along with the Event Snippet [#6331](https://github.com/Waiviogit/waivio/issues/6331)
 - [social.gifts / Event snippet] Google Ads has a special code for tracking outbound clicks s conversions [#6221](https://github.com/Waiviogit/waivio/issues/6221)
+- After creating a site by default, in the beneficiaries and referral accounts you need to put the "waivio" account if the guest created the site [#6984](https://github.com/Waiviogit/waivio/issues/6984)
