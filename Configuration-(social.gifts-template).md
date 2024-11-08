@@ -84,7 +84,22 @@ This object serves as a core reference for creating the website's main menu.
 
 **`NOTE`** - The main menu of the website will be created using the base object.
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/e669af37-874f-4269-a989-5a61a3e86a6e)
+**Base object: User**
+
+There is a "Details" link next to the Edit button that opens a modal window to sort and hide tabs. When clicked, the modal window opens with all pages active by default. The user can select checkboxes to customize their choices and save the changes. The default tab order is: Blog, Map, Shop, Recipes, and Legal. Legal will always appear at the end of the tabs and can be hidden.
+
+Base object details modal window:
+
+**`Title`**: "Base Object Details"
+
+**`Text`**: "Tabs to be displayed on the site:"
+
+**`Cancel`**: "Cancel" button to close the window and discard changes.
+
+**`Save`**: "Save" button to save changes.
+
+![image](https://github.com/user-attachments/assets/cb305556-e6a3-4577-b1dd-f07f68ea174f)
+![image](https://github.com/user-attachments/assets/090c7768-089d-4a5a-8355-501a70c7aab0)
 
 ### Default hashtag
 
@@ -167,5 +182,5 @@ The "Website Header" section allows users to modify the site name. By default, t
 ### Additional information
 - [*.social.gifts / configuration] improve the display of a loaded banner [#5971](https://github.com/Waiviogit/waivio/issues/5971)
 - [base object / restaurant] Allow the restaurant to be chosen as the base object, don't use menu items as the main menu [#6621](https://github.com/Waiviogit/waivio/issues/6621)
-
+- [base object / user] Add the ability to hide site tabs in Configuration when the base object is of the 'user' type. And add user map in main menu for social sites if user is base object. [#6879](https://github.com/Waiviogit/waivio/issues/6879)
 
