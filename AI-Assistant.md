@@ -22,3 +22,5 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 - [AI / buttons] use the trash can icon to clear the chat (without closing the window). Zoom in and out to avoid erroneous finger presses. In the future, you can add a Maximize button to expand to full screen on desktop using the ChatGPT type (font, etc.) [#6808](https://github.com/Waiviogit/waivio/issues/6808)
 - [AI / formatting] minor corrections to AI window format [#6807](https://github.com/Waiviogit/waivio/issues/6807)
 - [AI / links] the link is shown correctly (copy/paste works), but clicking on the link leads to the wrong URL [#6802](https://github.com/Waiviogit/waivio/issues/6802)
+- [ai assistant / response] AI Assistant fixes: ai can respond with related images; the resulting image can be opened; links should be given more accurately.[#6849](https://github.com/Waiviogit/waivio/issues/6849)
+- [AI / proofread] on proofread requests, the bot gives instructions about Waivio, rather than correcting the text. However, if the request is expanded: "Proofread the following post", then it works fine. [#6850](https://github.com/Waiviogit/waivio/issues/6850)
