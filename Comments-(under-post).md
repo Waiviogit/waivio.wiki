@@ -7,5 +7,6 @@
 - [object / expertise] di: If a post is linked by a comment to an object, then likes within the following 7 days will grant expertise to the author of the post and to those who liked the posts. [#6553](https://github.com/Waiviogit/waivio/issues/6553)
 - [sites / object linking] Add custom domain parsing when a post is linked to an object through comments, ensuring successful linking. [#6572](https://github.com/Waiviogit/waivio/issues/6572)
 - [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
+- [post & comments / object links] Links to our objects should display the original publication site on external platforms (e.g., Peakd), while opening within the site context when accessed from our platforms. [#7009](https://github.com/Waiviogit/waivio/issues/7009)
 
 
