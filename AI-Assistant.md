@@ -16,3 +16,4 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 - [social sites / ai assistant] AI assistant for social sites [#6804](https://github.com/Waiviogit/waivio/issues/6804)
 - [social.gifts / AI] It finds businesses by name, but not by address, and cannot analyze their geolocation. [#6988](https://github.com/Waiviogit/waivio/issues/6988)
 - [ai assistant / link] Replace the Waivio host with social.gifts in the AI dataset and improve prompt so that links to tutorials and posts open within the context of the site [#7003](https://github.com/Waiviogit/waivio/issues/7003)
+- [social sites / ai assistant] AI assistant for social sites [#6848](https://github.com/Waiviogit/waivio/issues/6848)
