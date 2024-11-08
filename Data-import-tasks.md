@@ -64,3 +64,6 @@
 [#7015](https://github.com/Waiviogit/waivio/issues/7015)
 - [import / votes] Add votes to updates on objects if the object already exists on Waivio. During the import process, user votes should be added if the user is not the author of the update and has not already liked it [#7021](https://github.com/Waiviogit/waivio/issues/7021)
 - [whitelist / guest] Add whitelist functionality for guest users. If the user is added to the whitelist, the guest will not be charged mana when importing an object. [#6970](https://github.com/Waiviogit/waivio/issues/6970)
+- [data import / recipes] when importing recipes in another locale, the recipe name also needs to be translated into the target language (ProductID, of course, is not). Also, the category name (Tag Cloud) needs to be adapted by analogy with ratings.
+[#6948](https://github.com/Waiviogit/waivio/issues/6948)
+- [import / recipe] Recipe import [#6916](https://github.com/Waiviogit/waivio/issues/6916)
