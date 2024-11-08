@@ -18,3 +18,4 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 - [ai assistant / link] Replace the Waivio host with social.gifts in the AI dataset and improve prompt so that links to tutorials and posts open within the context of the site [#7003](https://github.com/Waiviogit/waivio/issues/7003)
 - [social sites / ai assistant] AI assistant for social sites [#6848](https://github.com/Waiviogit/waivio/issues/6848)
 - [waivio / assistant] Create waivio custom support bot using AI technology [#6613](https://github.com/Waiviogit/waivio/issues/6613)
+- [AI / training] add social.gifts and waiviolabs posts to the training set [#6809](https://github.com/Waiviogit/waivio/issues/6809)
