@@ -19,3 +19,4 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 - [social sites / ai assistant] AI assistant for social sites [#6848](https://github.com/Waiviogit/waivio/issues/6848)
 - [waivio / assistant] Create waivio custom support bot using AI technology [#6613](https://github.com/Waiviogit/waivio/issues/6613)
 - [AI / training] add social.gifts and waiviolabs posts to the training set [#6809](https://github.com/Waiviogit/waivio/issues/6809)
+- [AI / buttons] use the trash can icon to clear the chat (without closing the window). Zoom in and out to avoid erroneous finger presses. In the future, you can add a Maximize button to expand to full screen on desktop using the ChatGPT type (font, etc.) [#6808](https://github.com/Waiviogit/waivio/issues/6808)
