@@ -104,6 +104,7 @@ Exclude a specific user to the group.
 Fields for user tags, followers, following, activity and users are displayed (no need to display Excluded users).
 All usernames are links to their profiles.
 Expertise tags are displayed as cards with an avatar and name, and include a "Show More" button if there are more than 5.
+
 ![image](https://github.com/user-attachments/assets/2692ddb8-3a5f-4fff-ab0c-d465a211c0f2)
 
 ## Group tab
