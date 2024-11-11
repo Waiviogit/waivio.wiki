@@ -53,9 +53,9 @@ Tag groups: Tags
 * **URL template** - a text string specifies a template for generating affiliate links to products that include the user’s affiliate code.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/8435909f-a41c-415a-a7df-ad700e094fe4)
 
-* **Affiliate code** - user code from affiliate program. The user can add and reject their updates. Voices of other users on updates recorded by this user are not taken into account. The field contains the Context parameter. The value of the parameter is determined by the context from which this field is set (from the user profile -> waivio.com; site name, for example coffee.social.gifts).
-![image](https://github.com/Waiviogit/waivio/assets/67378322/564b8f4e-3d26-4c24-af77-eda2ee0a6832)
-
+* **Affiliate code** - user codes from affiliate program. Can be more than one. The user can add and reject their updates. Voices of other users on updates recorded by this user are not taken into account. The field contains the Context parameter. The value of the parameter is determined by the context from which this field is set (from the user profile -> waivio.com; site name, for example coffee.social.gifts).
+The affiliate code field includes a "Frequency of Use" percentage to specify the likelihood of use when there is more than one code. It also has a plus button to add another code for the same affiliate program.
+![image](https://github.com/user-attachments/assets/12904bde-76b5-4635-83cb-ab43ec1736da)
 
 
 ### Additional information
@@ -63,3 +63,4 @@ Tag groups: Tags
 - Original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
 - [affiliate button / note] Add note about image ratio to Affiliate button update [#7035](https://github.com/Waiviogit/waivio/issues/7035)
+- [site / affiliate] Add the ability to assign multiple affiliate codes to a single site for the same affiliate program [#6915](https://github.com/Waiviogit/waivio/issues/6915)
