@@ -121,6 +121,11 @@ By selecting the main list, all objects, including embedded ones, will be displa
 The map is displayed in full-screen format. In the left sidebar, there are Object Cards, similar to the dining gifts feature.
 ![image](https://github.com/user-attachments/assets/8b9dc10d-5952-4403-b3d8-d2af475f719e)
 
+## Info-block
+On social site maps, an information block will display if the map has a description. An info icon-button on the right side of the search panel will open a modal with a title, description, and avatar, similar to the list view layout.
+The modal opens automatically on a user’s first visit to the map page and won’t reappear on future visits, as recorded in cookies.
+![image](https://github.com/user-attachments/assets/92b020c0-c395-4fe0-9e16-0f1f2f7c4908)
+![image](https://github.com/user-attachments/assets/09bb2f64-25e0-4004-97fd-8bee0ffb9623)
 
 ### Additional information
 * [social sites / map] See the display of items on the map. Divide the coordinates into 4 parts from the center, and send this in 4 requests. [#6660](https://github.com/Waiviogit/waivio/issues/6660)
@@ -129,5 +134,5 @@ The map is displayed in full-screen format. In the left sidebar, there are Objec
 * [map / desktop] after selecting desktop view, in update the map is shown strangely, also incorrectly on Waivio in Map View, but on Social.Gifts the map is shown as specified. [#6610](https://github.com/Waiviogit/waivio/issues/6610)
 * [object / map] Add map implementation for object map on Waivio [#6504](https://github.com/Waiviogit/waivio/issues/6504)
 * [social sites / map] Add map object implementation for social sites (1 version, without search and filters) [6552](https://github.com/Waiviogit/waivio/issues/6552)
-
+* [map / about map] Add information block for map on sites [#7019](https://github.com/Waiviogit/waivio/issues/7019)
 
