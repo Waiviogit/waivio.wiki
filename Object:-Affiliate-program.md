@@ -41,8 +41,8 @@ Tag groups: Tags
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/d3ad3a16-64d0-45f8-9c5f-ccad77cd02ce)
 
 ### Affiliate section
-* **Affiliate button** - an image that is inserted inside a button with an affiliate link; 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/ce29fe84-0cce-4408-82e2-19af7a179c0f)
+* **Affiliate button** - an image that is inserted inside a button with an affiliate link; Note text: Recommended image ratio: 1.5:1 or wider (e.g., 1500x1000, 1800x1000, or 2000x1000 pixels). Image with a ratio larger than 2:1 may not display properly.
+![image](https://github.com/user-attachments/assets/cf46f7b5-eeb0-4826-96ba-76cbe589cbfe)
 
 * **Product ID type** - a list of Product ID types that are recognized within this program; 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/adaf0fdc-c320-44cc-bc75-da77a74037e1)
@@ -62,3 +62,4 @@ Tag groups: Tags
 - [object type / affiliate program] new object to integrate 3rd party affiliate programs [#5318](https://github.com/Waiviogit/waivio/issues/5318)
 - Original [#5316](https://github.com/Waiviogit/waivio/issues/5316)
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
+- [affiliate button / note] Add note about image ratio to Affiliate button update [#7035](https://github.com/Waiviogit/waivio/issues/7035)
