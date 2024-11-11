@@ -39,7 +39,7 @@ When a user finds an affiliate program, they must specify codes value. To do thi
 ### Additional information
 - [affiliate / personal] unable to add PERSONAL code. This may be because this code has already been used by another user (The same code can be used by different users.) [#5778](https://github.com/Waiviogit/waivio/issues/5778)
 - If the user has a personal affiliate code, but not for sites, then pull this personal code for sites too [#5679](https://github.com/Waiviogit/waivio/issues/5679)
-- [social.gifts / affiliate codes] on the TOOLS / Personal page allow editing personal affiliate codes [#5770]
+- [social.gifts / affiliate codes] on the TOOLS / Personal page allow editing personal affiliate codes [#5770](https://github.com/Waiviogit/waivio/issues/5770)
 - Main task [#5564](https://github.com/Waiviogit/waivio/issues/5564)
 - [affiliate / post] if the user specified affiliate codes, then they should be used when displaying links to products from the user's post. Ideally, it's good that the codes are saved on the post page when you go to it from the post. [#5711](https://github.com/Waiviogit/waivio/issues/5711)
 - [affiliate / search] When you search for Amazon, not all of their affiliate programs show up in the search results. Apparently our list of results is limited in quantity. The number of results from such a search should be significantly increased. [#5990](https://github.com/Waiviogit/waivio/issues/5990)
