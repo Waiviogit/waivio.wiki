@@ -24,16 +24,17 @@ For a seamless and uninterrupted user experience, we also recommend checking and
 **`CODES_LIST`**: list of affiliate programs that the user added. Affiliate cards include name, code, and Delete button. If a user deletes an affiliate code and then re-adds the same code, our system will recognize this action. Instead of creating a new update, we will automatically validate and update the existing code, adding approved vote.
 
 ## Add Affiliate Code Modal Window
-When a user finds an affiliate program, they must specify a code value. To do this, a modal window will open.
+When a user finds an affiliate program, they must specify codes value. To do this, a modal window will open.
 - **Title:** Affiliate Program: {name}
-- **Code Field:** A field where the user can enter the affiliate code value.
+- **Code Field:** A field where the user can enter the affiliate code value for the 1st code.
+- **Frequency of use:** Slider to specify the likelihood of use when there is more than one code.
+- **Add:** A plus "Add new codes" button to add another code for the same affiliate program.
 - **Context:** Explanation that in the user's shop, this code will be implemented for the specified affiliate program.
 - **Submit/Cancel:**
   - **Submit:** Action button to add the code. Upon clicking "Submit," the update will be published and added to the affiliate program object.
   - **Cancel:** Action button to cancel the action.
 
-![image](https://github.com/user-attachments/assets/66b70870-38f7-4d3a-97a4-7de05b046ea2)
-
+![image](https://github.com/user-attachments/assets/dfe4b072-5f9c-43eb-92de-3a555a462a59)
 
 ### Additional information
 - [affiliate / personal] unable to add PERSONAL code. This may be because this code has already been used by another user (The same code can be used by different users.) [#5778](https://github.com/Waiviogit/waivio/issues/5778)
@@ -46,3 +47,4 @@ When a user finds an affiliate program, they must specify a code value. To do th
 - Vote should be 1% for affiliate code update if it was added via Affiliate codes pages (user and sites) [#5988](https://github.com/Waiviogit/waivio/issues/5988)
 - [social.gifts / profile] if the user has a store, but has not specified personal affiliate codes, then on social.gifts sites the affiliate codes of the site should be inserted there [#6740](https://github.com/Waiviogit/waivio/issues/6740)
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
+- [site / affiliate] Add the ability to assign multiple affiliate codes to a single site for the same affiliate program [#6915](https://github.com/Waiviogit/waivio/issues/6915)
