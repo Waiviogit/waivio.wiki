@@ -9,6 +9,9 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 * **WaivioObjects**: Questions on how objects work, how to create objects, how to populate them with information, and the types of objects.
 * **WaivioGeneral**: General questions related to Waivio, such as how it works, what it is, and topics about posts, newsfeeds, shops, and Hive accounts.
 
+Advanced AI is enabled for all sites by default upon creation.
+There is a limit for objects up to 50000.
+
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
