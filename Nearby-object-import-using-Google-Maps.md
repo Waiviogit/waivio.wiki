@@ -39,10 +39,8 @@ At the top, there is breadcrumbs similar to the quick modal on dining gifts, con
 **Cancel**: Close the modal and cancel the action.
 
 
-![image](https://github.com/user-attachments/assets/af260b16-ee3a-4647-a433-9f02815bbb60)
 
-
-![image](https://github.com/user-attachments/assets/d8cadb46-a530-4aa0-b768-01a9df4360d5)
+![image](https://github.com/user-attachments/assets/35e6917e-2fa2-4b3c-a648-a88ff1c02c0c)
 
 ## Data import step №2
 At the top, there will be breadcrumbs similar to the quick modal on dining gifts, consisting of two steps:  Search - Data Import. 
