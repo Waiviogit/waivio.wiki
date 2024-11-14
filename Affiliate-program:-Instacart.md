@@ -25,6 +25,6 @@ The **Instacart** affiliate integration enhances the grocery shopping experience
 
 
 ### Additional information
-- [Details information from back-end]([https://dawn-jar-8a6.notion.site/6891-instacart-a192f61b394f4584a11561be6ba39051)
+- [Details information from back-end](https://dawn-jar-8a6.notion.site/6891-instacart-a192f61b394f4584a11561be6ba39051)
 - [affiliate / instacart] this grocery delivery service offers recipe integration. It seems that there is a way to insert a button and they themselves analyze the page and create a basket with ingredients (details in comments). [#6901](https://github.com/Waiviogit/waivio/issues/6901)
 - [post / instacart] Add instacart button to posts (modal view and full-screen) on Waivio and social sites. [#7018](https://github.com/Waiviogit/waivio/issues/7018)
