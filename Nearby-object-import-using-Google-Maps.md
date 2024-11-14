@@ -45,7 +45,7 @@ At the top, there is breadcrumbs similar to the quick modal on dining gifts, con
 ## Data import step №2
 At the top, there will be breadcrumbs similar to the quick modal on dining gifts, consisting of two steps:  Search - Data Import. 
 
-**Google Maps found objects**: The objects found by Google Maps will be displayed here, each with a checkbox. If a checkbox is selected, the object will be imported; if it is unselected, it will not. By default, all checkboxes are selected. A maximum of 20 objects will be retrieved.
+**Google Maps found objects**: The objects found by Google Maps will be displayed here, each with a checkbox. If a checkbox is selected, the object will be imported; if it is unselected, it will not. By default, all checkboxes are selected. A maximum of 20 objects will be retrieved. There is an address of object after name.
 
 **Tags (optional)**: A field for adding tags. Search is limited to hashtag types. User can add multiple tags. Placeholder: Select tags for imported objects.
 
@@ -64,3 +64,4 @@ At the top, there will be breadcrumbs similar to the quick modal on dining gifts
 
 ### Additional information
 - [map / import] Add object import from map [#6968](https://github.com/Waiviogit/waivio/issues/6968)
+- [import / nearby] Fixes for Nearby modal window [#7079](https://github.com/Waiviogit/waivio/issues/7079)
