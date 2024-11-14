@@ -9,8 +9,9 @@ The AI Assistant is composed of different agents, each responsible for a specifi
 * **WaivioObjects**: Questions on how objects work, how to create objects, how to populate them with information, and the types of objects.
 * **WaivioGeneral**: General questions related to Waivio, such as how it works, what it is, and topics about posts, newsfeeds, shops, and Hive accounts.
 
-Advanced AI is enabled for all sites by default upon creation.
-There is a limit for objects up to 50000.
+Advanced AI is enabled by default for all sites upon creation. 
+There is a limit of up to 50,000 objects. 
+The AI assistant's user search is limited to those who are recently active and have expertise in the site's default hashtag; all users can be found only on Waivio. If no default hashtag is specified, users cannot be found on the site.
 
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
@@ -30,3 +31,4 @@ There is a limit for objects up to 50000.
 - [sites / ai] Improve answers about the site itself. If a user asks a general question about a site, such as 'Tell me about this site' or 'What can I do here?', you can clarify the answer using the description from the base object (if it’s an object) or the user description (if the base object is a user) [#7022](https://github.com/Waiviogit/waivio/issues/7022)
 - Allow administrators to update AI on sites [#7076](https://github.com/Waiviogit/waivio/issues/7076)
 - [ai / advanced] Remove the AI Assistant checkbox from the configuration. Advanced AI should be enabled for all sites by default upon creation. [#7069](https://github.com/Waiviogit/waivio/issues/7069)
+- [sites / ai search] Search for users in the AI assistant should be limited to those who are recently active and have expertise in the site's default hashtag. [#6997](https://github.com/Waiviogit/waivio/issues/6997)
