@@ -30,3 +30,6 @@
 |`SHOP`|"SHOP"|
 |`TOOLS`|"TOOLS"|
 |`ABOUT`|https://www.waivio.com/object/ylr-waivio/page#mim-transform-your-passion-into-profit-with-waivio|
+
+### Additional information
+- [documents / whitepaper] Move whitepaper pdf file to Waivio. [#7092](https://github.com/Waiviogit/waivio/issues/7092)
