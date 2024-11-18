@@ -13,6 +13,14 @@ Advanced AI is enabled by default for all sites upon creation.
 There is a limit of up to 50,000 objects. 
 The AI assistant's user search is limited to those who are recently active and have expertise in the site's default hashtag; all users can be found only on Waivio. If no default hashtag is specified, users cannot be found on the site.
 
+## AI Assistant on the site
+There is an 'Update' button in the AI assistant window. The user can activate it once a day. If the user clicks it more than once a day, the back end will send an error message, which should be displayed as our usual error pop-up.
+This button should be available for site owner and administrators.
+
+Tooltip on hover: Update AI Assistant for the site. Can only be done once per day.
+
+![Image](https://github.com/user-attachments/assets/ddc7599d-38a8-488f-8fc7-33b8ff557f55)
+
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
@@ -32,3 +40,4 @@ The AI assistant's user search is limited to those who are recently active and h
 - Allow administrators to update AI on sites [#7076](https://github.com/Waiviogit/waivio/issues/7076)
 - [ai / advanced] Remove the AI Assistant checkbox from the configuration. Advanced AI should be enabled for all sites by default upon creation. [#7069](https://github.com/Waiviogit/waivio/issues/7069)
 - [sites / ai search] Search for users in the AI assistant should be limited to those who are recently active and have expertise in the site's default hashtag. [#6997](https://github.com/Waiviogit/waivio/issues/6997)
+- [ai / advanced] Add the ability to activate advanced AI and to update information for the AI assistant for site owner [#7044](https://github.com/Waiviogit/waivio/issues/7044)
