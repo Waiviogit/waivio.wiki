@@ -5,3 +5,4 @@
 - [ingredients / search] Remove numbers and common words to broaden search results when searching by recipe ingredients.
 [#6980](https://github.com/Waiviogit/waivio/issues/6980)
 - [recipe / ingredients] as it turns out, emojis are often added to ingredients and need to be handled correctly when switching to search [#7080](https://github.com/Waiviogit/waivio/issues/7080)
+- [recipe / ingredients] It is suggested to assume that each ingredient is on a separate line. Splitting by commas creates too many unnecessary links. [#6905](https://github.com/Waiviogit/waivio/issues/6905)
