@@ -86,7 +86,7 @@ This object serves as a core reference for creating the website's main menu.
 
 **Base object: User**
 
-There is a "Details" link next to the Edit button that opens a modal window to sort and hide tabs. When clicked, the modal window opens with all pages active by default. The user can select checkboxes to customize their choices and save the changes. The default tab order is: Blog, Map, Shop, Recipes, and Legal. Legal will always appear at the end of the tabs and can be hidden.
+There is a "Details" link next to the Edit button that opens a modal window to sort and hide tabs. When clicked, the modal window opens with all pages active by default.  Users can select checkboxes to customize their preferences, rearrange items to change the order, and save their changes. The default tab order is: Blog, Map, Shop, Recipes. Legal will always appear at the end of the tabs on the site.
 
 Base object details modal window:
 
@@ -99,7 +99,7 @@ Base object details modal window:
 **`Save`**: "Save" button to save changes.
 
 ![image](https://github.com/user-attachments/assets/cb305556-e6a3-4577-b1dd-f07f68ea174f)
-![image](https://github.com/user-attachments/assets/090c7768-089d-4a5a-8355-501a70c7aab0)
+![image](https://github.com/user-attachments/assets/1ced455f-04a4-4c95-9dfc-ca5c171ebfde)
 
 ### Default hashtag
 
@@ -183,4 +183,4 @@ The "Website Header" section allows users to modify the site name. By default, t
 - [*.social.gifts / configuration] improve the display of a loaded banner [#5971](https://github.com/Waiviogit/waivio/issues/5971)
 - [base object / restaurant] Allow the restaurant to be chosen as the base object, don't use menu items as the main menu [#6621](https://github.com/Waiviogit/waivio/issues/6621)
 - [base object / user] Add the ability to hide site tabs in Configuration when the base object is of the 'user' type. And add user map in main menu for social sites if user is base object. [#6879](https://github.com/Waiviogit/waivio/issues/6879)
-
+- [social.gifts / user object] Legal cannot be disabled; allow user to change order of menu items on site launched from profile [#7057](https://github.com/Waiviogit/waivio/issues/7057)
