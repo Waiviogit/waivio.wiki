@@ -27,4 +27,5 @@ Main modal windows details [Add update object modal window. Main template](https
 
 ![image](https://user-images.githubusercontent.com/67378322/197550872-046d9c35-02ee-4a44-a0d5-4a9ddaa007ed.png)
 
-
+### Additional information
+- [social.gifts / description] on product, business, link, when displaying description, photos from the gallery are selected. The weight of the collected votes must be taken into account there. There should also be order with tags. [#6863](https://github.com/Waiviogit/waivio/issues/6863)
