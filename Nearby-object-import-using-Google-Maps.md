@@ -65,3 +65,4 @@ At the top, there will be breadcrumbs similar to the quick modal on dining gifts
 ### Additional information
 - [map / import] Add object import from map [#6968](https://github.com/Waiviogit/waivio/issues/6968)
 - [import / nearby] Fixes for Nearby modal window [#7079](https://github.com/Waiviogit/waivio/issues/7079)
+- [maps / import] when importing restaurants it is good that the tag is added to the existing tag category (Cuisine) rather than spawning Pros [#7060](https://github.com/Waiviogit/waivio/issues/7060)
