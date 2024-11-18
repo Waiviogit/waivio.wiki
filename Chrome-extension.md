@@ -191,7 +191,7 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 - [extension / warning] Warn the user if the object already exists in Waivio, and provide an option to open it right away. [6867](https://github.com/Waiviogit/waivio/issues/6867)
 - [extension / link object] Upload link object via extension [#6866](https://github.com/Waiviogit/waivio/issues/6866)
 - [extension / youtube] Add options to create recipe draft [#6758](https://github.com/Waiviogit/waivio/issues/6758)
-
+- [extension / YT shorts] add support for Y.T. Shorts (reviews, recipes) [#7082](https://github.com/Waiviogit/waivio/issues/7082)
 
 
 
