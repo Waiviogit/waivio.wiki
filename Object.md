@@ -1623,3 +1623,5 @@ When opening an object, the tab that opens by default may vary:
 
 * [objects / pin] You need to check and put a heart if there is none, if the user pins the post on the recipe (or other objects).
 [#6994](https://github.com/Waiviogit/waivio/issues/6994)
+
+* [social.gifts / description] on product, business, link, when displaying description, photos from the gallery are selected. The weight of the collected votes must be taken into account there. There should also be order with tags. [#6863](https://github.com/Waiviogit/waivio/issues/6863)
