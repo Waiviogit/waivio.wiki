@@ -47,7 +47,7 @@ At the top, there will be breadcrumbs similar to the quick modal on dining gifts
 
 **Google Maps found objects**: The objects found by Google Maps will be displayed here, each with a checkbox. If a checkbox is selected, the object will be imported; if it is unselected, it will not. By default, all checkboxes are selected. A maximum of 20 objects will be retrieved. There is an address of object after name.
 
-**Tags (optional)**: A field for adding tags. Search is limited to hashtag types. User can add multiple tags. Placeholder: Select tags for imported objects.
+**Tags (optional)**: A field for adding tags. Search is limited to hashtag types. User can add multiple tags. Placeholder: Select tags for imported objects. If restaurants are imported, tags will be added to Cuisine tag category.
 
 **Lists (optional)**: A field for specifying the lists to which the imported objects will be added. Search is limited to list types. You can add multiple lists. Placeholder: Select lists to add the imported objects.
 
