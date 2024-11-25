@@ -40,3 +40,5 @@ Here’s a more refined and clearer version of the features section:
 - Vote should be 1% for affiliate code update if it was added via Affiliate codes pages (user and sites) [#5988](https://github.com/Waiviogit/waivio/issues/5988)
 - [social.gifts / profile] if the user has a store, but has not specified personal affiliate codes, then on social.gifts sites the affiliate codes of the site should be inserted there [#6740](https://github.com/Waiviogit/waivio/issues/6740)
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
+- [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
+[#7110](https://github.com/Waiviogit/waivio/issues/7110)
