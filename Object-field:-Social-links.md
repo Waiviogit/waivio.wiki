@@ -35,3 +35,4 @@ ________________
 ### Additional information
 - Fix social links [#6953](https://github.com/Waiviogit/waivio/issues/6953)
 - [person / social] add TikTok to the list of social links. Then you will need to add it to both business and user profile [#7090](https://github.com/Waiviogit/waivio/issues/7090)
+- [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
