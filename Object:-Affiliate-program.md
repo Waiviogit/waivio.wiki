@@ -64,3 +64,5 @@ The affiliate code field includes a "Frequency of Use" percentage to specify the
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
 - [affiliate button / note] Add note about image ratio to Affiliate button update [#7035](https://github.com/Waiviogit/waivio/issues/7035)
 - [site / affiliate] Add the ability to assign multiple affiliate codes to a single site for the same affiliate program [#6915](https://github.com/Waiviogit/waivio/issues/6915)
+- [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
+[#7110](https://github.com/Waiviogit/waivio/issues/7110)
