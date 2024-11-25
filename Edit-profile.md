@@ -18,6 +18,7 @@ Edit Profile page details:
   - LinkedIn
   - YouTube
   - Instagram
+  - TikTok
   - GitHub
   - Bitcoin
   - Litecoin
@@ -26,9 +27,9 @@ Edit Profile page details:
 - **Signature:** Field for adding a signature for comments.
 - **Save:** Button to save changes. If no changes are made, the button is disabled.
 
-![image](https://github.com/user-attachments/assets/ec597353-0582-45be-8a3e-614e5251be14)
-
+![image](https://github.com/user-attachments/assets/8c80a90c-6102-43de-ba06-56819a355bc8)
 
 ### Additional information
 - [comments / signature] if the user has Signature in their profile, then it must be added to comments and posts. It remains outside the editor window and is simply added to Preview. [#6095](https://github.com/Waiviogit/waivio/issues/6095)
 - [edit profile / wallets] add fields for new wallets in edit profile (Litecoin, Lightning Bitcoin, Hive, HBD)  [6706](https://github.com/Waiviogit/waivio/issues/6706)
+- [person / social] add TikTok to the list of social links. Then you will need to add it to both business and user profile [#7090](https://github.com/Waiviogit/waivio/issues/7090)
