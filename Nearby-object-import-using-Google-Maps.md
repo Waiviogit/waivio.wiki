@@ -63,7 +63,9 @@ At the top, there will be breadcrumbs similar to the quick modal on dining gifts
 # Nearby in Editor
 The Nearby button is located in the plus menu. After clicking the Nearby button, the first step of the modal window opens. The location is taken from the user's current location.
 
-In the second step, a radio button replaces the checkboxes. The user can import only one object at a time from this step. After clicking Import, the object card and link will appear in the editor. The object permalink and company ID will be created, and all other fields will be populated via import.
+In the second step, a radio button replaces the checkboxes. The user can import only one object at a time from this step. After clicking Import, the object card and link will appear in the editor without redirecting to the Data Import page; the user remains in the editor. The object permalink and company ID will be created, and all other fields will be populated through the import.
+
+![image](https://github.com/user-attachments/assets/138cc3ad-c41f-4059-bafc-8364786589e8)
 
 ![Image](https://github.com/user-attachments/assets/92339e3c-b7c4-4b55-aac5-62c5b066f653)
 
