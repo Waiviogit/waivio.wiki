@@ -193,7 +193,7 @@ The modal window with to stop the import.
 - [data import / duplicates] during repeated imports, if the pictures are saved locally, they are duplicated each time. Suggestion: form the file name from the checksum of the image to avoid duplicates [#6681](https://github.com/Waiviogit/waivio/issues/6681)
 - [data import / link] Add link object type to data import dropdown [#6883](https://github.com/Waiviogit/waivio/issues/6883)
 - [data import / tags] Add hashtags for objects while importing (5 tags will be added from the suggested ones if we have them) [#6781](https://github.com/Waiviogit/waivio/issues/6781)
-
+- [data import / object] Show the imported object link in "Posted Objects" as soon as possible [#7088](https://github.com/Waiviogit/waivio/issues/7088)
 
 
 
