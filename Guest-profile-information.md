@@ -31,6 +31,7 @@ Guest users can create sites and have the ability to import objects.
 - [guest / websites] Allow guest users to launch websites and add Websites block [#6445](https://github.com/Waiviogit/waivio/issues/6445)
 - [guest / post beneficiaries] Allow guest users to add and change post beneficiaries in the editor [#6422](https://github.com/Waiviogit/waivio/issues/6422)
 - [whitelist / guest] Add whitelist functionality for guest users. If the user is added to the whitelist, the guest will not be charged mana when importing an object. [#6970](https://github.com/Waiviogit/waivio/issues/6970)
-
+- [whitelist / guest] Whitelist guests should not be charged for activities such as writing posts, liking content, etc.
+[#7108](https://github.com/Waiviogit/waivio/issues/7108)
 
 
