@@ -1,5 +1,6 @@
-On the map page of the sites, a button will be displayed to add an object via import (Nearby import).
-The visibility of this button depends on the "Object editing by users" checkbox. If the checkbox is not selected, the button will be visible to everyone. If it is selected, the button will only be visible to admins and the site owner.
+The Nearby button, used to add objects via import, is located on the map page of sites. Its visibility is determined by the "Object editing by users" checkbox. If the checkbox is not selected, the button is visible to everyone. If selected, only admins and the site owner can see it.
+
+The button is also displayed on the map in user profiles and the object map.
 ![image](https://github.com/user-attachments/assets/3b71aac2-8c9e-49af-a857-868c90673767)
 
 ## Check authorization and vote power
@@ -77,3 +78,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [editor / nearby] The link to a newly created object from an import should appear in the editor. [#7074](https://github.com/Waiviogit/waivio/issues/7074)
 - [data import / map] In the dialog, you need to change the button to Next, and also the text to "Focus the map on the area where the place you want to add is located. For a more precise search, click on the map to set a pointer." [#7101](https://github.com/Waiviogit/waivio/issues/7101)
 - [editor / nearby] Add a Nearby button to the 'plus' menu in the editor [#6983](https://github.com/Waiviogit/waivio/issues/6983)
+- [waivio / import] Add nearby button to import from Google Maps to object type map on Map tab and user profile. [#7048](https://github.com/Waiviogit/waivio/issues/7048)
