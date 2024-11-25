@@ -42,6 +42,10 @@ When publishing a review, include the message: "This review was sponsored in par
 ![Image sorting example on like button](https://user-images.githubusercontent.com/67378322/169516611-f7e1d7b7-6a84-4761-891d-7e3f3b9f0502.png)
 ![Image sorting example on like modal window](https://user-images.githubusercontent.com/67378322/169516615-a60dd61e-3068-4692-b4b0-5815f3210a03.png)
 
+
+**Map**: If a post contains a GPS marker, a map will be displayed. Users can add maps to their posts using platforms like [[worldmappin.com](https://worldmappin.com/)](https://worldmappin.com/) or [[peakd.com](https://peakd.com/)](https://peakd.com/) to generate a map code, which is then embedded in the post. Our system ensures that any maps included in posts are properly displayed at the end.
+
+
 ### Post Additional Features:
 - Post Visibility Control: Moderators and site owners can now hide posts on their sites, enhancing content management and moderation capabilities.
 - Enhanced Tools for Sponsors: Sponsors viewing their sponsored posts now have access to additional tools: Reject Review and Add [user] to Blacklist. These features streamline the management of sponsored content, eliminating the need to search through reservations in the Earn / Reservations section.
@@ -62,3 +66,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
 - [post & comments / object links] Links to our objects should display the original publication site on external platforms (e.g., Peakd), while opening within the site context when accessed from our platforms. [#7009](https://github.com/Waiviogit/waivio/issues/7009)
 - [post / table] Remove table black border in posts [#7071](https://github.com/Waiviogit/waivio/issues/7071)
+- If there is a GPS marker, it would be beneficial to display a map as well. When writing posts, platforms like https://worldmappin.com/ or [peakd.com](https://peakd.com/) are used to place a marker on the map. A code is then generated and inserted into the post. We will ensure that all maps included in posts are displayed at the end. [#7054](https://github.com/Waiviogit/waivio/issues/7054)
