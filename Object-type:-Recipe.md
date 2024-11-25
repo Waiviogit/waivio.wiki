@@ -10,3 +10,5 @@
 [#6943](https://github.com/Waiviogit/waivio/issues/6943)
 - [data import / recipes] Some categories are split into singular/multiple. I would like to avoid this. [#6961](https://github.com/Waiviogit/waivio/issues/6961)
 - [recipe / categories] for recipes, it is suggested to add a Categories field, which works the same way as Departments on Products. This is a way to organize recipes into categories on user profiles. [#6907](https://github.com/Waiviogit/waivio/issues/6907)
+- [import / recipe] Recipe import: The recipe import should be handled in the same manner as other imports in the Data Import tab.
+The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
