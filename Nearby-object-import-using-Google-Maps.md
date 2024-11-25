@@ -74,3 +74,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [maps / import] when importing restaurants it is good that the tag is added to the existing tag category (Cuisine) rather than spawning Pros [#7060](https://github.com/Waiviogit/waivio/issues/7060)
 - [editor / nearby] The link to a newly created object from an import should appear in the editor. [#7074](https://github.com/Waiviogit/waivio/issues/7074)
 - [data import / map] In the dialog, you need to change the button to Next, and also the text to "Focus the map on the area where the place you want to add is located. For a more precise search, click on the map to set a pointer." [#7101](https://github.com/Waiviogit/waivio/issues/7101)
+- [editor / nearby] Add a Nearby button to the 'plus' menu in the editor [#6983](https://github.com/Waiviogit/waivio/issues/6983)
