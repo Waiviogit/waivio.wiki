@@ -4,14 +4,15 @@ Main modal windows details [Add update object modal window. Main template](https
 
 |||
 |--|--|
-|`FACEBOOK`|field to enter facebook name. With logo at the beginning. <br> Placeholder: Facebook. <br> Facebook external link example: https://www.facebook.com/profile.php?id=%7Buservalue%7D|
+|`FACEBOOK`|field to enter Facebook name. With logo at the beginning. <br> Placeholder: Facebook. <br> Facebook external link example: https://www.facebook.com/profile.php?id=%7Buservalue%7D|
 |`TWITTER`|field to enter twitter name. With logo at the beginning. <br> Placeholder: Twitter.|
-|`YOUTUBE`|field to enter youtube name. With logo at the beginning. <br> Placeholder: YouTube. <br> YouTube external link example: https://www.youtube.com/@%7Buservalue%7D|
-|`INSTAGRAM`|field to enter instagram name. With logo at the beginning. <br> Placeholder: Instagram.|
-|`GITHUB`|field to enter github name. With logo at the beginning. <br> Placeholder: GitHub.|
+|`YOUTUBE`|field to enter YouTube name. With logo at the beginning. <br> Placeholder: YouTube. <br> YouTube external link example: https://www.youtube.com/@%7Buservalue%7D|
+|`INSTAGRAM`|field to enter Instagram name. With logo at the beginning. <br> Placeholder: Instagram.|
+|`TIKTOK`|field to enter TikTok name. With logo at the beginning. <br> Placeholder: TikTok.|
+|`GITHUB`|field to enter GitHub name. With logo at the beginning. <br> Placeholder: GitHub.|
 
 
-![image](https://user-images.githubusercontent.com/67378322/220357215-4a2ef1b2-3319-44a4-913a-3d00fbe6dd4f.png)
+![image](https://github.com/user-attachments/assets/f8415bf8-09bd-42e8-be1d-77e5f1645050)
 ________________
 
 ![image](https://user-images.githubusercontent.com/67378322/220358207-9c342da7-56e3-4038-86ed-4b4d67cb76cc.png)
@@ -20,17 +21,17 @@ ________________
 
 
 ### Edit mode
-![image](https://user-images.githubusercontent.com/67378322/220357480-0cc620ac-a9fc-4e1a-9fd5-b08a283082f2.png)
+![image](https://github.com/user-attachments/assets/522d7b4e-4ef2-4c37-913c-54aad836a0aa)
 
 ### View mode
 - position: after email
 
-![image](https://user-images.githubusercontent.com/67378322/220357587-36cbe88b-eda5-49d4-8c15-657bfaf5b124.png)
-
+![image](https://github.com/user-attachments/assets/1bfa2d14-9b4f-4539-9684-3ba830fe4d25)
 
 ### Page displays (example):
 
-![image](https://user-images.githubusercontent.com/67378322/220357716-513a2a82-4aa1-4da0-9fcd-8343fb6de763.png)
+![image](https://github.com/user-attachments/assets/be96ba78-a838-45a8-ae85-3d52a89b188a)
 
 ### Additional information
 - Fix social links [#6953](https://github.com/Waiviogit/waivio/issues/6953)
+- [person / social] add TikTok to the list of social links. Then you will need to add it to both business and user profile [#7090](https://github.com/Waiviogit/waivio/issues/7090)
