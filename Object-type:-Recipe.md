@@ -1,3 +1,26 @@
+## Recipe on social sites view
+The recipe object is closely resembled the product to introduce variety, especially since it will be featured on platforms with numerous businesses or restaurants.
+
+* Name
+* Title
+* Ratings
+* Description
+* Calories
+* Budget
+* Cooking time
+* Recipe ingredients - Users enter text for ingredients (e.g., "apple, eggs, etc."). Each ingredient is converted into a separate link, which directs users to search for recipes that include that specific ingredient. Ingredients will be separated by a comma, semicolon, or new line.
+* Rewards card
+* Gallery on the left side
+* Top recipe - the main post displayed as a post, indicating it as the primary recipe. Comments can be opened.
+* Add-on
+* Features
+* Similar
+* Tags
+* User reviews
+(Parent field does not need to be displayed)
+![Image](https://github.com/user-attachments/assets/488177cc-f446-4b13-bd4f-63abda058775)
+
+
 ### Additional information
 - [recipe / background] The green Instacart button is hard to see on a black background. Apparently, for recipes, the background should be gray (but so that the heart doesn't blend in) [#7029](https://github.com/Waiviogit/waivio/issues/7029)
 - [recipe / ingredients] increase field to 1,500 characters, ingredient lists can be long, especially for meal prep plans
@@ -12,3 +35,4 @@
 - [recipe / categories] for recipes, it is suggested to add a Categories field, which works the same way as Departments on Products. This is a way to organize recipes into categories on user profiles. [#6907](https://github.com/Waiviogit/waivio/issues/6907)
 - [import / recipe] Recipe import: The recipe import should be handled in the same manner as other imports in the Data Import tab.
 The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
+- [social site / recipe] Add display for recipe on social site [#6783](https://github.com/Waiviogit/waivio/issues/6783)
