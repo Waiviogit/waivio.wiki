@@ -67,3 +67,4 @@
 - [data import / recipes] when importing recipes in another locale, the recipe name also needs to be translated into the target language (ProductID, of course, is not). Also, the category name (Tag Cloud) needs to be adapted by analogy with ratings.
 [#6948](https://github.com/Waiviogit/waivio/issues/6948)
 - [import / recipe] Recipe import [#6916](https://github.com/Waiviogit/waivio/issues/6916)
+- [data import / object] Show the imported object link in "Posted Objects" as soon as possible [#7088](https://github.com/Waiviogit/waivio/issues/7088)
