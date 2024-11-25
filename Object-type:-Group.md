@@ -114,3 +114,4 @@ Default sorting by expertise.
 
 ### Additional information
 - [object / group] Add a new object type: Group [#6872](https://github.com/Waiviogit/waivio/issues/6872)
+- [group / filters] need to add a filter by Activity (7, 30, 90 days), would also like to have a filter by min expertise in this topic. Sort results not alphabetically, but by total expertise. Show counter of total number in group. [#7055](https://github.com/Waiviogit/waivio/issues/7055)
