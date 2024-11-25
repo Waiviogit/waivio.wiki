@@ -36,3 +36,4 @@ The recipe object is closely resembled the product to introduce variety, especia
 - [import / recipe] Recipe import: The recipe import should be handled in the same manner as other imports in the Data Import tab.
 The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
 - [social site / recipe] Add display for recipe on social site [#6783](https://github.com/Waiviogit/waivio/issues/6783)
+- [recipe / tag categories] For recipes, it is suggested to use the following three categories for tags: Cuisine, Meal Type, Diet (instead of Recipe tags, Ingredients). There is a separate field/chart for ingredients. [#6906](https://github.com/Waiviogit/waivio/issues/6906)
