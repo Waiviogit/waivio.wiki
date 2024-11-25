@@ -8,3 +8,4 @@
 - [recipe / ingredients] It is suggested to assume that each ingredient is on a separate line. Splitting by commas creates too many unnecessary links. [#6905](https://github.com/Waiviogit/waivio/issues/6905)
 - Selections by department (product) and category (recipes) display objects not in the context of the site
 [#6943](https://github.com/Waiviogit/waivio/issues/6943)
+- [data import / recipes] Some categories are split into singular/multiple. I would like to avoid this. [#6961](https://github.com/Waiviogit/waivio/issues/6961)
