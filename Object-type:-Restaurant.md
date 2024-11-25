@@ -56,4 +56,5 @@ ________
 
 ### Additional information
 - [restaurant / wallet address] Restaurant object post feed should include posts that mention the Hive account specified in the Hive or HBD wallet address field. [#6817](https://github.com/Waiviogit/waivio/issues/6817)
+- [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
 
