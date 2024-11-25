@@ -21,26 +21,27 @@ If data import authorization is valid and the voice strength criteria are met, t
 The modal consists of two steps:
 1. Setting search parameters for a request to Google Maps.
 2. Preparing the data import.
-![image](https://github.com/user-attachments/assets/79b7d06f-85b8-4105-8af7-f989560a3282)
+
+![image](https://github.com/user-attachments/assets/0fc16cbb-2a2a-4a7f-a95c-e4b3f7b87069)
+![image](https://github.com/user-attachments/assets/508156e8-6893-4c9e-a450-2bd0e0cc5eba)
+
 
 ## Search step №1
 At the top, there is breadcrumbs similar to the quick modal on dining gifts, consisting of two steps: Search - Data Import.
 
 **Text Title**: Find objects on Google Maps and import to Waivio.
 
-**Set map point**: Select a point on the map. When the user clicks on map, a map icon will appear where the user clicked. The icon will look like a regular point but in solid red. Note text: Zoom in to the maximum level and click to mark the center point for searching nearby objects.
+**Set map point**: Select a point on the map. When the user clicks on map, a map icon will appear where the user clicked. The icon will look like a regular point but in solid red. Note text: Focus the map on the area where the place you want to add is located. For a more precise search, click on the map to set a pointer.
 
 **Search by name in Google Maps (optional)**: This is the second type of request, where both the name and coordinates fields are required. Enter the name in the text field.
 
 **Choose Google Maps type (optional)**: A dropdown to select the type of Google Maps search. User can choose from the supported types listed here: [Google Maps Supported Types](https://developers.google.com/maps/documentation/places/web-service/supported_types?hl=en).
 
-**Submit**: A button to send the request to Google Maps. This can be the first request, which uses coordinates and an optional type, or the second request, which uses the name, coordinates, and an optional type.
+**Next**: A button to send the request to Google Maps and go to the 2nd step. This can be the first request, which uses coordinates and an optional type, or the second request, which uses the name, coordinates, and an optional type.
 
 **Cancel**: Close the modal and cancel the action.
 
-
-
-![image](https://github.com/user-attachments/assets/35e6917e-2fa2-4b3c-a648-a88ff1c02c0c)
+![image](https://github.com/user-attachments/assets/0fc16cbb-2a2a-4a7f-a95c-e4b3f7b87069)
 
 ## Data import step №2
 At the top, there will be breadcrumbs similar to the quick modal on dining gifts, consisting of two steps:  Search - Data Import. 
@@ -57,12 +58,19 @@ At the top, there will be breadcrumbs similar to the quick modal on dining gifts
 
 **Previous**: Button to return to the previous step.
 
-![image](https://github.com/user-attachments/assets/62918c98-0f3f-442e-8dab-896c943d1d87)
+![image](https://github.com/user-attachments/assets/508156e8-6893-4c9e-a450-2bd0e0cc5eba)
 
-![image](https://github.com/user-attachments/assets/9eca4899-fc65-4cc3-af19-e7d1d7488a7f)
+# Nearby in Editor
+The Nearby button is located in the plus menu. After clicking the Nearby button, the first step of the modal window opens. The location is taken from the user's current location.
+
+In the second step, a radio button replaces the checkboxes. The user can import only one object at a time from this step. After clicking Import, the object card and link will appear in the editor. The object permalink and company ID will be created, and all other fields will be populated via import.
+
+![Image](https://github.com/user-attachments/assets/92339e3c-b7c4-4b55-aac5-62c5b066f653)
 
 
 ### Additional information
 - [map / import] Add object import from map [#6968](https://github.com/Waiviogit/waivio/issues/6968)
 - [import / nearby] Fixes for Nearby modal window [#7079](https://github.com/Waiviogit/waivio/issues/7079)
 - [maps / import] when importing restaurants it is good that the tag is added to the existing tag category (Cuisine) rather than spawning Pros [#7060](https://github.com/Waiviogit/waivio/issues/7060)
+- [editor / nearby] The link to a newly created object from an import should appear in the editor. [#7074](https://github.com/Waiviogit/waivio/issues/7074)
+- [data import / map] In the dialog, you need to change the button to Next, and also the text to "Focus the map on the area where the place you want to add is located. For a more precise search, click on the map to set a pointer." [#7101](https://github.com/Waiviogit/waivio/issues/7101)
