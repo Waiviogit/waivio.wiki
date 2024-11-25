@@ -69,3 +69,4 @@
 - [import / recipe] Recipe import [#6916](https://github.com/Waiviogit/waivio/issues/6916)
 - [data import / object] Show the imported object link in "Posted Objects" as soon as possible [#7088](https://github.com/Waiviogit/waivio/issues/7088)
 - [data import / recipes] Some categories are split into singular/multiple. I would like to avoid this. [#6961](https://github.com/Waiviogit/waivio/issues/6961)
+- [data import / recipes] add a check so that it doesn't post generated fields if they already exist (similar to an avatar), so that when re-importing, only the specified fields are added, and only generate if the field doesn't exist. [#6996](https://github.com/Waiviogit/waivio/issues/6996)
