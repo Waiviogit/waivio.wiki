@@ -68,3 +68,4 @@
 [#6948](https://github.com/Waiviogit/waivio/issues/6948)
 - [import / recipe] Recipe import [#6916](https://github.com/Waiviogit/waivio/issues/6916)
 - [data import / object] Show the imported object link in "Posted Objects" as soon as possible [#7088](https://github.com/Waiviogit/waivio/issues/7088)
+- [data import / recipes] Some categories are split into singular/multiple. I would like to avoid this. [#6961](https://github.com/Waiviogit/waivio/issues/6961)
