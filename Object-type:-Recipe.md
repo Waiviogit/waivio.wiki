@@ -6,3 +6,5 @@
 [#6980](https://github.com/Waiviogit/waivio/issues/6980)
 - [recipe / ingredients] as it turns out, emojis are often added to ingredients and need to be handled correctly when switching to search [#7080](https://github.com/Waiviogit/waivio/issues/7080)
 - [recipe / ingredients] It is suggested to assume that each ingredient is on a separate line. Splitting by commas creates too many unnecessary links. [#6905](https://github.com/Waiviogit/waivio/issues/6905)
+- Selections by department (product) and category (recipes) display objects not in the context of the site
+[#6943](https://github.com/Waiviogit/waivio/issues/6943)
