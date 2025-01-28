@@ -1629,3 +1629,5 @@ When opening an object, the tab that opens by default may vary:
 * [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
 
 * [gallery / related] in the slideshow, when showing Related pictures, give the option not only to make the picture an avatar, but also to add this picture to any of the existing albums, in particular Photos (standard). [#6794](https://github.com/Waiviogit/waivio/issues/6794)
+
+* [new object / expertise] at a newly created facility, the examination should be zero [#6855](https://github.com/Waiviogit/waivio/issues/6855)
