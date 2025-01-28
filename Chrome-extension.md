@@ -196,5 +196,5 @@ The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
 - [extension / YT shorts] add support for Y.T. Shorts (reviews, recipes) [#7082](https://github.com/Waiviogit/waivio/issues/7082)
 - [extension / no transcript] some videos have descriptions but no transcript (captions). It shows an error now, but you could actually try creating a post. [#7260](https://github.com/Waiviogit/waivio/issues/7260)
 - [extension / instagram] set up generation of recipes, re-posts, etc. and for Instagram posts [#7248](https://github.com/Waiviogit/waivio/issues/7248)
-
+- [extension / fixes] Extension fixes: 1. Add the buttons "Create Draft" and "Create Recipe Draft" for TikTok. 2. Remove the exact link creation button. 3. Rename "Create Post" to "Re-post". [#7255](https://github.com/Waiviogit/waivio/issues/7255)
 
