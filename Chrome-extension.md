@@ -195,5 +195,3 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 - [extension / no transcript] some videos have descriptions but no transcript (captions). It shows an error now, but you could actually try creating a post. [#7260](https://github.com/Waiviogit/waivio/issues/7260)
 
 
-
-
