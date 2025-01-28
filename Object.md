@@ -1627,3 +1627,5 @@ When opening an object, the tab that opens by default may vary:
 * [social.gifts / description] on product, business, link, when displaying description, photos from the gallery are selected. The weight of the collected votes must be taken into account there. There should also be order with tags. [#6863](https://github.com/Waiviogit/waivio/issues/6863)
 
 * [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
+
+* [gallery / related] in the slideshow, when showing Related pictures, give the option not only to make the picture an avatar, but also to add this picture to any of the existing albums, in particular Photos (standard). [#6794](https://github.com/Waiviogit/waivio/issues/6794)
