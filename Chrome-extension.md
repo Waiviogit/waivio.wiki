@@ -149,7 +149,7 @@ The user can upload a link object type. To do this, open a site, click on the ex
 ![image](https://github.com/user-attachments/assets/ec3416ff-24a6-4ab0-a3a0-9b462c4d363a)
 
 ## Create recipe draft
-On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles.
+On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles or description below the video.
 
 ![image](https://github.com/user-attachments/assets/8c754301-5602-4e31-9053-c7ddd6f6fcfe)
 
@@ -192,7 +192,7 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 - [extension / link object] Upload link object via extension [#6866](https://github.com/Waiviogit/waivio/issues/6866)
 - [extension / youtube] Add options to create recipe draft [#6758](https://github.com/Waiviogit/waivio/issues/6758)
 - [extension / YT shorts] add support for Y.T. Shorts (reviews, recipes) [#7082](https://github.com/Waiviogit/waivio/issues/7082)
-
+- [extension / no transcript] some videos have descriptions but no transcript (captions). It shows an error now, but you could actually try creating a post. [#7260](https://github.com/Waiviogit/waivio/issues/7260)
 
 
 
