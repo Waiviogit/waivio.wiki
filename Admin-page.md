@@ -1,5 +1,6 @@
 The **"Admin"** section is designed to provide specific users with detailed statistics from the entire platform. This includes insights into website statistics, user whitelists, and new account performance.
 The Admin page will be located in the user pop-over menu, alongside options like My Feed, Earn, etc.
+
 ![image](https://github.com/user-attachments/assets/6c27bb0e-ebe7-404e-b4a6-113b7ad4ce61)
 
 
