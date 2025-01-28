@@ -68,3 +68,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [post / table] Remove table black border in posts [#7071](https://github.com/Waiviogit/waivio/issues/7071)
 - If there is a GPS marker, it would be beneficial to display a map as well. When writing posts, platforms like https://worldmappin.com/ or [peakd.com](https://peakd.com/) are used to place a marker on the map. A code is then generated and inserted into the post. We will ensure that all maps included in posts are displayed at the end. [#7054](https://github.com/Waiviogit/waivio/issues/7054)
 - [social.gifts / page] images and horizontal videos to show without margins on the right/left on mobile. Basically, to maximize the presentation. [#7143](https://github.com/Waiviogit/waivio/issues/7143)
+- [newsfeed / soundcloud] in newsfeed SoundCloud integration shows with an error, although in the post itself it looks correct [#7119](https://github.com/Waiviogit/waivio/issues/7119)
