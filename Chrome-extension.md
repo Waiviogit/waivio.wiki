@@ -153,6 +153,8 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 
 ![image](https://github.com/user-attachments/assets/8c754301-5602-4e31-9053-c7ddd6f6fcfe)
 
+## Supported platforms
+The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -193,5 +195,6 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 - [extension / youtube] Add options to create recipe draft [#6758](https://github.com/Waiviogit/waivio/issues/6758)
 - [extension / YT shorts] add support for Y.T. Shorts (reviews, recipes) [#7082](https://github.com/Waiviogit/waivio/issues/7082)
 - [extension / no transcript] some videos have descriptions but no transcript (captions). It shows an error now, but you could actually try creating a post. [#7260](https://github.com/Waiviogit/waivio/issues/7260)
+- [extension / instagram] set up generation of recipes, re-posts, etc. and for Instagram posts [#7248](https://github.com/Waiviogit/waivio/issues/7248)
 
 
