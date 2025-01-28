@@ -5,7 +5,7 @@
 
 **Title**: Data import bot
 
-**Switch**: The switch that shows authorization status, red - user is not authorized for import, green - authorized. After clicking, the HiveSigner page is opened, in order to give authorization or revoke it.
+**Switch**: The switch that shows authorization status, red - user is not authorized for import, green - authorized. After clicking, the HiveSigner page is opened, in order to give authorization or revoke it. Authorization is active by default for guest user.
 
 **Text**: 
 ```
