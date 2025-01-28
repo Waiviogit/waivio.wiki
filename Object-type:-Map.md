@@ -135,4 +135,4 @@ The modal opens automatically on a userâ€™s first visit to the map page and wonâ
 * [object / map] Add map implementation for object map on Waivio [#6504](https://github.com/Waiviogit/waivio/issues/6504)
 * [social sites / map] Add map object implementation for social sites (1 version, without search and filters) [6552](https://github.com/Waiviogit/waivio/issues/6552)
 * [map / about map] Add information block for map on sites [#7019](https://github.com/Waiviogit/waivio/issues/7019)
-
+* [map / list] in the left column the priority should be for promoted and rewards campaigns [#7149](https://github.com/Waiviogit/waivio/issues/7149)
