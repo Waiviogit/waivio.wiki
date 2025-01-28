@@ -169,6 +169,7 @@ If user filled his account in Edit Profile, we display his information in left s
 * Withdraw to BTC;
 * Withdraw to ETH;
 * Withdraw to HIVE;
+* Withdraw to HBD.
 
 **WAIV Power**:
 * Power down (default);
