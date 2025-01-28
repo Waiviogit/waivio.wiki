@@ -298,6 +298,7 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 ### Withdrawal Pairs
 **For Hive Accounts:**
 - WAIV - HIVE
+- WAIV - HBD
 - WAIV - ETH
 - WAIV - BTC
 - WAIV - LTC
@@ -324,3 +325,4 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 * [wallets / HIVE] simplified HIVE withdrawal for guests via Blocktrades needs to be rewritten to simpleswap.io or similar service due to Blocktrades Exchange closing on June 30, 2023 [#5523](https://github.com/Waiviogit/waivio/issues/5523)
 * Save hive delegation to our database [#6467](https://github.com/Waiviogit/waivio/issues/6467)
 * pairs and coins requests are with cors error on mobile version. There is a new request that as proxy for this external requests.[#6993](https://github.com/Waiviogit/waivio/issues/6993)
+* [wallet / withdraw HBD] add the ability to withdraw WAIV directly to HBD (WAIV > SWAP.HIVE > SWAP.HBD > withdraw) [#6475](https://github.com/Waiviogit/waivio/issues/6475)
