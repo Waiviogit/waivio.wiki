@@ -1,0 +1,70 @@
+The **"Admin"** section is designed to provide specific users with detailed statistics from the entire platform. This includes insights into website statistics, user whitelists, and new account performance.
+The Admin page will be located in the user pop-over menu, alongside options like My Feed, Earn, etc.
+![image](https://github.com/user-attachments/assets/6c27bb0e-ebe7-404e-b4a6-113b7ad4ce61)
+
+
+# Website Statistics
+The **Website Statistics** page offers a comprehensive snapshot of website performance with the following key metrics from the **Manage** section:
+
+- **Owner**: The website's owner.
+- **Balance (USD)**: The site's current balance in USD.
+- **Average DAU***: The average number of daily active users over the past 7 days for all user sites.
+- **Daily Cost (USD)**: The daily expenditure required to keep the website running.
+- **Days Remaining**: The estimated number of days the website can remain active based on its current usage and available balance.
+- **Website**: The name of the website.
+- **Template**: The website template.
+- **Status**: The website's status (active, inactive, suspended).
+- **Site DAU***: The average number of daily active users over the past 7 days for a specific site.
+- **Actions**: If the site status is *suspended* or *inactive*, a "delete" button is available. Users can delete the site, making the domain available again.
+
+
+Text:
+Website statistics
+Owner
+Balance	(USD)
+Average DAU*	
+Daily cost (USD)	
+Days remaining	
+Website	
+Template	
+Status	
+Site DAU*	
+Actions
+```
+* Daily active users are averaged over the last 7 days.
+
+** If the account balance becomes negative, all websites will be suspended. The estimate of the Days remaining is based on the current website usage and is subject to change.
+```
+
+![image](https://github.com/user-attachments/assets/10f20580-427d-4790-80f2-a2a277310685)
+
+# Whitelist
+The Whitelist section allows users to manage access benefits on the Waivio platform.
+The user can add and remove users.
+
+Text:
+Whitelist
+Add user to the whitelist:
+Whitelisted users will have access to benefits on the Waivio platform.
+![image](https://github.com/user-attachments/assets/335854f7-76b2-4969-80ac-6babe19ddf1d)
+
+
+# New accounts
+The New Accounts section contains detailed information about purchased tickets for new accounts.
+- **User**: The account holder.
+- **Purchased**: The total number of tickets purchased by the user.
+- **Used**: The number of tickets used or activated.
+- **Total**: The cumulative data, displayed in the last row for a comprehensive overview.
+
+
+Text:
+New accounts
+User
+Purchased
+Used
+Total 
+![image](https://github.com/user-attachments/assets/635e47f8-19d1-445c-beb5-d9d8e5aed3df)
+
+
+## Additional information
+- [section / admin] Add a new admin section where a specific user can access the main statistics of all sites, manage the whitelist, and view VIP ticket information. [#7138](https://github.com/Waiviogit/waivio/issues/7138)
