@@ -23,3 +23,6 @@ Main modal windows details [Add update object modal window. Main template](https
 ### Page displays (example):
 
 ![image](https://user-images.githubusercontent.com/67378322/220355710-2d6568eb-9f16-4d58-97a4-08ccf474696b.png)
+
+### Additional information
+- [social.gifts / email] request backlink letter template should be accessible only to site admins [#7161](https://github.com/Waiviogit/waivio/issues/7161)
