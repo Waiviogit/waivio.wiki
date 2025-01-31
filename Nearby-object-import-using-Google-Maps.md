@@ -79,3 +79,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [data import / map] In the dialog, you need to change the button to Next, and also the text to "Focus the map on the area where the place you want to add is located. For a more precise search, click on the map to set a pointer." [#7101](https://github.com/Waiviogit/waivio/issues/7101)
 - [editor / nearby] Add a Nearby button to the 'plus' menu in the editor [#6983](https://github.com/Waiviogit/waivio/issues/6983)
 - [waivio / import] Add nearby button to import from Google Maps to object type map on Map tab and user profile. [#7048](https://github.com/Waiviogit/waivio/issues/7048)
+- [comments / nearby] Nearby for comments should work similarly to the editor [#7121](https://github.com/Waiviogit/waivio/issues/7121)
