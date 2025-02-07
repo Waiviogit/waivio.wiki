@@ -3,3 +3,4 @@
 - [social site / person] The person object type page should resemble a business page on social sites [#6796](https://github.com/Waiviogit/waivio/issues/6796)
 - [person / posts] Add posts to a person's feed if the post includes one of their social links [#6923](https://github.com/Waiviogit/waivio/issues/6923)
 - [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
+- Add post to feed by social link snapchat [#7198](https://github.com/Waiviogit/waivio/issues/7198)
