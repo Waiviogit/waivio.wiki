@@ -241,5 +241,5 @@ If user do undelegation, we show expiring card (without user name)
 - [wallet / HIVE] do not show information about Hive Power delegations [#6441](https://github.com/Waiviogit/waivio/issues/6441)
 - [wallet / WAIV] many users complain that WAIV Wallet shows zero values [#6184](https://github.com/Waiviogit/waivio/issues/6184)
 - [WAIV / token fund] accruals from WAIV Token Fund are not included in the wallet history [#6858](https://github.com/Waiviogit/waivio/issues/6858)
-
+- Fix transfer from/to savings record in Hive wallet history [#7190](https://github.com/Waiviogit/waivio/issues/7190)
 
