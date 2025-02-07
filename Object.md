@@ -1633,3 +1633,5 @@ When opening an object, the tab that opens by default may vary:
 * [new object / expertise] at a newly created facility, the examination should be zero [#6855](https://github.com/Waiviogit/waivio/issues/6855)
 
 * [posts / links] if the post is written on social.gifts and it uses links to this social.gifts site, then when shown on Waivio many links open objects on the reviews pages instead of the content part. You should also check other types of objects. [#7157](https://github.com/Waiviogit/waivio/issues/7157)
+
+* Fix image URL for new image format for .avif [#7268](https://github.com/Waiviogit/waivio/issues/7268)
