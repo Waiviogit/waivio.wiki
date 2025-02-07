@@ -39,3 +39,4 @@ Main modal windows details [Add update object modal window. Main template](https
 - [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
 - [social links / snapchat] Add snapchat and hive to social links and profile
 [#7193](https://github.com/Waiviogit/waivio/issues/7193)
+- Add post to feed by social link snapchat (restaurant, business, person) [#7198](https://github.com/Waiviogit/waivio/issues/7198)
