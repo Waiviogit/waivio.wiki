@@ -4,3 +4,4 @@
 - [person / posts] Add posts to a person's feed if the post includes one of their social links [#6923](https://github.com/Waiviogit/waivio/issues/6923)
 - [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
 - Add post to feed by social link snapchat [#7198](https://github.com/Waiviogit/waivio/issues/7198)
+- [person / feed] The feed does not load if social links and wallet address are added, on person. [#7129](https://github.com/Waiviogit/waivio/issues/7129)
