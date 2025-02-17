@@ -8,5 +8,5 @@
 - [sites / object linking] Add custom domain parsing when a post is linked to an object through comments, ensuring successful linking. [#6572](https://github.com/Waiviogit/waivio/issues/6572)
 - [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
 - [post & comments / object links] Links to our objects should display the original publication site on external platforms (e.g., Peakd), while opening within the site context when accessed from our platforms. [#7009](https://github.com/Waiviogit/waivio/issues/7009)
-
+- [Comment / Link] in the comment the link was added as text. Now she is animated, but everything after the "?" everything is lost [#6859](https://github.com/Waiviogit/waivio/issues/6859)
 
