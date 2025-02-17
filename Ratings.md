@@ -28,3 +28,5 @@ For Map cards:
 
 For an unauthorized user, the rating is disabled.
 
+## Additional information
+- [ratings / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7279](https://github.com/Waiviogit/waivio/issues/7279)
