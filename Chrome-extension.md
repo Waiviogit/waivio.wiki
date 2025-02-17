@@ -155,6 +155,14 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 
 ## Supported platforms
 The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
+Buttons:
+- Create post draft
+- Create recipe draft
+- Re-post
+- Create * link
+
+![image](https://github.com/user-attachments/assets/ba8fe6a7-1417-4a0f-a4b8-95d2acf37825)
+
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -199,3 +207,4 @@ The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
 - [extension / fixes] Extension fixes: 1. Add the buttons "Create Draft" and "Create Recipe Draft" for TikTok. 2. Remove the exact link creation button. 3. Rename "Create Post" to "Re-post". [#7255](https://github.com/Waiviogit/waivio/issues/7255)
 - [extension / recipe] bring the draft as close as possible to the desired result, remove the link to chatGPT since here it improves, and does not generate content (negativity from readers). [#7249](https://github.com/Waiviogit/waivio/issues/7249)
 - [extension / AliExpress] Add a product scraping via extension from AliExpress. [#7246](https://github.com/Waiviogit/waivio/issues/7246)
+- [extension / TikTok] there is no "Create object" button on TikTok (and Instagram) recipes yet [#7258](https://github.com/Waiviogit/waivio/issues/7258)
