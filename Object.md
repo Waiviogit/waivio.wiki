@@ -1635,3 +1635,5 @@ When opening an object, the tab that opens by default may vary:
 * [posts / links] if the post is written on social.gifts and it uses links to this social.gifts site, then when shown on Waivio many links open objects on the reviews pages instead of the content part. You should also check other types of objects. [#7157](https://github.com/Waiviogit/waivio/issues/7157)
 
 * Fix image URL for new image format for .avif [#7268](https://github.com/Waiviogit/waivio/issues/7268)
+
+* [objects / company ID] Add a company ID for restaurants and businesses that were added manually and have a map. [#7128](https://github.com/Waiviogit/waivio/issues/7128)
