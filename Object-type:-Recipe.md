@@ -18,6 +18,9 @@ The recipe object is closely resembled the product to introduce variety, especia
 * Tags
 * User reviews
 (Parent field does not need to be displayed)
+
+If the recipe object has only one image (avatar) in the About section, it should not be displayed; only text will be shown.
+
 ![Image](https://github.com/user-attachments/assets/488177cc-f446-4b13-bd4f-63abda058775)
 
 
@@ -37,3 +40,4 @@ The recipe object is closely resembled the product to introduce variety, especia
 The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
 - [social site / recipe] Add display for recipe on social site [#6783](https://github.com/Waiviogit/waivio/issues/6783)
 - [recipe / tag categories] For recipes, it is suggested to use the following three categories for tags: Cuisine, Meal Type, Diet (instead of Recipe tags, Ingredients). There is a separate field/chart for ingredients. [#6906](https://github.com/Waiviogit/waivio/issues/6906)
+- [social / recipe] If the recipe object has only one image (avatar) in the About section, it should not be displayed; only text will be shown [#7295](https://github.com/Waiviogit/waivio/issues/7295)
