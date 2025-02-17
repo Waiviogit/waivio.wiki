@@ -70,3 +70,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [social.gifts / page] images and horizontal videos to show without margins on the right/left on mobile. Basically, to maximize the presentation. [#7143](https://github.com/Waiviogit/waivio/issues/7143)
 - [newsfeed / soundcloud] in newsfeed SoundCloud integration shows with an error, although in the post itself it looks correct [#7119](https://github.com/Waiviogit/waivio/issues/7119)
 - [posts / links] if the post is written on social.gifts and it uses links to this social.gifts site, then when shown on Waivio many links open objects on the reviews pages instead of the content part. You should also check other types of objects. [#7157](https://github.com/Waiviogit/waivio/issues/7157)
+- [telegram / errors] Send a notification to Telegram (Waivio Notifier) about posts that are not displaying correctly [#7066](https://github.com/Waiviogit/waivio/issues/7066)
