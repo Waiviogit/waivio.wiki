@@ -41,3 +41,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [social site / recipe] Add display for recipe on social site [#6783](https://github.com/Waiviogit/waivio/issues/6783)
 - [recipe / tag categories] For recipes, it is suggested to use the following three categories for tags: Cuisine, Meal Type, Diet (instead of Recipe tags, Ingredients). There is a separate field/chart for ingredients. [#6906](https://github.com/Waiviogit/waivio/issues/6906)
 - [social / recipe] If the recipe object has only one image (avatar) in the About section, it should not be displayed; only text will be shown [#7295](https://github.com/Waiviogit/waivio/issues/7295)
+- [recipe / add-ons] We have a field of Add-ons on recipes (recipes for sauces, books, goods), but we do not show them on social.gifts sites and on Waivio itself. [#7261](https://github.com/Waiviogit/waivio/issues/7261)
