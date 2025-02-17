@@ -30,4 +30,4 @@ Feed includes:
 [social.gifts / newsfeed] If the pictures in posts have a white background, then the entire presentation merges. We need to add borders around the pictures to make it look better. Perhaps in the site colors. [#6854](https://github.com/Waiviogit/waivio/issues/6854) -> There is a shadow around posts.
 - [social.gifts / blog] if the pictures are broken, then the view is sad. Perhaps there are design solutions so that there is just an empty space or something like that. [#7040](https://github.com/Waiviogit/waivio/issues/7040)
 - [social.gifts / newsfeeds] if the news filter is made by object type, then for the site it should be limited to objects that are hearted by site authorities (same as in search on the site) [#6900](https://github.com/Waiviogit/waivio/issues/6900)
-
+- [social.gifts / newsfeed] This feed includes posts with links to recipes, but in the context of the site, only posts with links to recipes that are hearted by the site owner - diningguide (there are no other authorities on the site) should be shown. [#7107](https://github.com/Waiviogit/waivio/issues/7107)
