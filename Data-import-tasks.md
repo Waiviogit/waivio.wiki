@@ -73,5 +73,5 @@
 - [data import / recipe] Add white background for recipe image during import [#6949](https://github.com/Waiviogit/waivio/issues/6949)
 - [import / recipe] Recipe import: The recipe import should be handled in the same manner as other imports in the Data Import tab.
 The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
-- [guests / bots] All guest accounts (both newly created and already created) should be set to Data Import authorization by default. This will simplify the interface for guests.
-[#7147](https://github.com/Waiviogit/waivio/issues/7147)
+- [guests / bots] All guest accounts (both newly created and already created) should be set to Data Import authorization by default. This will simplify the interface for guests. [#7147](https://github.com/Waiviogit/waivio/issues/7147)
+- [rating / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7277](https://github.com/Waiviogit/waivio/issues/7277)
