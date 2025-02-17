@@ -17,3 +17,4 @@ Each object card in the list includes the following details:
 
 ## Additional information
 - [user / expertise] Remove "token's" hashtags from user's Expertise -> Hashtags [#6447](https://github.com/Waiviogit/waivio/issues/6447)
+- [expertise / real] Replace the expertise with a new one that accurately reflects the objects the user is writing about, such as the user's real expertise, excluding curator votes. [#7109](https://github.com/Waiviogit/waivio/issues/7109)
