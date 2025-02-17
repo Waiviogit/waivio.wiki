@@ -151,10 +151,11 @@ The user can upload a link object type. To do this, open a site, click on the ex
 ## Create recipe draft
 On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles or description below the video. 
 
-User can create a recipe object from the draft.
+User can create a recipe object from the draft. After creation the link will be added to the draft.
 User can publish the draft directly to Waivio.
 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
+https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db
 
 ## Supported platforms
 The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
