@@ -69,3 +69,4 @@ Total
 
 ## Additional information
 - [section / admin] Add a new admin section where a specific user can access the main statistics of all sites, manage the whitelist, and view VIP ticket information. [#7138](https://github.com/Waiviogit/waivio/issues/7138)
+- [ratings / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7279](https://github.com/Waiviogit/waivio/issues/7279)
