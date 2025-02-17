@@ -67,7 +67,7 @@ Total
 ![image](https://github.com/user-attachments/assets/635e47f8-19d1-445c-beb5-d9d8e5aed3df)
 
 # Master
-The Waivio account acts as the 'master' of the entire platform, with its vote carrying more weight than even the site owner's. His voice even on the sites dominates the owner. We must retain the ability to correct, add, delete anything on our platform.
+The Waivio account acts as the 'master' of the entire platform, with its vote carrying more weight than even the site owner's. His voice even on the sites dominates the owner. We must retain the ability to correct, add, delete anything on our platform. https://github.com/user-attachments/assets/976af862-c3bc-45f8-b3cc-b63991ca539a
 
 ## Additional information
 - [section / admin] Add a new admin section where a specific user can access the main statistics of all sites, manage the whitelist, and view VIP ticket information. [#7138](https://github.com/Waiviogit/waivio/issues/7138)
