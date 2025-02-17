@@ -1,3 +1,6 @@
+The new Recipe object type is needed to aggregate user posts containing recipes for a specific dish, drink, etc. It serves as a container that includes the name, general description, list of ingredients (as tags), and rating, while the actual recipes remain in individual user posts. Filtering by tags will enable grouping recipes by cuisine, cooking method, ingredients, etc. (Recipe tags, Ingredients).
+
+
 ## Recipe on social sites view
 The recipe object is closely resembled the product to introduce variety, especially since it will be featured on platforms with numerous businesses or restaurants.
 
@@ -25,6 +28,7 @@ If the recipe object has only one image (avatar) in the About section, it should
 
 
 ### Additional information
+- Main task [#6169](https://github.com/Waiviogit/waivio/issues/6169) [#6167](https://github.com/Waiviogit/waivio/issues/6167)
 - [recipe / background] The green Instacart button is hard to see on a black background. Apparently, for recipes, the background should be gray (but so that the heart doesn't blend in) [#7029](https://github.com/Waiviogit/waivio/issues/7029)
 - [recipe / ingredients] increase field to 1,500 characters, ingredient lists can be long, especially for meal prep plans
 [#7026](https://github.com/Waiviogit/waivio/issues/7026)
