@@ -1637,3 +1637,5 @@ When opening an object, the tab that opens by default may vary:
 * Fix image URL for new image format for .avif [#7268](https://github.com/Waiviogit/waivio/issues/7268)
 
 * [objects / company ID] Add a company ID for restaurants and businesses that were added manually and have a map. [#7128](https://github.com/Waiviogit/waivio/issues/7128)
+
+* [expertise / real] Replace the expertise with a new one that accurately reflects the objects the user is writing about, such as the user's real expertise, excluding curator votes. [#7109](https://github.com/Waiviogit/waivio/issues/7109)
