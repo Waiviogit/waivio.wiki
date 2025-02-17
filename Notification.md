@@ -54,5 +54,5 @@ Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
 * Fix text for notification if another user mentions the user in a comment [#6223](https://github.com/Waiviogit/waivio/issues/6223)
 * [notification / user threads] add notification and checkbox to Notifications for threads by followed users [#6313](https://github.com/Waiviogit/waivio/issues/6313)
 * [notifications / campaign] When you click on the notification about the launch of a new rewards campaign, you need to filter the result by sponsor. It is clear that one sponsor can also have many campaigns, but this filter will help narrow the selection. [#6469](https://github.com/Waiviogit/waivio/issues/6469)
-
+* [telegram / errors] Send a notification to Telegram (Waivio Notifier) about posts that are not displaying correctly [#7066](https://github.com/Waiviogit/waivio/issues/7066)
 
