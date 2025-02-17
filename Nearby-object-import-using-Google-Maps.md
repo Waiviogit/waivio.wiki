@@ -6,16 +6,9 @@ The button is also displayed on the map in user profiles and the object map.
 ## Check authorization and vote power
 When the button is clicked, a user will be verified that data import authorization is active and that the user's voice strength is sufficient (either the user is on the whitelist or the voice strength is greater than 0.0001).
 
-If neither authorization nor voice strength meets the criteria, there is an error message.
+If neither authorization nor voice strength meets the criteria, there is an error message (exceptions below).
 If only one of the conditions is unmet, there is a specific message indicating which one is lacking (either insufficient authorization or insufficient voice strength).
 
-Text:
-Data import for Nearby
-There is no data import authorization. Please go to the Data Import page and activate it.   // If there is no authorization.
-Not enough voting power to perform the data import. // If there is no enough voting power.
-OK
-
-![image](https://github.com/user-attachments/assets/b6e97a5a-3e0f-4607-a193-1e80a3592413)
 
 # Nearby
 If data import authorization is valid and the voice strength criteria are met, the Nearby modal will be opened.
@@ -28,7 +21,7 @@ The modal consists of two steps:
 
 
 ## Search step №1
-At the top, there is breadcrumbs similar to the quick modal on dining gifts, consisting of two steps: Search - Data Import.
+At the top, there is breadcrumbs similar to the quick modal on dining gifts, consisting of two steps: Search - Search results.
 
 **Text Title**: Find objects on Google Maps and import to Waivio.
 
@@ -38,14 +31,15 @@ At the top, there is breadcrumbs similar to the quick modal on dining gifts, con
 
 **Choose Google Maps type (optional)**: A dropdown to select the type of Google Maps search. User can choose from the supported types listed here: [Google Maps Supported Types](https://developers.google.com/maps/documentation/places/web-service/supported_types?hl=en).
 
-**Next**: A button to send the request to Google Maps and go to the 2nd step. This can be the first request, which uses coordinates and an optional type, or the second request, which uses the name, coordinates, and an optional type.
+**Search**: A "Search" button to send the request to Google Maps and go to the 2nd step. This can be the first request, which uses coordinates and an optional type, or the second request, which uses the name, coordinates, and an optional type.
 
 **Cancel**: Close the modal and cancel the action.
 
-![image](https://github.com/user-attachments/assets/0fc16cbb-2a2a-4a7f-a95c-e4b3f7b87069)
+![image](https://github.com/user-attachments/assets/3ed73cc8-8067-44fd-9c1e-5a3b867f4ccd)
 
-## Data import step №2
-At the top, there will be breadcrumbs similar to the quick modal on dining gifts, consisting of two steps:  Search - Data Import. 
+
+## Search results step №2
+At the top, there will be breadcrumbs similar to the quick modal on dining gifts, consisting of two steps:  Search - Search results. 
 
 **Google Maps found objects**: The objects found by Google Maps will be displayed here, each with a checkbox. If a checkbox is selected, the object will be imported; if it is unselected, it will not. By default, all checkboxes are selected. A maximum of 20 objects will be retrieved. There is an address of object after name.
 
@@ -84,3 +78,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [waivio / import] Add nearby button to import from Google Maps to object type map on Map tab and user profile. [#7048](https://github.com/Waiviogit/waivio/issues/7048)
 - [comments / nearby] Nearby for comments should work similarly to the editor [#7121](https://github.com/Waiviogit/waivio/issues/7121)
 - [nearby / messages] change message text for Nearby [#7131](https://github.com/Waiviogit/waivio/issues/7131)
+- [nearby / text] Fix the text for the first step button to "Search", and rename the second step to "Search Results". [#7163](https://github.com/Waiviogit/waivio/issues/7163)
