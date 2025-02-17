@@ -13,3 +13,7 @@ Each object card in the list includes the following details:
 - **Object Expertise:** Shows the total payout for all related posts in USD, excluding earnings from bidbots and upvote services.
 - **Follow/Unfollow Button:** Allows the user to follow or unfollow the object.
 ![image](https://github.com/user-attachments/assets/658366e3-5a3a-48f0-819d-c6baa89fdf36)
+
+
+## Additional information
+- [user / expertise] Remove "token's" hashtags from user's Expertise -> Hashtags [#6447](https://github.com/Waiviogit/waivio/issues/6447)
