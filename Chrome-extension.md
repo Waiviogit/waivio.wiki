@@ -107,9 +107,10 @@ This functionality scans the Amazon URL, generates the required file, and immedi
 
 ## Create post draft
 This functionality creates a post based on a YouTube video using ChatGPT.
+User can publish the draft directly to Waivio via Publish button.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/5f8bea80-400b-4c76-a8c7-ec077bae5d18)
-![image](https://github.com/Waiviogit/waivio/assets/67378322/f6c33c6c-808a-4929-ad0e-9b45c47f9d11)
+![Image](https://github.com/user-attachments/assets/7771cc48-1286-443c-8d7a-40255b0891f9)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
 
 ## Google map
@@ -151,8 +152,8 @@ The user can upload a link object type. To do this, open a site, click on the ex
 ## Create recipe draft
 On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles or description below the video. 
 
-User can create a recipe object from the draft. After creation the link will be added to the draft.
-User can publish the draft directly to Waivio.
+User can create a recipe object from the draft via Create object button. After creation the link will be added to the draft.
+User can publish the draft directly to Waivio via Publish button.
 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db
@@ -213,3 +214,4 @@ Buttons:
 - [extension / AliExpress] Add a product scraping via extension from AliExpress. [#7246](https://github.com/Waiviogit/waivio/issues/7246)
 - [extension / TikTok] there is no "Create object" button on TikTok (and Instagram) recipes yet [#7258](https://github.com/Waiviogit/waivio/issues/7258)
 - [extension / recipe] Add ability to create recipe object in "Create recipe draft" option. [#7239](https://github.com/Waiviogit/waivio/issues/7239)
+- [extension / publish] Add the ability to publish posts via the extension from "Create post draft" and "Create recipe draft". [#7189](https://github.com/Waiviogit/waivio/issues/7189)
