@@ -71,10 +71,13 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 # Default hashtag
 There is a "Map Import Default Tag" in site Settings.
 After selecting a tag, it will appear as a default hashtag in the Configuration section. Once the user adds a tag in Settings, it will be displayed in the Nearby Import modal window on the second step. Similarly, the Editor also includes default tags.
+
 Text:
+```
 Map Import Default Tag:
 Find a tag
 A tag will be added to the Nearby import on social site maps.
+```
 
 ![image](https://github.com/user-attachments/assets/44e57983-47e9-4e21-b837-8b9c81e376aa)
 
