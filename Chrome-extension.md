@@ -149,9 +149,12 @@ The user can upload a link object type. To do this, open a site, click on the ex
 ![image](https://github.com/user-attachments/assets/ec3416ff-24a6-4ab0-a3a0-9b462c4d363a)
 
 ## Create recipe draft
-On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles or description below the video.
+On YouTube, the user can see an option 'Create Recipe Draft' in the extension. This will generate a recipe draft using ChatGPT and the video's subtitles or description below the video. 
 
-![image](https://github.com/user-attachments/assets/8c754301-5602-4e31-9053-c7ddd6f6fcfe)
+User can create a recipe object from the draft.
+User can publish the draft directly to Waivio.
+
+![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 
 ## Supported platforms
 The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
@@ -208,3 +211,4 @@ Buttons:
 - [extension / recipe] bring the draft as close as possible to the desired result, remove the link to chatGPT since here it improves, and does not generate content (negativity from readers). [#7249](https://github.com/Waiviogit/waivio/issues/7249)
 - [extension / AliExpress] Add a product scraping via extension from AliExpress. [#7246](https://github.com/Waiviogit/waivio/issues/7246)
 - [extension / TikTok] there is no "Create object" button on TikTok (and Instagram) recipes yet [#7258](https://github.com/Waiviogit/waivio/issues/7258)
+- [extension / recipe] Add ability to create recipe object in "Create recipe draft" option. [#7239](https://github.com/Waiviogit/waivio/issues/7239)
