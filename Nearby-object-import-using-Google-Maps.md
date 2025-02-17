@@ -70,6 +70,9 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 
 ![Image](https://github.com/user-attachments/assets/92339e3c-b7c4-4b55-aac5-62c5b066f653)
 
+# Exceptions
+- Insufficient Vote Power: If a user doesn't have enough vote power, we will display the following message: "A minimum of $10 worth of WAIV Power is required to perform a data import. Please power up some WAIV to continue."
+- Data Import Authorization Not Active: If data import authorization is not active, we will display a message along with an Authorize button: "Please authorize the Data Import bot to post object updates on the Hive blockchain."
 
 ### Additional information
 - [map / import] Add object import from map [#6968](https://github.com/Waiviogit/waivio/issues/6968)
@@ -80,3 +83,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [editor / nearby] Add a Nearby button to the 'plus' menu in the editor [#6983](https://github.com/Waiviogit/waivio/issues/6983)
 - [waivio / import] Add nearby button to import from Google Maps to object type map on Map tab and user profile. [#7048](https://github.com/Waiviogit/waivio/issues/7048)
 - [comments / nearby] Nearby for comments should work similarly to the editor [#7121](https://github.com/Waiviogit/waivio/issues/7121)
+- [nearby / messages] change message text for Nearby [#7131](https://github.com/Waiviogit/waivio/issues/7131)
