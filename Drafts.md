@@ -18,3 +18,7 @@
 - **Cancel:** "Cancel" button to cancel actions
 
 ![image](https://github.com/user-attachments/assets/c6b8923f-4e16-407e-8886-f240b5ec7e89)
+
+
+## Additional information
+- [editor / drafts] (priority task) saving of drafts of posts is broken. All drafts disappear when switching to preview and back or just after reload. [#7087](https://github.com/Waiviogit/waivio/issues/7087)
