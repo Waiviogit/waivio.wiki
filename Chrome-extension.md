@@ -198,4 +198,4 @@ The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
 - [extension / instagram] set up generation of recipes, re-posts, etc. and for Instagram posts [#7248](https://github.com/Waiviogit/waivio/issues/7248)
 - [extension / fixes] Extension fixes: 1. Add the buttons "Create Draft" and "Create Recipe Draft" for TikTok. 2. Remove the exact link creation button. 3. Rename "Create Post" to "Re-post". [#7255](https://github.com/Waiviogit/waivio/issues/7255)
 - [extension / recipe] bring the draft as close as possible to the desired result, remove the link to chatGPT since here it improves, and does not generate content (negativity from readers). [#7249](https://github.com/Waiviogit/waivio/issues/7249)
-
+- [extension / AliExpress] Add a product scraping via extension from AliExpress. [#7246](https://github.com/Waiviogit/waivio/issues/7246)
