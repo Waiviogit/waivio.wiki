@@ -217,3 +217,4 @@ Buttons:
 - [extension / publish] Add the ability to publish posts via the extension from "Create post draft" and "Create recipe draft". [#7189](https://github.com/Waiviogit/waivio/issues/7189)
 - [extension / recipe] generated recipe (extension v 1.6.1) does not match the original (YT Shorts description) [#7228](https://github.com/Waiviogit/waivio/issues/7228)
 - [extension / recipe] Add emojis at the beginning of the ingredient list generated in post by ChatGPT via the extension. [#7240](https://github.com/Waiviogit/waivio/issues/7240)
+- [extension / publish] Add the ability to publish posts directly from extension on Waivio. (Re-post) [#7091](https://github.com/Waiviogit/waivio/issues/7091)
