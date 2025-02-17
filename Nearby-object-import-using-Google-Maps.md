@@ -68,6 +68,20 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - Insufficient Vote Power: If a user doesn't have enough vote power, we will display the following message: "A minimum of $10 worth of WAIV Power is required to perform a data import. Please power up some WAIV to continue."
 - Data Import Authorization Not Active: If data import authorization is not active, we will display a message along with an Authorize button: "Please authorize the Data Import bot to post object updates on the Hive blockchain."
 
+# Default hashtag
+There is a "Map Import Default Tag" in site Settings.
+After selecting a tag, it will appear as a default hashtag in the Configuration section. Once the user adds a tag in Settings, it will be displayed in the Nearby Import modal window on the second step. Similarly, the Editor also includes default tags.
+Text:
+Map Import Default Tag:
+Find a tag
+A tag will be added to the Nearby import on social site maps.
+
+![image](https://github.com/user-attachments/assets/44e57983-47e9-4e21-b837-8b9c81e376aa)
+
+![image](https://github.com/user-attachments/assets/12b43bbe-8a39-4b45-9287-90e9b9421c1c)
+
+![image](https://github.com/user-attachments/assets/ab443726-0b2e-46cc-be6b-e932e6a31d06)
+
 ### Additional information
 - [map / import] Add object import from map [#6968](https://github.com/Waiviogit/waivio/issues/6968)
 - [import / nearby] Fixes for Nearby modal window [#7079](https://github.com/Waiviogit/waivio/issues/7079)
@@ -79,3 +93,4 @@ In the second step, a radio button replaces the checkboxes. The user can import 
 - [comments / nearby] Nearby for comments should work similarly to the editor [#7121](https://github.com/Waiviogit/waivio/issues/7121)
 - [nearby / messages] change message text for Nearby [#7131](https://github.com/Waiviogit/waivio/issues/7131)
 - [nearby / text] Fix the text for the first step button to "Search", and rename the second step to "Search Results". [#7163](https://github.com/Waiviogit/waivio/issues/7163)
+- [settings / map default tag] Add Map Nearby Import Default Tag to Settings [#7050](https://github.com/Waiviogit/waivio/issues/7050)
