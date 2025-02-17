@@ -57,3 +57,4 @@ Style and pictures can be chosen.
 * [menu items / language] there are 4 buttons on the object, but when you select Spanish, only one remains (there are two entries for this button). The rest should be shown, and their names should be taken from the objects (there are Spanish options there). [#6596](https://github.com/Waiviogit/waivio/issues/6596)
 * [business / menu] the order of the buttons (menu items) should not change when switching to edit mode
 [#7031](https://github.com/Waiviogit/waivio/issues/7031)
+* [business / menu items] when a new object is created in the process of adding a Menu Item, there is no need to write the name (Title) in update. It already matches the name of the object. And if the name of the object changes later, the menu item will immediately change. [#6619](https://github.com/Waiviogit/waivio/issues/6619)
