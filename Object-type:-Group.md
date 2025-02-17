@@ -56,18 +56,19 @@ Followers
 
 Find a user
 
-Choose users whose followers should be in the group.
+Select users, and all their followers will be added to the group.
 
-![image](https://github.com/user-attachments/assets/367fb2a9-7d76-4eca-bd2c-72973b0267d9)
+![image](https://github.com/user-attachments/assets/bc35100c-615e-41c4-8dff-186af6ab84c0)
+
 
 ### Following
 Following
 
 Find a user
 
-Choose users, and their following users will be in the group.
+Select users, and all the users they follow will be added to the group.
 
-![image](https://github.com/user-attachments/assets/b1de2323-878a-44e1-b8a2-d25c2a5dd3d4)
+![image](https://github.com/user-attachments/assets/4f78c8c4-0208-4675-a574-6f423ad41953)
 
 ### Activity
 Activity
