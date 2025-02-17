@@ -75,3 +75,4 @@
 The user will manually create JSON via the table, and any missing fields should be generated using ChatGPT. [#6916](https://github.com/Waiviogit/waivio/issues/6916)
 - [guests / bots] All guest accounts (both newly created and already created) should be set to Data Import authorization by default. This will simplify the interface for guests. [#7147](https://github.com/Waiviogit/waivio/issues/7147)
 - [rating / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7277](https://github.com/Waiviogit/waivio/issues/7277)
+- [import / description] Remove the text "Description by ChatGPT" that is added to the description through import tools (for newly added ones). [#7262](https://github.com/Waiviogit/waivio/issues/7262)
