@@ -215,3 +215,4 @@ Buttons:
 - [extension / TikTok] there is no "Create object" button on TikTok (and Instagram) recipes yet [#7258](https://github.com/Waiviogit/waivio/issues/7258)
 - [extension / recipe] Add ability to create recipe object in "Create recipe draft" option. [#7239](https://github.com/Waiviogit/waivio/issues/7239)
 - [extension / publish] Add the ability to publish posts via the extension from "Create post draft" and "Create recipe draft". [#7189](https://github.com/Waiviogit/waivio/issues/7189)
+- [extension / recipe] generated recipe (extension v 1.6.1) does not match the original (YT Shorts description) [#7228](https://github.com/Waiviogit/waivio/issues/7228)
