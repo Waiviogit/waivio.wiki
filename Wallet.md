@@ -346,10 +346,13 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 
 
 # Savings
-The Hive blockchain provides the ability to use a savings mechanism for HIVE and HBD.
+The Hive blockchain offers a savings mechanism for HIVE and HBD.
 
-## HIVE Savings
 Users can transfer HIVE to HIVE Savings, where it will be securely stored. The withdrawal period is 3 days. After clicking "Deposit to Savings" in the HIVE additional menu, a modal window will open.
+
+Users can transfer HBD to HBD Savings, where it will be securely stored and earn interest (up to 20% APR). The withdrawal period is 3 days. After clicking "Deposit to Savings" in the HBD additional menu, a modal window will open.
+
+## Savings
 - **Title:** Deposit to Savings
 - **Amount:** "Amount:" field for entering the amount to withdraw.
 - **Max Button:** Sets the maximum amount that the user can save.
@@ -359,12 +362,25 @@ Users can transfer HIVE to HIVE Savings, where it will be securely stored. The w
   - Example: "Your balance: {amount} {currency}"
   - The {amount} {currency} text is clickable and represents the maximum amount that the user can withdraw. Clicking it populates the amount field with this value. Cursor changes to a pointer.
 - **Note:** Notice: Please note that the deposit to the savings account is instant, whereas the withdrawal from the savings account takes 3 days. Hive witnesses offers 20% APR interest on HBD deposits in Savings. Interest is paid on deposits that are more than 30 days old. Interest is calculated and paid at the time of withdrawal from Savings. Click the button below to be redirected to HiveSigner to complete your transaction.
+- **Cancel:** "Cancel" button to close modal window.
 - **Continue:** Submits the action and redirects the user to HiveSigner.
 
-![image](https://github.com/user-attachments/assets/f6f4415f-e36b-4226-a22e-95dfff6bc2d7)
+![image](https://github.com/user-attachments/assets/3ac43cbb-1edf-4ca2-9c52-faaa67050af8)
+
+## Withdraw from Savings
+The user can withdraw stored tokens from savings to their main HIVE or HBD balance. Modal window simialar to "Deposit to Savings".
+
+![image](https://github.com/user-attachments/assets/119eee81-c4d0-4688-b06e-c8d2d87e8b21)
+
+## Cancel Withdraw from Savings
+After clicking "Cancel" to stop the withdrawal from savings, a confirmation modal window will appear with the message: "This will cancel the current withdrawal request from savings. Are you sure?"
+
+After clicking, you will be redirected to HiveSigner to confirm the action.
+
+![image](https://github.com/user-attachments/assets/1a0ac3c9-626f-41c0-a095-2f8686baab0c)
 
 
-### Additional information 
+# Additional information 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
 * first complex withdraw operation WAIV > LTC (3 steps written in one json). As development progresses, more options will appear in the Withdraw dialog (HIVE, BTC, ETH). https://github.com/Waiviogit/waivio/issues/3804
 * Add validation for withdraw to BTC, if receive amount is less than 0,01 BTC block withdraw button [#4936](https://github.com/Waiviogit/waivio/issues/4936)
