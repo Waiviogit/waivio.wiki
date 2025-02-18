@@ -17,19 +17,36 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 
 
 ## Currency block WAIV
-|||
+||WAIV section|
 |---|---|
 |`NAME`|WAIV|
 |`NOTE`|Liquid WAIV tokens|
 |`AMOUNT`|{number} WAIV|
-|`NAME_POWER`|WAIV Power|
-|`NOTE_POWER`|Staked WAIV tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) WP <br><br> - [wallet / WAIV] WP should show how many tokens a given user owns, and in brackets the difference in delegations. Otherwise, it is difficult to understand the scale of the user. [#4930](https://github.com/Waiviogit/waivio/issues/4930) <br> There are tooltip about power down schedule for waiv "The next power down is scheduled to happen on ", when hovering {powerDownSum} [#3409](https://github.com/Waiviogit/waivio/issues/3409)|
-|||
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Power up</li><li>Transfer</li><li>Withdraw to LTC</li><li>Withdraw to BTC</li><li>Withdraw to ETH</li><li>Withdraw to HIVE</li><li>Withdraw to HBD</li><ol>|
+
+||WAIV Power section|
+|---|---|
+|`NAME`|WAIV Power|
+|`NOTE`|Staked WAIV tokens|
+|`AMOUNT`|WP amount|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Delegate</li><li>Power down</li><ol>|
+||**Power down**|
+|`NAME`|Power down|
+|`NOTE`|Next power down: {date}|
+|`AMOUNT`|Power down amount is clickable and opened "WAIV Power down progress" modal window.|
+|`MENU`|"Cancel" button to cancel power down.|
+||**WAIV delegations**|
+|`NAME`|WAIV delegations|
+|`NOTE`|Delegations to/from other users|
+|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window.|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Manage</li><li>Delegate</li><ol>|
+
+||Est. Account Value|
+|---|---|
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)} <br>When counting Est. Account Value should be excluded by WP which is delegated to others. [#4318](https://github.com/Waiviogit/waivio/issues/4318)|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
 
-![2022-03-07_14-28](https://user-images.githubusercontent.com/67378322/157034603-00afb1f1-2224-40ec-ba15-e36f03b85778.png)
+![image](https://github.com/user-attachments/assets/9bcf3530-e531-4973-91fe-9ab77bc83f10)
 
 ## Currency block HIVE
 |||
@@ -229,6 +246,22 @@ If user do undelegation, we show expiring card (without user name)
 - Limit order 
 
 ![image](https://user-images.githubusercontent.com/67378322/169780189-2dbf64eb-eca7-42e7-aa13-088c1e85cd38.png)
+
+
+# "WAIV Power Down Progress" Modal Window
+
+The **"WAIV Power Down Progress"** modal window opens after clicking on the WAIV power-down amount. Each power-down is separate and consists of the following elements:  
+
+- **Title:** "Power Down"  
+- **Power Down Title:** Power Down #{number}  
+- **Amount:** Displays the amount of power being withdrawn  
+- **Next Power Down:** Shows the scheduled time for the next power-down  
+- **Remaining:** Indicates how many weeks are left until the power-down is complete  
+- **Progress Bar:** Visual representation of progress, showing how many weeks have passed and how many remain (maximum of 4 weeks)  
+- **Cancel Button:** Allows users to cancel the power-down process  
+
+![image](https://github.com/user-attachments/assets/c27aeda1-5095-482c-8f3a-e00bdb8a9210)
+
 
 ### Additional information
 - [wallet / HE] for the 4 major currencies, the context menu should start with Swap to WAIV, and then contain links to Swap and Withdraw to HIVE/LTC/BTC/ETH, respectively. [#4722](https://github.com/Waiviogit/waivio/issues/4722)
