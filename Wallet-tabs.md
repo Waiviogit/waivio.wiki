@@ -16,7 +16,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 - [Additional messages in HIVE history](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#additional-messages-in-hive-history)
 
 
-## Currency block WAIV
+# WAIV
 ||WAIV section|
 |---|---|
 |`NAME`|WAIV|
@@ -52,7 +52,32 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 
 ![image](https://github.com/user-attachments/assets/9af12b56-5af0-4469-8985-5bc0613921df)
 
-## Currency block HIVE
+# HIVE
+||HIVE section|
+|---|---|
+|`NAME`|HIVE|
+|`NOTE`|Liquid HIVE tokens|
+|`AMOUNT`|{number} HIVE|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Power up</li><li>Transfer</li><li>Convert to SWAP.HBD</li><li>Withdraw to LTC</li><li>Withdraw to BTC</li><li>Withdraw to ETH</li><li>Deposit to Savings</li><ol>|
+
+
+||HIVE Power section|
+|---|---|
+|`NAME`|HIVE Power|
+|`NOTE`|Staked HIVE tokens|
+|`AMOUNT`|HP amount|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Delegate</li><li>Power down</li><ol>|
+||**Power down**|
+|`NAME`|Power down|
+|`NOTE`|Next power down: {date}|
+|`AMOUNT`|Power down amount is clickable and opened ["HIVE Power down progress" modal window](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#hive-power-down-progress-modal-window).|
+|`MENU`|"Cancel" button to cancel power down.|
+||**HIVE delegations**|
+|`NAME`|HIVE delegations|
+|`NOTE`|Delegations to/from other users|
+|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window.|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Manage</li><li>Delegate</li><ol>|
+
 |||
 |---|---|
 |`NAME`|Hive|
@@ -71,7 +96,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 
 ![2022-03-07_14-28_1](https://user-images.githubusercontent.com/67378322/157034606-dde23475-caaa-47c2-8f6e-064e0f044ff2.png)
 
-## Currency block HIVE Engine
+## Hive Engine
 By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ETH. 
 After 4 default, other tokens that the user has will be displayed (balance > 0).
 Before tab, we show hive blockchain status - block delay status. 
@@ -256,15 +281,27 @@ If user do undelegation, we show expiring card (without user name)
 
 The **"WAIV Power Down Progress"** modal window opens after clicking on the WAIV power-down amount. Each power-down is separate and consists of the following elements:  
 
-- **Title:** "Power Down"  
-- **Power Down Title:** Power Down #{number}  
-- **Amount:** Displays the amount of power being withdrawn  
-- **Next Power Down:** Shows the scheduled time for the next power-down  
-- **Remaining:** Indicates how many weeks are left until the power-down is complete  
-- **Progress Bar:** Visual representation of progress, showing how many weeks have passed and how many remain (maximum of 4 weeks)  
-- **Cancel Button:** Allows users to cancel the power-down process  
+- **Title:** "Power Down".  
+- **Power Down Title:** Power Down #{number}.  
+- **Amount:** Displays the amount of power being withdrawn.  
+- **Next Power Down:** Shows the scheduled time for the next power-down.  
+- **Remaining:** Indicates how many weeks are left until the power-down is complete.  
+- **Progress Bar:** Visual representation of progress, showing how many weeks have passed and how many remain (maximum of 4 weeks). 
+- **Cancel Button:** Allows users to cancel the power-down process.
 
 ![image](https://github.com/user-attachments/assets/c27aeda1-5095-482c-8f3a-e00bdb8a9210)
+
+# "HIVE Power Down Progress" Modal Window
+
+The **"HIVE Power Down Progress"** modal window opens after clicking on the HIVE power-down amount. Only one power down can be done:  
+- **Title:** "Power Down".  
+- **Power Down Title:** Power Down #{number}.  
+- **Next Power Down:** Shows the scheduled time for the next power-down.  
+- **Remaining:** Indicates how many weeks are left until the power-down is complete.  
+- **Progress Bar:** Visual representation of progress, showing how many weeks have passed and how many remain (maximum of 13 weeks). 
+
+![image](https://github.com/user-attachments/assets/ed972b08-d1a6-4bfb-b6b6-3dc78b68b1df)
+
 
 
 ### Additional information
