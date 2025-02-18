@@ -112,7 +112,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 |`NAME`|Interest|
 |`NOTE`|HBD staking earnings ready to be claimed|
 |`AMOUNT`|Interest amount.|
-|`MENU`|"CLAIM" button to claim interest.|
+|`MENU`|"Claim" button to claim interest.|
 
 |||
 |---|---|
