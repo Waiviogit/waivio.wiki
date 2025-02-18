@@ -33,7 +33,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 ||**Power down**|
 |`NAME`|Power down|
 |`NOTE`|Next power down: {date}|
-|`AMOUNT`|Power down amount is clickable and opened "WAIV Power down progress" modal window.|
+|`AMOUNT`|Power down amount is clickable and opened ["WAIV Power down progress" modal window](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#waiv-power-down-progress-modal-window).|
 |`MENU`|"Cancel" button to cancel power down.|
 ||**WAIV delegations**|
 |`NAME`|WAIV delegations|
