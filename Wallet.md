@@ -390,3 +390,4 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 * [wallet / withdraw HBD] add the ability to withdraw WAIV directly to HBD (WAIV > SWAP.HIVE > SWAP.HBD > withdraw) [#6475](https://github.com/Waiviogit/waivio/issues/6475)
 * [HIVE / withdraw] Add notice about simpleSwap to HIVE withdraw modal window. [#7292](https://github.com/Waiviogit/waivio/issues/7292)
 * [wallet / HIVE] Improve Hive wallet look: separate HIVE Delegated, Power down. Add cancel for Power down. [#7178](https://github.com/Waiviogit/waivio/issues/7178)
+* [hive wallet / savings] Add HIVE Savings operations as a separate one with functionalities such as deposit, withdrawal, and cancellation. [#7185](https://github.com/Waiviogit/waivio/issues/7185)
