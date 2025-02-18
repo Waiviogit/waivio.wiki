@@ -280,3 +280,4 @@ The **"WAIV Power Down Progress"** modal window opens after clicking on the WAIV
 - [WAIV / token fund] accruals from WAIV Token Fund are not included in the wallet history [#6858](https://github.com/Waiviogit/waivio/issues/6858)
 - Fix transfer from/to savings record in Hive wallet history [#7190](https://github.com/Waiviogit/waivio/issues/7190)
 - [WAIV / power down] Separate the power down view for Progress modal window in WAIV wallet. [#7237](https://github.com/Waiviogit/waivio/issues/7237)
+- [wallet / HIVE] Improve Hive wallet look: separate HIVE Delegated, Power down. Add cancel for Power down. [#7178](https://github.com/Waiviogit/waivio/issues/7178)
