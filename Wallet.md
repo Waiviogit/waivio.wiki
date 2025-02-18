@@ -270,7 +270,7 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 
 ![2022-03-01_15-18](https://user-images.githubusercontent.com/67378322/156176265-0b4620bb-164e-4147-aef3-327cbdfe3e22.png)
 
-### WAIV Withdraw Modal Window Components
+## WAIV Withdraw Modal Window Components
 - **Title:** Withdraw
 - **Info:** 
   - All crypto withdrawals are processed by Hive-Engine.com. 
@@ -317,7 +317,7 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 
 **Additional Warning for BTC:** Minimum withdrawal amount: 0.01 SWAP.BTC
 
-### HIVE Withdraw Modal Window Components
+## HIVE Withdraw Modal Window Components
 On the HIVE tab, both Hive account users and guests have a 'Withdraw' button that allows them to withdraw HIVE using SimpleSwap exchange operations.
 
 - **Title:** SimpleSwap.io exchange
