@@ -106,7 +106,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 ||**Withdraw**|
 |`NAME`|Withdraw|
 |`NOTE`|Withdraw will complete in {amount} days|
-|`AMOUNT`|Withdraw amount is clickable and opened "Withdraw Savings Progress" modal window.|
+|`AMOUNT`|Withdraw amount is clickable and opened ["Withdraw Savings Progress" modal window](.|
 |`MENU`|"Cancel" button to cancel withdraw.|
 ||**Interest**|
 |`NAME`|Interest|
