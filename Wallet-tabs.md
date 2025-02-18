@@ -38,7 +38,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 ||**WAIV delegations**|
 |`NAME`|WAIV delegations|
 |`NOTE`|Delegations to/from other users|
-|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window.|
+|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window. Hover: Balance of HIVE Power delegations to/from other users.|
 |`MENU`|There is an additional menu that includes wallet operations: <ol><li>Manage</li><li>Delegate</li><ol>|
 
 ||Est. Account Value|
@@ -75,7 +75,7 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 ||**HIVE delegations**|
 |`NAME`|HIVE delegations|
 |`NOTE`|Delegations to/from other users|
-|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window.|
+|`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window. Hover: Balance of HIVE Power delegations to/from other users.|
 |`MENU`|There is an additional menu that includes wallet operations: <ol><li>Manage</li><li>Delegate</li><ol>|
 
 ||HIVE Savings section|
@@ -353,3 +353,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - Fix transfer from/to savings record in Hive wallet history [#7190](https://github.com/Waiviogit/waivio/issues/7190)
 - [WAIV / power down] Separate the power down view for Progress modal window in WAIV wallet. [#7237](https://github.com/Waiviogit/waivio/issues/7237)
 - [wallet / HIVE] Improve Hive wallet look: separate HIVE Delegated, Power down. Add cancel for Power down. [#7178](https://github.com/Waiviogit/waivio/issues/7178)
+- [wallet / HIVE] changes in texts. In buttons only active actions. [#7199](https://github.com/Waiviogit/waivio/issues/7199)
