@@ -7,6 +7,7 @@ Main action in wallet:
 - [Swap](https://github.com/Waiviogit/waivio/wiki/Wallet#swap)
 - [Deposit](https://github.com/Waiviogit/waivio/wiki/Wallet#deposit)
 - [Withdraw](https://github.com/Waiviogit/waivio/wiki/Wallet#withdraw)
+- [Savings](https://github.com/Waiviogit/waivio/wiki/Wallet#savings)
 
 ![2022-02-28_10-58](https://user-images.githubusercontent.com/67378322/155954042-5418f09c-5642-4414-bfb4-718002bf4dc8.png)
 
@@ -342,6 +343,25 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 * HIVE - BTC
 
 ![image](https://github.com/user-attachments/assets/e8eceeae-af96-46a7-84e4-0ffb58a1326c)
+
+
+# Savings
+The Hive blockchain provides the ability to use a savings mechanism for HIVE and HBD.
+
+## HIVE Savings
+Users can transfer HIVE to HIVE Savings, where it will be securely stored. The withdrawal period is 3 days. After clicking "Deposit to Savings" in the HIVE additional menu, a modal window will open.
+- **Title:** Deposit to Savings
+- **Amount:** "Amount:" field for entering the amount to withdraw.
+- **Max Button:** Sets the maximum amount that the user can save.
+- **Currency:** HIVE or HBD.
+- **Balance:** 
+  - Displays the user's balance for the chosen currency.
+  - Example: "Your balance: {amount} {currency}"
+  - The {amount} {currency} text is clickable and represents the maximum amount that the user can withdraw. Clicking it populates the amount field with this value. Cursor changes to a pointer.
+- **Note:** Notice: Please note that the deposit to the savings account is instant, whereas the withdrawal from the savings account takes 3 days. Hive witnesses offers 20% APR interest on HBD deposits in Savings. Interest is paid on deposits that are more than 30 days old. Interest is calculated and paid at the time of withdrawal from Savings. Click the button below to be redirected to HiveSigner to complete your transaction.
+- **Continue:** Submits the action and redirects the user to HiveSigner.
+
+![image](https://github.com/user-attachments/assets/f6f4415f-e36b-4226-a22e-95dfff6bc2d7)
 
 
 ### Additional information 
