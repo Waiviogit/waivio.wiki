@@ -44,9 +44,13 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 ||Est. Account Value|
 |---|---|
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)} <br>When counting Est. Account Value should be excluded by WP which is delegated to others. [#4318](https://github.com/Waiviogit/waivio/issues/4318)|
+
+|||
+|---|---|
+|`REPORTS`|"Advanced reports" link.|
 |`CHECKBOX`|checkbox "Show author and curators rewards", if checkbox is active we show additional messages with types: "comments_curationReward", "comments_authorReward", "comments_beneficiaryReward"|
 
-![image](https://github.com/user-attachments/assets/9bcf3530-e531-4973-91fe-9ab77bc83f10)
+![image](https://github.com/user-attachments/assets/9af12b56-5af0-4469-8985-5bc0613921df)
 
 ## Currency block HIVE
 |||
