@@ -354,3 +354,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - [WAIV / power down] Separate the power down view for Progress modal window in WAIV wallet. [#7237](https://github.com/Waiviogit/waivio/issues/7237)
 - [wallet / HIVE] Improve Hive wallet look: separate HIVE Delegated, Power down. Add cancel for Power down. [#7178](https://github.com/Waiviogit/waivio/issues/7178)
 - [wallet / HIVE] changes in texts. In buttons only active actions. [#7199](https://github.com/Waiviogit/waivio/issues/7199)
+- [hive wallet / savings] Add HIVE Savings operations as a separate one with functionalities such as deposit, withdrawal, and cancellation. [#7185](https://github.com/Waiviogit/waivio/issues/7185)
