@@ -353,3 +353,4 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 * pairs and coins requests are with cors error on mobile version. There is a new request that as proxy for this external requests.[#6993](https://github.com/Waiviogit/waivio/issues/6993)
 * [wallet / withdraw HBD] add the ability to withdraw WAIV directly to HBD (WAIV > SWAP.HIVE > SWAP.HBD > withdraw) [#6475](https://github.com/Waiviogit/waivio/issues/6475)
 * [HIVE / withdraw] Add notice about simpleSwap to HIVE withdraw modal window. [#7292](https://github.com/Waiviogit/waivio/issues/7292)
+* [HIVE / withdraw] Add notice about simpleSwap to HIVE withdraw modal window. [#7292](https://github.com/Waiviogit/waivio/issues/7292)
