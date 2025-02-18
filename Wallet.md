@@ -270,7 +270,7 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 
 ![2022-03-01_15-18](https://user-images.githubusercontent.com/67378322/156176265-0b4620bb-164e-4147-aef3-327cbdfe3e22.png)
 
-### Withdraw Modal Window Components
+### WAIV Withdraw Modal Window Components
 - **Title:** Withdraw
 - **Info:** 
   - All crypto withdrawals are processed by Hive-Engine.com. 
@@ -317,6 +317,32 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 
 **Additional Warning for BTC:** Minimum withdrawal amount: 0.01 SWAP.BTC
 
+### HIVE Withdraw Modal Window Components
+On the HIVE tab, both Hive account users and guests have a 'Withdraw' button that allows them to withdraw HIVE using SimpleSwap exchange operations.
+
+- **Title:** SimpleSwap.io exchange
+- **Amount:** "Send:" field for entering the amount to withdraw.
+- **Max Button:** Sets the maximum amount that the user can withdraw.
+- **Currency:** HIVE token.
+- **Balance:** 
+  - Displays the user's balance for the chosen currency.
+  - Example: "Your balance: {amount} {currency}"
+  - The {amount} {currency} text is clickable and represents the maximum amount that the user can withdraw. Clicking it populates the amount field with this value. Cursor changes to a pointer.
+- **Receive:** Field showing the amount of tokens the user will receive.
+- **Receive Currency:** Field showing the currency the user will receive.
+- **Estimated Amount:** Displays the estimated amount in the user's local currency (e.g., USD, CAD).
+- **Address:** "Destination address:" field where the user can enter or already see a filled account name.
+- **QR Code:** For tokens that require an address, users can scan the QR code using a web camera.
+- **Note:** "Notice: All crypto withdraws are processed by [SimpleSwap.io.](https://simpleswap.io/)"
+- **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
+
+### Withdrawal Pairs:
+* HIVE - ETH
+* HIVE - LTC
+* HIVE - BTC
+
+![image](https://github.com/user-attachments/assets/e8eceeae-af96-46a7-84e4-0ffb58a1326c)
+
 
 ### Additional information 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
@@ -326,3 +352,4 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 * Save hive delegation to our database [#6467](https://github.com/Waiviogit/waivio/issues/6467)
 * pairs and coins requests are with cors error on mobile version. There is a new request that as proxy for this external requests.[#6993](https://github.com/Waiviogit/waivio/issues/6993)
 * [wallet / withdraw HBD] add the ability to withdraw WAIV directly to HBD (WAIV > SWAP.HIVE > SWAP.HBD > withdraw) [#6475](https://github.com/Waiviogit/waivio/issues/6475)
+* [HIVE / withdraw] Add notice about simpleSwap to HIVE withdraw modal window. [#7292](https://github.com/Waiviogit/waivio/issues/7292)
