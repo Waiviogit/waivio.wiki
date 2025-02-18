@@ -78,23 +78,48 @@ Wallet has 3 tabs: WAIV, HIVE, HIVE Engine.
 |`AMOUNT`|Delegation amount is clickable and opened "Received / Delegated" modal window.|
 |`MENU`|There is an additional menu that includes wallet operations: <ol><li>Manage</li><li>Delegate</li><ol>|
 
+||HIVE Savings section|
+|---|---|
+|`NAME`|HIVE Savings|
+|`NOTE`|3-day unstaking period|
+|`AMOUNT`|{number} HIVE|
+|`MENU`|"Withdraw" button to open modal window to withdraw from savings. |
+||**Withdraw**|
+|`NAME`|Withdraw|
+|`NOTE`|Withdraw will complete in {amount} days|
+|`AMOUNT`|Withdraw amount is clickable and opened "Withdraw Savings Progress" modal window.|
+|`MENU`|"Cancel" button to cancel withdraw.|
+
+||HBD section|
+|---|---|
+|`NAME`|HBD (Hive Backed Dollar)|
+|`NOTE`|A stable coin pegged to USD|
+|`AMOUNT`|{number} HIVE|
+|`MENU`|There is an additional menu that includes wallet operations: <ol><li>Transfer</li><li>Convert to SWAP.HBD</li><li>Deposit to Savings</li><ol>|
+
+||HBD Savings section|
+|---|---|
+|`NAME`|HBD Savings|
+|`NOTE`|Earn 20% APR interest on HBD|
+|`AMOUNT`|{number} HBD|
+|`MENU`|"Withdraw" button to open modal window to withdraw from savings. |
+||**Withdraw**|
+|`NAME`|Withdraw|
+|`NOTE`|Withdraw will complete in {amount} days|
+|`AMOUNT`|Withdraw amount is clickable and opened "Withdraw Savings Progress" modal window.|
+|`MENU`|"Cancel" button to cancel withdraw.|
+||**Interest**|
+|`NAME`|Interest|
+|`NOTE`|HBD staking earnings ready to be claimed|
+|`AMOUNT`|Interest amount.|
+|`MENU`|"CLAIM" button to claim interest.|
+
 |||
 |---|---|
-|`NAME`|Hive|
-|`NOTE`|Liquid HIVE tokens|
-|`AMOUNT`|{number} Hive|
-|`NAME_POWER`|Hive Power|
-|`NOTE_POWER`|Staked HIVE tokens|
-|`AMOUNT_POWER`|{mainSum} - {powerDownSum} ({[delegationSum](https://github.com/Waiviogit/waivio/wiki/Wallet-tabs#delegation-modal-window-delegationsum-for-wp-and-hp)}) HP|
-|`NAME_HBD`|Hive Backed Dollar|
-|`NOTE_HBD`|A stable coin pegged to USD|
-|`AMOUNT_HBD`| {number} HBD|
-|`SAVING`|Saving|
-|`AMOUNT_SAVING`|{number} HIVE, {number} HBD|
 |`VALUE`|Est. Account Value {number} {userCurrency (USD or CAD or ...)}|
 |`LINK`|"Advanced report" link to page with report|
 
-![2022-03-07_14-28_1](https://user-images.githubusercontent.com/67378322/157034606-dde23475-caaa-47c2-8f6e-064e0f044ff2.png)
+![image](https://github.com/user-attachments/assets/8dab18e3-b7a2-444b-add2-4de8e5adc771)
 
 ## Hive Engine
 By default, user always has 4 currencies: SWAP.HIVE, SWAP.LTC, SWAP.BTC, SWAP.ETH. 
@@ -302,6 +327,16 @@ The **"HIVE Power Down Progress"** modal window opens after clicking on the HIVE
 
 ![image](https://github.com/user-attachments/assets/ed972b08-d1a6-4bfb-b6b6-3dc78b68b1df)
 
+# "Withdraw Savings Progress" Modal Window
+The **"Withdraw Savings Progress"** modal window opens after clicking on the withdraw savings amount.  
+- **Title:** "Withdraw Savings".  
+- **Power Down Title:** Withdraw #{number}.  
+- **Amount:** Shows the amount.  
+- **Remaining:** Indicates how many days are left until the withdraw is complete.
+- **Cancel:** "Cancel" button. 
+- **Progress Bar:** Visual representation of progress, showing how many days have passed and how many remain (maximum of 3 days). 
+
+![image](https://github.com/user-attachments/assets/4e9f1cb2-9c0e-4735-bb64-7856ee3792c7)
 
 
 ### Additional information
