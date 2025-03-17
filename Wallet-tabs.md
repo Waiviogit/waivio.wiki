@@ -355,3 +355,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - [wallet / HIVE] Improve Hive wallet look: separate HIVE Delegated, Power down. Add cancel for Power down. [#7178](https://github.com/Waiviogit/waivio/issues/7178)
 - [wallet / HIVE] changes in texts. In buttons only active actions. [#7199](https://github.com/Waiviogit/waivio/issues/7199)
 - [hive wallet / savings] Add HIVE Savings operations as a separate one with functionalities such as deposit, withdrawal, and cancellation. [#7185](https://github.com/Waiviogit/waivio/issues/7185)
+- [wallet / WP delegations] smarttokens account delegated all of its WP. At that point, the wallet correctly showed that it owned WP, ​​but delegated everything. When it removed the delegation, the account showed that it had zero WP. [#7313](https://github.com/Waiviogit/waivio/issues/7313)
