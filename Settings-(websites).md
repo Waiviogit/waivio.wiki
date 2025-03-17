@@ -127,4 +127,4 @@ At the bottom of the page, a "Save" button allows the website owner to apply any
 - [social.gifts / outbound click] Outbound Click tracking in Google Ads requires integration of both Google Tag and Event Snippet. You need to add a field to Settings for Google Tag and integrate it into the pages along with the Event Snippet [#6331](https://github.com/Waiviogit/waivio/issues/6331)
 - [social.gifts / Event snippet] Google Ads has a special code for tracking outbound clicks s conversions [#6221](https://github.com/Waiviogit/waivio/issues/6221)
 - After creating a site by default, in the beneficiaries and referral accounts you need to put the "waivio" account if the guest created the site [#6984](https://github.com/Waiviogit/waivio/issues/6984)
-- [owner / authorities] Add functionality for the site owner to exclude themselves from authorities. [#7298](https://github.com/Waiviogit/waivio/issues/7298)
+- [owner / authorities] Add functionality for the site owner to exclude themselves from authorities [#7298](https://github.com/Waiviogit/waivio/issues/7298)
