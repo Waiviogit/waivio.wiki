@@ -7,7 +7,7 @@ The Admin page will be located in the user pop-over menu, alongside options like
 # Website Statistics
 The **Website Statistics** page offers a comprehensive snapshot of website performance with the following key metrics from the **Manage** section:
 
-- **Owner**: The website's owner.
+- **Owner**: The website's owner link and an additional "add credits" feature allow the admin to add funds for users.
 - **Balance (USD)**: The site's current balance in USD.
 - **Average DAU***: The average number of daily active users over the past 7 days for all user sites.
 - **Daily Cost (USD)**: The daily expenditure required to keep the website running.
@@ -37,7 +37,20 @@ Actions
 ** If the account balance becomes negative, all websites will be suspended. The estimate of the Days remaining is based on the current website usage and is subject to change.
 ```
 
-![image](https://github.com/user-attachments/assets/10f20580-427d-4790-80f2-a2a277310685)
+![image](https://github.com/user-attachments/assets/a8baeed2-ada5-4394-a5f1-b7b490bd869a)
+
+## "Credits" Modal Window  
+When the "Add Credits" link is clicked, the "Credits" modal window will open.  
+- **Title:** "Credits"  
+- **To:** The user to whom the credits will be added.  
+- **Amount:** A field to enter the number of credits, counted in USD.  
+- **Note:** This amount will be added to the user's site balance. No transaction will be recorded, as it constitutes credits.  
+- **Confirm:** A button to confirm the action.  
+- **Cancel:** A button to cancel the action and close the modal window.
+![image](https://github.com/user-attachments/assets/1f95ad95-3f73-4c0a-b848-42d6f3a7c245)
+![image](https://github.com/user-attachments/assets/67622b5e-a0ef-45e4-9476-85dbb04f2d06)
+
+
 
 # Whitelist
 The Whitelist section allows users to manage access benefits on the Waivio platform.
@@ -73,3 +86,4 @@ The Waivio account acts as the 'master' of the entire platform, with its vote ca
 - [section / admin] Add a new admin section where a specific user can access the main statistics of all sites, manage the whitelist, and view VIP ticket information. [#7138](https://github.com/Waiviogit/waivio/issues/7138)
 - [ratings / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7279](https://github.com/Waiviogit/waivio/issues/7279)
 - [role / master] Add a master account: The Waivio account should act as the 'master' of the entire platform, with its vote carrying more weight than even the site owner's. [#7154](https://github.com/Waiviogit/waivio/issues/7154)
+- [site / credits] Add the ability to add credits to sites via the Admin panel [#7331](https://github.com/Waiviogit/waivio/issues/7331)
