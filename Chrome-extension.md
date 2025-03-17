@@ -142,9 +142,8 @@ After clicking the "Show Google ID" or "Show OSM ID" button, a modal window will
 ![image](https://github.com/user-attachments/assets/4445928f-7c85-4467-b49c-6c81ad3c9ff5)
 
 ## Upload link object type
-The user can upload a link object type. To do this, open a site, click on the extension, and then select either 'Create Exact Link' or 'Create * Link'. After clicking one of these buttons, the 'import' of the link object to Waivio will begin, and a record will be added to the import table. Data will be extracted from the metadata, including the avatar, title, description, and link. The description can also be generated using ChatGPT.
-- 'Create Exact Link' means that the URL will be exactly the same as the original.
-- 'Create * Link' means that the URL will represent the main site, and all subdirectories will be acceptable.
+The user can upload a link object type. To do this, open a site, click on the extension, and then select either 'Create link object'. After clicking on the button, the 'import' of the link object to Waivio will begin, and a record will be added to the import table. Data will be extracted from the metadata, including the avatar, title, description, and link. The description can also be generated using ChatGPT.
+- 'Create link object' means that the URL will represent the main site, and all subdirectories will be acceptable.
 
 
 ![image](https://github.com/user-attachments/assets/ec3416ff-24a6-4ab0-a3a0-9b462c4d363a)
@@ -218,3 +217,4 @@ Buttons:
 - [extension / recipe] generated recipe (extension v 1.6.1) does not match the original (YT Shorts description) [#7228](https://github.com/Waiviogit/waivio/issues/7228)
 - [extension / recipe] Add emojis at the beginning of the ingredient list generated in post by ChatGPT via the extension. [#7240](https://github.com/Waiviogit/waivio/issues/7240)
 - [extension / publish] Add the ability to publish posts directly from extension on Waivio. (Re-post) [#7091](https://github.com/Waiviogit/waivio/issues/7091)
+- Fix creation of link object via extension: remove "*" [#7348](https://github.com/Waiviogit/waivio/issues/7348)
