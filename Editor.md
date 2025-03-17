@@ -129,7 +129,9 @@ https://github.com/Waiviogit/waivio/issues/2635
 |Instagram|https://www.instagram.com/|
 |Facebook|https://www.facebook.com/|
 
-***
+## Images cop-paste
+- If Backspace is pressed near a picture, the picture will first be selected. Pressing Backspace again will delete it.
+
 ## Additional information:
 - under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  [#4218](https://github.com/Waiviogit/waivio/issues/4218)
 - [editor / comments] object search with # should work in comments [#4364](https://github.com/Waiviogit/waivio/issues/4364)
@@ -143,3 +145,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - The default links we're adding to the editor does not have the original site host on external resources after clicking "Write Review" and publishing a post on sites and Waivio [#7010](https://github.com/Waiviogit/waivio/issues/7010)
 - [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
 - [editor / TikTok] in the TikTok video editor itself, it is inserted correctly (both the video URL and the specialized URL), but in the preview, both videos are not shown [#7097](https://github.com/Waiviogit/waivio/issues/7097)
+- [editor / image] If Backspace is pressed near a picture, the picture must first be selected. Then, when Backspace is pressed again, it will be deleted. [#7358](https://github.com/Waiviogit/waivio/issues/7358)
