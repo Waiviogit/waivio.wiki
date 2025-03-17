@@ -218,3 +218,4 @@ Buttons:
 - [extension / recipe] Add emojis at the beginning of the ingredient list generated in post by ChatGPT via the extension. [#7240](https://github.com/Waiviogit/waivio/issues/7240)
 - [extension / publish] Add the ability to publish posts directly from extension on Waivio. (Re-post) [#7091](https://github.com/Waiviogit/waivio/issues/7091)
 - Fix creation of link object via extension: remove "*" [#7348](https://github.com/Waiviogit/waivio/issues/7348)
+- [extension / recipes] improve recipe formatting. Currently, guides have to spend time on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
