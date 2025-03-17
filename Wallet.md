@@ -393,3 +393,4 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 * [hive wallet / savings] Add HIVE Savings operations as a separate one with functionalities such as deposit, withdrawal, and cancellation. [#7185](https://github.com/Waiviogit/waivio/issues/7185)
 * [hive wallet / savings] Add HBD Savings operations [#7263](https://github.com/Waiviogit/waivio/issues/7263)
 * [wallet / WAIV] Fix the WAIV wallet view to match the HIVE wallet and add a cancel power-down option. [#7208](https://github.com/Waiviogit/waivio/issues/7208)
+* [HIVE / withdraw] Add a message in the modal for Withdraw HIVE stating that it is unavailable if a 404 error occurs for the hive-withdraw-range request. [#7362](https://github.com/Waiviogit/waivio/issues/7362)
