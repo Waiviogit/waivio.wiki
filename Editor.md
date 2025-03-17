@@ -146,3 +146,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - [social.gifts / comments] Links to objects in comments and posts on social.gifts should lead not to Waivio, but to this social.gifts site. Otherwise, owners lose interest in linking posts to objects. [#6945](https://github.com/Waiviogit/waivio/issues/6945)
 - [editor / TikTok] in the TikTok video editor itself, it is inserted correctly (both the video URL and the specialized URL), but in the preview, both videos are not shown [#7097](https://github.com/Waiviogit/waivio/issues/7097)
 - [editor / image] If Backspace is pressed near a picture, the picture must first be selected. Then, when Backspace is pressed again, it will be deleted. [#7358](https://github.com/Waiviogit/waivio/issues/7358)
+- [editor / empty lines] some blank lines are lost in Preview mode. Now they are correctly saved in drafts, but they need to be displayed correctly in the final post. [#4091](https://github.com/Waiviogit/waivio/issues/4091)
