@@ -357,3 +357,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - [hive wallet / savings] Add HIVE Savings operations as a separate one with functionalities such as deposit, withdrawal, and cancellation. [#7185](https://github.com/Waiviogit/waivio/issues/7185)
 - [wallet / WP delegations] smarttokens account delegated all of its WP. At that point, the wallet correctly showed that it owned WP, ​​but delegated everything. When it removed the delegation, the account showed that it had zero WP. [#7313](https://github.com/Waiviogit/waivio/issues/7313)
 - Hide "Details" link on guest user for hive withdraw history record [#7347](https://github.com/Waiviogit/waivio/issues/7347)
+- [hbd savings / history] Add an "interest" record to the transfer history and advanced report in HIVE wallet. And new records for HIVE / HBD Savings as well. [#7265](https://github.com/Waiviogit/waivio/issues/7265)
