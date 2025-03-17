@@ -34,6 +34,21 @@ Checkbox text: "Do not allow users to make changes to objects on the website. On
 
 ![image](https://github.com/user-attachments/assets/0b97886e-ccac-4255-8873-501d3aefb1a6)
 
+
+## Exclude Owner from Authorities
+This feature allows the site owner to exclude themselves from the website’s authorities, ensuring that their likes and authority do not affect the sitemap or object search for specific sites, especially if they own multiple sites.
+
+Title: "Exclude owner from site authorities:"
+
+Checkbox:  A checkbox (disabled by default) that allows the owner to be in the site's authority list.
+
+Checkbox text: "Exclude yourself as the site owner from the site's authorities."
+
+Note: "Ensure that other users were added as authorities on the site".
+
+![image](https://github.com/user-attachments/assets/ec418f72-498d-4bf8-abc5-44fb7381adfe)
+
+
 ## Google Analytics Integration
 This section allows the website owner to add a Google Analytics 4 measurement ID to monitor site performance. A placeholder field is provided for entering the ID, which should follow the format “G-XXXXXXX.”
 
