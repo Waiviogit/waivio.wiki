@@ -12,3 +12,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 [#6884](https://github.com/Waiviogit/waivio/issues/6884)
 - Fix rewards if one post was completed as mention and review for same sponsor. [#7030](https://github.com/Waiviogit/waivio/issues/7030)
 - [mentions / details] If the terms state that only posts that are eligible to receive WAIV are eligible for the campaign, then the Details should state: 3. Include hashtag #waivio to qualify for WAIV rewards [#6947](https://github.com/Waiviogit/waivio/issues/6947)
+- Check mention campaign completion for link object. [#7349](https://github.com/Waiviogit/waivio/issues/7349)
