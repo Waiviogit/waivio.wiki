@@ -29,16 +29,13 @@ Delegation
 ```
 
 ## Link field
-- **URL**: a field to enter a URL. It can be added only once and cannot be rejected or approved. The URL for the object link has two states:
-  - Full Match - the URL must be an exact match. The post must include the complete, exact URL.
-  - Initial - using an asterisk (*), any continuation of the URL after the asterisk is acceptable. Any post that begins with the specified URL will be relevant.
+- **URL**: a field to enter a URL. It can be added only once and cannot be rejected or approved. The URL for the object link can have any continuation. Any link that begins with the specified URL will be considered relevant.
 Text:
 Link
 Enter the URL
-Enter a full URL for exact matching, or use * at the end to include URLs starting with the specified path.
 
 ![image](https://github.com/user-attachments/assets/089007e6-2c2f-4b5c-8fc6-7d8f7999a71c)
-![image](https://github.com/user-attachments/assets/0add3bd1-3a64-48d1-8092-b8ca7aa2528e)
+![image](https://github.com/user-attachments/assets/b4e4b4e6-5859-4df3-ba0e-139e73193676)
 
 ## View mode
 In View mode, there is a link with an icon.
@@ -56,7 +53,7 @@ Reviews will include all posts where the URL was added. The link object won't be
 - [link / url] The URL for the object link should have two states: full match and initial (using *, which means that after the asterisk there can be any continuation of the URL) [#6766](https://github.com/Waiviogit/waivio/issues/6766) [6771](https://github.com/Waiviogit/waivio/issues/6771)
 - [social site / link object] The link object type page should resemble a business page. [#6782](https://github.com/Waiviogit/waivio/issues/6782)
 - [social.gifts / link] when displaying a link object with a URL containing *, when you click on such a link, this service character must be removed to avoid broken transitions [#6856](https://github.com/Waiviogit/waivio/issues/6856)
-
+- [link / *] Remove note text about * for URL link object field [#7333](https://github.com/Waiviogit/waivio/issues/7333)
 
 
 
