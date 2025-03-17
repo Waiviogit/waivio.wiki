@@ -147,3 +147,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - [editor / TikTok] in the TikTok video editor itself, it is inserted correctly (both the video URL and the specialized URL), but in the preview, both videos are not shown [#7097](https://github.com/Waiviogit/waivio/issues/7097)
 - [editor / image] If Backspace is pressed near a picture, the picture must first be selected. Then, when Backspace is pressed again, it will be deleted. [#7358](https://github.com/Waiviogit/waivio/issues/7358)
 - [editor / empty lines] some blank lines are lost in Preview mode. Now they are correctly saved in drafts, but they need to be displayed correctly in the final post. [#4091](https://github.com/Waiviogit/waivio/issues/4091)
+- [editor / copy-paste] Enter (add a blank line) is not always pressed when inserting text with images. [#7359](https://github.com/Waiviogit/waivio/issues/7359)
