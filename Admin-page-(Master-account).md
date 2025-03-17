@@ -47,8 +47,12 @@ When the "Add Credits" link is clicked, the "Credits" modal window will open.
 - **Note:** This amount will be added to the user's site balance. No transaction will be recorded, as it constitutes credits.  
 - **Confirm:** A button to confirm the action.  
 - **Cancel:** A button to cancel the action and close the modal window.
+
+In the user's site reposts, there will be a record stating that credits were added by the admin.
+
 ![image](https://github.com/user-attachments/assets/1f95ad95-3f73-4c0a-b848-42d6f3a7c245)
 ![image](https://github.com/user-attachments/assets/67622b5e-a0ef-45e4-9476-85dbb04f2d06)
+![Image](https://github.com/user-attachments/assets/072de893-08e4-470e-84d4-81b9f836ff76)
 
 
 
@@ -80,7 +84,8 @@ Total
 ![image](https://github.com/user-attachments/assets/635e47f8-19d1-445c-beb5-d9d8e5aed3df)
 
 # Master
-The Waivio account acts as the 'master' of the entire platform, with its vote carrying more weight than even the site owner's. His voice even on the sites dominates the owner. We must retain the ability to correct, add, delete anything on our platform. https://github.com/user-attachments/assets/976af862-c3bc-45f8-b3cc-b63991ca539a
+The Waivio account acts as the 'master' of the entire platform, with its vote carrying more weight than even the site owner's. His voice even on the sites dominates the owner. We must retain the ability to correct, add, delete anything on our platform. 
+![image](https://github.com/user-attachments/assets/976af862-c3bc-45f8-b3cc-b63991ca539a)
 
 ## Additional information
 - [section / admin] Add a new admin section where a specific user can access the main statistics of all sites, manage the whitelist, and view VIP ticket information. [#7138](https://github.com/Waiviogit/waivio/issues/7138)
