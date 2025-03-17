@@ -35,3 +35,7 @@ At the moment, the check is carried out as follows:
 |`Codes`|codes with the reason for suspicion of fraud are displayed, under the comment field.|
 
 ![image](https://user-images.githubusercontent.com/67378322/224935974-59400359-a848-4086-8ca8-b70b0539b69e.png)
+
+
+### Additional information
+- [reviews / fraud] Fix fraud detection: webp images are not correctly processed by fraud tools, and errors with 1xx occur all the time. [#7363](https://github.com/Waiviogit/waivio/issues/7363)
