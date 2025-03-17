@@ -359,3 +359,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - Hide "Details" link on guest user for hive withdraw history record [#7347](https://github.com/Waiviogit/waivio/issues/7347)
 - [hbd savings / history] Add an "interest" record to the transfer history and advanced report in HIVE wallet. And new records for HIVE / HBD Savings as well. [#7265](https://github.com/Waiviogit/waivio/issues/7265)
 - [wallet / hive engine] Hide tokens valued at less than 0.001, except for SWAP tokens. [#7354](https://github.com/Waiviogit/waivio/issues/7354)
+- [WAIV / power] Fix the amount for WAIV Power—it should display the available number that the user can use or take action with. [#7357](https://github.com/Waiviogit/waivio/issues/7357)
