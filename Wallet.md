@@ -337,6 +337,8 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 - **Note:** "Notice: All crypto withdraws are processed by [Changelly](https://changelly.com/)"
 - **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
 
+After processing a withdrawal, we will send an additional transaction to the user to add a memo with a link to Changelly, allowing them to track their transaction.
+
 ### Withdrawal Pairs:
 * HIVE - ETH
 * HIVE - LTC
