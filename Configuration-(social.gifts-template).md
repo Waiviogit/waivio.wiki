@@ -184,3 +184,4 @@ The "Website Header" section allows users to modify the site name. By default, t
 - [base object / restaurant] Allow the restaurant to be chosen as the base object, don't use menu items as the main menu [#6621](https://github.com/Waiviogit/waivio/issues/6621)
 - [base object / user] Add the ability to hide site tabs in Configuration when the base object is of the 'user' type. And add user map in main menu for social sites if user is base object. [#6879](https://github.com/Waiviogit/waivio/issues/6879)
 - [social.gifts / user object] Legal cannot be disabled; allow user to change order of menu items on site launched from profile [#7057](https://github.com/Waiviogit/waivio/issues/7057)
+- [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
