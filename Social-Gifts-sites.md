@@ -45,7 +45,7 @@
 - [social.gifts / related] We have added photos from all albums to the slideshow and descriptions. However, many photos that are automatically included in Related do not always match and it is not very clear what to do with them. At this stage, you need to exclude photos from the Related album. [#6793](https://github.com/Waiviogit/waivio/issues/6793)
 - [social.gifts / backlinks] create email template for sending backlink proposal requests [#6837](https://github.com/Waiviogit/waivio/issues/6837)
 - [edit / base object] Add 'Edit' button for base object on social sites. [#7329](https://github.com/Waiviogit/waivio/issues/7329)
-
+- [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
 
 
 
