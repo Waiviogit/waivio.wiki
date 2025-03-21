@@ -319,9 +319,9 @@ The "Withdraw" functionality allows users to withdraw tokens from the Hive and H
 **Additional Warning for BTC:** Minimum withdrawal amount: 0.01 SWAP.BTC
 
 ## HIVE Withdraw Modal Window Components
-On the HIVE tab, both Hive account users and guests have a 'Withdraw' button that allows them to withdraw HIVE using SimpleSwap exchange operations.
+On the HIVE tab, both Hive account users and guests have a 'Withdraw' button that allows them to withdraw HIVE using Changelly exchange operations.
 
-- **Title:** SimpleSwap.io exchange
+- **Title:** Changelly exchange
 - **Amount:** "Send:" field for entering the amount to withdraw.
 - **Max Button:** Sets the maximum amount that the user can withdraw.
 - **Currency:** HIVE token.
@@ -334,7 +334,7 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 - **Estimated Amount:** Displays the estimated amount in the user's local currency (e.g., USD, CAD).
 - **Address:** "Destination address:" field where the user can enter or already see a filled account name.
 - **QR Code:** For tokens that require an address, users can scan the QR code using a web camera.
-- **Note:** "Notice: All crypto withdraws are processed by [SimpleSwap.io.](https://simpleswap.io/)"
+- **Note:** "Notice: All crypto withdraws are processed by [Changelly](https://changelly.com/)"
 - **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
 
 ### Withdrawal Pairs:
@@ -394,3 +394,4 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 * [hive wallet / savings] Add HBD Savings operations [#7263](https://github.com/Waiviogit/waivio/issues/7263)
 * [wallet / WAIV] Fix the WAIV wallet view to match the HIVE wallet and add a cancel power-down option. [#7208](https://github.com/Waiviogit/waivio/issues/7208)
 * [HIVE / withdraw] Add a message in the modal for Withdraw HIVE stating that it is unavailable if a 404 error occurs for the hive-withdraw-range request. [#7362](https://github.com/Waiviogit/waivio/issues/7362)
+* [HIVE / withdraw] Rewrite HIVE withdrawal process from SimpleSwap to Changelly. [#7373](https://github.com/Waiviogit/waivio/issues/7373)
