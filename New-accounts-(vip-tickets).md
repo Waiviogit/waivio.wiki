@@ -43,10 +43,11 @@ New Accounts Page details:
 - **Link:** Displays "VIP ticket link: {link}" where `{link}` is the HiveOnBoard link.
 - **Copy Link:** Button to copy the link.
 - **Note:** Textarea to enter a note. Placeholder: "Note to self".
+- **QR-code:** QR code with a ticket link for easy access on a phone
 - **Save:** Button to save changes, active if there are changes.
 - **Cancel:** Button to cancel the action and close the modal window.
 
-![image](https://github.com/user-attachments/assets/46c4a92f-180b-44e4-a7eb-f6117c231a92)
+![image](https://github.com/user-attachments/assets/fb9bc8d3-7a4e-48f9-9e37-03d65fb5d3ec)
 
 
 ### Transfer Funds Modal Window
@@ -63,3 +64,4 @@ When the user clicks on "Pay now," a transfer modal window appears. The user mus
 
 ### Additional information
 - [VIP tickets / WAIV] change payment for VIP tickets from HIVE to WAIV. The price should be calculated dynamically based on 3 HIVE per ticket and at the rate of USD in WAIV. [#4709](https://github.com/Waiviogit/waivio/issues/4709)
+- [VIP tickets / QR code] add display of URL as QR code to VIP ticket dialog so that it can be considered mobile immediately [#7346](https://github.com/Waiviogit/waivio/issues/7346)
