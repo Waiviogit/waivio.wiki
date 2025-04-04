@@ -73,3 +73,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [telegram / errors] Send a notification to Telegram (Waivio Notifier) about posts that are not displaying correctly [#7066](https://github.com/Waiviogit/waivio/issues/7066)
 - [social.gifts / YT shorts] show YouTube Shorts on tax with vertical TikTok videos. In profiles and other places too. [#7086](https://github.com/Waiviogit/waivio/issues/7086)
 - [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
+- [guest / post] Rewrite the guest's additional text using Markdown to ensure consistent display across all Hive platforms. [#7352](https://github.com/Waiviogit/waivio/issues/7352)
