@@ -28,5 +28,5 @@ Search by several permalinks in URL.
 - Increase search limit for all searches (expect general) #6012
 - [search / list] The list in search must be shown at the top of the search results on social gifts sites and waivio; otherwise, it will be difficult to find. [#6672](https://github.com/Waiviogit/waivio/issues/6672)
 - [search / multiple] Improve the search to display all objects when a link with several permalinks is pasted into the general search (Waivio and Social sites) [#6818](https://github.com/Waiviogit/waivio/issues/6818)
-
+- [editor / hashtags] if the hashtag name contains capital letters, the search does not work [#7379](https://github.com/Waiviogit/waivio/issues/7379)
 
