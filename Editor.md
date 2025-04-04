@@ -150,3 +150,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - [editor / copy-paste] Enter (add a blank line) is not always pressed when inserting text with images. [#7359](https://github.com/Waiviogit/waivio/issues/7359)
 - [editor / cursor] if the text contains #,,, then after this symbol the cursor stops moving up/down and you cannot press Enter (move to a new line). This blocking mode should only work as long as there are search results. This mode does not need to be left on for the entire paragraph. [#5960](https://github.com/Waiviogit/waivio/issues/5960)
 - [editor / predictions] on mobile there are word predictions, if you type not in the very last line, then when you click on a word, the cursor will move to the next line after filling in the word [#4363](https://github.com/Waiviogit/waivio/issues/4363)
+- [editor / hashtags] if the hashtag name contains capital letters, the search does not work [#7379](https://github.com/Waiviogit/waivio/issues/7379)
