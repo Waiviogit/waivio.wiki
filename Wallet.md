@@ -346,6 +346,8 @@ After processing a withdrawal, we will send an additional transaction to the use
 
 ![image](https://github.com/user-attachments/assets/e8eceeae-af96-46a7-84e4-0ffb58a1326c)
 
+An additional 2.5% is applied to HIVE withdrawals to better approximate the final amount the user will receive.
+
 
 # Savings
 The Hive blockchain offers a savings mechanism for HIVE and HBD.
@@ -397,3 +399,4 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 * [wallet / WAIV] Fix the WAIV wallet view to match the HIVE wallet and add a cancel power-down option. [#7208](https://github.com/Waiviogit/waivio/issues/7208)
 * [HIVE / withdraw] Add a message in the modal for Withdraw HIVE stating that it is unavailable if a 404 error occurs for the hive-withdraw-range request. [#7362](https://github.com/Waiviogit/waivio/issues/7362)
 * [HIVE / withdraw] Rewrite HIVE withdrawal process from SimpleSwap to Changelly. [#7373](https://github.com/Waiviogit/waivio/issues/7373)
+- [HIVE / withdraw] Increase additional percent for HIVE withdrawals to 2.5%. [#7405](https://github.com/Waiviogit/waivio/issues/7405)
