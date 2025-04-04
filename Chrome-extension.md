@@ -47,6 +47,8 @@ Copy to clipboard: page information can be copied to the clipboard for easy inse
 Scan for ASINs: tool can scan any Amazon URL and extract ASIN numbers of products from that webpage. It generates a search query for Datafiniti's product search API tab, downloads the file, and also instantly copies the information to the clipboard.
 Upload to Waivio: tool scans the URL, generates the required file, and immediately initiates the import to Waivio under the currently logged-in user.
 Create post draft: tool can create a post based on a YouTube video using chatGPT.
+Create recipe draft: tool can generate a recipe post based on a YouTube video using ChatGPT.
+Re-post: tool can create a post draft using video content without rewriting it, allowing the user to publish it directly on Waivio.
 ```
 
 
@@ -226,3 +228,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - [extension / recipes] improve recipe formatting. Currently, guides have to spend time on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
 - [extension / video] Add video analysis using AI Gemini [#7403](https://github.com/Waiviogit/waivio/issues/7403)
 - [extension / regenerate] recipes sometimes have little information. We need to add a feature to be able to regenerate a recipe based on additional information manually added by the user. [#7365](https://github.com/Waiviogit/waivio/issues/7365)
+- Fix chrome extension description [#7312](https://github.com/Waiviogit/waivio/issues/7312)
