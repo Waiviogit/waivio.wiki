@@ -384,6 +384,10 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 ![image](https://github.com/user-attachments/assets/1a0ac3c9-626f-41c0-a095-2f8686baab0c)
 
 
+## HIVE-HBD conversion
+
+
+
 # Additional information 
 * wallet / QR scanner - in Bitcoin ATM, the QR code often contains information not only about the address, but also about the currency and the amount. These parameters must be imported into the dialog and the amount to be sent must be correctly recalculated [3486](https://github.com/Waiviogit/waivio/issues/3486)
 * first complex withdraw operation WAIV > LTC (3 steps written in one json). As development progresses, more options will appear in the Withdraw dialog (HIVE, BTC, ETH). https://github.com/Waiviogit/waivio/issues/3804
@@ -400,3 +404,4 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 * [HIVE / withdraw] Add a message in the modal for Withdraw HIVE stating that it is unavailable if a 404 error occurs for the hive-withdraw-range request. [#7362](https://github.com/Waiviogit/waivio/issues/7362)
 * [HIVE / withdraw] Rewrite HIVE withdrawal process from SimpleSwap to Changelly. [#7373](https://github.com/Waiviogit/waivio/issues/7373)
 - [HIVE / withdraw] Increase additional percent for HIVE withdrawals to 2.5%. [#7405](https://github.com/Waiviogit/waivio/issues/7405)
+- [hive / convert] Add ability to convert HIVE to HBD and vice versa. [#7046](https://github.com/Waiviogit/waivio/issues/7046)
