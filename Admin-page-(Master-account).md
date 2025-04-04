@@ -5,8 +5,12 @@ The Admin page will be located in the user pop-over menu, alongside options like
 
 
 # Website Statistics
-The **Website Statistics** page offers a comprehensive snapshot of website performance with the following key metrics from the **Manage** section:
+Websites page includes 3 tabs: 
+- Websites – Displays information about all sites, with the ability to remove sites and view overall site statistics.
+- Subscriptions – Shows subscription details for sites.
+- Credits – Contains a history of credits granted by admins to users, and allows admins to grant credits to users even if they don't have a site.
 
+The **Website Statistics** page offers a comprehensive snapshot of website performance with the following key metrics from the **Manage** section:
 - **Owner**: The website's owner link and an additional "add credits" feature allow the admin to add funds for users.
 - **Balance (USD)**: The site's current balance in USD.
 - **Average DAU***: The average number of daily active users over the past 7 days for all user sites.
@@ -54,7 +58,17 @@ In the user's site reposts, there will be a record stating that credits were add
 ![image](https://github.com/user-attachments/assets/67622b5e-a0ef-45e4-9476-85dbb04f2d06)
 ![Image](https://github.com/user-attachments/assets/072de893-08e4-470e-84d4-81b9f836ff76)
 
+## Credits
+The Credits tab appears as a nested menu within the Websites Admin page.
+At the top, there's an option to add credits to a user.
+Below that, a transaction history is displayed in a table format similar to the one in Reports, but it includes only credit-related entries.
 
+Columns:
+- Date
+- Action
+- Amount (USD)
+- To
+![Image](https://github.com/user-attachments/assets/ad5f99cf-ff03-4c18-a7b8-f2d2751d2e10)
 
 # Whitelist
 The Whitelist section allows users to manage access benefits on the Waivio platform.
