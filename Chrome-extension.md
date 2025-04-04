@@ -225,3 +225,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - Fix creation of link object via extension: remove "*" [#7348](https://github.com/Waiviogit/waivio/issues/7348)
 - [extension / recipes] improve recipe formatting. Currently, guides have to spend time on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
 - [extension / video] Add video analysis using AI Gemini [#7403](https://github.com/Waiviogit/waivio/issues/7403)
+- [extension / regenerate] recipes sometimes have little information. We need to add a feature to be able to regenerate a recipe based on additional information manually added by the user. [#7365](https://github.com/Waiviogit/waivio/issues/7365)
