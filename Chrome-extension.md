@@ -167,6 +167,11 @@ Buttons:
 
 ![image](https://github.com/user-attachments/assets/ba8fe6a7-1417-4a0f-a4b8-95d2acf37825)
 
+## Video analysis using AI Gemini
+A new 'Camera' button  is now available in the post creation modal window for the following options: "Create post draft", "Create recipe draft", "Re-post". 
+We assume that initially, this button will be used for video analysis, followed by the Regenerate button to adjust the format. Different prompts will be used for each case — one for "Create post draft", based on the given scenario, and another for "Create recipe draft", tailored to the provided recipe.
+![Image](https://github.com/user-attachments/assets/71273f2c-e089-4372-9e80-8b839f019724)
+
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -219,3 +224,4 @@ Buttons:
 - [extension / publish] Add the ability to publish posts directly from extension on Waivio. (Re-post) [#7091](https://github.com/Waiviogit/waivio/issues/7091)
 - Fix creation of link object via extension: remove "*" [#7348](https://github.com/Waiviogit/waivio/issues/7348)
 - [extension / recipes] improve recipe formatting. Currently, guides have to spend time on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
+- [extension / video] Add video analysis using AI Gemini [#7403](https://github.com/Waiviogit/waivio/issues/7403)
