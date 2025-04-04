@@ -9,6 +9,7 @@ The recipe object is closely resembled the product to introduce variety, especia
 * Ratings
 * Description
 * Calories
+* Macros
 * Budget
 * Cooking time
 * Recipe ingredients - Users enter text for ingredients (e.g., "apple, eggs, etc."). Each ingredient is converted into a separate link, which directs users to search for recipes that include that specific ingredient. Ingredients will be separated by a comma, semicolon, or new line.
@@ -46,3 +47,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [recipe / tag categories] For recipes, it is suggested to use the following three categories for tags: Cuisine, Meal Type, Diet (instead of Recipe tags, Ingredients). There is a separate field/chart for ingredients. [#6906](https://github.com/Waiviogit/waivio/issues/6906)
 - [social / recipe] If the recipe object has only one image (avatar) in the About section, it should not be displayed; only text will be shown [#7295](https://github.com/Waiviogit/waivio/issues/7295)
 - [recipe / add-ons] We have a field of Add-ons on recipes (recipes for sauces, books, goods), but we do not show them on social.gifts sites and on Waivio itself. [#7261](https://github.com/Waiviogit/waivio/issues/7261)
+- [recipe / macros] Add a new Macros field to recipe. [#7391](https://github.com/Waiviogit/waivio/issues/7391)
