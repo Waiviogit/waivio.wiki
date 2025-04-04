@@ -385,6 +385,8 @@ After clicking, you will be redirected to HiveSigner to confirm the action.
 
 
 ## HIVE-HBD conversion
+User can convert HIVE-HBD and verca versa.
+![Image](https://github.com/user-attachments/assets/60a18332-fcee-47ae-8fcb-f2edb1e95a85)
 
 
 
