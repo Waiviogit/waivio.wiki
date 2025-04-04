@@ -46,7 +46,7 @@
 - [social.gifts / backlinks] create email template for sending backlink proposal requests [#6837](https://github.com/Waiviogit/waivio/issues/6837)
 - [edit / base object] Add 'Edit' button for base object on social sites. [#7329](https://github.com/Waiviogit/waivio/issues/7329)
 - [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
-
+- [social.gifts / objects] when editing objects on social.gifts sometimes you need to reference other objects and their search should not be limited to hearted [#7402](https://github.com/Waiviogit/waivio/issues/7402)
 
 
 
