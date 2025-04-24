@@ -59,3 +59,4 @@ The Add-on block is located at the top of the right column. If a product has Add
 - Remove expertise from right sidebar, for all blocks (with objects) and expand name with that place [#5312](https://github.com/Waiviogit/waivio/issues/5312)
 - [product / add-on] Move the Add-ons block to the top in the right column, it requires maximum visibility [#6724](https://github.com/Waiviogit/waivio/issues/6724)
 - [product / add-on] if one product has Add-on links, then they should work as a cloud of links for each mentioned product, include links between the mentioned products. Priority can be given directly to those indicated on a given object, then to the rest. This is how it should work on social.gifts [#6726](https://github.com/Waiviogit/waivio/issues/6726)
+- Add a loader when /related, /similar, and /add-on are loading to be displayed on waivio. [#7400](https://github.com/Waiviogit/waivio/issues/7400)
