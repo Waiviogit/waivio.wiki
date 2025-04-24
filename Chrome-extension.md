@@ -229,3 +229,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - [extension / video] Add video analysis using AI Gemini [#7403](https://github.com/Waiviogit/waivio/issues/7403)
 - [extension / regenerate] recipes sometimes have little information. We need to add a feature to be able to regenerate a recipe based on additional information manually added by the user. [#7365](https://github.com/Waiviogit/waivio/issues/7365)
 - Fix chrome extension description [#7312](https://github.com/Waiviogit/waivio/issues/7312)
+- [posts / extension ] "Posted by guest" text will be broken after editing a post. [#7323](https://github.com/Waiviogit/waivio/issues/7323)
