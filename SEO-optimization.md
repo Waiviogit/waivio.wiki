@@ -10,6 +10,7 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - [SEO / newsfeed] the cached version of text has no links, no content, no menus. Source is a little better, but without links. [#6003](https://github.com/Waiviogit/waivio/issues/6003)
 - Fix sitemap, replace checklist word to object for lists and pages. [#6896](https://github.com/Waiviogit/waivio/issues/6896)
 - [system / user] Move page generation from front-server to client browser (for users) [#6748](https://github.com/Waiviogit/waivio/issues/6748)
+- SEO fixes [#7217](https://github.com/Waiviogit/waivio/issues/7217)
 
 
 
