@@ -333,7 +333,7 @@ On the HIVE tab, both Hive account users and guests have a 'Withdraw' button tha
 - **Receive Currency:** Field showing the currency the user will receive.
 - **Estimated Amount:** Displays the estimated amount in the user's local currency (e.g., USD, CAD).
 - **Address:** "Destination address:" field where the user can enter or already see a filled account name.
-- **QR Code:** For tokens that require an address, users can scan the QR code using a web camera.
+- **QR Code:** For tokens that require an address, users can scan the QR code using a web camera. When scanning the QR code, the amount will be imported into the dialog from the QR code and correctly converted into the main withdrawal token, HIVE. 
 - **Note:** "Notice: All crypto withdraws are processed by [Changelly](https://changelly.com/)"
 - **Withdraw Button:** Submits the action and redirects the user to HiveSigner.
 
@@ -407,3 +407,4 @@ User can convert HIVE-HBD and verca versa.
 * [HIVE / withdraw] Rewrite HIVE withdrawal process from SimpleSwap to Changelly. [#7373](https://github.com/Waiviogit/waivio/issues/7373)
 - [HIVE / withdraw] Increase additional percent for HIVE withdrawals to 2.5%. [#7405](https://github.com/Waiviogit/waivio/issues/7405)
 - [hive / convert] Add ability to convert HIVE to HBD and vice versa. [#7046](https://github.com/Waiviogit/waivio/issues/7046)
+- [HIVE / withdraw] The amount must be imported into the dialog from the QR code and correctly recalculated into the main withdrawal token, HIVE. [#7321](https://github.com/Waiviogit/waivio/issues/7321)
