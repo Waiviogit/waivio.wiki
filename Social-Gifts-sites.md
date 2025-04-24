@@ -47,7 +47,7 @@
 - [edit / base object] Add 'Edit' button for base object on social sites. [#7329](https://github.com/Waiviogit/waivio/issues/7329)
 - [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
 - [social.gifts / objects] when editing objects on social.gifts sometimes you need to reference other objects and their search should not be limited to hearted [#7402](https://github.com/Waiviogit/waivio/issues/7402)
-
+- [social.gifts / person] when going to About page opens without feed. If you remove reference to page from the link, then feed is shown normally. [#7428](https://github.com/Waiviogit/waivio/issues/7428)
 
 
 
