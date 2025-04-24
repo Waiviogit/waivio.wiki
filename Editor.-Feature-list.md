@@ -63,3 +63,6 @@
 
 # Copy-paste
 * if in a new post Paste text with links to objects, hyphenation to the next line is lost. All hyphenation must be in place. https://github.com/Waiviogit/waivio/issues/2675
+
+### Additional information
+- [editor / tables] if you add a list to the table, then on reload and in preview the table breaks [#7451](https://github.com/Waiviogit/waivio/issues/7451)
