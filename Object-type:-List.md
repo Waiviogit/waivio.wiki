@@ -88,3 +88,4 @@ After creating object this way, we create object and the list as parent to this 
 ![2021-11-01_14-36](https://user-images.githubusercontent.com/67378322/139672412-a5786e21-76df-44ed-978e-ef55831ac3d6.png)
 - yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кнопок List/Page в списках нет.
 ![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
+- [list / duplicates] If you remove (Reject) an item from the list and then try to add it again, nothing will happen. But you had to add an Approve vote to the old entry. [#7381](https://github.com/Waiviogit/waivio/issues/7381)
