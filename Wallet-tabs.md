@@ -338,6 +338,14 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 
 ![image](https://github.com/user-attachments/assets/4e9f1cb2-9c0e-4735-bb64-7856ee3792c7)
 
+## General fixes
+**Contracts requests:**
+- When first logging into the WAIV wallet, do not request contracts related to Hive Engine tokens.
+- Load Hive Engine contracts only when the corresponding tab is selected.
+
+For all contracts:
+- Request data from a single node. If the node doesn't respond (returns an error or null), switch to another node to avoid discrepancies in balances (e.g., when a node is lagging).
+
 
 ### Additional information
 - [wallet / HE] for the 4 major currencies, the context menu should start with Swap to WAIV, and then contain links to Swap and Withdraw to HIVE/LTC/BTC/ETH, respectively. [#4722](https://github.com/Waiviogit/waivio/issues/4722)
