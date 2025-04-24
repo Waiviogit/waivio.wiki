@@ -230,3 +230,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - [extension / regenerate] recipes sometimes have little information. We need to add a feature to be able to regenerate a recipe based on additional information manually added by the user. [#7365](https://github.com/Waiviogit/waivio/issues/7365)
 - Fix chrome extension description [#7312](https://github.com/Waiviogit/waivio/issues/7312)
 - [posts / extension ] "Posted by guest" text will be broken after editing a post. [#7323](https://github.com/Waiviogit/waivio/issues/7323)
+- [extension / regenerate] When regenerating recipes, you need to include the original information from the video so that you can simply add additional information to the window for integration into the recipe. [#7390](https://github.com/Waiviogit/waivio/issues/7390)
