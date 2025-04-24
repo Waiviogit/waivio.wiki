@@ -129,6 +129,8 @@ https://github.com/Waiviogit/waivio/issues/2635
 |Instagram|https://www.instagram.com/|
 |Facebook|https://www.facebook.com/|
 
+A video is highlighted before deletion, similar to how it works for images: on the first Backspace press, the video will be highlighted; on the second press, it will be deleted.
+
 ## Images cop-paste
 - If Backspace is pressed near a picture, the picture will first be selected. Pressing Backspace again will delete it.
 
@@ -151,3 +153,4 @@ https://github.com/Waiviogit/waivio/issues/2635
 - [editor / cursor] if the text contains #,,, then after this symbol the cursor stops moving up/down and you cannot press Enter (move to a new line). This blocking mode should only work as long as there are search results. This mode does not need to be left on for the entire paragraph. [#5960](https://github.com/Waiviogit/waivio/issues/5960)
 - [editor / predictions] on mobile there are word predictions, if you type not in the very last line, then when you click on a word, the cursor will move to the next line after filling in the word [#4363](https://github.com/Waiviogit/waivio/issues/4363)
 - [editor / hashtags] if the hashtag name contains capital letters, the search does not work [#7379](https://github.com/Waiviogit/waivio/issues/7379)
+- [editor / video] Add video highlighting before deletion, similar to how it works for images: on the first Backspace press, the video should be highlighted, and on the second press, it should be deleted. [#7462](https://github.com/Waiviogit/waivio/issues/7462)
