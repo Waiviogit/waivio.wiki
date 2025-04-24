@@ -38,6 +38,7 @@ On the List tab, the user can add items to the list. Items are locale independen
 
 After clicking "Edit" on the object page, the "Add object" block appears. 
 The user can search for an existing object or create a new one using the "Create new object" link.
+If a user removes (rejects) an item from the list and then tries to add it again, an approval vote will be added to the original entry.
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/631930bb-609b-4f98-b1ac-f82c1c04499a)
 
