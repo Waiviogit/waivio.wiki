@@ -10,4 +10,5 @@
 - [post & comments / object links] Links to our objects should display the original publication site on external platforms (e.g., Peakd), while opening within the site context when accessed from our platforms. [#7009](https://github.com/Waiviogit/waivio/issues/7009)
 - [Comment / Link] in the comment the link was added as text. Now she is animated, but everything after the "?" everything is lost [#6859](https://github.com/Waiviogit/waivio/issues/6859)
 - [comments / link] when following a link from a comment, all information after the "?" is lost. [#7148](https://github.com/Waiviogit/waivio/issues/7148)
+- [comments / rewards] rewards are added to comments, but the votes themselves are not shown [#7444](https://github.com/Waiviogit/waivio/issues/7444)
 
