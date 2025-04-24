@@ -361,3 +361,4 @@ The **"Withdraw Savings Progress"** modal window opens after clicking on the wit
 - [wallet / hive engine] Hide tokens valued at less than 0.001, except for SWAP tokens. [#7354](https://github.com/Waiviogit/waivio/issues/7354)
 - [WAIV / power] Fix the amount for WAIV Power—it should display the available number that the user can use or take action with. [#7357](https://github.com/Waiviogit/waivio/issues/7357)
 - [HIVE / withdraw] Change HIVE withdrawal process from SimpleSwap to Changelly. [#7372](https://github.com/Waiviogit/waivio/issues/7372)
+- [wallet / data] when ctrl+reload first the correct numbers are shown, and then they change to zero values. Now there is a serious drop in Hive Engine, but at first the correct ones are shown. [#7288](https://github.com/Waiviogit/waivio/issues/7288)
