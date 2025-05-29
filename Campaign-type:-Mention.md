@@ -13,3 +13,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - Fix rewards if one post was completed as mention and review for same sponsor. [#7030](https://github.com/Waiviogit/waivio/issues/7030)
 - [mentions / details] If the terms state that only posts that are eligible to receive WAIV are eligible for the campaign, then the Details should state: 3. Include hashtag #waivio to qualify for WAIV rewards [#6947](https://github.com/Waiviogit/waivio/issues/6947)
 - Check mention campaign completion for link object. [#7349](https://github.com/Waiviogit/waivio/issues/7349)
+- [rewards / recipes] on recipes mention campaign sends to intermediate selection of rewards, although it should have immediately "Mention now!" by analogy with goods. Check in other places. (If a campaign has only one object (the same for both primary and secondary), we will display it as secondary.) [#7502](https://github.com/Waiviogit/waivio/issues/7502)
