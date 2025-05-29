@@ -154,3 +154,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / predictions] on mobile there are word predictions, if you type not in the very last line, then when you click on a word, the cursor will move to the next line after filling in the word [#4363](https://github.com/Waiviogit/waivio/issues/4363)
 - [editor / hashtags] if the hashtag name contains capital letters, the search does not work [#7379](https://github.com/Waiviogit/waivio/issues/7379)
 - [editor / video] Add video highlighting before deletion, similar to how it works for images: on the first Backspace press, the video should be highlighted, and on the second press, it should be deleted. [#7462](https://github.com/Waiviogit/waivio/issues/7462)
+- [editor / lists] Objects will be on a new line in the preview if they were added to the list format. [#7322](https://github.com/Waiviogit/waivio/issues/7322)
