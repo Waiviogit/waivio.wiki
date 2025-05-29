@@ -158,3 +158,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / table] if the table is inserted as the first element, it is impossible to insert a row or type anything before it. If there is no other solution, then you can, as with the pictures, add an empty row before the table when creating it. [#7499](https://github.com/Waiviogit/waivio/issues/7499)
 - [editor / hotkey] Add hotkey support for text formatting [#7393](https://github.com/Waiviogit/waivio/issues/7393)
 - [editor / image] when copying a picture, it is inserted at the beginning of the post, and not at the cursor position [#7517](https://github.com/Waiviogit/waivio/issues/7517)
+- Fix cursor around image [#7450](https://github.com/Waiviogit/waivio/issues/7450)
