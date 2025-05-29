@@ -187,6 +187,14 @@ We assume that initially, this button will be used for video analysis, followed 
 * Product ID try to take from URL.
 * Take only product options that connected to it, not all of them.
 
+Working flow:
+1. Take a screenshot (similar to creating a link object avatar).
+1. Provide this image to AI for information extraction.
+1. Display the extracted information in a modal window, allowing the user to edit the content (similar to when creating a post draft)
+
+![image](https://github.com/user-attachments/assets/97dbfd3a-bdfa-4af7-a2e6-8262c0b0a642)
+
+
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
 - Display the necessary buttons for a specific resource: for YouTube - "Create post draft", for Amazon - others, for different sources - "No actions available". [#5445](https://github.com/Waiviogit/waivio/issues/5445)
@@ -245,3 +253,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - [extension / regenerate] When regenerating recipes, you need to include the original information from the video so that you can simply add additional information to the window for integration into the recipe. [#7390](https://github.com/Waiviogit/waivio/issues/7390)
 - [extension / AI] Extensions fixes for Analyze with AI [#7536](https://github.com/Waiviogit/waivio/issues/7536)
 - [extension / recipe] Extension fixes while generating a recipe draft. [#7383](https://github.com/Waiviogit/waivio/issues/7383)
+- [extension / ai] Add a new experimental button "Edit with AI" for importing objects from different sources using AI (Temu, Instacart etc.). [#7495](https://github.com/Waiviogit/waivio/issues/7495)
