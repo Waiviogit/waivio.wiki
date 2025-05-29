@@ -174,6 +174,10 @@ A new 'Camera' button  is now available in the post creation modal window for th
 We assume that initially, this button will be used for video analysis, followed by the Regenerate button to adjust the format. Different prompts will be used for each case — one for "Create post draft", based on the given scenario, and another for "Create recipe draft", tailored to the provided recipe.
 ![Image](https://github.com/user-attachments/assets/71273f2c-e089-4372-9e80-8b839f019724)
 
+## Analyze with AI
+
+* Product ID try to take from URL.
+* Take only product options that connected to it, not all of them.
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -231,3 +235,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - Fix chrome extension description [#7312](https://github.com/Waiviogit/waivio/issues/7312)
 - [posts / extension ] "Posted by guest" text will be broken after editing a post. [#7323](https://github.com/Waiviogit/waivio/issues/7323)
 - [extension / regenerate] When regenerating recipes, you need to include the original information from the video so that you can simply add additional information to the window for integration into the recipe. [#7390](https://github.com/Waiviogit/waivio/issues/7390)
+- [extension / AI] Extensions fixes for Analyze with AI [#7536](https://github.com/Waiviogit/waivio/issues/7536)
