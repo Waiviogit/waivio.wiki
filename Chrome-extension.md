@@ -157,7 +157,15 @@ User can create a recipe object from the draft via Create object button. After c
 User can publish the draft directly to Waivio via Publish button.
 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
-https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db
+![image](https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db)
+
+- A video link will look like usual link [Watch video](https://...). 
+- Add calories and macros to recipe object. 
+
+New fixes for the creation post modal window:
+* Add the ability to drag. 
+* Ensure that it does not close when clicking outside of it. 
+* If an error occurs while creating the recipe object, do not disable the button. 
 
 ## Supported platforms
 The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
