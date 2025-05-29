@@ -1,6 +1,10 @@
 The sponsor creates campaigns with the mention type, where there can be links to objects, users, and external links.
 Users do not need to reserve a campaign. The user writes a post with campaign requirements. We automatically parse the posts and determine if the post is eligible for the campaign, then the post receives the reward promised by the campaign.
 
+## Social Site View
+![image](https://github.com/user-attachments/assets/094480d3-69f5-4b46-8305-ddaaba2d6426)
+
+
 ### Additional information
 - Add a new campaign type: Mention [#6580](https://github.com/Waiviogit/waivio/issues/6580) [#6582](https://github.com/Waiviogit/waivio/issues/6582)
 - [mentions / card] in the card the call on the button is changed to “Mention Now!”, also in the Details screen, there is also a similar button there. [#6826](https://github.com/Waiviogit/waivio/issues/6826)
@@ -14,3 +18,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [mentions / details] If the terms state that only posts that are eligible to receive WAIV are eligible for the campaign, then the Details should state: 3. Include hashtag #waivio to qualify for WAIV rewards [#6947](https://github.com/Waiviogit/waivio/issues/6947)
 - Check mention campaign completion for link object. [#7349](https://github.com/Waiviogit/waivio/issues/7349)
 - [rewards / recipes] on recipes mention campaign sends to intermediate selection of rewards, although it should have immediately "Mention now!" by analogy with goods. Check in other places. (If a campaign has only one object (the same for both primary and secondary), we will display it as secondary.) [#7502](https://github.com/Waiviogit/waivio/issues/7502)
+- [sites / rewards] Fix the Mention reward card (secondary type) on social sites [#7506](https://github.com/Waiviogit/waivio/issues/7506)
