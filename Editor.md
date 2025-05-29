@@ -159,3 +159,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / hotkey] Add hotkey support for text formatting [#7393](https://github.com/Waiviogit/waivio/issues/7393)
 - [editor / image] when copying a picture, it is inserted at the beginning of the post, and not at the cursor position [#7517](https://github.com/Waiviogit/waivio/issues/7517)
 - Fix cursor around image [#7450](https://github.com/Waiviogit/waivio/issues/7450)
+- Editor (new issue) [#5951](https://github.com/Waiviogit/waivio/issues/5951)
