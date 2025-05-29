@@ -156,3 +156,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / video] Add video highlighting before deletion, similar to how it works for images: on the first Backspace press, the video should be highlighted, and on the second press, it should be deleted. [#7462](https://github.com/Waiviogit/waivio/issues/7462)
 - [editor / lists] Objects will be on a new line in the preview if they were added to the list format. [#7322](https://github.com/Waiviogit/waivio/issues/7322)
 - [editor / table] if the table is inserted as the first element, it is impossible to insert a row or type anything before it. If there is no other solution, then you can, as with the pictures, add an empty row before the table when creating it. [#7499](https://github.com/Waiviogit/waivio/issues/7499)
+- [editor / hotkey] Add hotkey support for text formatting [#7393](https://github.com/Waiviogit/waivio/issues/7393)
