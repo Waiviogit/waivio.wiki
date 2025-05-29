@@ -236,3 +236,4 @@ We assume that initially, this button will be used for video analysis, followed 
 - [posts / extension ] "Posted by guest" text will be broken after editing a post. [#7323](https://github.com/Waiviogit/waivio/issues/7323)
 - [extension / regenerate] When regenerating recipes, you need to include the original information from the video so that you can simply add additional information to the window for integration into the recipe. [#7390](https://github.com/Waiviogit/waivio/issues/7390)
 - [extension / AI] Extensions fixes for Analyze with AI [#7536](https://github.com/Waiviogit/waivio/issues/7536)
+- [extension / recipe] Extension fixes while generating a recipe draft. [#7383](https://github.com/Waiviogit/waivio/issues/7383)
