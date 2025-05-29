@@ -58,3 +58,4 @@ Style and pictures can be chosen.
 * [business / menu] the order of the buttons (menu items) should not change when switching to edit mode
 [#7031](https://github.com/Waiviogit/waivio/issues/7031)
 * [business / menu items] when a new object is created in the process of adding a Menu Item, there is no need to write the name (Title) in update. It already matches the name of the object. And if the name of the object changes later, the menu item will immediately change. [#6619](https://github.com/Waiviogit/waivio/issues/6619)
+* [sites / menu items] Improve the view of menu items on sites using both the business and products templates. [#7491](https://github.com/Waiviogit/waivio/issues/7491)
