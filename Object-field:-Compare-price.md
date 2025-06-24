@@ -22,7 +22,6 @@ Compare-at price
 Enter compare-at price information
 The compare-at price will be displayed before the regular price and will appear crossed out
 
-
 ![Image](https://github.com/user-attachments/assets/4bf6b0e3-68c2-4efc-b436-b1d6ef321920)
 
 ## View on social sites
@@ -32,7 +31,6 @@ Price display order: Compare-at price → Price → Sale
 - Compare-at Price is shown crossed out if a Price is present.
 - Regular Price is shown crossed out if a Sale Price is present.
 
-
 ![Image](https://github.com/user-attachments/assets/6514802d-f27c-4458-a6b3-cac7bfaf0c02)
 
 ## View on Waivio
@@ -40,4 +38,5 @@ Price display order: Compare-at price → Price → Sale
 ![Image](https://github.com/user-attachments/assets/0b040b7b-fd84-4028-a3c5-f9a3157b2cb8)
 
 ### Additional information
+- Product / Book new field: Compare-at price [#7565](https://github.com/Waiviogit/waivio/issues/7565)
 - [product / price] Add a new field to the product or book object types: Compare price. [#7566](https://github.com/Waiviogit/waivio/issues/7566)
