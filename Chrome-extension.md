@@ -245,7 +245,8 @@ Working flow:
 - [extension / recipe] Add emojis at the beginning of the ingredient list generated in post by ChatGPT via the extension. [#7240](https://github.com/Waiviogit/waivio/issues/7240)
 - [extension / publish] Add the ability to publish posts directly from extension on Waivio. (Re-post) [#7091](https://github.com/Waiviogit/waivio/issues/7091)
 - Fix creation of link object via extension: remove "*" [#7348](https://github.com/Waiviogit/waivio/issues/7348)
-- [extension / recipes] improve recipe formatting. Currently, guides have to spend time on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
+- [extension / recipes] improve recipe formatting. Currently, guides have to spend time [extension / website] Add a website field when importing from the extension to record the original site for 'Analyze with AI'
+#7562on manual formatting. There is even a ChatGPT script for this. [#7327](https://github.com/Waiviogit/waivio/issues/7327)
 - [extension / video] Add video analysis using AI Gemini [#7403](https://github.com/Waiviogit/waivio/issues/7403)
 - [extension / regenerate] recipes sometimes have little information. We need to add a feature to be able to regenerate a recipe based on additional information manually added by the user. [#7365](https://github.com/Waiviogit/waivio/issues/7365)
 - Fix chrome extension description [#7312](https://github.com/Waiviogit/waivio/issues/7312)
@@ -256,3 +257,4 @@ Working flow:
 - [extension / ai] Add a new experimental button "Edit with AI" for importing objects from different sources using AI (Temu, Instacart etc.). [#7495](https://github.com/Waiviogit/waivio/issues/7495)
 - [extension / recipes] the recipes editing window needs to allow copying information from the background, like it works in Edit with AI [#7526](https://github.com/Waiviogit/waivio/issues/7526)
 - [extension / ai] Implement a universal way to add images to modal windows from different sources for "Analyze with AI" extension feature. [#7561](https://github.com/Waiviogit/waivio/issues/7561)
+- [extension / website] Add a website field when importing from the extension to record the original site for 'Analyze with AI' [#7562](https://github.com/Waiviogit/waivio/issues/7562)
