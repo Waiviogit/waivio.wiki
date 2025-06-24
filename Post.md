@@ -72,7 +72,10 @@ When publishing a review, include the message: "This review was sponsored in par
 - [posts / links] if the post is written on social.gifts and it uses links to this social.gifts site, then when shown on Waivio many links open objects on the reviews pages instead of the content part. You should also check other types of objects. [#7157](https://github.com/Waiviogit/waivio/issues/7157)
 - [telegram / errors] Send a notification to Telegram (Waivio Notifier) about posts that are not displaying correctly [#7066](https://github.com/Waiviogit/waivio/issues/7066)
 - [social.gifts / YT shorts] show YouTube Shorts on tax with vertical TikTok videos. In profiles and other places too. [#7086](https://github.com/Waiviogit/waivio/issues/7086)
-- [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
+- [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)Add Recommended Posts block to post SSR.
+#7625
+
 - [guest / post] Rewrite the guest's additional text using Markdown to ensure consistent display across all Hive platforms. [#7352](https://github.com/Waiviogit/waivio/issues/7352)
 - Center text in Delete post modal window [#7389](https://github.com/Waiviogit/waivio/issues/7389)
 - [image / slideshow] Add the ability to assign images to different objects and albums. Unify the slideshow for post and object images into a single view. [#7416](https://github.com/Waiviogit/waivio/issues/7416)
+- Add Recommended Posts block to post SSR. [#7625](https://github.com/Waiviogit/waivio/issues/7625)
