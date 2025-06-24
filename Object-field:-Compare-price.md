@@ -10,6 +10,7 @@ This field will be used in the Shopify import object, where it was originally us
 
 **Placement:**
 Add this field before Price in the Navigate section in Edit Mode.
+
 ![Image](https://github.com/user-attachments/assets/25a58925-15fe-43c1-a1ec-541fae177237)
 
 
