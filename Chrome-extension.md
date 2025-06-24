@@ -255,3 +255,4 @@ Working flow:
 - [extension / recipe] Extension fixes while generating a recipe draft. [#7383](https://github.com/Waiviogit/waivio/issues/7383)
 - [extension / ai] Add a new experimental button "Edit with AI" for importing objects from different sources using AI (Temu, Instacart etc.). [#7495](https://github.com/Waiviogit/waivio/issues/7495)
 - [extension / recipes] the recipes editing window needs to allow copying information from the background, like it works in Edit with AI [#7526](https://github.com/Waiviogit/waivio/issues/7526)
+- [extension / ai] Implement a universal way to add images to modal windows from different sources for "Analyze with AI" extension feature. [#7561](https://github.com/Waiviogit/waivio/issues/7561)
