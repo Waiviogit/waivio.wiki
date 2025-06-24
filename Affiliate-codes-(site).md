@@ -42,3 +42,4 @@ Here’s a more refined and clearer version of the features section:
 - [affiliate / button] task 3919 (6975) for this program a 1:1.8 image was used to match the button size, but again white borders were formed. It would be better if the button was completely filled with the image. [#7013](https://github.com/Waiviogit/waivio/issues/7013)
 - [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
 [#7110](https://github.com/Waiviogit/waivio/issues/7110)
+- [site / affiliate] The Affiliate button should always be present on object page: If the site or user lack an affiliate code, leave the affiliate code field empty and use a word (affiliateId) instead, and still display the button. [#7563](https://github.com/Waiviogit/waivio/issues/7563)
