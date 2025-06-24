@@ -254,3 +254,4 @@ Working flow:
 - [extension / AI] Extensions fixes for Analyze with AI [#7536](https://github.com/Waiviogit/waivio/issues/7536)
 - [extension / recipe] Extension fixes while generating a recipe draft. [#7383](https://github.com/Waiviogit/waivio/issues/7383)
 - [extension / ai] Add a new experimental button "Edit with AI" for importing objects from different sources using AI (Temu, Instacart etc.). [#7495](https://github.com/Waiviogit/waivio/issues/7495)
+- [extension / recipes] the recipes editing window needs to allow copying information from the background, like it works in Edit with AI [#7526](https://github.com/Waiviogit/waivio/issues/7526)
