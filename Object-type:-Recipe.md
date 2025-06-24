@@ -48,3 +48,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [social / recipe] If the recipe object has only one image (avatar) in the About section, it should not be displayed; only text will be shown [#7295](https://github.com/Waiviogit/waivio/issues/7295)
 - [recipe / add-ons] We have a field of Add-ons on recipes (recipes for sauces, books, goods), but we do not show them on social.gifts sites and on Waivio itself. [#7261](https://github.com/Waiviogit/waivio/issues/7261)
 - [recipe / macros] Add a new Macros field to recipe. [#7391](https://github.com/Waiviogit/waivio/issues/7391)
+- [social.gifts / recipes] Site owners receive letters from Google Search stating that their site is not showing recipes correctly for indexing. It makes sense to check all other fields as well. [#7518](https://github.com/Waiviogit/waivio/issues/7518)
