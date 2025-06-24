@@ -201,7 +201,9 @@ Working flow:
 - "Create post draft" has custom modal window similar to Wavio style with Copy button. [#5441](https://github.com/Waiviogit/waivio/issues/5441) [#5422](https://github.com/Waiviogit/waivio/issues/5422)
 - [extension / path] if you open a product on amazon from a search, then the path is not shown, however, if the same product is opened via the link .../dp/[ASIN], then the optimal path is shown and can be used to form departments. So the extension just needs to be able to read the path, and the correct screen is the data admin's concern. [#5307](https://github.com/Waiviogit/waivio/issues/5307)
 - Added datafinity call and look for records for walmart, target for product ID (from our account), to "Upload to Waivio"
-- Buttons are blocked until the page is fully loaded.
+- Buttons are blocked until the page is fully loaded.[extension / AI] Fix currency accuracy for "Analyze with AI"
+#7564
+
 - [extension / description] on some products the description is hidden under the About button. It looks like extension doesn't find it in these cases. [#5479](https://github.com/Waiviogit/waivio/issues/5479)
 - [extension / menu] small changes in button names. It's also good to add the version number at the bottom so you can easily figure out if you should do an upgrade [#5413](https://github.com/Waiviogit/waivio/issues/5413)
 - Extension: Remove "department" field from required [#5572](https://github.com/Waiviogit/waivio/issues/5572)
@@ -259,3 +261,4 @@ Working flow:
 - [extension / ai] Implement a universal way to add images to modal windows from different sources for "Analyze with AI" extension feature. [#7561](https://github.com/Waiviogit/waivio/issues/7561)
 - [extension / website] Add a website field when importing from the extension to record the original site for 'Analyze with AI' [#7562](https://github.com/Waiviogit/waivio/issues/7562)
 - [extension / Product ID] In Analyze with AI mode, the entire URL is entered in the Product ID field. It will be difficult to make a Buy Now link from this later. ChatGPT handled the task well. [#7558](https://github.com/Waiviogit/waivio/issues/7558)
+- [extension / AI] Fix currency accuracy for "Analyze with AI" [#7564](https://github.com/Waiviogit/waivio/issues/7564)
