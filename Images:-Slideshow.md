@@ -1,4 +1,4 @@
-### Slideshow Header Updates:  
+### Slideshow Header:  
 The header includes two dropdowns:  
 
 1. **Related Object**:  
