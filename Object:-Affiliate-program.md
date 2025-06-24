@@ -67,3 +67,4 @@ The affiliate code field includes a "Frequency of Use" percentage to specify the
 - [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
 [#7110](https://github.com/Waiviogit/waivio/issues/7110)
 - [site / affiliate] The Affiliate button should always be present on object page: If the site or user lack an affiliate code, leave the affiliate code field empty and use a word (affiliateId) instead, and still display the button. [#7563](https://github.com/Waiviogit/waivio/issues/7563)
+- social.gifts / compliance] According to FTC requirements, all affiliate links must be accompanied by a disclosure notice: "Affiliate Link" / "Earns commissions on purchases". [#7540](https://github.com/Waiviogit/waivio/issues/7540)
