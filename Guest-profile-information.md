@@ -34,4 +34,5 @@ Guest users can create sites and have the ability to import objects.
 - [whitelist / guest] Whitelist guests should not be charged for activities such as writing posts, liking content, etc.
 [#7108](https://github.com/Waiviogit/waivio/issues/7108)
 - [guest / post] Rewrite the guest's additional text using Markdown to ensure consistent display across all Hive platforms. [#7352](https://github.com/Waiviogit/waivio/issues/7352)
+- [guests / new] New guest first screens [#7589](https://github.com/Waiviogit/waivio/issues/7589)
 
