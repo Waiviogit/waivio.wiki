@@ -19,3 +19,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - Check mention campaign completion for link object. [#7349](https://github.com/Waiviogit/waivio/issues/7349)
 - [rewards / recipes] on recipes mention campaign sends to intermediate selection of rewards, although it should have immediately "Mention now!" by analogy with goods. Check in other places. (If a campaign has only one object (the same for both primary and secondary), we will display it as secondary.) [#7502](https://github.com/Waiviogit/waivio/issues/7502)
 - [sites / rewards] Fix the Mention reward card (secondary type) on social sites [#7506](https://github.com/Waiviogit/waivio/issues/7506)
+- [mentions / message] in the message you need to add the amount in WAIV tokens. This explanation is needed for people on other apps, since the information about sponsorship rewards is not integrated there. [#7527](https://github.com/Waiviogit/waivio/issues/7527)
