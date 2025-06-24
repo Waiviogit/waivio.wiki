@@ -49,6 +49,6 @@
 - [social.gifts / objects] when editing objects on social.gifts sometimes you need to reference other objects and their search should not be limited to hearted [#7402](https://github.com/Waiviogit/waivio/issues/7402)
 - [social.gifts / person] when going to About page opens without feed. If you remove reference to page from the link, then feed is shown normally. [#7428](https://github.com/Waiviogit/waivio/issues/7428)
 - [social.gifts / person] in the description for person the avatar is shown a second time, although the gallery is full of photos. Apparently, it is necessary to completely exclude the display of the avatar in the description to avoid duplication. [#7429](https://github.com/Waiviogit/waivio/issues/7429)
-
+- [site / menu] If the first menu item on the website is "Website" menu item type, then the main site of the this external link should open. The social site will serve as a redirect to this external site. [#7568](https://github.com/Waiviogit/waivio/issues/7568)
 
 
