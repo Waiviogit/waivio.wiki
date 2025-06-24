@@ -258,3 +258,4 @@ Working flow:
 - [extension / recipes] the recipes editing window needs to allow copying information from the background, like it works in Edit with AI [#7526](https://github.com/Waiviogit/waivio/issues/7526)
 - [extension / ai] Implement a universal way to add images to modal windows from different sources for "Analyze with AI" extension feature. [#7561](https://github.com/Waiviogit/waivio/issues/7561)
 - [extension / website] Add a website field when importing from the extension to record the original site for 'Analyze with AI' [#7562](https://github.com/Waiviogit/waivio/issues/7562)
+- [extension / Product ID] In Analyze with AI mode, the entire URL is entered in the Product ID field. It will be difficult to make a Buy Now link from this later. ChatGPT handled the task well. [#7558](https://github.com/Waiviogit/waivio/issues/7558)
