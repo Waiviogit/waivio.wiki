@@ -66,3 +66,4 @@ The affiliate code field includes a "Frequency of Use" percentage to specify the
 - [site / affiliate] Add the ability to assign multiple affiliate codes to a single site for the same affiliate program [#6915](https://github.com/Waiviogit/waivio/issues/6915)
 - [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
 [#7110](https://github.com/Waiviogit/waivio/issues/7110)
+- [site / affiliate] The Affiliate button should always be present on object page: If the site or user lack an affiliate code, leave the affiliate code field empty and use a word (affiliateId) instead, and still display the button.[#7563](https://github.com/Waiviogit/waivio/issues/7563)
