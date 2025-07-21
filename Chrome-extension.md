@@ -109,13 +109,17 @@ This functionality scans the Amazon URL, generates the required file, and immedi
 
 ## Create post draft
 This functionality creates a post based on a YouTube video using ChatGPT.
-User can publish the draft directly to Waivio via Publish button.
+The user can publish the draft directly to Waivio by clicking the Publish button.
+
+A progress bar indicates the status of post creation, particularly during video analysis.
+Since video analysis starts automatically at the beginning of the post creation process, it includes both the analysis itself and a few interactions with AI to improve the text for display as a post. ![image](https://github.com/user-attachments/assets/497a56ff-99eb-454d-9286-1e5756f1345b)
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/5f8bea80-400b-4c76-a8c7-ec077bae5d18)
+![image](https://github.com/user-attachments/assets/497a56ff-99eb-454d-9286-1e5756f1345b)
 ![Image](https://github.com/user-attachments/assets/7771cc48-1286-443c-8d7a-40255b0891f9)
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/0c8d2ef9-fe93-4600-bd21-cd654b41f27c)
 
-## Google map
+## Google maps
 It's also possible to download information about businesses and restaurants from Google Maps.
 To accomplish this, users need to obtain a Google API key. Instructions on how to obtain this key are provided [here](https://www.waivio.com/object/jiw-google-maps-integration-set-up-an-api-key/page).
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2117ebeb-9f87-48e8-aaef-ac1984c6f38e)
@@ -155,8 +159,11 @@ On YouTube, the user can see an option 'Create Recipe Draft' in the extension. T
 
 User can create a recipe object from the draft via Create object button. After creation the link will be added to the draft.
 User can publish the draft directly to Waivio via Publish button.
+A progress bar indicates the status of post creation, particularly during video analysis.
+Since video analysis starts automatically at the beginning of the post creation process, it includes both the analysis itself and a few interactions with AI to improve the text for display as a post. 
 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
+![image](https://github.com/user-attachments/assets/497a56ff-99eb-454d-9286-1e5756f1345b)
 ![image](https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db)
 
 - A video link will look like usual link [Watch video](https://...). 
@@ -262,3 +269,4 @@ Working flow:
 - [extension / website] Add a website field when importing from the extension to record the original site for 'Analyze with AI' [#7562](https://github.com/Waiviogit/waivio/issues/7562)
 - [extension / Product ID] In Analyze with AI mode, the entire URL is entered in the Product ID field. It will be difficult to make a Buy Now link from this later. ChatGPT handled the task well. [#7558](https://github.com/Waiviogit/waivio/issues/7558)
 - [extension / AI] Fix currency accuracy for "Analyze with AI" [#7564](https://github.com/Waiviogit/waivio/issues/7564)
+- [extension / progress] Add a progress bar or visual indicator to show the status of post creation, especially during video analysis, to clarify whether the process is still ongoing or if an error has occurred. [#7677](https://github.com/Waiviogit/waivio/issues/7677)
