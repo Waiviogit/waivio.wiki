@@ -53,6 +53,7 @@ ______-
 * `search_${props.searchType.toLowerCase()}` — Dynamic search event
 * `search_dish_in_quick_rewards_modal` — Search for dishes inside Quick Rewards modal
 * `search_restaurant_in_quick_rewards_modal` — Search for restaurants inside Quick Rewards modal
+* `vote_comment` - Vote for comment
 
 ---
 
