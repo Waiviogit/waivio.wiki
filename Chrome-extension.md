@@ -162,8 +162,8 @@ User can publish the draft directly to Waivio via Publish button.
 A progress bar indicates the status of post creation, particularly during video analysis.
 Since video analysis starts automatically at the beginning of the post creation process, it includes both the analysis itself and a few interactions with AI to improve the text for display as a post. 
 
-![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 ![image](https://github.com/user-attachments/assets/497a56ff-99eb-454d-9286-1e5756f1345b)
+![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 ![image](https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db)
 
 - A video link will look like usual link [Watch video](https://...). 
