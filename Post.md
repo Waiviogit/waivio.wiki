@@ -80,3 +80,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [image / slideshow] Add the ability to assign images to different objects and albums. Unify the slideshow for post and object images into a single view. [#7416](https://github.com/Waiviogit/waivio/issues/7416)
 - Add Recommended Posts block to post SSR. [#7625](https://github.com/Waiviogit/waivio/issues/7625)
 - [post / notice] if there are no Affiliate Links on objects in the post, then notice should not be shown. In this place, the text notice should be clarified (where it should appear). Text: This post contains affiliate links. Commissions may be earned from purchases made through these links at no extra cost to the buyer. [#7557](https://github.com/Waiviogit/waivio/issues/7557)
+- [global / mute] Do not show posts and comments from globally muted users, when accessing their links directly. [#7657](https://github.com/Waiviogit/waivio/issues/7657)
