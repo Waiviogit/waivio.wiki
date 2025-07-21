@@ -1,0 +1,9 @@
+In the SSR version for search bots, we use a list of trusted sites — these are link objects on Waivio.
+If a link in a post or comment is not from one of these trusted sites, the link will be removed (i.e., rendered empty).
+
+There is a 3-day cache for these safety SSR requests.
+
+
+
+### Additional information
+- [bots / ssr] Allow search engines to index only links to trusted websites in posts and comments; all other links will be removed from the page source served to bots. [#7626](https://github.com/Waiviogit/waivio/issues/7626)
