@@ -166,13 +166,16 @@ Since video analysis starts automatically at the beginning of the post creation 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 ![image](https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db)
 
-- A video link will look like usual link [Watch video](https://...). 
-- Add calories and macros to recipe object. 
 
-New fixes for the creation post modal window:
-* Add the ability to drag. 
+
+Fixes for the creation post modal window:
+* A video link will look like usual link [Watch video](https://...). 
+* Calories and macros to recipe object. 
+* The ability to drag. 
 * Ensure that it does not close when clicking outside of it. 
 * If an error occurs while creating the recipe object, do not disable the button. 
+- Existing object check for "Create object" button in Recipe draft. 
+<img width="514" height="196" alt="Image" src="https://github.com/user-attachments/assets/ccfd1121-294a-411a-9eba-203428a1be0a" />
 
 ## Supported platforms
 The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
@@ -277,3 +280,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / AI] Fix currency accuracy for "Analyze with AI" [#7564](https://github.com/Waiviogit/waivio/issues/7564)
 - [extension / progress] Add a progress bar or visual indicator to show the status of post creation, especially during video analysis, to clarify whether the process is still ongoing or if an error has occurred. [#7677](https://github.com/Waiviogit/waivio/issues/7677)
 - [extension / tutorial] Add a new tutorial draft button [#7672](https://github.com/Waiviogit/waivio/issues/7672)
+- [extension / recipe] Add existing object check for "Create object" button in Recipe draft. [#7674](https://github.com/Waiviogit/waivio/issues/7674)
