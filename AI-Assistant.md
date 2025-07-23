@@ -41,3 +41,4 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 - [ai / advanced] Remove the AI Assistant checkbox from the configuration. Advanced AI should be enabled for all sites by default upon creation. [#7069](https://github.com/Waiviogit/waivio/issues/7069)
 - [sites / ai search] Search for users in the AI assistant should be limited to those who are recently active and have expertise in the site's default hashtag. [#6997](https://github.com/Waiviogit/waivio/issues/6997)
 - [ai / advanced] Add the ability to activate advanced AI and to update information for the AI assistant for site owner [#7044](https://github.com/Waiviogit/waivio/issues/7044)
+- [assistant / window] Add full-screen mode to the Waivio AI Assistant [#7449](https://github.com/Waiviogit/waivio/issues/7449)
