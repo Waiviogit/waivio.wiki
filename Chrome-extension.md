@@ -281,3 +281,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / progress] Add a progress bar or visual indicator to show the status of post creation, especially during video analysis, to clarify whether the process is still ongoing or if an error has occurred. [#7677](https://github.com/Waiviogit/waivio/issues/7677)
 - [extension / tutorial] Add a new tutorial draft button [#7672](https://github.com/Waiviogit/waivio/issues/7672)
 - [extension / recipe] Add existing object check for "Create object" button in Recipe draft. [#7674](https://github.com/Waiviogit/waivio/issues/7674)
+- [extension / tutorial] In addition to the sequence of steps, the key task of the tutorial is to recognize the brands of all the products that appear on the screen. [#7686](https://github.com/Waiviogit/waivio/issues/7686)
