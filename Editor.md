@@ -160,3 +160,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / image] when copying a picture, it is inserted at the beginning of the post, and not at the cursor position [#7517](https://github.com/Waiviogit/waivio/issues/7517)
 - Fix cursor around image [#7450](https://github.com/Waiviogit/waivio/issues/7450)
 - Editor (new issue) [#5951](https://github.com/Waiviogit/waivio/issues/5951)
+- [editor / publish] Redesign the "Ready to publish" and "Publish" buttons in the editor. [#7232](https://github.com/Waiviogit/waivio/issues/7232)
