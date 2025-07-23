@@ -43,3 +43,4 @@ Here’s a more refined and clearer version of the features section:
 - [affiliate button / size] Fix proportion button size for affiliate button on social site object pages.
 [#7110](https://github.com/Waiviogit/waivio/issues/7110)
 - [site / affiliate] The Affiliate button should always be present on object page: If the site or user lack an affiliate code, leave the affiliate code field empty and use a word (affiliateId) instead, and still display the button. [#7563](https://github.com/Waiviogit/waivio/issues/7563)
+- - [social.gifts / buy now] If affiliate codes are not specified, then the Buy Now button must be shown both on product pages (done) and in lists. [#7612](https://github.com/Waiviogit/waivio/issues/7612)
