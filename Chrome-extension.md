@@ -201,6 +201,12 @@ Working flow:
 
 ![image](https://github.com/user-attachments/assets/97dbfd3a-bdfa-4af7-a2e6-8262c0b0a642)
 
+## Tutorial draft
+A button for creating a tutorial post - Tutorial draft. It describes step-by-step instructions (Step 1, Step 2, etc.) with the names of specific products and include brand tags.
+
+![image](https://github.com/user-attachments/assets/f27581fa-c911-4ccd-a5e2-a33d119b6938)
+<img width="594" height="830" alt="image" src="https://github.com/user-attachments/assets/ba8112d6-413d-4162-97c9-35091f6b1561" />
+
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -270,3 +276,4 @@ Working flow:
 - [extension / Product ID] In Analyze with AI mode, the entire URL is entered in the Product ID field. It will be difficult to make a Buy Now link from this later. ChatGPT handled the task well. [#7558](https://github.com/Waiviogit/waivio/issues/7558)
 - [extension / AI] Fix currency accuracy for "Analyze with AI" [#7564](https://github.com/Waiviogit/waivio/issues/7564)
 - [extension / progress] Add a progress bar or visual indicator to show the status of post creation, especially during video analysis, to clarify whether the process is still ongoing or if an error has occurred. [#7677](https://github.com/Waiviogit/waivio/issues/7677)
+- [extension / tutorial] Add a new tutorial draft button [#7672](https://github.com/Waiviogit/waivio/issues/7672)
