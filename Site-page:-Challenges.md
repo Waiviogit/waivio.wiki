@@ -1,2 +1,3 @@
 ### Additional information
 - [social.sites / challenges] The selector must include categories that exist for this site. [#7531](https://github.com/Waiviogit/waivio/issues/7531)
+- [social.gifts / rewards] need a page *.social.gifts/rewards which shows a continuous list of all objects that are included in the search on this site and which have rewards. [#7165](https://github.com/Waiviogit/waivio/issues/7165)
