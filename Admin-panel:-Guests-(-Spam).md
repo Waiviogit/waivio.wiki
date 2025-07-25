@@ -13,6 +13,9 @@ It displays a list of all guest users, along with a search and mute feature.
 
 _______________
 # Spam
+
+The guest spam system works by checking posts with AI using a degree-based scale to determine whether a post is spam before it is published. This does not apply to whitelisted guest users.
+
 The second tab under "Guests" is "Spam".
 It will display a list of guest users that were suspected in spam activities.
 Each entry includes: 
@@ -54,3 +57,4 @@ If a user has been blocked by an admin, any attempt to perform an action should 
 - [#7556](https://github.com/Waiviogit/waivio/issues/7556)
 - [spam / whitelist] Skip spam check for guest user posts if the user is on the whitelist when publishing the post. [#7689](https://github.com/Waiviogit/waivio/issues/7689)
 - [admin / guest] Add guest users tab in Admin panel. [#7555](https://github.com/Waiviogit/waivio/issues/7555) [#7537](https://github.com/Waiviogit/waivio/issues/7537)
+- [guest / spam] Improve the spam detection system for guests by adding a degree-based scale. [#7620](https://github.com/Waiviogit/waivio/issues/7620)
