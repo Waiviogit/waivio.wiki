@@ -1647,3 +1647,5 @@ When opening an object, the tab that opens by default may vary:
 * [social.gifts / objects] when editing objects on social.gifts sometimes you need to reference other objects and their search should not be limited to hearted [#7402](https://github.com/Waiviogit/waivio/issues/7402)
 
 * social.gifts / compliance] According to FTC requirements, all affiliate links must be accompanied by a disclosure notice: "Affiliate Link" / "Earns commissions on purchases". [#7540](https://github.com/Waiviogit/waivio/issues/7540)
+
+* Show an error pop-up when RC is low or if any other issues occur with the request, and revert the heart state or action to the previous state for guests and Hive users. This ensures the user is informed of the error and the action doesn’t appear successful if it was actually canceled due to such issues. [#7547](https://github.com/Waiviogit/waivio/issues/7547)
