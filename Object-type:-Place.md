@@ -1,0 +1,2 @@
+### Additional information
+- [extention / place] Now we import businesses and restaurants, but increasingly we need cities, mountains, lakes, beaches, islands. We have a place object, but we need to add import with extension, data import, display on maps, on social.gifts sites, etc. [#7615](https://github.com/Waiviogit/waivio/issues/7615)
