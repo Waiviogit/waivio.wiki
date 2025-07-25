@@ -282,3 +282,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / tutorial] Add a new tutorial draft button [#7672](https://github.com/Waiviogit/waivio/issues/7672)
 - [extension / recipe] Add existing object check for "Create object" button in Recipe draft. [#7674](https://github.com/Waiviogit/waivio/issues/7674)
 - [extension / tutorial] In addition to the sequence of steps, the key task of the tutorial is to recognize the brands of all the products that appear on the screen. [#7686](https://github.com/Waiviogit/waivio/issues/7686)
+- [extension / recipe] There is no description in this video and in addition to the list of ingredients, AI should offer its own version of proportions. Now it often says "as needed", "to taste". [#7634](https://github.com/Waiviogit/waivio/issues/7634)
