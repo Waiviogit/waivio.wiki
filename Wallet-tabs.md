@@ -372,3 +372,4 @@ For all contracts:
 - [wallet / data] when ctrl+reload first the correct numbers are shown, and then they change to zero values. Now there is a serious drop in Hive Engine, but at first the correct ones are shown. [#7288](https://github.com/Waiviogit/waivio/issues/7288)
 - Fix contracts requests on wallet [#7297](https://github.com/Waiviogit/waivio/issues/7297)
 - [wallet / withdraw] due to delays in the Hive Engine, balance values ​​change. In this case, it is shown that on account 321 SWAP.HIVE, in the withdraw dialog, the balance is shown as 0.008 SWAP.HIVE [#7289](https://github.com/Waiviogit/waivio/issues/7289)
+- [HIVE / RC] Fix RC max by adding delegationOut, and add a new modal window displaying all RC information. [#7534](https://github.com/Waiviogit/waivio/issues/7534)
