@@ -38,4 +38,4 @@ If a user has been blocked by an admin, any attempt to perform an action should 
 ### Additional information
 - [#7538](https://github.com/Waiviogit/waivio/issues/7538)
 - [#7556](https://github.com/Waiviogit/waivio/issues/7556)
-
+- [spam / whitelist] Skip spam check for guest user posts if the user is on the whitelist when publishing the post. [#7689](https://github.com/Waiviogit/waivio/issues/7689)
