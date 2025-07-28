@@ -163,3 +163,8 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / publish] Redesign the "Ready to publish" and "Publish" buttons in the editor. [#7232](https://github.com/Waiviogit/waivio/issues/7232)
 - [post / edit] Don't rewrite the host in the JSON metadata if the post was edited. This ensures the original post host is preserved for the correct canonical URL, even if the post was edited through a different social site or Waivio. [#6300](https://github.com/Waiviogit/waivio/issues/6300)
 - Editor (new issue) [#5951](https://github.com/Waiviogit/waivio/issues/5951)
+- [editor / table] Table format fixes [#7447](https://github.com/Waiviogit/waivio/issues/7447)
+- [editor / preview] if there is an empty line before the title in the editor, then in the preview and in the published post the title will not be highlighted, but will be shown with ### symbols [#7375](https://github.com/Waiviogit/waivio/issues/7375)
+- [editor / table] inside cells you can highlight a bold part of a line, make new lines, but when you switch to Preview (1) all this is lost. When you Reload (2) the timelines are lost, but the bold selection is preserved. [#7420](https://github.com/Waiviogit/waivio/issues/7420)
+- [editor / table] tried to make a table in the 2nd column with pictures in the first. At first everything seemed to work, but if you reload, then adding pictures becomes very difficult (the table changes shape, etc.) [#7426](https://github.com/Waiviogit/waivio/issues/7426)
+- [editor / tables] check the display of tables on mobile devices. And the margins on the edges can be reduced. [#7440](https://github.com/Waiviogit/waivio/issues/7440)
