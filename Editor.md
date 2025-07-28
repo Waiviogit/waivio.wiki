@@ -162,3 +162,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - Editor (new issue) [#5951](https://github.com/Waiviogit/waivio/issues/5951)
 - [editor / publish] Redesign the "Ready to publish" and "Publish" buttons in the editor. [#7232](https://github.com/Waiviogit/waivio/issues/7232)
 - [post / edit] Don't rewrite the host in the JSON metadata if the post was edited. This ensures the original post host is preserved for the correct canonical URL, even if the post was edited through a different social site or Waivio. [#6300](https://github.com/Waiviogit/waivio/issues/6300)
+- Editor (new issue) [#5951](https://github.com/Waiviogit/waivio/issues/5951)
