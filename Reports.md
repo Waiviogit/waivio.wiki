@@ -33,3 +33,7 @@ Information on which the report will be generated -  text block where informatio
 |`Balance`| running total |
 
 ![image](https://user-images.githubusercontent.com/67378322/224737410-3cb2b494-9375-4043-9fdf-f14183d598bf.png)
+
+
+### Additional information
+- [rewards / report] change "Power" to "Upvotes" since WAIV, unlike HIVE, is awarded for posts in liquid form. [#7286](https://github.com/Waiviogit/waivio/issues/7286)
