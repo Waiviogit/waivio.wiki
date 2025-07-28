@@ -285,3 +285,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / recipe] There is no description in this video and in addition to the list of ingredients, AI should offer its own version of proportions. Now it often says "as needed", "to taste". [#7634](https://github.com/Waiviogit/waivio/issues/7634)
 - [extension / recipes] the recipe is given in the description, but in our version there are many differences [#7627](https://github.com/Waiviogit/waivio/issues/7627)
 - [extension / video] Add author information and ask the bot to be specific as possible regarding listed brands, places, and people. [#7624](https://github.com/Waiviogit/waivio/issues/7624)
+- [extension / video] By default, when generating the first post or recipe draft, we should also include video analysis. [#7490](https://github.com/Waiviogit/waivio/issues/7490)
