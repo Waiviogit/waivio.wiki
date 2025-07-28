@@ -169,3 +169,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / table] tried to make a table in the 2nd column with pictures in the first. At first everything seemed to work, but if you reload, then adding pictures becomes very difficult (the table changes shape, etc.) [#7426](https://github.com/Waiviogit/waivio/issues/7426)
 - [editor / tables] check the display of tables on mobile devices. And the margins on the edges can be reduced. [#7440](https://github.com/Waiviogit/waivio/issues/7440)
 - [editor / markdown] Add the ability to copy-paste in the editor using markdown language, and ensure it is displayed correctly. [#7496](https://github.com/Waiviogit/waivio/issues/7496)
+- [editor / hashtag] When typing hashtag, sometimes the correct value is replaced with the previous one. It feels like there are races and the old result comes later. This is a floating error. [#6699](https://github.com/Waiviogit/waivio/issues/6699)
