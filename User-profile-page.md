@@ -49,5 +49,6 @@ The user profile includes a navigation menu with the following sections and sub-
 
 ### Additional information
 - [profile / menu] It is most likely that it will not be possible to combine our items into a sub-menu, since they all require control over all columns. For now, it is proposed to simply change the order of the links in the menu. [#6962](https://github.com/Waiviogit/waivio/issues/6962)
+- [profile / text] the value of the Active field should be: "7 hours ago" [#6603](https://github.com/Waiviogit/waivio/issues/6603)
 
 
