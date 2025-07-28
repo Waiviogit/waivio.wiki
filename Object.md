@@ -1651,3 +1651,5 @@ When opening an object, the tab that opens by default may vary:
 * Show an error pop-up when RC is low or if any other issues occur with the request, and revert the heart state or action to the previous state for guests and Hive users. This ensures the user is informed of the error and the action doesn’t appear successful if it was actually canceled due to such issues. [#7547](https://github.com/Waiviogit/waivio/issues/7547)
 
 * [updates / heart] The heart icon appears outdated in the modal windows for adding object updates (e.g., when adding an object to a list, etc. [#7642](https://github.com/Waiviogit/waivio/issues/7642)
+
+* [object / search] if you take the URL of the page object and use it to search in the mode of adding new objects to the list, then a lot of garbage is shown. If you remove "page", then everything will be Ok. [#7242](https://github.com/Waiviogit/waivio/issues/7242)
