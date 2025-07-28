@@ -24,3 +24,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [sites / rewards] Fix the Mention reward card (secondary type) on social sites [#7506](https://github.com/Waiviogit/waivio/issues/7506)
 - [mentions / message] in the message you need to add the amount in WAIV tokens. This explanation is needed for people on other apps, since the information about sponsorship rewards is not integrated there. [#7527](https://github.com/Waiviogit/waivio/issues/7527)
 - [campaigns / mentions] If the campaign conditions specify Additional Requirements, a Legal Agreement, or a Legal Notice, they must be published in the comment about assigning rewards. [#7649](https://github.com/Waiviogit/waivio/issues/7649)
+- [campaigns / mentions] if the campaign requires eligibility to receive WAIV rewards, then you need to add the condition: 3. Hashtag #waivio [#7253](https://github.com/Waiviogit/waivio/issues/7253)
