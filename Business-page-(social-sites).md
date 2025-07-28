@@ -76,6 +76,7 @@ New design look for business and restaurant object type pages on social gifts si
 - The description is displayed differently depending on whether there is one picture or many [#6688](https://github.com/Waiviogit/waivio/issues/6688)
 - [social.gifts / maps] It would be nice if a click on an integrated map inside an object would lead to the opening of the main map with the given object highlighted. Perhaps there is a solution for this. [#6696](https://github.com/Waiviogit/waivio/issues/6696)
 - [business / map] Redirect to main map after clicking on map on any place of sites business or restaurant pages. [#6882](https://github.com/Waiviogit/waivio/issues/6882)
+- [menu item / view] Fix menu items view for business, person object types on social sites [#7438](https://github.com/Waiviogit/waivio/issues/7438)
 
 
 
