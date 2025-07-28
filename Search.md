@@ -30,3 +30,4 @@ Search by several permalinks in URL.
 - [search / multiple] Improve the search to display all objects when a link with several permalinks is pasted into the general search (Waivio and Social sites) [#6818](https://github.com/Waiviogit/waivio/issues/6818)
 - [editor / hashtags] if the hashtag name contains capital letters, the search does not work [#7379](https://github.com/Waiviogit/waivio/issues/7379)
 - [bots / ssr] Allow search engines to index only links to trusted websites in posts and comments; all other links will be removed from the page source served to bots. [#7626](https://github.com/Waiviogit/waivio/issues/7626)
+- [object / search] if you take the URL of the page object and use it to search in the mode of adding new objects to the list, then a lot of garbage is shown. If you remove "page", then everything will be Ok. [#7242](https://github.com/Waiviogit/waivio/issues/7242)
