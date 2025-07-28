@@ -127,3 +127,4 @@ The user can stop the website at any time. All traffic is redirected to the base
 - [website / pricing] in the website creation dialogs, add pricing information (as on the Manage page). Updated text is in the attachment. [#6053](https://github.com/Waiviogit/waivio/issues/6053)
 - [social.gifts / notifications] coffee.time received a notification that the site hosting is ending soon. And there was a credit deposit made and it still has a year ahead. [#7380](https://github.com/Waiviogit/waivio/issues/7380)
 - [sites / PayPal] Create a PayPal subscription program based on CAD with an amount of 39. [#7542](https://github.com/Waiviogit/waivio/issues/7542)
+- [sites / manage] Correct the daily cost and remaining days calculations, considering that subscription-based sites should not be included [#7399](https://github.com/Waiviogit/waivio/issues/7399)
