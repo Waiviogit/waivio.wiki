@@ -36,4 +36,4 @@ Guest users can create sites and have the ability to import objects.
 - [guest / post] Rewrite the guest's additional text using Markdown to ensure consistent display across all Hive platforms. [#7352](https://github.com/Waiviogit/waivio/issues/7352)
 - [guests / new] New guest first screens [#7589](https://github.com/Waiviogit/waivio/issues/7589)
 - [post / guest] guest waivio_hivecooking made a post, however, it never appeared in the profile. It's hard to understand which bot was responsible for the post. Also, I don't see the draft of this post in my profile. [#6911](https://github.com/Waiviogit/waivio/issues/6911)
-
+- [guest / mana] Restrict guests to a maximum of 5 posts or 10 comments. [#7489](https://github.com/Waiviogit/waivio/issues/7489)
