@@ -67,4 +67,26 @@ The modal window to confirm the action of canceling the reservation. After cance
 ![image](https://user-images.githubusercontent.com/67378322/224996676-9a521577-27de-4f53-b15b-39768a18d888.png)
 
 
+# Campaign post confirmation modal
+The Campaign post confirmation modal is displayed when a user attempts to publish a post connected to a sponsored campaign. Its purpose is to ensure compliance with technical and legal requirements before submission.
+
+
+Buttons:
+* Cancel: Abort submission, return to the editing screen.
+* Submit: Confirm compliance and publish the campaign post.
+* Close (X): Exit modal without submitting.
+
+Text:
+This review meets all the technical requirements of the {campaignType} and entitles you to specified rewards. The sponsor reserves the right to review all submissions manually before paying the rewards.
+In many jurisdictions, readers should be informed that the review has been partially sponsored. In order to meet these requirements, the following notice will be added to your post:
+This review was sponsored in part by ({sponsor}).
+
+Avoid using AI-generated content or images from the internet.
+Submissions containing such material may lead to blacklisting.
+
+<img width="1143" height="790" alt="image" src="https://github.com/user-attachments/assets/edffb749-c288-4444-af21-a1e27b4ae825" />
+
+
+### Additional information
+- [publish / warning] Add warning text to the "This review meets all the technical requirements ..." modal window. [#7731](https://github.com/Waiviogit/waivio/issues/7731)
 
