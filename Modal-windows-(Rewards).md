@@ -84,7 +84,7 @@ This review was sponsored in part by ({sponsor}).
 Avoid using AI-generated content or images from the internet.
 Submissions containing such material may lead to blacklisting.
 
-<img width="1143" height="790" alt="image" src="https://github.com/user-attachments/assets/edffb749-c288-4444-af21-a1e27b4ae825" />
+![image](https://github.com/user-attachments/assets/edffb749-c288-4444-af21-a1e27b4ae825)
 
 
 ### Additional information
