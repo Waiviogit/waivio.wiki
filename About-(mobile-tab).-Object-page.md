@@ -1,3 +1,4 @@
 ### Additional information
 - [objects / mobile] on the about page on objects, add a reward card display. Many objects open on the About page, while rewards are only shown on the Reviews page and can be difficult for new users to find. (+comment below about add 5 post in about tab)) [#4688](https://github.com/Waiviogit/waivio/issues/4688)
 - [mobile / links] if you copy the URL of a product on mobile, it will not open correctly on desktop [#5037](https://github.com/Waiviogit/waivio/issues/5037)
+- [profile / mobile] the title contains incorrect text about the user's activity (in the About column - correct) [#7712](https://github.com/Waiviogit/waivio/issues/7712)
