@@ -99,3 +99,4 @@ These help differentiate between attempts and actual sign-ins.
 
 ### Additional information
 * Add Google Analytics events [#7601](https://github.com/Waiviogit/waivio/issues/7601)
+* [system / analytics] The Google Analytics code from Waivio production should not be used in staging. [#7644](https://github.com/Waiviogit/waivio/issues/7644)
