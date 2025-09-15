@@ -46,6 +46,8 @@ When publishing a review, include the message: "This review was sponsored in par
 **Map**: If a post contains a GPS marker, a map will be displayed. Users can add maps to their posts using platforms like [[worldmappin.com](https://worldmappin.com/)](https://worldmappin.com/) or [[peakd.com](https://peakd.com/)](https://peakd.com/) to generate a map code, which is then embedded in the post. Our system ensures that any maps included in posts are properly displayed at the end.
 
 
+**Pin**: An authorized user can pin one post in their profile feed. The pinned post will always be displayed first.
+
 ### Post Additional Features:
 - Post Visibility Control: Moderators and site owners can now hide posts on their sites, enhancing content management and moderation capabilities.
 - Enhanced Tools for Sponsors: Sponsors viewing their sponsored posts now have access to additional tools: Reject Review and Add [user] to Blacklist. These features streamline the management of sponsored content, eliminating the need to search through reservations in the Earn / Reservations section.
@@ -83,3 +85,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [global / mute] Do not show posts and comments from globally muted users, when accessing their links directly. [#7657](https://github.com/Waiviogit/waivio/issues/7657)
 - [posts / compliance] in posts where there are product cards with Buy buttons, add disclosure notice: "Affiliate Link", and at the end of the block: "Earns commissions on purchases" (if there were cards with Buy buttons). [#7541](https://github.com/Waiviogit/waivio/issues/7541)
 - [ChatGPT / Waivio] when ChatGPT sends people to Waivio it replaces the @ symbol with %40 and this causes an error on Waivio [#7814](https://github.com/Waiviogit/waivio/issues/7814)
+- [posts / pin] Add a pin option in the user profile’s Posts tab to allow posts to appear at the top as important (e.g., giveaway campaign posts, etc.) [#6919](https://github.com/Waiviogit/waivio/issues/6919)
