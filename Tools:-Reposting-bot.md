@@ -47,3 +47,7 @@ Stop posts publishing
 Once stopped, posts publishing cannot be resumed. To temporarily suspend/resume posts publishing, please consider using the Active checkbox.
 Cancel / Stop
 ![image](https://github.com/user-attachments/assets/c8e994d8-695b-4a06-aa08-0177abcde6f9)
+
+
+### Additional information
+- [bot / reposting] Add Reposting bot to publish posts from various platforms to Waivio via extension. [#7113](https://github.com/Waiviogit/waivio/issues/7113) [#7114](https://github.com/Waiviogit/waivio/issues/7114)
