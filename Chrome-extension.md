@@ -308,3 +308,6 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / review] Fix the prompt for the review draft. It's too formal and needs to sound more natural and human. [#7806](https://github.com/Waiviogit/waivio/issues/7806)
 - [extension / avatar] When importing all these products using Analyze With AI, the avatars and galleries were manually selected correctly, however, after importing, the avatars on the products turned out to be different. [#7596](https://github.com/Waiviogit/waivio/issues/7596)
 - [extension / aliexpress] Add information from specifications block to import [#7275](https://github.com/Waiviogit/waivio/issues/7275)
+- [extension / buttons] Fix button names: Remove the word “Create” from the button names (for draft, recipe, and link). [#7671](https://github.com/Waiviogit/waivio/issues/7671)
+- [extensions / recipe] Fix the prompt for the recipe: when analyzing the video, all ingredients and equipment shown should be identified. Specifically, determine the brand. [#7685](https://github.com/Waiviogit/waivio/issues/7685)
+- extension / Instagram] when generating a specific recipe, the video loading phase flies by quickly, the recipe does not match the video (1). When trying to re-analyze (2), an error occurs. [#7705](https://github.com/Waiviogit/waivio/issues/7705)
