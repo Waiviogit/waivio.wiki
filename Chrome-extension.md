@@ -295,3 +295,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / analyze] I can't run page analysis on this store [#7816](https://github.com/Waiviogit/waivio/issues/7816)
 - [extension / waivio] Add support for Waivio posts to enable extension usage. [#7824](https://github.com/Waiviogit/waivio/issues/7824)
 - [extension / publish] If you click Publish during recipe generation, a warning is displayed. But if you click Ok on it, the entire generation process is interrupted. [#7830](https://github.com/Waiviogit/waivio/issues/7830)
+- [extension / analyze] on the Shopify store page very little information gets into the product analysis results [#7770](https://github.com/Waiviogit/waivio/issues/7770)
