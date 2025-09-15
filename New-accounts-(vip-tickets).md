@@ -65,3 +65,4 @@ When the user clicks on "Pay now," a transfer modal window appears. The user mus
 ### Additional information
 - [VIP tickets / WAIV] change payment for VIP tickets from HIVE to WAIV. The price should be calculated dynamically based on 3 HIVE per ticket and at the rate of USD in WAIV. [#4709](https://github.com/Waiviogit/waivio/issues/4709)
 - [VIP tickets / QR code] add display of URL as QR code to VIP ticket dialog so that it can be considered mobile immediately [#7346](https://github.com/Waiviogit/waivio/issues/7346)
+- [social.gifts / VIP tickets] The return URL should be tailored to the site to encourage new users to return to it. [#6555](https://github.com/Waiviogit/waivio/issues/6555)
