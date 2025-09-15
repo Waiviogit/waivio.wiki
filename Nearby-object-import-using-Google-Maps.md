@@ -97,3 +97,4 @@ A tag will be added to the Nearby import on social site maps.
 - [nearby / messages] change message text for Nearby [#7131](https://github.com/Waiviogit/waivio/issues/7131)
 - [nearby / text] Fix the text for the first step button to "Search", and rename the second step to "Search Results". [#7163](https://github.com/Waiviogit/waivio/issues/7163)
 - [settings / map default tag] Add Map Nearby Import Default Tag to Settings [#7050](https://github.com/Waiviogit/waivio/issues/7050)
+- [nearby / places] with the addition of places in the editor, you need to process places as places, not as businesses [#7668](https://github.com/Waiviogit/waivio/issues/7668)
