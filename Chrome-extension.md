@@ -107,7 +107,7 @@ This functionality scans the Amazon URL, generates the required file, and immedi
 
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/a1c1c947-777e-44cd-9bcd-2e3a24a2e0fa)
 
-## Create post draft
+## Create review draft
 This functionality creates a post based on a YouTube video using ChatGPT.
 The user can publish the draft directly to Waivio by clicking the Publish button.
 
@@ -300,3 +300,5 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / publish] If you click Publish during recipe generation, a warning is displayed. But if you click Ok on it, the entire generation process is interrupted. [#7830](https://github.com/Waiviogit/waivio/issues/7830)
 - [extension / analyze] on the Shopify store page very little information gets into the product analysis results [#7770](https://github.com/Waiviogit/waivio/issues/7770)
 - [extension / recipe] Add the ability to attach an image (e.g., a screenshot) in the recipe draft modal window so that, when the recipe object is created, its avatar will be generated from this image instead of the default preview. [#7774](https://github.com/Waiviogit/waivio/issues/7774)
+- [extension / review] Rename and fix Post draft: Rename to "Review draft". Fix prompt: the review should be in a meaningful format, include the author name, a summary of the text, and be written in the third person [#7775](https://github.com/Waiviogit/waivio/issues/7775)
+- [extension / video] The video is not always included in the tutorial text.[#7778](https://github.com/Waiviogit/waivio/issues/7778)
