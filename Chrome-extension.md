@@ -166,6 +166,9 @@ Since video analysis starts automatically at the beginning of the post creation 
 ![image](https://github.com/user-attachments/assets/3558f198-7228-4d49-9e08-c4cbf5b1e655)
 ![image](https://github.com/user-attachments/assets/be2ccfac-ae5a-4193-8b4d-1dc0487be4db)
 
+Image can be attached (e.g., a screenshot) in the recipe draft modal window so that, when the recipe object is created, its avatar will be generated from this image instead of the default preview. And show default preview.
+
+<img width="653" height="881" alt="Image" src="https://github.com/user-attachments/assets/7cf6f66e-4750-48bb-a5a4-bdb978eb27b7" />
 
 
 Fixes for the creation post modal window:
@@ -296,3 +299,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / waivio] Add support for Waivio posts to enable extension usage. [#7824](https://github.com/Waiviogit/waivio/issues/7824)
 - [extension / publish] If you click Publish during recipe generation, a warning is displayed. But if you click Ok on it, the entire generation process is interrupted. [#7830](https://github.com/Waiviogit/waivio/issues/7830)
 - [extension / analyze] on the Shopify store page very little information gets into the product analysis results [#7770](https://github.com/Waiviogit/waivio/issues/7770)
+- [extension / recipe] Add the ability to attach an image (e.g., a screenshot) in the recipe draft modal window so that, when the recipe object is created, its avatar will be generated from this image instead of the default preview. [#7774](https://github.com/Waiviogit/waivio/issues/7774)
