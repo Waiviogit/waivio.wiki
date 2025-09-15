@@ -47,3 +47,4 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 - [AI / imagine] all pictures are only square, attempt to set aspect ratio (AR) does not give the desired result [#7818](https://github.com/Waiviogit/waivio/issues/7818)
 - [ai assistant / modal] Rename item "Image" to "Imagine". [#7813](https://github.com/Waiviogit/waivio/issues/7813)
 - [ai assistant / system] Improve the architecture of the AI Assistant: instead of using a multi-agent structure, we will now use a system with a single agent and multiple tools. This agent will decide which tools to call and can combine answers from different tools simultaneously. [#7782](https://github.com/Waiviogit/waivio/issues/7782)
+- [ai assistant / editor] Add the ability for the AI Assistant to detect whether the user is currently in the editor or on a post, and provide this context to the AI so it can offer relevant assistance. [#7759](https://github.com/Waiviogit/waivio/issues/7759)
