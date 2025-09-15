@@ -1655,3 +1655,5 @@ When opening an object, the tab that opens by default may vary:
 * [object / search] if you take the URL of the page object and use it to search in the mode of adding new objects to the list, then a lot of garbage is shown. If you remove "page", then everything will be Ok. [#7242](https://github.com/Waiviogit/waivio/issues/7242)
 
 * [guest / updates] having problems calculating power for guest account (mana 100% + whitelisted) can't add update to object. [#7723](https://github.com/Waiviogit/waivio/issues/7723)
+
+* [objects / updates] in this example a new value is added to the object for the Name field, after a long wait the Updates list is empty. If you reload, the updates will appear. [#7597](https://github.com/Waiviogit/waivio/issues/7597)
