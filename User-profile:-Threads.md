@@ -29,4 +29,4 @@ The field for writing a thread is visible to unauthorized users. However, after 
 - [notification / user threads] add notification and checkbox to Notifications for threads by followed users [#6313](https://github.com/Waiviogit/waivio/issues/6313)
 - [threads / edit] When trying to edit a thread post, an incomprehensible transition occurs [#6512](https://github.com/Waiviogit/waivio/issues/6512)
 - [threads / unauthorized] Display writing field on Threads for Unauthorized Users, triggering authorization modal on interaction [#6775](https://github.com/Waiviogit/waivio/issues/6775)
-
+- [profile / comments] Comments that end up in Threads do not need to be repeated in Comments. [#7820](https://github.com/Waiviogit/waivio/issues/7820)
