@@ -1657,3 +1657,5 @@ When opening an object, the tab that opens by default may vary:
 * [guest / updates] having problems calculating power for guest account (mana 100% + whitelisted) can't add update to object. [#7723](https://github.com/Waiviogit/waivio/issues/7723)
 
 * [objects / updates] in this example a new value is added to the object for the Name field, after a long wait the Updates list is empty. If you reload, the updates will appear. [#7597](https://github.com/Waiviogit/waivio/issues/7597)
+
+* [object / updates] when adding an update (in this case, an avatar), the middle column goes to Updates, but then it takes a long time to load and appears empty. I would also like to speed up the process. [#7628](https://github.com/Waiviogit/waivio/issues/7628)
