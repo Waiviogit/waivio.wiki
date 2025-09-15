@@ -54,3 +54,4 @@ The **Settings** page allows you to configure various user preferences. Access i
 ### Additional information
 - [settings / favorites] Add favorites checkbox to the Settings to enable users to display linked objects in their posts in Favorites. [#6316](https://github.com/Waiviogit/waivio/issues/6316)
 - [tools / settings] enable slider by default (for all new hive users) [#6442](https://github.com/Waiviogit/waivio/issues/6442)
+- [exist screen / default] For new users exist screen must be enabled. It is advisable to do this for all guests as well. [#7703](https://github.com/Waiviogit/waivio/issues/7703)
