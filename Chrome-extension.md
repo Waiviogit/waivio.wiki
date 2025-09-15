@@ -291,3 +291,5 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / brand] The increased focus on recognizing product brands in videos sometimes has the side effect of causing phrases like "no specific brand specified", "no brand mentioned", etc. to appear in the final draft when the brand is not found. [#7773](https://github.com/Waiviogit/waivio/issues/7773)
 - [extension / recipe] Move the plus button to the same place as the preview. [#7793](https://github.com/Waiviogit/waivio/issues/7793)
 - [extension / recipes] you can't add a space in the title. Other letters work, you can even paste the space character, but pressing the space works as start/stop for the video [#7828](https://github.com/Waiviogit/waivio/issues/7828)
+- [extension / 3speak] when generating a recipe, the interface gets stuck at the "Analyzing content with AI" stage [#7831](https://github.com/Waiviogit/waivio/issues/7831)
+- [extension / analyze] I can't run page analysis on this store [#7816](https://github.com/Waiviogit/waivio/issues/7816)
