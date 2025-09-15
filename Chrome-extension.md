@@ -293,3 +293,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / recipes] you can't add a space in the title. Other letters work, you can even paste the space character, but pressing the space works as start/stop for the video [#7828](https://github.com/Waiviogit/waivio/issues/7828)
 - [extension / 3speak] when generating a recipe, the interface gets stuck at the "Analyzing content with AI" stage [#7831](https://github.com/Waiviogit/waivio/issues/7831)
 - [extension / analyze] I can't run page analysis on this store [#7816](https://github.com/Waiviogit/waivio/issues/7816)
+- [extension / waivio] Add support for Waivio posts to enable extension usage. [#7824](https://github.com/Waiviogit/waivio/issues/7824)
