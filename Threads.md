@@ -15,3 +15,4 @@ Threads can be edited in the post modal window mode and full-screen. After click
 - [threads / edit] When trying to edit a thread post, an incomprehensible transition occurs [#6512](https://github.com/Waiviogit/waivio/issues/6512)
 - [threads / unauthorized] Display writing field on Threads for Unauthorized Users, triggering authorization modal on interaction [#6775](https://github.com/Waiviogit/waivio/issues/6775)
 - Fix thread editor [#7355](https://github.com/Waiviogit/waivio/issues/7355)
+- [thread / paste link] when writing a thread, if you try to paste the specified link (Paste as text), an error occurs [#7780](https://github.com/Waiviogit/waivio/issues/7780)
