@@ -45,3 +45,4 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 - [ai assistant / modal] Fix AI assistant full-screen view: The messaging layout should be similar to the ChatGPT view, meaning messages should not be split across half the screen. Instead, they should use the full screen width. [#7724](https://github.com/Waiviogit/waivio/issues/7724)
 - [ai / update] Update the AI system to use the latest libraries. [#7675](https://github.com/Waiviogit/waivio/issues/7675)
 - [AI / imagine] all pictures are only square, attempt to set aspect ratio (AR) does not give the desired result [#7818](https://github.com/Waiviogit/waivio/issues/7818)
+- [ai assistant / modal] Rename item "Image" to "Imagine". [#7813](https://github.com/Waiviogit/waivio/issues/7813)
