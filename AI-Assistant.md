@@ -43,3 +43,4 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 - [ai / advanced] Add the ability to activate advanced AI and to update information for the AI assistant for site owner [#7044](https://github.com/Waiviogit/waivio/issues/7044)
 - [assistant / window] Add full-screen mode to the Waivio AI Assistant [#7449](https://github.com/Waiviogit/waivio/issues/7449)
 - [ai assistant / modal] Fix AI assistant full-screen view: The messaging layout should be similar to the ChatGPT view, meaning messages should not be split across half the screen. Instead, they should use the full screen width. [#7724](https://github.com/Waiviogit/waivio/issues/7724)
+- [ai / update] Update the AI system to use the latest libraries. [#7675](https://github.com/Waiviogit/waivio/issues/7675)
