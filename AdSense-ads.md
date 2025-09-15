@@ -1,6 +1,6 @@
 The **AdSense advertisements** page is a user interface designed to help website owners integrate Google AdSense ads into their website. This ensures ads are displayed across all pages of the site, providing a consistent and seamless ad experience for visitors.
 
-![image](https://github.com/user-attachments/assets/e8421016-6588-45ff-8e42-7b65c1bb1bbd)
+![image](https://github.com/user-attachments/assets/3447f95c-e013-43db-9bf1-3b13afa151cd)
 
 Unfortunately, the 'AdSense ads' program does not seem to work as expected. After completing all the steps, there is still a high probability that Google AdSense will not approve the domain unless the site meets AdSense policy criteria. We are currently investigating the reasons for this.
 
@@ -43,7 +43,19 @@ This dropdown menu allows users to control how frequently ads are displayed on t
 - **Note**: Choose the advertising intensity to balance user experience with revenue generation.
 ![image](https://github.com/user-attachments/assets/181d3bf1-1f1d-4304-893a-c3ef0315c172)
 
+
+
+### Display Ad Unit Code Section
+This section allows users to add their Display Ad unit code, which will be embedded in the site's header. To display ads in specific locations, the user needs to provide the data-ad-slot unique identifier from AdSense.
+- **Label**: Display ad unit code
+- **Placeholder**: Paste your display ad unit code here
+- **Note**: Add to display this type across all site pages. See setup details. Where details is a link to https://www.waivio.com/object/nvo-adsense-display-ad-unit-guide.
+![image](https://github.com/user-attachments/assets/f6389fdc-6d91-4866-b64d-5cc01b2b2ec6)
+
+
+
 ### Additional information
 - Paste AdSense code to all site pages to head tag [#5820](https://github.com/Waiviogit/waivio/issues/5820)
 - Add ads.txt for adsense [#5899](https://github.com/Waiviogit/waivio/issues/5899)
 - [social.gifts / adsense] Add a new tab to the site configuration: AdSense ads [#5802](https://github.com/Waiviogit/waivio/issues/5802)
+- [adsense / units] Add "Display ad unit code" field to AdSense ads tab. [#7669](https://github.com/Waiviogit/waivio/issues/7669)
