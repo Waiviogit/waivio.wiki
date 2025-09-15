@@ -14,4 +14,4 @@
 - There will be a check against the blacklist and muted list to avoid linking objects if the comment author is in one of these lists. [#7575](https://github.com/Waiviogit/waivio/issues/7575)
 - [global / mute] Do not show posts and comments from globally muted users, when accessing their links directly. [#7657](https://github.com/Waiviogit/waivio/issues/7657)
 - [guest / comments] we fixed the links in the signatures on guest posts, but there are still errors in the guest comments [#7708](https://github.com/Waiviogit/waivio/issues/7708)
-
+- [comments / blinking] funny case where part of URL https://waivio.com/@social.gifts is perceived as image social.gif or something like that. [#7443](https://github.com/Waiviogit/waivio/issues/7443)
