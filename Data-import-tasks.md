@@ -77,3 +77,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [rating / master] Add master functionality for the rating value. The master value will take precedence over all others. [#7277](https://github.com/Waiviogit/waivio/issues/7277)
 - [import / description] Remove the text "Description by ChatGPT" that is added to the description through import tools (for newly added ones). [#7262](https://github.com/Waiviogit/waivio/issues/7262)
 - [import / recipe] Use only the new model for recipe image creation; the old one can be deprecated. [#7776](https://github.com/Waiviogit/waivio/issues/7776)
+- [import / recipe] On the recipe re-import, if some fields were rejected, new updates should be generated for them. [#7794](https://github.com/Waiviogit/waivio/issues/7794)
