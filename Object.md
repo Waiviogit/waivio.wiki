@@ -1661,3 +1661,5 @@ When opening an object, the tab that opens by default may vary:
 * [object / updates] when adding an update (in this case, an avatar), the middle column goes to Updates, but then it takes a long time to load and appears empty. I would also like to speed up the process. [#7628](https://github.com/Waiviogit/waivio/issues/7628)
 
 * [avatars / animated gifs] If you paste an animated GIF into the avatar add dialog, it becomes static. If you paste it directly into the editor, it remains animated and then, using the image URL, you can get an animated avatar. You need to fix the dialog. [#7637](https://github.com/Waiviogit/waivio/issues/7637)
+
+* [product / options] the product had the Color:Black option, reject it, to add the same option, but with a picture. The dialog continues to give an error that the parameter with such a value still exists, although it is rejected. [#7786](https://github.com/Waiviogit/waivio/issues/7786)
