@@ -1,2 +1,3 @@
 ### Additional information
 - [avatars / animated gifs] If you paste an animated GIF into the avatar add dialog, it becomes static. If you paste it directly into the editor, it remains animated and then, using the image URL, you can get an animated avatar. You need to fix the dialog. [#7637](https://github.com/Waiviogit/waivio/issues/7637)
+- [social.gifts / avatar] can't add avatar to page object on social.gifts site. Works fine on Waivio. [#7805](https://github.com/Waiviogit/waivio/issues/7805)
