@@ -171,3 +171,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / markdown] Add the ability to copy-paste in the editor using markdown language, and ensure it is displayed correctly. [#7496](https://github.com/Waiviogit/waivio/issues/7496)
 - [editor / hashtag] When typing hashtag, sometimes the correct value is replaced with the previous one. It feels like there are races and the old result comes later. This is a floating error. [#6699](https://github.com/Waiviogit/waivio/issues/6699)
 - [publish / warning] Add warning text to the "This review meets all the technical requirements ..." modal window. [#7731](https://github.com/Waiviogit/waivio/issues/7731)
+- [editor / URL] if you add a URL to the word on the right, the submit button is out of sight (1). And if you click outside the field and even continue typing, the field remains open (2). [#7803](https://github.com/Waiviogit/waivio/issues/7803)
