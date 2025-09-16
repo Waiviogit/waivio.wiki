@@ -37,4 +37,4 @@ Main modal windows details [Add update object modal window. Main template](https
 - the description preview (left sidebar) will look for a period in the sentence, so as not to display an incomplete sentence or a broken word.
 - Mix paragraphs with pictures from gallery on description page [#5485](https://github.com/Waiviogit/waivio/issues/5485)
 - [social.gifts / description] on product, business, link, when displaying description, photos from the gallery are selected. The weight of the collected votes must be taken into account there. There should also be order with tags. [#6863](https://github.com/Waiviogit/waivio/issues/6863)
-
+- [social.gifts / gallery] when inserting images into the description on products, it is important that the sequence matches the votes on updates [#7599](https://github.com/Waiviogit/waivio/issues/7599)
