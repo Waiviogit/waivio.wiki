@@ -41,6 +41,7 @@ After clicking the image button:
 ![image](https://github.com/user-attachments/assets/011f3315-df23-4205-be77-e887404fc16c)
 ![image](https://github.com/user-attachments/assets/69dc7526-47ae-44b3-b9d5-420ffa8226fa)
 
+And image-to-text functionality.
 
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
@@ -71,3 +72,4 @@ After clicking the image button:
 - [ai assistant / editor] Add the ability for the AI Assistant to detect whether the user is currently in the editor or on a post, and provide this context to the AI so it can offer relevant assistance. [#7759](https://github.com/Waiviogit/waivio/issues/7759)
 - [AI / info] Add the ability to suggest an active action (intention) on the site while responding to a user's question, such as:If there are active campaigns, guide the user in that direction. If the user is not logged in (as if it's their first time), prompt them to use a guest account (sign in via Google). Enable the AI to know basic information about the user (if the user is logged in on the site). [#7577](https://github.com/Waiviogit/waivio/issues/7577)
 - [ai assistant / image] Allow user to generate or change images via AI Assistant [#7757](https://github.com/Waiviogit/waivio/issues/7757) [#7756](https://github.com/Waiviogit/waivio/issues/7756)  [#7755](https://github.com/Waiviogit/waivio/issues/7755)
+- [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
