@@ -180,8 +180,11 @@ Fixes for the creation post modal window:
 - Existing object check for "Create object" button in Recipe draft. 
 <img width="514" height="196" alt="Image" src="https://github.com/user-attachments/assets/ccfd1121-294a-411a-9eba-203428a1be0a" />
 
+The object creation modal window with the object link opens after clicking Create object in the Recipe draft.
+<img width="533" height="165" alt="image" src="https://github.com/user-attachments/assets/c9c1a5a7-adab-44d1-a2ca-8ee7ea0fd359" />
+
 ## Supported platforms
-The extension supports YouTube, YouTube Shorts, TikTok, and Instagram.
+The extension supports YouTube, YouTube Shorts, TikTok, Instagram, 3Speak, Waivio.
 Buttons:
 - Create post draft
 - Create recipe draft
