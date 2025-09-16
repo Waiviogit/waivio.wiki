@@ -21,6 +21,27 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 
 ![Image](https://github.com/user-attachments/assets/ddc7599d-38a8-488f-8fc7-33b8ff557f55)
 
+
+## AI Assistant and Images
+Users will be able to **generate an image from scratch** (similar to other bots like ChatGPT or Midjourney) by:
+
+- Manually typing /imagine, or
+- Using certain phrases like “Create image…” to let the AI know they want to generate an image.
+
+If the user wants to **generate an image based on an existing image**, they can click the plus button (located near the send button). This button will offer a single option: add image (similar to the plus button in the editor). The uploaded image will be used as a reference for generation.
+
+After clicking the image button:
+
+- A standard modal window will appear for uploading an image.
+- Users can upload up to 2 images. After that, the option to add more images will no longer be displayed.
+- Once the image is uploaded and the modal is closed, the image will appear in the text input field, and the /imagine command will be added automatically.
+
+
+![image](https://github.com/user-attachments/assets/633e3bb0-cecf-471a-a1cb-ee39c768d065)
+![image](https://github.com/user-attachments/assets/011f3315-df23-4205-be77-e887404fc16c)
+![image](https://github.com/user-attachments/assets/69dc7526-47ae-44b3-b9d5-420ffa8226fa)
+
+
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
