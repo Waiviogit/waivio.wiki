@@ -172,3 +172,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / hashtag] When typing hashtag, sometimes the correct value is replaced with the previous one. It feels like there are races and the old result comes later. This is a floating error. [#6699](https://github.com/Waiviogit/waivio/issues/6699)
 - [publish / warning] Add warning text to the "This review meets all the technical requirements ..." modal window. [#7731](https://github.com/Waiviogit/waivio/issues/7731)
 - [editor / URL] if you add a URL to the word on the right, the submit button is out of sight (1). And if you click outside the field and even continue typing, the field remains open (2). [#7803](https://github.com/Waiviogit/waivio/issues/7803)
+- [editor / image] If you try to delete an empty line before a picture in the editor, instead of moving to the line above, the picture is selected. [#7804](https://github.com/Waiviogit/waivio/issues/7804)
