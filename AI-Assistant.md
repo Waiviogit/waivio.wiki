@@ -103,3 +103,4 @@ When the user is on a social site list, currentPageContent will be filled with c
 - [ai assistant / posts] Change default options and text for AI Assistant when the user is on a post or in the editor. [#7873](https://github.com/Waiviogit/waivio/issues/7873)
 - [ai assistant / context] Add additional info for currentPageContent. [#7858](https://github.com/Waiviogit/waivio/issues/7858)
 - [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
+- Add the ability for the AI Assistant to detect when the user is currently in the editor and writing a post, so it can provide relevant assistance with post creation. [#7758](https://github.com/Waiviogit/waivio/issues/7758)
