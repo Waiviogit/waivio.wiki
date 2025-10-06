@@ -86,3 +86,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [posts / compliance] in posts where there are product cards with Buy buttons, add disclosure notice: "Affiliate Link", and at the end of the block: "Earns commissions on purchases" (if there were cards with Buy buttons). [#7541](https://github.com/Waiviogit/waivio/issues/7541)
 - [ChatGPT / Waivio] when ChatGPT sends people to Waivio it replaces the @ symbol with %40 and this causes an error on Waivio [#7814](https://github.com/Waiviogit/waivio/issues/7814)
 - [posts / pin] Add a pin option in the user profile’s Posts tab to allow posts to appear at the top as important (e.g., giveaway campaign posts, etc.) [#6919](https://github.com/Waiviogit/waivio/issues/6919)
+- [social.gifts / recipe] a specific URL is causing an error [#7807](https://github.com/Waiviogit/waivio/issues/7807)
