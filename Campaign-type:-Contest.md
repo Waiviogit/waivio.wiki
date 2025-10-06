@@ -1,0 +1,2 @@
+### Additional information
+- [judges / notification] Add a notification to the bell and Telegram to inform the user that they have been added as a judge to a campaign. [#7729](https://github.com/Waiviogit/waivio/issues/7729)
