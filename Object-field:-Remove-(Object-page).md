@@ -35,3 +35,7 @@ After clicking, on Remove in this post, the user will be redirected to Update ta
 ![image](https://user-images.githubusercontent.com/67378322/235425740-f3908bbb-8fda-415e-a608-3c2bf0fc84f0.png)
 
 ![image](https://user-images.githubusercontent.com/67378322/235425820-951fe0f7-e94f-428c-83fc-334e4387c584.png)
+
+
+### Additional information
+- [objects / remove] Restore the remove option in the three-dot menu for posts on objects. [#7845](https://github.com/Waiviogit/waivio/issues/7845)
