@@ -324,3 +324,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - Extension fixes: Added a button to minimize the window, making it easier to rewind or fast-forward videos. Fixed an issue where the "Create object" button could get stuck when clicking on several videos in a row (around 5 or more). [#7844](https://github.com/Waiviogit/waivio/issues/7844)
 - [extension / recipe] Pull the first image from the post to use as the default avatar for the recipe object when creating a recipe draft on Waivio. [#7838](https://github.com/Waiviogit/waivio/issues/7838)
 - [extension / analyze] It would be good to add the Add to list field to the Add Product dialog (analyze with AI): so that after creating an object, it would be immediately added to the specified list. [#7846](https://github.com/Waiviogit/waivio/issues/7846)
+- Increase the video upload size from 50 MB to 100 MB. [#7847](https://github.com/Waiviogit/waivio/issues/7847)
