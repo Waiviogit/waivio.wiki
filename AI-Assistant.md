@@ -53,6 +53,9 @@ Suggest a comment for this post.
 Highlight the places mentioned in this post.
 ![image](https://github.com/user-attachments/assets/56a2c5e5-fa3f-45fa-b4da-5efdf68b3c5c)
 
+
+currentPageContent sends with "I am looking at this post:".
+
 ## AI Assistant in Editor
 Default options and text for AI Assistant when the user is on an editor:
 Do you need any help with writing a post?
@@ -61,6 +64,11 @@ Suggest hashtags
 Proofread
 ![image](https://github.com/user-attachments/assets/6b8a7102-2fa3-4a4e-8639-6093896c625c)
 
+currentPageContent sends with "I am writing a post:".
+
+## AI Assistant in Lists on Social Sites
+When the user is on a social site list, currentPageContent will be filled with catalog information using the format:
+"I am seeing the catalog {mainListName} with items included: {item1}, {item2}, etc.".
 
 
 ### Additional information
@@ -97,3 +105,4 @@ Proofread
 - [social.gifts / ai] The products on the website are marked correctly (see sitemap.xml) and with the exact wording the product is found, but the slightest deviations and does not respond [#7893](https://github.com/Waiviogit/waivio/issues/7893)
 - [social.gifts / AI] In this example, the AI ​​promotes rewards for products that are not included in the site (not marked with hearts by the site owner, not in the search). [#7892](https://github.com/Waiviogit/waivio/issues/7892)
 - [ai assistant / posts] Change default options and text for AI Assistant when the user is on a post or in the editor. [#7873](https://github.com/Waiviogit/waivio/issues/7873)
+- [ai assistant / context] Add additional info for currentPageContent. [#7858](https://github.com/Waiviogit/waivio/issues/7858)
