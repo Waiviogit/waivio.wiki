@@ -21,7 +21,7 @@ Location where crop editor can be found:
 |`IMAGE`|image preview with frame|
 |`CANCEL`|cross button on image to cancel adding picture|
 |`ZOOM`|slider to change zoom|
-|`ROTATE`|two buttons left and right to rotate picture|
+|`EDIT`|two buttons "Rotate" (rotate clockwise) and "Mirror" (left-right)|
 |`SAVE`|"Save" button to save pictures changes|
 
 
@@ -29,4 +29,4 @@ Location where crop editor can be found:
 
 ### Additional information
 - Remove crop editor for general editor (leave the paste to clipboard) [#5605](https://github.com/Waiviogit/waivio/issues/5605) 
-
+- [image / mirror] when loading an avatar, allow not only rotate (always clockwise), but also mirror (left-right) [#7791](https://github.com/Waiviogit/waivio/issues/7791)
