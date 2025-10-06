@@ -51,3 +51,4 @@ Cancel / Stop
 
 ### Additional information
 - [bot / reposting] Add Reposting bot to publish posts from various platforms to Waivio via extension. [#7113](https://github.com/Waiviogit/waivio/issues/7113) [#7114](https://github.com/Waiviogit/waivio/issues/7114)
+- [extension / reposting] Improve the reposting bot queue, as posting by guests (e.g., waivio_hivecooking) is slow. [#7834](https://github.com/Waiviogit/waivio/issues/7834)
