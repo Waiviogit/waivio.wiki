@@ -23,11 +23,7 @@ Tooltip on hover: Update AI Assistant for the site. Can only be done once per da
 
 
 ## AI Assistant and Images
-Users will be able to **generate an image from scratch** (similar to other bots like ChatGPT or Midjourney) by:
-
-- Manually typing /imagine, or
-- Using certain phrases like “Create image…” to let the AI know they want to generate an image.
-
+Users will be able to **generate an image from scratch** (similar to other bots like ChatGPT or Midjourney).
 If the user wants to **generate an image based on an existing image**, they can click the plus button (located near the send button). This button will offer a single option: add image (similar to the plus button in the editor). The uploaded image will be used as a reference for generation.
 
 After clicking the image button:
@@ -106,3 +102,4 @@ When the user is on a social site list, currentPageContent will be filled with c
 - [social.gifts / AI] In this example, the AI ​​promotes rewards for products that are not included in the site (not marked with hearts by the site owner, not in the search). [#7892](https://github.com/Waiviogit/waivio/issues/7892)
 - [ai assistant / posts] Change default options and text for AI Assistant when the user is on a post or in the editor. [#7873](https://github.com/Waiviogit/waivio/issues/7873)
 - [ai assistant / context] Add additional info for currentPageContent. [#7858](https://github.com/Waiviogit/waivio/issues/7858)
+- [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
