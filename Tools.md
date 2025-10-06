@@ -13,3 +13,7 @@
 | [Create](https://github.com/Waiviogit/waivio/wiki/Create-new-website) |
 | [Manage](https://github.com/Waiviogit/waivio/wiki/Manage-websites) |
 | [Reports](https://github.com/Waiviogit/waivio/wiki/Reports-for-websites) |
+
+
+### Additional information
+- [tools / error] The user is logged in, and when going to tools an error occurs (as if logged out), but the user remains logged in. [#7875](https://github.com/Waiviogit/waivio/issues/7875)
