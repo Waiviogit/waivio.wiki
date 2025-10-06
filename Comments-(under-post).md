@@ -15,3 +15,4 @@
 - [global / mute] Do not show posts and comments from globally muted users, when accessing their links directly. [#7657](https://github.com/Waiviogit/waivio/issues/7657)
 - [guest / comments] we fixed the links in the signatures on guest posts, but there are still errors in the guest comments [#7708](https://github.com/Waiviogit/waivio/issues/7708)
 - [comments / blinking] funny case where part of URL https://waivio.com/@social.gifts is perceived as image social.gif or something like that. [#7443](https://github.com/Waiviogit/waivio/issues/7443)
+- [comments / object] User coffee.time added a comment with a link to a restaurant (added via Nearby - the object was created and the post is linked to it), but there is no link to the object in the comment itself, although if you click edit, it is there. [#7882](https://github.com/Waiviogit/waivio/issues/7882)
