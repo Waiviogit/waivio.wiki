@@ -75,3 +75,4 @@ And image-to-text functionality.
 - [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
 - [ai assistant / rewards] Recommend active campaigns to user in more active way [#7869](https://github.com/Waiviogit/waivio/issues/7869)
 - [social.gifts / ai] The products on the website are marked correctly (see sitemap.xml) and with the exact wording the product is found, but the slightest deviations and does not respond [#7893](https://github.com/Waiviogit/waivio/issues/7893)
+- [social.gifts / AI] In this example, the AI ​​promotes rewards for products that are not included in the site (not marked with hearts by the site owner, not in the search). [#7892](https://github.com/Waiviogit/waivio/issues/7892)
