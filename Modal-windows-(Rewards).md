@@ -89,4 +89,4 @@ Submissions containing such material may lead to blacklisting.
 
 ### Additional information
 - [publish / warning] Add warning text to the "This review meets all the technical requirements ..." modal window. [#7731](https://github.com/Waiviogit/waivio/issues/7731)
-
+- [campaigns / hashtag] when the campaign condition is to include a hashtag, then in the conditions you need to write "Include hashtag #.....", and not "Link to..." [#7856](https://github.com/Waiviogit/waivio/issues/7856)
