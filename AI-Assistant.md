@@ -66,6 +66,11 @@ currentPageContent sends with "I am writing a post:".
 When the user is on a social site list, currentPageContent will be filled with catalog information using the format:
 "I am seeing the catalog {mainListName} with items included: {item1}, {item2}, etc.".
 
+## AI Assistant and user context
+
+- Whether the user is authorized for data import or not.
+- The user’s mana.
+- And user description and social channels (it seems all filled-in user profile information can be included there).
 
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
@@ -104,3 +109,4 @@ When the user is on a social site list, currentPageContent will be filled with c
 - [ai assistant / context] Add additional info for currentPageContent. [#7858](https://github.com/Waiviogit/waivio/issues/7858)
 - [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
 - Add the ability for the AI Assistant to detect when the user is currently in the editor and writing a post, so it can provide relevant assistance with post creation. [#7758](https://github.com/Waiviogit/waivio/issues/7758)
+- [ai assistant / context] Add information to the AI assistant context about the user regarding data import and mana. [#7822](https://github.com/Waiviogit/waivio/issues/7822)
