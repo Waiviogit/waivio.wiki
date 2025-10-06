@@ -1665,3 +1665,5 @@ When opening an object, the tab that opens by default may vary:
 * [product / options] the product had the Color:Black option, reject it, to add the same option, but with a picture. The dialog continues to give an error that the parameter with such a value still exists, although it is rejected. [#7786](https://github.com/Waiviogit/waivio/issues/7786)
 
 * [objects / remove] Restore the remove option in the three-dot menu for posts on objects. [#7845](https://github.com/Waiviogit/waivio/issues/7845)
+
+* [social.gifts / avatar] The list continues to show the old avatar, which the site owner replaced with a new one, and even rejected it. [#7855](https://github.com/Waiviogit/waivio/issues/7855)
