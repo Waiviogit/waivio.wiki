@@ -1663,3 +1663,5 @@ When opening an object, the tab that opens by default may vary:
 * [avatars / animated gifs] If you paste an animated GIF into the avatar add dialog, it becomes static. If you paste it directly into the editor, it remains animated and then, using the image URL, you can get an animated avatar. You need to fix the dialog. [#7637](https://github.com/Waiviogit/waivio/issues/7637)
 
 * [product / options] the product had the Color:Black option, reject it, to add the same option, but with a picture. The dialog continues to give an error that the parameter with such a value still exists, although it is rejected. [#7786](https://github.com/Waiviogit/waivio/issues/7786)
+
+* [objects / remove] Restore the remove option in the three-dot menu for posts on objects. [#7845](https://github.com/Waiviogit/waivio/issues/7845)
