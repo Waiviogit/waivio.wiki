@@ -327,3 +327,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - Increase the video upload size from 50 MB to 100 MB. [#7847](https://github.com/Waiviogit/waivio/issues/7847)
 - [extension / TikTok] Video analysis stopped working. The uploaded URL was blocked. [#7876](https://github.com/Waiviogit/waivio/issues/7876)
 - [extension / social] Add support for social sites to enable extension usage. [#7835](https://github.com/Waiviogit/waivio/issues/7835)
+- [extension / page] In the extension, pressing the spacebar still starts/stops the video on the main page [#7879](https://github.com/Waiviogit/waivio/issues/7879)
