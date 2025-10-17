@@ -55,3 +55,4 @@ The **Settings** page allows you to configure various user preferences. Access i
 - [settings / favorites] Add favorites checkbox to the Settings to enable users to display linked objects in their posts in Favorites. [#6316](https://github.com/Waiviogit/waivio/issues/6316)
 - [tools / settings] enable slider by default (for all new hive users) [#6442](https://github.com/Waiviogit/waivio/issues/6442)
 - [exist screen / default] For new users exist screen must be enabled. It is advisable to do this for all guests as well. [#7703](https://github.com/Waiviogit/waivio/issues/7703)
+- [exit page / default] All users should have the exit page enabled by default. You can flip the flag to Disable Exit Page if that makes things easier. Only users who have actively chosen this option should not see the exit screen. [#7921](https://github.com/Waiviogit/waivio/issues/7921)
