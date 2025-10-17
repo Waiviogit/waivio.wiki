@@ -65,8 +65,41 @@ Telegram text: {username} was added as a judge to {primaryObjectName}.
 
 ![image](https://github.com/user-attachments/assets/12ce9731-9818-46a1-a82b-058650b00c5d)
 
+## Comments systems for winners
+After the contest ends, we will announce the results by posting comments under the winning posts.
+
+There will potentially be three winners:
+- For the 1st place winner, we will write a general comment containing all the contest results, mentioning all winners and participants (or just the first 100 if there are too many).
+```
+Thanks to everyone who participated in the contest campaign by {sponsorNameLink}!
+
+After carefully reviewing the entries and all the creative comments, we’re excited to announce the winners:
+1st place: @winner1 — ${amount}  USD ({amount} WAIV)
+2nd place: @winner2 — ${amount}  USD ({amount}  WAIV)
+3rd place:@winner3 — ${amount}  USD ({amount}  WAIV)
+
+Each winner impressed us with their unique contributions and well-thought-out posts, congratulations!
+
+Big thanks to all participants for joining and supporting the campaign: @user1, @user2, @user3 ...
+
+We loved seeing your insights and enthusiasm. Stay tuned for more contests, campaigns, and chances to earn!
+You can track your rewards and explore active campaigns [here](https://www.waivio.com/rewards/global).
+
+Keep creating and good luck next time!
+```
+- The 2nd and 3rd place winners will receive a brief comment under their post, mentioning only them.
+```
+Congratulations @winner2!
+
+You’ve secured {2nd or 3rd} place in the recent contest campaign by {sponsorNameLink}!
+As a reward, you’ll receive ${amount} USD ({amount} WAIV), well deserved!
+
+Thanks for your thoughtful post and participation.
+Keep an eye on upcoming campaigns [here](https://www.waivio.com/rewards/global), more chances to win await!
+```
 
 ### Additional information
 - [judges / notification] Add a notification to the bell and Telegram to inform the user that they have been added as a judge to a campaign. [#7729](https://github.com/Waiviogit/waivio/issues/7729)
 - [contest / judges] Add Judges tab to Rewards. [#7727](https://github.com/Waiviogit/waivio/issues/7727) [#7726](https://github.com/Waiviogit/waivio/issues/7726)
 - [campaign / contest] Add a new campaign type: Contest (Object) [#7654](https://github.com/Waiviogit/waivio/issues/7654) [#7714](https://github.com/Waiviogit/waivio/issues/7714) [#7715](https://github.com/Waiviogit/waivio/issues/7715)
+- [contest / object] Add comments systems for contest object campaign type. [#7733](https://github.com/Waiviogit/waivio/issues/7733)
