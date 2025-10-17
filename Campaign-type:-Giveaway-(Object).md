@@ -31,7 +31,6 @@ The section should include:
 
 ![image](https://github.com/user-attachments/assets/8a2d9b0a-32e6-497a-a7c5-bf11a7f40680)
 
-![image](https://github.com/user-attachments/assets/d107f797-b997-462d-8002-5311e8ce6563)
 
 
 
