@@ -326,3 +326,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / analyze] It would be good to add the Add to list field to the Add Product dialog (analyze with AI): so that after creating an object, it would be immediately added to the specified list. [#7846](https://github.com/Waiviogit/waivio/issues/7846)
 - Increase the video upload size from 50 MB to 100 MB. [#7847](https://github.com/Waiviogit/waivio/issues/7847)
 - [extension / TikTok] Video analysis stopped working. The uploaded URL was blocked. [#7876](https://github.com/Waiviogit/waivio/issues/7876)
+- [extension / social] Add support for social sites to enable extension usage. [#7835](https://github.com/Waiviogit/waivio/issues/7835)
