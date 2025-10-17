@@ -374,3 +374,4 @@ For all contracts:
 - [wallet / withdraw] due to delays in the Hive Engine, balance values ​​change. In this case, it is shown that on account 321 SWAP.HIVE, in the withdraw dialog, the balance is shown as 0.008 SWAP.HIVE [#7289](https://github.com/Waiviogit/waivio/issues/7289)
 - [HIVE / RC] Fix RC max by adding delegationOut, and add a new modal window displaying all RC information. [#7534](https://github.com/Waiviogit/waivio/issues/7534)
 - [wallet / zeros] All accounts show zero balances. [#7872](https://github.com/Waiviogit/waivio/issues/7872)
+- [wallet / guest] Only a limited history of transactions on the public network account is shown. [#7871](https://github.com/Waiviogit/waivio/issues/7871)
