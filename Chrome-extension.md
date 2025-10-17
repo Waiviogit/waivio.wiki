@@ -329,3 +329,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / social] Add support for social sites to enable extension usage. [#7835](https://github.com/Waiviogit/waivio/issues/7835)
 - [extension / page] In the extension, pressing the spacebar still starts/stops the video on the main page [#7879](https://github.com/Waiviogit/waivio/issues/7879)
 - [data import / avatars] Sometimes text appears in generated avatars. You need to add the "no text" instruction to the image generation request. [#7881](https://github.com/Waiviogit/waivio/issues/7881)
+- [extension / import] when creating a recipe, in 10-15% of cases, there is a failure in Data Import. The recipe is created, the post is published, but the information about the recipe still does not appear. You have to re-import. [#7832](https://github.com/Waiviogit/waivio/issues/7832)
