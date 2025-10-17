@@ -328,3 +328,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / TikTok] Video analysis stopped working. The uploaded URL was blocked. [#7876](https://github.com/Waiviogit/waivio/issues/7876)
 - [extension / social] Add support for social sites to enable extension usage. [#7835](https://github.com/Waiviogit/waivio/issues/7835)
 - [extension / page] In the extension, pressing the spacebar still starts/stops the video on the main page [#7879](https://github.com/Waiviogit/waivio/issues/7879)
+- [data import / avatars] Sometimes text appears in generated avatars. You need to add the "no text" instruction to the image generation request. [#7881](https://github.com/Waiviogit/waivio/issues/7881)
