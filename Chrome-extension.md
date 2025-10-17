@@ -202,6 +202,7 @@ We assume that initially, this button will be used for video analysis, followed 
 
 * Product ID try to take from URL.
 * Take only product options that connected to it, not all of them.
+* Add to list field to add lists permlinks.
 
 Working flow:
 1. Take a screenshot (similar to creating a link object avatar).
@@ -330,3 +331,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / page] In the extension, pressing the spacebar still starts/stops the video on the main page [#7879](https://github.com/Waiviogit/waivio/issues/7879)
 - [data import / avatars] Sometimes text appears in generated avatars. You need to add the "no text" instruction to the image generation request. [#7881](https://github.com/Waiviogit/waivio/issues/7881)
 - [extension / import] when creating a recipe, in 10-15% of cases, there is a failure in Data Import. The recipe is created, the post is published, but the information about the recipe still does not appear. You have to re-import. [#7832](https://github.com/Waiviogit/waivio/issues/7832)
+- [extension / analyze] It would be good to add the Add to list field to the Add Product dialog (analyze with AI): so that after creating an object, it would be immediately added to the specified list. [#7846](https://github.com/Waiviogit/waivio/issues/7846)
