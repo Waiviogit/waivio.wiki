@@ -31,8 +31,42 @@ The section should include:
 
 ![image](https://github.com/user-attachments/assets/8a2d9b0a-32e6-497a-a7c5-bf11a7f40680)
 
+## Comment system for winners
+comments systems for giveaway object campaign type:
+- For one of the winners, there will be a general announcement post where all participants are tagged.
+- For the other winners, only the individual winner will be mentioned in the comment.
 
+The general comment (same as the giveaway post) looks good:
+```
+Thanks to everyone who participated in this giveaway campaign from {sponsorNameLink}!
+
+The campaign has ended, and the results are in. Out of all the amazing participants, we’ve randomly selected the winners: @winner1, @winner2, @winner3.
+
+Each winner will receive $25 USD (amount in WAIV) as a reward. Congratulations!
+
+Big thanks to all participants for joining and supporting the campaign: @user1, @user2, @user3 ...
+
+Thank you all for joining and sharing great content!
+Keep an eye out for new campaigns, giveaways, and chances to earn more rewards. You can track your current rewards and explore active campaigns [here](https://www.waivio.com/rewards/global).
+
+Keep creating and good luck next time!
+```
+
+For multiple winners who do not receive the general message, use the individual winner comment format:
+```
+Congratulations @winnerUsername!
+
+You’ve been selected as one of the winners in the giveaway campaign by {sponsorNameLink}!
+
+As a reward, you’ll receive ${amount} USD ({amount} WAIV), well deserved!
+
+Thanks again for participating and sharing great content.
+Stay tuned for more campaigns and opportunities to earn. You can explore active giveaways and track your rewards [here](https://www.waivio.com/rewards/global).
+
+Keep creating and good luck in the next one! 
+```
 
 
 ### Additional information
 - Add a new campaign type: Giveaway (Object) [#7660](https://github.com/Waiviogit/waivio/issues/7660) [#7661](https://github.com/Waiviogit/waivio/issues/7661) [#7662](https://github.com/Waiviogit/waivio/issues/7662)
+- [giveaway / object] Add comments systems for giveaway object campaign type [#7710](https://github.com/Waiviogit/waivio/issues/7710)
