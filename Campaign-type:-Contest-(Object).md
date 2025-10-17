@@ -1,3 +1,23 @@
+## Contest (Object)
+A campaign type **"Contest"**.
+Create a contest campaign (for example, using hashtags) → users write posts → as in a mention campaign, we add comments under the posts informing users that they are eligible and participating in the contest → during the contest duration, judges vote on the posts, or a random winner is selected if there are no votes → once the winner is determined → a comment under the winning post announcing the winners will be published by bot.
+
+## Create Campaign 
+- Campaign type: **Contest** – type in the dropdown menu.
+- Removed "Campaign budget" field (from user UI; on the backend, campaign budget will be calculated as reward1 + reward2 + reward3).
+- Rewards fields: Replaced the **"Reward"** field with three fields: `Reward #1`, `Reward #2`, and` Reward #3`, allowing different rewards for each winning place. Only `Reward #1` is required. Placeholder: Enter amount.
+-  **"Contest duration (days)"**, similar to the giveaway object campaign field "Giveaway duration".
+-  **"Result declaration time"**, similar to the giveaway object campaign.
+- Added a new optional field **"Contest judges"** to assign judges for the contest (placed before the Compensation account field). The percentage of votes from judges on posts will be used to determine the winners. If there are no judges or no posts, the winner will be selected randomly. The campaign creator is assigned as the default judge and cannot be removed.
+Contest judges
+Find users
+Winners are based on judges’ votes. If none or tied, random selection applies.
+
+
+![Image](https://github.com/user-attachments/assets/4b01d84e-0573-492e-acaa-86e790ab1a4c)
+
+![image](https://github.com/user-attachments/assets/bca66c5b-cab1-4a72-9bce-80178e3e11d5)
+
 ## Judges tab
 A tab for judges to easily find the campaigns where they have been assigned as judges for contest campaigns and view all eligible posts.
 This flow includes 3 steps: selecting a primary campaign → selecting a secondary object → viewing posts. Follows the usual Global/Local flow.
@@ -49,3 +69,4 @@ Telegram text: {username} was added as a judge to {primaryObjectName}.
 ### Additional information
 - [judges / notification] Add a notification to the bell and Telegram to inform the user that they have been added as a judge to a campaign. [#7729](https://github.com/Waiviogit/waivio/issues/7729)
 - [contest / judges] Add Judges tab to Rewards. [#7727](https://github.com/Waiviogit/waivio/issues/7727) [#7726](https://github.com/Waiviogit/waivio/issues/7726)
+- [campaign / contest] Add a new campaign type: Contest (Object) [#7654](https://github.com/Waiviogit/waivio/issues/7654) [#7714](https://github.com/Waiviogit/waivio/issues/7714) [#7715](https://github.com/Waiviogit/waivio/issues/7715)
