@@ -131,7 +131,7 @@ https://github.com/Waiviogit/waivio/issues/2635
 
 A video is highlighted before deletion, similar to how it works for images: on the first Backspace press, the video will be highlighted; on the second press, it will be deleted.
 
-## Images cop-paste
+## Images copy-paste
 - If Backspace is pressed near a picture, the picture will first be selected. Pressing Backspace again will delete it.
 
 ## Additional information:
