@@ -131,8 +131,9 @@ https://github.com/Waiviogit/waivio/issues/2635
 
 A video is highlighted before deletion, similar to how it works for images: on the first Backspace press, the video will be highlighted; on the second press, it will be deleted.
 
-## Images copy-paste
+## Images
 - If Backspace is pressed near a picture, the picture will first be selected. Pressing Backspace again will delete it.
+- Added the ability to attach a link to an image, enabling redirection to the specified URL when the image is clicked. When an image is selected, a new button appears that opens a modal for entering the link. The same functionality has been implemented for images inside tables as well.
 
 ## Additional information:
 - under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  [#4218](https://github.com/Waiviogit/waivio/issues/4218)
