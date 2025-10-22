@@ -137,3 +137,4 @@ Keep creating and stay inspired!
 - [giveaway / post] Add comments systems for post giveaway [#7658](https://github.com/Waiviogit/waivio/issues/7658)
 - [giveaway / post] Posts with a giveaway campaign should stand out from other posts. [#7680](https://github.com/Waiviogit/waivio/issues/7680)
 - [campaign / giveaway] Add a new campaign type: Giveaway (Post) [#7646](https://github.com/Waiviogit/waivio/issues/7646) [#7647](https://github.com/Waiviogit/waivio/issues/7647) [#7633](https://github.com/Waiviogit/waivio/issues/7633)
+- [edit post / giveaway] The ability to add a giveaway to an existing post in edit mode has disappeared. [#7740](https://github.com/Waiviogit/waivio/issues/7740)
