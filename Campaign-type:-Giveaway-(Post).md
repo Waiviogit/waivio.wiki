@@ -138,3 +138,4 @@ Keep creating and stay inspired!
 - [giveaway / post] Posts with a giveaway campaign should stand out from other posts. [#7680](https://github.com/Waiviogit/waivio/issues/7680)
 - [campaign / giveaway] Add a new campaign type: Giveaway (Post) [#7646](https://github.com/Waiviogit/waivio/issues/7646) [#7647](https://github.com/Waiviogit/waivio/issues/7647) [#7633](https://github.com/Waiviogit/waivio/issues/7633)
 - [edit post / giveaway] The ability to add a giveaway to an existing post in edit mode has disappeared. [#7740](https://github.com/Waiviogit/waivio/issues/7740)
+- [post / giveaway] replace the text with (1) Eligibility: (2) Sponsor reserves the right to refuse payment if activity is suspected to be fraudulent, spam, of low quality, or for any other reason. [#7720](https://github.com/Waiviogit/waivio/issues/7720)
