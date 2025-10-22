@@ -39,3 +39,4 @@ Keep creating and stay inspired!
 
 ### Additional information
 - [giveaway / post] Add comments systems for post giveaway [#7658](https://github.com/Waiviogit/waivio/issues/7658)
+- [giveaway / post] Posts with a giveaway campaign should stand out from other posts. [#7680](https://github.com/Waiviogit/waivio/issues/7680)
