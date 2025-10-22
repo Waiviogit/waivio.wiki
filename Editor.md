@@ -134,6 +134,14 @@ A video is highlighted before deletion, similar to how it works for images: on t
 ## Images
 - If Backspace is pressed near a picture, the picture will first be selected. Pressing Backspace again will delete it.
 - Added the ability to attach a link to an image, enabling redirection to the specified URL when the image is clicked. When an image is selected, a new button appears that opens a modal for entering the link. The same functionality has been implemented for images inside tables as well.
+- Added the ability to add image text attribution for images.
+  - If attribution text is present in the source post, it is now automatically displayed with the image.
+  - When a user clicks on an image in the editor, a new button appears allowing them to manually add or remove attribution text.
+  - Clicking the button opens an input field.
+  - The user can enter the attribution text and press Enter to save it.
+  - The saved text is displayed under the image.
+  - If attribution text already exists, the same button allows the user to delete it.
+  - In the “+” (Add Image) window, an additional field has been added to enter image attribution text after the image is loaded.
 
 ## Additional information:
 - under the editor, you need to repeat the drafts from the right column, which is on the desktop. Otherwise, you won't be able to reach the draft at all.  [#4218](https://github.com/Waiviogit/waivio/issues/4218)
@@ -175,3 +183,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / URL] if you add a URL to the word on the right, the submit button is out of sight (1). And if you click outside the field and even continue typing, the field remains open (2). [#7803](https://github.com/Waiviogit/waivio/issues/7803)
 - [editor / image] If you try to delete an empty line before a picture in the editor, instead of moving to the line above, the picture is selected. [#7804](https://github.com/Waiviogit/waivio/issues/7804)
 - [editor / image] Add the ability to add a link to an image so that when the image is clicked, the user is redirected to the specified URL. [#7732](https://github.com/Waiviogit/waivio/issues/7732)
+- [editor / images] Add ability to add image text attribution for images. [#7812](https://github.com/Waiviogit/waivio/issues/7812)
