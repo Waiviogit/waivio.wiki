@@ -217,6 +217,10 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 ![image](https://github.com/user-attachments/assets/f27581fa-c911-4ccd-a5e2-a33d119b6938)
 <img width="594" height="830" alt="image" src="https://github.com/user-attachments/assets/ba8112d6-413d-4162-97c9-35091f6b1561" />
 
+## Comment view
+In the modal window, there is a switch that toggles between post mode and comments mode. In comments mode, comments are smaller and cannot be published.
+<img width="584" height="859" alt="image" src="https://github.com/user-attachments/assets/456fc2a9-ad12-4e1b-93c5-dfb45f3a9bf9" />
+
 
 ## Additional information:
 - "Upload to Waivio" has language recognition for different Amazon domains. For example, products imported directly to Waivio via https://amazon.pl will have locale "pl". [#5451](https://github.com/Waiviogit/waivio/issues/5451)
@@ -333,3 +337,4 @@ A button for creating a tutorial post - Tutorial draft. It describes step-by-ste
 - [extension / import] when creating a recipe, in 10-15% of cases, there is a failure in Data Import. The recipe is created, the post is published, but the information about the recipe still does not appear. You have to re-import. [#7832](https://github.com/Waiviogit/waivio/issues/7832)
 - [extension / analyze] It would be good to add the Add to list field to the Add Product dialog (analyze with AI): so that after creating an object, it would be immediately added to the specified list. [#7846](https://github.com/Waiviogit/waivio/issues/7846)
 - [extension / product ID] Improve the product ID for recipes if the object is created using an extension on Waivio, social sites, or Preakd. The unique ID should be based on the post permalink without the site domain to prevent object duplication. [#7940](https://github.com/Waiviogit/waivio/issues/7940)
+- [extension / text] The app prepares formatted posts in markup. However, in addition to preparing posts, it also handles preparing comments (a simple format, see HiveCooking comments on YouTube). Manually formatting them takes a long time. [#7928](https://github.com/Waiviogit/waivio/issues/7928)
