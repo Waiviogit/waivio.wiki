@@ -44,7 +44,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`Close`|button to close the modal window|
 |`Author`| "Author" user search field. Placeholder - "Find author". Starred as a required field|
 |`Value Text`|Specify the value for the vote:|
-|`Value Slider`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`Value Slider`|slider for choosing the strength of the bot's vote or downvote. Default 100%. Options on the slider: -100% -50% 0% 50% 100%|
 |`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`Mana Text`|Min. Voting Power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
@@ -62,7 +62,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`Title`|Edit match bot rules for author {@username}|
 |`Close`|button to close the modal window|
 |`Value Text`|Specify the value for the vote:|
-|`Value Slider`|slider for choosing the strength of the bot's like voice. Default 100%|
+|`Value Slider`|slider for editing the strength of the bot's vote or downvote.|
 |`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
 |`Mana Text`|Min. Voting Power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
@@ -111,9 +111,9 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 
 ![image](https://user-images.githubusercontent.com/67378322/224953821-5235ad25-f3f1-4e9f-a299-6fcb4d83b80e.png)
 
-![image](https://user-images.githubusercontent.com/67378322/224953907-d4455886-9afb-4f78-900e-53f468c64b76.png)
+![image](https://waivio.nyc3.digitaloceanspaces.com/325c88db025cd323aac5a3447ad2c30e4841336ba94a220d54f74ae4908592b9)
 
-![image](https://user-images.githubusercontent.com/67378322/224953991-76b6a0b2-3ff9-4358-ac32-33d9febd80d3.png)
+![image](https://waivio.nyc3.digitaloceanspaces.com/9b8a15c0cd530d7c5fd281a917f9e72300525e4c0f4dfa2158d7231ec8765886)
 
 ![2021-09-17_09-17_1](https://user-images.githubusercontent.com/67378322/133733896-adc20d8b-a706-4964-8b4b-7c063ecc0182.png)
 
@@ -124,3 +124,4 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 - Should work with guest users. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - [earn bots / author] can't add waivio_hivecooking on social.gifts account (big list of authors). On other accounts guests are added correctly. [#7042](https://github.com/Waiviogit/waivio/issues/7042)
+- [match bot / author] Add a downvote option for the Author Match bot. [#7934](https://github.com/Waiviogit/waivio/issues/7934) [#7935](https://github.com/Waiviogit/waivio/issues/7935)
