@@ -7,6 +7,7 @@ Features:
 In order to edit photos, photos should be added from a personal computer or via a clipboard. With the picture link, it is not working.
 
 Edit features appear soon after the picture was downloaded to the modal window.
+
 If the image ratio is up to 1.5:1 (Width:Height), it should be treated as square; if the ratio is greater than this, it should be treated as rectangular.
 
 Location where crop editor can be found:
