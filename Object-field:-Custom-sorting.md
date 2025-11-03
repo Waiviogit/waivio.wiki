@@ -54,4 +54,5 @@ If user has one custom sorting, and he wants to add one more, in modal window up
 ## Additional information
 - [list / items] there is a custom sorting in the list and it looks like new items are not shown after that. If new items appear in addition to the items included in custom sorting, they should be shown at the end of the list. [#4883](https://github.com/Waiviogit/waivio/issues/4883)
 - [list / sorting] Large lists are difficult to sort manually. To begin with, it is suggested to add sorting options to the Custom sorting dialog to simplify manual sorting. [#7850](https://github.com/Waiviogit/waivio/issues/7850)
+- [list / sorting] Add sorting mode and sort by functionality. [#7862](https://github.com/Waiviogit/waivio/issues/7862) [#7860](https://github.com/Waiviogit/waivio/issues/7860) [#7861](https://github.com/Waiviogit/waivio/issues/7861)
 
