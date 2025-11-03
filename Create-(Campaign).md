@@ -48,4 +48,4 @@ Here is the description split into four separate fields:
 ## Additional information
 - a legal section may have a contract and/or legal highlights. A reservation can have 4 display options.https://github.com/Waiviogit/waivio/issues/4282
 ![image](https://user-images.githubusercontent.com/67378322/191959812-8e44db4d-c225-4c6b-ac17-f6ebd908a724.png)
-
+- [campaigns / edit] I can't edit a campaign when trying to change the Eligibility Period from 50 to 500. There are no error messages or field validation errors. Changing from 50 to 300 works. - increased to 1000 [#7984](https://github.com/Waiviogit/waivio/issues/7984)
