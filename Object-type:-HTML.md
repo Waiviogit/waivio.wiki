@@ -18,4 +18,4 @@ Entire Width
 
 
 ### Additional information
-- [object / HTML] ChatGPT easily creates creative HTML pages, easily edits them and gives the code in HTML. Can include CSS and even make a separate script. [#7799](https://github.com/Waiviogit/waivio/issues/7799)
+- [object / HTML] ChatGPT easily creates creative HTML pages, easily edits them and gives the code in HTML. Can include CSS and even make a separate script. [#7799](https://github.com/Waiviogit/waivio/issues/7799) https://github.com/Waiviogit/waivio/issues/7798
