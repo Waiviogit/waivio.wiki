@@ -408,3 +408,4 @@ User can convert HIVE-HBD and verca versa.
 - [HIVE / withdraw] Increase additional percent for HIVE withdrawals to 2.5%. [#7405](https://github.com/Waiviogit/waivio/issues/7405)
 - [hive / convert] Add ability to convert HIVE to HBD and vice versa. [#7046](https://github.com/Waiviogit/waivio/issues/7046)
 - [HIVE / withdraw] The amount must be imported into the dialog from the QR code and correctly recalculated into the main withdrawal token, HIVE. [#7321](https://github.com/Waiviogit/waivio/issues/7321)
+- [wallet / transfer] If # appears in the message body when transferring money, the transaction fails. Message processing should be implemented so that if it's not in the first position, it's immediately reported that it can't be used. [#7986](https://github.com/Waiviogit/waivio/issues/7986)
