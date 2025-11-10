@@ -78,3 +78,5 @@ The user will manually create JSON via the table, and any missing fields should 
 - [import / description] Remove the text "Description by ChatGPT" that is added to the description through import tools (for newly added ones). [#7262](https://github.com/Waiviogit/waivio/issues/7262)
 - [import / recipe] Use only the new model for recipe image creation; the old one can be deprecated. [#7776](https://github.com/Waiviogit/waivio/issues/7776)
 - [import / recipe] On the recipe re-import, if some fields were rejected, new updates should be generated for them. [#7794](https://github.com/Waiviogit/waivio/issues/7794)
+- [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites.
+[#8006](https://github.com/Waiviogit/waivio/issues/8006)
