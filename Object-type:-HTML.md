@@ -1,5 +1,6 @@
 Object type: HTML.
 Code: a field for inserting code. In the new Code tab, clicking Edit will open a full-page editor where the entire code can be inserted.
+
 <img width="349" height="619" alt="image" src="https://github.com/user-attachments/assets/e41de0c1-74fb-4fcf-b533-c523ef54de6f" />
 <img width="1282" height="1028" alt="image" src="https://github.com/user-attachments/assets/c9d3916d-f1ff-4e9d-96e2-0d5ed66e2a3a" />
 
