@@ -70,3 +70,4 @@ Keep creating and good luck in the next one!
 ### Additional information
 - Add a new campaign type: Giveaway (Object) [#7660](https://github.com/Waiviogit/waivio/issues/7660) [#7661](https://github.com/Waiviogit/waivio/issues/7661) [#7662](https://github.com/Waiviogit/waivio/issues/7662)
 - [giveaway / object] Add comments systems for giveaway object campaign type [#7710](https://github.com/Waiviogit/waivio/issues/7710)
+- [campaigns / giveaways] For giveaways and contests, you need to show different messages on the cards. [#7894](https://github.com/Waiviogit/waivio/issues/7894)
