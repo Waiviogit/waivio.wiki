@@ -10,3 +10,4 @@ This section includes:
 ### Additional information
 - [profile / recipe] Add a Recipe tab to the user profile, similar to the Shop tab [#6922](https://github.com/Waiviogit/waivio/issues/6922)
 - [profile / recipe] When I click on a category in the recipes it says there is nothing there, although there are recipes in the preview category [#7870](https://github.com/Waiviogit/waivio/issues/7870)
+- [profile / tags] Whenever I reload the recipes page on my profile, the list of tags keeps changing. [#8017](https://github.com/Waiviogit/waivio/issues/8017)
