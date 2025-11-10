@@ -16,3 +16,4 @@ Accept
 
 ### Additional information
 - [compliance / cookies] Add a cookies policy modal window. [#7667](https://github.com/Waiviogit/waivio/issues/7667)
+- [cookies / frequency] Improve frequency of cookies modal display. [#7839](https://github.com/Waiviogit/waivio/issues/7839)
