@@ -185,3 +185,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / image] Add the ability to add a link to an image so that when the image is clicked, the user is redirected to the specified URL. [#7732](https://github.com/Waiviogit/waivio/issues/7732)
 - [editor / images] Add ability to add image text attribution for images. [#7812](https://github.com/Waiviogit/waivio/issues/7812)
 - [edit / image] When switching to post editing mode, the image disappears (it contained a link to an object that was recognized as an object) [#7908](https://github.com/Waiviogit/waivio/issues/7908)
+- [editor / image] in Chrome browser when trying to paste a picture a message appears that it is loading, but nothing happens. Through +Photo everything works fine. [#7607](https://github.com/Waiviogit/waivio/issues/7607)
