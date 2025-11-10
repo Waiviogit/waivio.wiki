@@ -1667,3 +1667,5 @@ When opening an object, the tab that opens by default may vary:
 * [objects / remove] Restore the remove option in the three-dot menu for posts on objects. [#7845](https://github.com/Waiviogit/waivio/issues/7845)
 
 * [social.gifts / avatar] The list continues to show the old avatar, which the site owner replaced with a new one, and even rejected it. [#7855](https://github.com/Waiviogit/waivio/issues/7855)
+
+* [business / reviews] on the business all reviews are collected, where there is a link to their Hive account, but there are many reviews, where there is a web link to their page on Distriator. [#7843](https://github.com/Waiviogit/waivio/issues/7843)
