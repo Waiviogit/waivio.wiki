@@ -110,3 +110,4 @@ When the user is on a social site list, currentPageContent will be filled with c
 - [ai assistant / image] Add the ability to upload an image and ask the AI about it, image-to-text functionality. [#7825](https://github.com/Waiviogit/waivio/issues/7825)
 - Add the ability for the AI Assistant to detect when the user is currently in the editor and writing a post, so it can provide relevant assistance with post creation. [#7758](https://github.com/Waiviogit/waivio/issues/7758)
 - [ai assistant / context] Add information to the AI assistant context about the user regarding data import and mana. [#7822](https://github.com/Waiviogit/waivio/issues/7822)
+- [AI / images] Currently, clicking on images opens them in a separate window. This is fine for newly created/processed images, but if the image is of an object already in the system, it would be nice to redirect it to the object's page. [#7906](https://github.com/Waiviogit/waivio/issues/7906)
