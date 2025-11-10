@@ -59,3 +59,4 @@ This section allows users to add their Display Ad unit code, which will be embed
 - Add ads.txt for adsense [#5899](https://github.com/Waiviogit/waivio/issues/5899)
 - [social.gifts / adsense] Add a new tab to the site configuration: AdSense ads [#5802](https://github.com/Waiviogit/waivio/issues/5802)
 - [adsense / units] Add "Display ad unit code" field to AdSense ads tab. [#7669](https://github.com/Waiviogit/waivio/issues/7669) [#7670](https://github.com/Waiviogit/waivio/issues/7670)
+- [sites / adsense] Add AdSense ads units to social sites pages (newsfeed, post, list, product, business, shop) (Summary) [#7529](https://github.com/Waiviogit/waivio/issues/7529)
