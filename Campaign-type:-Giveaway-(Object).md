@@ -66,6 +66,9 @@ Stay tuned for more campaigns and opportunities to earn. You can explore active 
 Keep creating and good luck in the next one! 
 ```
 
+## Social Site View
+Card title: Giveaway - {amount} Days Left!
+
 
 ### Additional information
 - Add a new campaign type: Giveaway (Object) [#7660](https://github.com/Waiviogit/waivio/issues/7660) [#7661](https://github.com/Waiviogit/waivio/issues/7661) [#7662](https://github.com/Waiviogit/waivio/issues/7662)
