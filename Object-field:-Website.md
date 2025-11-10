@@ -28,7 +28,8 @@ After clicking on website link in left sidebar, link will open in new tab.
 ![image](https://user-images.githubusercontent.com/67378322/197776370-c8c4a7e7-4683-4389-829a-8fde354347f1.png)
 
 
-
+### Additional information
+- [business / website] This business has a website, but posts that contain this URL are not displayed on the business page. [#7953](https://github.com/Waiviogit/waivio/issues/7953)
 
 
 
