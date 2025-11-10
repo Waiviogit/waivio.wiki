@@ -12,3 +12,4 @@ This section includes:
 - [profile / recipe] When I click on a category in the recipes it says there is nothing there, although there are recipes in the preview category [#7870](https://github.com/Waiviogit/waivio/issues/7870)
 - [profile / tags] Whenever I reload the recipes page on my profile, the list of tags keeps changing. [#8017](https://github.com/Waiviogit/waivio/issues/8017)
 - [profile / tags] The selected tags are added to the URL, however, this URL then returns other results (especially when multiple tags are selected) [#8016](https://github.com/Waiviogit/waivio/issues/8016)
+- [profile / tags] When multiple tags are selected, the results must be combined using AND [#8015](https://github.com/Waiviogit/waivio/issues/8015)
