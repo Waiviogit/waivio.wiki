@@ -1,4 +1,6 @@
 Object type: HTML.
+Creating site or landing page using HTML, CSS, JS. 
+
 Code: a field for inserting code. In the new Code tab, clicking Edit will open a full-page editor where the entire code can be inserted.
 
 ![image](https://github.com/user-attachments/assets/e41de0c1-74fb-4fcf-b533-c523ef54de6f)
@@ -19,3 +21,4 @@ Entire Width
 
 ### Additional information
 - [object / HTML] ChatGPT easily creates creative HTML pages, easily edits them and gives the code in HTML. Can include CSS and even make a separate script. [#7799](https://github.com/Waiviogit/waivio/issues/7799) https://github.com/Waiviogit/waivio/issues/7798
+- [html / script] Allow adding a script tag in html content update. [#7912](https://github.com/Waiviogit/waivio/issues/7912)
