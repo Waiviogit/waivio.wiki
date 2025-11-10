@@ -342,3 +342,4 @@ In the modal window, there is a switch that toggles between post mode and commen
 - [extension / duplicates] The recipe was created using Extension, but Data Import didn't work the first time. When I ran Create Recipe again, a second object with the same ProductID was created. [#7902](https://github.com/Waiviogit/waivio/issues/7902)
 - [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites.
 [#8006](https://github.com/Waiviogit/waivio/issues/8006)
+- [extension / comment] Markup artifacts sometimes remain. It would also be a good idea to disable the Publish button in comment mode to prevent the post from being published without a video. [#7942](https://github.com/Waiviogit/waivio/issues/7942)
