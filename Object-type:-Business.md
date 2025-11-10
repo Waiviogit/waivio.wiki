@@ -3,3 +3,4 @@
 - [business / menu items] when a new object (in this example page) is created, it must have a Parent link to the original object [#6110](https://github.com/Waiviogit/waivio/issues/6110)
 - [social links / TikTok] Add posts to an object's feed if the post includes one of its social links, specifically TikTok. For person, business, restaurant. [#7111](https://github.com/Waiviogit/waivio/issues/7111)
 - Add post to feed by social link snapchat [#7198](https://github.com/Waiviogit/waivio/issues/7198)
+- [business / reviews] on the business all reviews are collected, where there is a link to their Hive account, but there are many reviews, where there is a web link to their page on Distriator. [#7843](https://github.com/Waiviogit/waivio/issues/7843)
