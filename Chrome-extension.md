@@ -340,3 +340,5 @@ In the modal window, there is a switch that toggles between post mode and commen
 - [extension / text] The app prepares formatted posts in markup. However, in addition to preparing posts, it also handles preparing comments (a simple format, see HiveCooking comments on YouTube). Manually formatting them takes a long time. [#7928](https://github.com/Waiviogit/waivio/issues/7928)
 - [extension / youtube] "Failed to fetch" errors have been frequently occurring when downloading recipes from YouTube. [#7883](https://github.com/Waiviogit/waivio/issues/7883)
 - [extension / duplicates] The recipe was created using Extension, but Data Import didn't work the first time. When I ran Create Recipe again, a second object with the same ProductID was created. [#7902](https://github.com/Waiviogit/waivio/issues/7902)
+- [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites.
+[#8006](https://github.com/Waiviogit/waivio/issues/8006)
