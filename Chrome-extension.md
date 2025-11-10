@@ -343,3 +343,5 @@ In the modal window, there is a switch that toggles between post mode and commen
 - [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites.
 [#8006](https://github.com/Waiviogit/waivio/issues/8006)
 - [extension / comment] Markup artifacts sometimes remain. It would also be a good idea to disable the Publish button in comment mode to prevent the post from being published without a video. [#7942](https://github.com/Waiviogit/waivio/issues/7942)
+- [extension / comments] Remove the introduction paragraph from the comment. You should start with the ingredients right away. [#7945](https://github.com/Waiviogit/waivio/issues/7945)
+- [data import / avatars] When importing recipes, the avatars do not match the specified images (the first case is a pasted screenshot, the second is taken automatically from the video) [#7944](https://github.com/Waiviogit/waivio/issues/7944)
