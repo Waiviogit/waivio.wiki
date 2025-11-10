@@ -80,3 +80,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [import / recipe] On the recipe re-import, if some fields were rejected, new updates should be generated for them. [#7794](https://github.com/Waiviogit/waivio/issues/7794)
 - [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites.
 [#8006](https://github.com/Waiviogit/waivio/issues/8006)
+- [data import / avatars] When importing recipes, the avatars do not match the specified images (the first case is a pasted screenshot, the second is taken automatically from the video) [#7944](https://github.com/Waiviogit/waivio/issues/7944)
