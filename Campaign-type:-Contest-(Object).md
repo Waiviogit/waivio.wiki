@@ -108,4 +108,4 @@ Card title: Contest - Win in {amount} Days!
 - [contest / judges] Add Judges tab to Rewards. [#7727](https://github.com/Waiviogit/waivio/issues/7727) [#7726](https://github.com/Waiviogit/waivio/issues/7726)
 - [campaign / contest] Add a new campaign type: Contest (Object) [#7654](https://github.com/Waiviogit/waivio/issues/7654) [#7714](https://github.com/Waiviogit/waivio/issues/7714) [#7715](https://github.com/Waiviogit/waivio/issues/7715)
 - [contest / object] Add comments systems for contest object campaign type. [#7733](https://github.com/Waiviogit/waivio/issues/7733)
-- [campaigns / giveaways] For giveaways and contests, you need to show different messages on the cards. [#7894](https://github.com/Waiviogit/waivio/issues/7894)
+- [campaigns / giveaways] For giveaways and contests, you need to show different messages on the cards. [#7894](https://github.com/Waiviogit/waivio/issues/7894) [#7950](https://github.com/Waiviogit/waivio/issues/7950)
