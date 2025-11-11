@@ -195,3 +195,208 @@ The Waivio AI Assistant can perform the following functions:
 
 ---
 
+__________________________
+# Test-cases
+# AI Assistant Test Questions
+
+This file contains all test questions extracted from TEST_CASES.md for easy testing of the Waivio AI Assistant.
+
+## Search Capabilities
+
+### Search by Map/Coordinates
+- Find restaurants using coordinates [-122.4194, 37.7749]
+- Find businesses in the area bounded by coordinates [-122.5, 49.2] to [-123.0, 49.3]
+- Find restaurants in Vancouver
+- Find cafes in London
+- Find Italian restaurants in New York
+
+### Search Objects
+- Find information about coffee shops
+- Find coffee shops and cafes in Seattle
+- Find restaurants in Toronto
+- Find information about rare product XYZ123
+- Find products available on this site
+
+### Search Users
+- Search for user account "john_doe"
+- Find users with username containing "john"
+- Search for user "John_Doe" (test case sensitivity)
+
+### Search Campaigns
+- What campaigns are currently active on this site?
+- Find objects with active campaigns related to "coffee"
+- Find active campaigns for iPhone 15
+- Find active campaigns related to Starbucks
+- Find active campaigns for restaurants in New York
+- Find active campaigns for books
+- Find information about coffee shops and their active campaigns
+
+### Contact Information
+- How do I contact the site owner?
+- How do I contact customer support?
+
+## Knowledge Base Search (Vector Search)
+
+### UserTools Information
+- How do I manage my account settings?
+- How do I configure my notifications?
+- How do I update my profile information?
+- How do I use my wallet and WAIV tokens?
+- How do I manage my drafts and bookmarks?
+- How do I set up affiliate codes?
+- How do I create a new account using VIP tickets?
+- How do I invite other users?
+- How do I manage my user shop?
+- How do I manage my favorites?
+
+### CampaignManagement Information
+- How do I create a campaign on Waivio?
+- How do I manage my campaigns?
+- Can you guide me through creating a campaign step by step?
+
+### EarnCampaign Information
+- How do I create a review post?
+- How do I earn crypto rewards?
+- How does the campaign participation process work?
+- What are the requirements to participate in a campaign?
+- How do WAIV token rewards work?
+
+### ObjectImport Information
+- How do I import objects to Waivio?
+- Can you explain the object import process?
+- What are the formatting requirements for importing objects?
+
+### SitesManagement Information
+- How do I create a social shopping website?
+- How do I customize my social shopping site?
+- How do I configure my site settings?
+- What site settings are available?
+- How do I set up a custom domain for my site?
+- How do I configure affiliate codes for my site?
+- What is the difference between administrators, moderators, and authorities?
+
+### WaivioObjects Information
+- How do objects work on Waivio?
+- How do I create an object?
+- How do I add information to an object?
+- What types of objects can I create?
+- What is the structure of a Waivio object?
+
+### WaivioGeneral Information
+- What is Waivio?
+- How does Waivio work?
+- How do posts and newsfeeds work?
+- How do shops work on Waivio?
+- What is a Hive account and how does it relate to Waivio?
+- Can you give me an overview of Waivio's features?
+
+## User Tools
+
+### User Account Information
+- What is my current voting power?
+- What are my current resource credits?
+- Show me my profile information
+- What are my recent post titles?
+- Is my object import service enabled?
+- What is my voting power? (test with guest user or not logged in)
+- Search for user account "john_doe"
+
+### Page Context
+- Can you see what's on my current page?
+- Can you proofread the post I'm currently viewing?
+- What information is shown on this page?
+
+## Image Tools
+
+### Image Generation
+- /imagine a beautiful sunset over mountains
+- /imagine edit this image to add a sunset background [with image attachment]
+- /imagine a product photo, size 1024x1024
+- /imagine a cityscape at night, size 1536x1024
+- /imagine a portrait of a person, size 1024x1536
+
+### Image Analysis
+- What is in this image? [with image attachment]
+- What product is shown in this image? [with product image]
+- What location is shown in this image? [with location image]
+- Can you describe what you see in this image? [with image attachment]
+- Describe these images [with multiple image attachments]
+
+## Content Services
+
+### Translation and Proofreading
+- Can you translate this post to Spanish? [with post content]
+- Can you proofread this post for me? [with post content]
+- Can you check the grammar and style of this text? [with text content]
+
+### Contextual Responses
+- What is Waivio? (verify assistant provides follow-up question)
+- [First] Find coffee shops in Seattle [Follow-up] What campaigns are available for them?
+- How do I participate in campaigns? (test both logged in and logged out)
+- How do I contact the site owner? (test on different host domains)
+
+## Combined Functionality
+
+### Multi-Tool Integration
+- Find coffee shops that have active reward campaigns
+- Find restaurants in Vancouver with active campaigns
+- Show me my profile and find coffee shops with active campaigns
+- How do I create objects and find existing coffee shop objects?
+- Find products on this site with active campaigns and show my voting power
+- Tell me about coffee shops in Seattle, what campaigns are available, and show my profile
+
+### Advanced Search
+- Find restaurants in downtown Seattle with active campaigns
+- Find cafes in the area from coordinates [-122.4194, 37.7749] to [-122.4094, 37.7849]
+- Find Italian restaurants in New York
+- Find recently added restaurants in Toronto
+- Find affordable restaurants in San Francisco
+- Find highly rated coffee shops in Seattle
+- Find restaurants near me within 5 km
+- Find restaurants open now in Vancouver
+- Find vegetarian restaurants in Portland
+
+## Error Handling and Edge Cases
+
+### Robust Handling
+- Find information about non-existent product "xyz123abc"
+- What is my voting power? (simulate tool failure)
+- !@#$%^&*() (test with special characters)
+- Find objects WHERE 1=1; DROP TABLE
+- <script>alert('xss')</script>
+- Find restaurants in area with coordinates [200, 200] to [300, 300] (invalid coordinates)
+- {"invalid": json structure
+- Find restaurants in Springfield (multiple cities named Springfield)
+- Find restaurants in Vancuver (misspelled Vancouver)
+- Find cafés in Vancouver (mixing English and French)
+- Find 🍕 pizza places in New York
+
+## Performance and Integration
+
+### Scalability
+- Find all restaurants in New York (may return many results)
+- Find coffee shops, check my voting power, and show active campaigns
+- Find restaurants in Seattle that have active campaigns and show me my profile
+- Find restaurants in Vancouver (measure response time)
+
+### User Journey Support
+- Find coffee shops with active campaigns and tell me how to participate
+- How do I create a restaurant object and find existing restaurants?
+- How do I create a site and find products to add?
+- [First] Find coffee shops in Seattle [Follow-up] What campaigns are available for them?
+- Find products on this site (test on different host domains)
+
+## Response Quality
+
+### Enhanced Responses
+- How do I create a social shopping website?
+- How do I contact the site owner? (test on different host domains)
+- What are the main features of Waivio?
+- What is Waivio and how does it work?
+- What is my voting power? (test with logged-in user)
+
+---
+
+**Total Questions:** 150+ test questions covering all functionality.
+
+
