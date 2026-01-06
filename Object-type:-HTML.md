@@ -22,3 +22,4 @@ Entire Width
 ### Additional information
 - [object / HTML] ChatGPT easily creates creative HTML pages, easily edits them and gives the code in HTML. Can include CSS and even make a separate script. [#7799](https://github.com/Waiviogit/waivio/issues/7799) https://github.com/Waiviogit/waivio/issues/7798
 - [html / script] Allow adding a script tag in html content update. [#7912](https://github.com/Waiviogit/waivio/issues/7912) [#7919](https://github.com/Waiviogit/waivio/issues/7919)
+- [html / code] Increase the size of code that can be submitted in a single transaction record by removing unnecessary transaction information. This change will double the allowable code size. [#8085](https://github.com/Waiviogit/waivio/issues/8085)
