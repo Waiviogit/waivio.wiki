@@ -101,7 +101,15 @@ Keep an eye on upcoming campaigns [here](https://www.waivio.com/rewards/global),
 ## Social Site View
 Card title: Contest - Win in {amount} Days!
 
+## Eligibility comment
+Comment is sended if ampaign has match bots and WAIV eligibility is active.
 
+```
+Thanks for mentioning {object}!
+Your post meets all the criteria and has been entered into the {amount} {currency} ({amount} WAIV) contest, sponsored by {Sponsor} judged by @{user1}, @{user2}, @{user13}... The winner will be announced on {time}.
+You can track your wins and explore more rewards here.
+Keep the great posts coming!
+```
 
 ### Additional information
 - [judges / notification] Add a notification to the bell and Telegram to inform the user that they have been added as a judge to a campaign. [#7729](https://github.com/Waiviogit/waivio/issues/7729)
@@ -110,3 +118,4 @@ Card title: Contest - Win in {amount} Days!
 - [contest / object] Add comments systems for contest object campaign type. [#7733](https://github.com/Waiviogit/waivio/issues/7733)
 - [campaigns / giveaways] For giveaways and contests, you need to show different messages on the cards. [#7894](https://github.com/Waiviogit/waivio/issues/7894) [#7950](https://github.com/Waiviogit/waivio/issues/7950)
 - [campaigns / manage] For campaigns like giveaways and contests, the monthly budget should be calculated based on the frequency of the contests. [#7987](https://github.com/Waiviogit/waivio/issues/7987)
+- [contest / comment] Add judges to contest eligibility comment [#8101](https://github.com/Waiviogit/waivio/issues/8101)
