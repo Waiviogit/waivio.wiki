@@ -75,3 +75,4 @@ Card title: Giveaway - {amount} Days Left!
 - [giveaway / object] Add comments systems for giveaway object campaign type [#7710](https://github.com/Waiviogit/waivio/issues/7710)
 - [campaigns / giveaways] For giveaways and contests, you need to show different messages on the cards. [#7894](https://github.com/Waiviogit/waivio/issues/7894) [#7950](https://github.com/Waiviogit/waivio/issues/7950)
 - [campaigns / manage] For campaigns like giveaways and contests, the monthly budget should be calculated based on the frequency of the contests. [#7987](https://github.com/Waiviogit/waivio/issues/7987)
+- [giveaway / comments] For some reason, two comments were posted. One campaign is active. The second was stopped, but it may still be playing out its final round. Both comments are about the new campaign format. [#8161](https://github.com/Waiviogit/waivio/issues/8161)
