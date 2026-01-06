@@ -5,4 +5,4 @@
 - Add post to feed by social link snapchat [#7198](https://github.com/Waiviogit/waivio/issues/7198)
 - [business / reviews] on the business all reviews are collected, where there is a link to their Hive account, but there are many reviews, where there is a web link to their page on Distriator. [#7843](https://github.com/Waiviogit/waivio/issues/7843)
 - [business / website] This business has a website, but posts that contain this URL are not displayed on the business page. [#7953](https://github.com/Waiviogit/waivio/issues/7953)
-- [business / website] Currently, one website is allowed per business/restaurant/place. There's a desire to increase this to three. Considering that they are used to search for posts, I'd like to assess the scope of the problem. [#7981](https://github.com/Waiviogit/waivio/issues/7981)
+- [business / website] Currently, one website is allowed per business/restaurant/place. There's a desire to increase this to three. Considering that they are used to search for posts, I'd like to assess the scope of the problem. [#7981](https://github.com/Waiviogit/waivio/issues/7981) [#7994](https://github.com/Waiviogit/waivio/issues/7994)
