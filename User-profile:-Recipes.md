@@ -14,3 +14,4 @@ This section includes:
 - [profile / tags] The selected tags are added to the URL, however, this URL then returns other results (especially when multiple tags are selected) [#8016](https://github.com/Waiviogit/waivio/issues/8016)
 - [profile / tags] When multiple tags are selected, the results must be combined using AND [#8015](https://github.com/Waiviogit/waivio/issues/8015)
 - [profiles / filters] There are filters by tags in the recipes section of the profile, but this list must correspond to a subset of the user's objects. [#7996](https://github.com/Waiviogit/waivio/issues/7996)
+- [recipes / tags] Sort tags alphabetically in Shop, Recipes. [#8069](https://github.com/Waiviogit/waivio/issues/8069)
