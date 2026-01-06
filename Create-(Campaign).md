@@ -41,7 +41,11 @@ Here is the description split into four separate fields:
 
 ![image](https://github.com/user-attachments/assets/d964e37d-9014-428e-9078-bdc322edce7c)
 
-
+When creating a campaign, the minimum reward value is:
+* Reviews: 
+* Mentions: 
+* Giveaways:  - per winner.
+* Contests:  - as the campaignBudget, meaning the rewards total should be at least , since there are three fields, not all are required, and their values may vary. Error message: “The total reward amount should be at least .”
 
 
 
@@ -49,3 +53,4 @@ Here is the description split into four separate fields:
 - a legal section may have a contract and/or legal highlights. A reservation can have 4 display options.https://github.com/Waiviogit/waivio/issues/4282
 ![image](https://user-images.githubusercontent.com/67378322/191959812-8e44db4d-c225-4c6b-ac17-f6ebd908a724.png)
 - [campaigns / edit] I can't edit a campaign when trying to change the Eligibility Period from 50 to 500. There are no error messages or field validation errors. Changing from 50 to 300 works. - increased to 1000 [#7984](https://github.com/Waiviogit/waivio/issues/7984)
+- [campaign / create] Increase the minimum reward value for campaigns creation. [#8047](https://github.com/Waiviogit/waivio/issues/8047)
