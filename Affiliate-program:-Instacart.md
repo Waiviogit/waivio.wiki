@@ -11,6 +11,7 @@ The integration is based on a **link-driven approach** rather than the legacy Ta
 * The link is **requested when a user opens a recipe page**.
 * Link generation and caching are handled by the backend.
 * The existing **Recipe schema** continues to be used to describe ingredients.
+* AI-based processing is applied during link creation to improve data quality and formatting.
 
 ## Implementation Details
 
@@ -22,6 +23,7 @@ Required fields:
 
 * **name** — Recipe title.
 * **recipeIngredient** — List of ingredients, sourced from the internal recipe data.
+* **recipeInstructions** — Preparation steps, sourced from the 1st post content.
 
 This schema is used to construct the Instacart recipe link according to Instacart’s official rules.
 
@@ -46,11 +48,13 @@ When a recipe page is opened:
 1. The frontend requests an Instacart link from the backend.
 2. The backend checks whether a **cached Instacart link** already exists for the recipe.
 
-   * **If a cached version exists** → the cached link is returned.
-   * **If no cached version exists** → the backend generates a new Instacart link following:
+- **If a cached version exists** → the cached link is returned.
+- **If no cached version exists** → the backend generates a new Instacart link following:
+  - Collects ingredients from the recipe object
+  - Collects preparation steps from the linked post
+  - Applies AI-based normalization and formatting
+  - Generates the Instacart link according to official documentation and Impact rules
 
-     * Instacart’s official recipe link creation rules
-     * Impact affiliate requirements
 3. The generated link is cached and returned to the frontend.
 
 This approach reduces repeated link generation and ensures consistent affiliate tracking.
@@ -77,5 +81,7 @@ This approach reduces repeated link generation and ensures consistent affiliate 
 - [Instacart / IDP] Instacart is changing its affiliate program from Tastemakers to IDP / Impact. Some of the participants have received notifications, but in general, access to Tastemakers statistics is still preserved. IDP has a public API. [#7504](https://github.com/Waiviogit/waivio/issues/7504)
 - [affiliate / instacart] Instacart is changing its affiliate program from Tastemakers to IDP / Impact. [#7523](https://github.com/Waiviogit/waivio/issues/7523)
 - [instacart / impact] Redesign the “New” Instacart button based on the official guidelines. [#8082](https://github.com/Waiviogit/waivio/issues/8082)
-
-
+- [instacart / mobile] Clicking the Instacart button doesn't work on mobile devices. [#8104](https://github.com/Waiviogit/waivio/issues/8104)
+- [instacart / preparation] Now that we're processing the ingredient list with AI before moving it to Instacart, you can try taking both the ingredients and the Preparation from the recipe post. [#8113](https://github.com/Waiviogit/waivio/issues/8113)
+- [instacart / items] Many ingredients are currently not recognized when generating an order through Instacart. [#8102](https://github.com/Waiviogit/waivio/issues/8102)
+- [instacart / API] initiate the process of testing and obtaining production API codes from Instacart so that Waivio customers can run integrations with the Instacart Affiliate Program (via Impact) [#8075](https://github.com/Waiviogit/waivio/issues/8075)
