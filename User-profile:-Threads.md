@@ -1,4 +1,5 @@
-The **Threads** on user profile page displays threads that the user has written, as well as threads that other users have addressed to the user.
+The **Threads** on user profile page displays threads that the user has written, as well as threads that other users have addressed to the user. Leo and ecency threads are implemented.
+
 ### Elements description
 **`TEXT`** - A field for entering and publishing thread posts.
 
@@ -30,3 +31,4 @@ The field for writing a thread is visible to unauthorized users. However, after 
 - [threads / edit] When trying to edit a thread post, an incomprehensible transition occurs [#6512](https://github.com/Waiviogit/waivio/issues/6512)
 - [threads / unauthorized] Display writing field on Threads for Unauthorized Users, triggering authorization modal on interaction [#6775](https://github.com/Waiviogit/waivio/issues/6775)
 - [profile / comments] Comments that end up in Threads do not need to be repeated in Comments. [#7820](https://github.com/Waiviogit/waivio/issues/7820)
+- [threads / ecency] Add ecency threads in addition to leo threads on Waivio. [#8070](https://github.com/Waiviogit/waivio/issues/8070)
