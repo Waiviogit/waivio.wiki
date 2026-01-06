@@ -17,3 +17,4 @@
 - [comments / blinking] funny case where part of URL https://waivio.com/@social.gifts is perceived as image social.gif or something like that. [#7443](https://github.com/Waiviogit/waivio/issues/7443)
 - [comments / object] User coffee.time added a comment with a link to a restaurant (added via Nearby - the object was created and the post is linked to it), but there is no link to the object in the comment itself, although if you click edit, it is there. [#7882](https://github.com/Waiviogit/waivio/issues/7882)
 - [editor / object] If there is an object at the beginning of a paragraph, then when you try to delete it, the entire paragraph disappears. [#7880](https://github.com/Waiviogit/waivio/issues/7880)
+- [posts / URLs] Some links in posts and comments are not highlighted as links. [#6755](https://github.com/Waiviogit/waivio/issues/6755)
