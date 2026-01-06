@@ -39,3 +39,4 @@ Guest users can create sites and have the ability to import objects.
 - [guest / mana] Restrict guests to a maximum of 5 posts or 10 comments. [#7489](https://github.com/Waiviogit/waivio/issues/7489)
 - [guest / comments] we fixed the links in the signatures on guest posts, but there are still errors in the guest comments [#7708](https://github.com/Waiviogit/waivio/issues/7708)
 - [guests / HIVE] Guests' earnings have stopped being credited to HIVE wallets. [#7884](https://github.com/Waiviogit/waivio/issues/7884)
+- [guests / HIVE] Guests' earnings have stopped being credited to HIVE wallets. [#7884](https://github.com/Waiviogit/waivio/issues/7884)
