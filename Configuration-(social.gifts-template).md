@@ -6,6 +6,20 @@ The Configuration tab houses the primary settings for customizing the appearance
 ## Page elements
 **`TITLE`** - Website configuration
 
+### Template  
+"Template" dropdown in Configuration tab.
+**`TITLE`**: "Template".
+**`DROPDOWN`**: dropdown options:
+* Standard - waivio default site view.
+* Elegant - new template.
+* Colorful - new template.
+
+Text:
+Template
+Standard / Elegant / Colorful
+Choose a visual style for your site. Each template applies a unique design to the pages.
+
+
 ### Colors section
 This section allows users to customize website colors. Users can select the main color (e.g., button background color) and text color (e.g., button text color). It consists of a color preview, title, and a "Select color" button.
 
@@ -186,3 +200,4 @@ The "Website Header" section allows users to modify the site name. By default, t
 - [social.gifts / user object] Legal cannot be disabled; allow user to change order of menu items on site launched from profile [#7057](https://github.com/Waiviogit/waivio/issues/7057)
 - [social.gifts / base obj] if a site contains a link to the base object of this site, then the transition should be to the first page of the site [#7369](https://github.com/Waiviogit/waivio/issues/7369)
 - [social.gifts / logo] desktop logo can be a rectangle (like a banner), it does not need to be squared [#6534](https://github.com/Waiviogit/waivio/issues/6534)
+- [configuration / template] Add the ability to change the site template in Configuration. [#8072](https://github.com/Waiviogit/waivio/issues/8072) [#8074](https://github.com/Waiviogit/waivio/issues/8074) [#8073](https://github.com/Waiviogit/waivio/issues/8073)
