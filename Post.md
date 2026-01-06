@@ -90,3 +90,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - Fix image display issues: Images may be misaligned in posts on the mobile version. Tables with images may also be misaligned on mobile. In some posts, images and GIFs are shown as links instead of displaying correctly. If images from images.hive are unavailable, the system should request direct image links to maintain content continuity (logic restored). [link](https://github.com/Waiviogit/waivio/issues/6193)
 - [post / error] The post is displayed in a popup window, but causes an error when the page is reloaded. [#7991](https://github.com/Waiviogit/waivio/issues/7991)
 - [posts / URLs] Some links in posts and comments are not highlighted as links. [#6755](https://github.com/Waiviogit/waivio/issues/6755)
+- [posts / Odyssey] Check Odyssey video integration in posts [#7993](https://github.com/Waiviogit/waivio/issues/7993)
