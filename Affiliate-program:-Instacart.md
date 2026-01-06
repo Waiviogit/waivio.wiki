@@ -1,30 +1,80 @@
-The **Instacart** affiliate integration enhances the grocery shopping experience by allowing users to add recipe ingredients directly to their Instacart cart. This integration includes:
+## Instacart Button Integration (Impact)
 
-- **Dynamic Ingredient Basket Creation**: Instacart analyzes the recipe page to generate a shopping basket with ingredients.
+The **Instacart Button** integration enables users to add recipe ingredients to their Instacart cart directly from a recipe page.
+This implementation follows **Instacart’s official guidelines** and uses **Impact** for affiliate tracking.
 
-## Details
+The integration is based on a **link-driven approach** rather than the legacy Taskmaster setup.
 
-1. **Schema Markup for Recipe Objects**: To improve search engine visibility and facilitate Instacart integration, `Recipe` objects now include [Schema.org Recipe](https://schema.org/Recipe) markup. Required fields:
-   - **name**: Recipe title.
-   - **recipeIngredient**: Pulled directly from our internal recipe ingredients field.
+## Overview
 
-2. **Instacart Button and Affiliate Code**: When the backend specifies `"type": "instacart"` along with an ID, an Instacart button is added to the recipe page. The Instacart ID received from the backend ensures user-specific tracking, and users can add their affiliate code via the Affiliate Codes tab in the personal section, site settings, or through the Instacart affiliate object on Waivio.
+* The Instacart button is implemented as a **link**, styled according to official Instacart button guidelines.
+* The link is **requested when a user opens a recipe page**.
+* Link generation and caching are handled by the backend.
+* The existing **Recipe schema** continues to be used to describe ingredients.
+
+## Implementation Details
+
+### 1. Recipe Schema
+
+The integration relies on the existing **Schema.org Recipe** markup.
+
+Required fields:
+
+* **name** — Recipe title.
+* **recipeIngredient** — List of ingredients, sourced from the internal recipe data.
+
+This schema is used to construct the Instacart recipe link according to Instacart’s official rules.
+
+
+### 2. Instacart Button Behavior
+
+* The button is rendered as a **link-based Instacart button view**, compliant with official design and usage guidelines.
+* Clicking the button redirects the user to Instacart with the recipe ingredients prefilled.
+
+When the backend specifies `"type": "instacart"` along with an ID, an Instacart button is added to the recipe page. The Instacart ID received from the backend ensures user-specific tracking, and users can add their affiliate code via the Affiliate Codes tab in the personal section, site settings, or through the Instacart affiliate object on Waivio.
    - **Button Placement**:
      - Right Column (next to the avatar) for social sites.
      - Object header for Waivio.
      - Posts (modal window and full-screen view). Ingredients are taken from the linked recipe object.
 
-3. **Instacart Integration Script**: The Instacart button requires a script provided by Instacart’s official documentation. This script is not dynamically provided by the backend and must be statically added for functionality across all pages with the Instacart button.
 
-> **Note:** This integration applies only to recipe object type.
 
-![image](https://github.com/user-attachments/assets/1bb37a7e-0ddd-43f0-b014-a33c8d07363c)
-![image](https://github.com/user-attachments/assets/45997133-1415-40bf-9af2-7d781045274d)
+### 3. Backend Link Generation & Caching
 
-![image](https://github.com/user-attachments/assets/fdd6cc6f-3f99-43bd-93e5-301fb284cc49)
+When a recipe page is opened:
+
+1. The frontend requests an Instacart link from the backend.
+2. The backend checks whether a **cached Instacart link** already exists for the recipe.
+
+   * **If a cached version exists** → the cached link is returned.
+   * **If no cached version exists** → the backend generates a new Instacart link following:
+
+     * Instacart’s official recipe link creation rules
+     * Impact affiliate requirements
+3. The generated link is cached and returned to the frontend.
+
+This approach reduces repeated link generation and ensures consistent affiliate tracking.
+
+
+### 4. Affiliate Tracking (Impact)
+
+* Affiliate attribution is handled via **Impact**.
+* All Instacart links are generated in compliance with Impact tracking requirements.
+* No user-side configuration is required for affiliate tracking.
+
+
+## Notes
+
+* This integration applies **only to recipe objects**.
+* The legacy Taskmaster-based Instacart integration is no longer used.
+* The frontend does not construct Instacart links manually; it only renders links received from the backend.
 
 
 ### Additional information
 - [Details information from back-end](https://dawn-jar-8a6.notion.site/6891-instacart-a192f61b394f4584a11561be6ba39051)
 - [affiliate / instacart] this grocery delivery service offers recipe integration. It seems that there is a way to insert a button and they themselves analyze the page and create a basket with ingredients (details in comments). [#6901](https://github.com/Waiviogit/waivio/issues/6901)
 - [post / instacart] Add instacart button to posts (modal view and full-screen) on Waivio and social sites. [#7018](https://github.com/Waiviogit/waivio/issues/7018)
+- [Instacart / IDP] Instacart is changing its affiliate program from Tastemakers to IDP / Impact. Some of the participants have received notifications, but in general, access to Tastemakers statistics is still preserved. IDP has a public API. [#7504](https://github.com/Waiviogit/waivio/issues/7504)
+
+
+
