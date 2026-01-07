@@ -11,6 +11,7 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - Fix sitemap, replace checklist word to object for lists and pages. [#6896](https://github.com/Waiviogit/waivio/issues/6896)
 - [system / user] Move page generation from front-server to client browser (for users) [#6748](https://github.com/Waiviogit/waivio/issues/6748)
 - SEO fixes [#7217](https://github.com/Waiviogit/waivio/issues/7217)
+- Change redirect from 302 to 301 for search bots [#7256](https://github.com/Waiviogit/waivio/issues/7256)
 
 
 
