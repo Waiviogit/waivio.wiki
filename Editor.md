@@ -189,3 +189,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [posts / Odyssey] Check Odyssey video integration in posts [#7993](https://github.com/Waiviogit/waivio/issues/7993)
 - [editor / YT] When inserting a YT link at the end of a post, the ability to insert something after the video is lost. [#7929](https://github.com/Waiviogit/waivio/issues/7929)
 - [editor / object] when adding an object, the cursor should remain on the same line, and not jump to the end of the post [#4084](https://github.com/Waiviogit/waivio/issues/4084)
+- [editor / new tag] if you type a non-existent hashtag in the editor (for example, #raretag), then Enter stops working in this line (and even after the first space). [#3977](https://github.com/Waiviogit/waivio/issues/3977)
