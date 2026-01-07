@@ -58,3 +58,4 @@ Telegram bot link https://web.telegram.org/#/im?p=@WaivioNotificationsBot
 * [social.gifts / notifications] coffee.time received a notification that the site hosting is ending soon. And there was a credit deposit made and it still has a year ahead. [#7380](https://github.com/Waiviogit/waivio/issues/7380)
 * [judges / notification] Add a notification to the bell and Telegram to inform the user that they have been added as a judge to a campaign. [#7729](https://github.com/Waiviogit/waivio/issues/7729)
 * [notifications / telegram] Improve the formatting of the notification window, add a grayed-out instruction to Enter Hive account(s) in chat, and change the link to https://t.me/WaivioNotificationsBot?start [#7982](https://github.com/Waiviogit/waivio/issues/7982)
+* [suspended / notification] Improve the warning message about site payment expiration. [#7308](https://github.com/Waiviogit/waivio/issues/7308)
