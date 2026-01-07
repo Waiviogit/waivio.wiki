@@ -52,3 +52,4 @@ The user will manually create JSON via the table, and any missing fields should 
 - [import / recipe] On the recipe re-import, if some fields were rejected, new updates should be generated for them. [#7794](https://github.com/Waiviogit/waivio/issues/7794)
 - [recipe / post] There are several recipes listed on the user's profile. Some open to the description, even though there's a review. The others open correctly to the review (even though they also have descriptions). [#7985](https://github.com/Waiviogit/waivio/issues/7985)
 - [recipes / tags] Currently, the quality of tags on recipes is low, and recipes are filtered by them in profiles and on simple websites. [#8006](https://github.com/Waiviogit/waivio/issues/8006)
+- [recipes / tags] Cuisine tag category is not displayed in user profile Recipes tab. [#8043](https://github.com/Waiviogit/waivio/issues/8043)
