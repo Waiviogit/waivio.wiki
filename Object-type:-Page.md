@@ -6,3 +6,4 @@
 - [social.gifts / page] images and horizontal videos to show without margins on the right/left on mobile. Basically, to maximize the presentation. [#7143](https://github.com/Waiviogit/waivio/issues/7143)
 - [page / edit] Edit area not available after creating a page object and attempting to edit it. [#7528](https://github.com/Waiviogit/waivio/issues/7528)
 - [social.gifts / pages] in pages links to email should be "mailto:..." to open mail [#7598](https://github.com/Waiviogit/waivio/issues/7598)
+- [pages / slideshow] When you click on images in page objects, open a slideshow similar to posts. [#7144](https://github.com/Waiviogit/waivio/issues/7144)
