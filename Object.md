@@ -1677,3 +1677,5 @@ https://www.npmjs.com/package/@waivio/objects-processor
 
 * Create a new library for managing objects
 [#7445](https://github.com/Waiviogit/waivio/issues/7445)
+
+* Images from the post are not added to the related album of objects that was connected to the post via comments [#7415](https://github.com/Waiviogit/waivio/issues/7415)
