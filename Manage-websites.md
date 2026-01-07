@@ -129,3 +129,4 @@ The user can stop the website at any time. All traffic is redirected to the base
 - [sites / PayPal] Create a PayPal subscription program based on CAD with an amount of 39. [#7542](https://github.com/Waiviogit/waivio/issues/7542)
 - [sites / manage] Correct the daily cost and remaining days calculations, considering that subscription-based sites should not be included [#7399](https://github.com/Waiviogit/waivio/issues/7399)
 - [suspended / notification] Improve the warning message about site payment expiration. [#7308](https://github.com/Waiviogit/waivio/issues/7308)
+- [site / redirect] After the site is activated from suspended, the same browser will still show the main redirect site instead of the actual site. [#7386](https://github.com/Waiviogit/waivio/issues/7386)
