@@ -52,6 +52,12 @@ This section allows users to add their Display Ad unit code, which will be embed
 - **Note**: Add to display this type across all site pages. See setup details. Where details is a link to https://www.waivio.com/object/nvo-adsense-display-ad-unit-guide.
 ![image](https://github.com/user-attachments/assets/f6389fdc-6d91-4866-b64d-5cc01b2b2ec6)
 
+### Tasks
+AdSense: Shop [#7684](https://github.com/Waiviogit/waivio/issues/7684)
+AdSense: Product / Business [#7683](https://github.com/Waiviogit/waivio/issues/7683)
+AdSense: List [#7530](https://github.com/Waiviogit/waivio/issues/7530)
+AdSense: Post [#7442](https://github.com/Waiviogit/waivio/issues/7442)
+AdSense: Newsfeed [#7441](https://github.com/Waiviogit/waivio/issues/7441)
 
 
 ### Additional information
