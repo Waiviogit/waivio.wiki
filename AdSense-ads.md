@@ -53,6 +53,7 @@ This section allows users to add their Display Ad unit code, which will be embed
 ![image](https://github.com/user-attachments/assets/f6389fdc-6d91-4866-b64d-5cc01b2b2ec6)
 
 ### Tasks
+General: [#5789](https://github.com/Waiviogit/waivio/issues/5789)
 AdSense: Shop [#7684](https://github.com/Waiviogit/waivio/issues/7684)
 AdSense: Product / Business [#7683](https://github.com/Waiviogit/waivio/issues/7683)
 AdSense: List [#7530](https://github.com/Waiviogit/waivio/issues/7530)
