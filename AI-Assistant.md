@@ -72,6 +72,9 @@ When the user is on a social site list, currentPageContent will be filled with c
 - The user’s mana.
 - And user description and social channels (it seems all filled-in user profile information can be included there).
 
+## Technical FAQ
+The AI assistant provides improved responses to Waivio-related technical questions by leveraging multiple knowledge sources. In addition to the main reference documentation, the system can access a separate FAQ file containing predefined questions and answers. When generating a response, the assistant combines information from both the reference materials and the FAQ file to produce more accurate, consistent, and comprehensive answers.
+
 ### Additional information
 - [social.gifts / AI] you need to teach him to send to threads for different questions. In this example, he hallucinates offering email
 [#7028](https://github.com/Waiviogit/waivio/issues/7028)
@@ -113,3 +116,4 @@ When the user is on a social site list, currentPageContent will be filled with c
 - [AI / images] Currently, clicking on images opens them in a separate window. This is fine for newly created/processed images, but if the image is of an object already in the system, it would be nice to redirect it to the object's page. [#7906](https://github.com/Waiviogit/waivio/issues/7906) https://github.com/Waiviogit/waivio/issues/7903
 - [ai / image] Image generation based on an image does not always work. Very often, there is no content or the result is not relevant. [#7932](https://github.com/Waiviogit/waivio/issues/7932)
 - [AI / scroll] When the window is expanded to full screen, scrolling (on the mouse) should be limited to the top window, but now it jumps to scrolling the background. [#7920](https://github.com/Waiviogit/waivio/issues/7920)
+- [ai assistant / info] Improve the AI assistant’s responses to Waivio technical questions. [#7864](https://github.com/Waiviogit/waivio/issues/7864)
