@@ -53,3 +53,4 @@ When campaigns are suspended, all active campaigns transition to the suspended s
 
 ### Additional information
 - [rewards /manage] due to non-payment, the company was suspended, and it disappeared from the list of campaigns altogether. After the debts were cleared, she appeared again. Her status in the table simply had to change. [#6399](https://github.com/Waiviogit/waivio/issues/6399)
+- Fix reward amount for contest campaign in Manage table [#8001](https://github.com/Waiviogit/waivio/issues/8001)
