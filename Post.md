@@ -92,3 +92,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [posts / URLs] Some links in posts and comments are not highlighted as links. [#6755](https://github.com/Waiviogit/waivio/issues/6755)
 - [posts / Odyssey] Check Odyssey video integration in posts [#7993](https://github.com/Waiviogit/waivio/issues/7993)
 - [post / images] In this particular case, the images from the post are displayed normally in the feed, but when the post is opened, they are broken. [#7980](https://github.com/Waiviogit/waivio/issues/7980)
+- Fix image spacing in posts on mobile [#7841](https://github.com/Waiviogit/waivio/issues/7841)
