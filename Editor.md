@@ -188,3 +188,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / image] in Chrome browser when trying to paste a picture a message appears that it is loading, but nothing happens. Through +Photo everything works fine. [#7607](https://github.com/Waiviogit/waivio/issues/7607)
 - [posts / Odyssey] Check Odyssey video integration in posts [#7993](https://github.com/Waiviogit/waivio/issues/7993)
 - [editor / YT] When inserting a YT link at the end of a post, the ability to insert something after the video is lost. [#7929](https://github.com/Waiviogit/waivio/issues/7929)
+- [editor / object] when adding an object, the cursor should remain on the same line, and not jump to the end of the post [#4084](https://github.com/Waiviogit/waivio/issues/4084)
