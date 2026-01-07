@@ -1544,6 +1544,9 @@ When opening an object, the tab that opens by default may vary:
 
 * Ussualy, About tab is opened in mobal version
 
+## Library
+https://www.npmjs.com/package/@waivio/objects-processor
+
 
 ## Additional information
 
@@ -1671,3 +1674,6 @@ When opening an object, the tab that opens by default may vary:
 * [business / reviews] on the business all reviews are collected, where there is a link to their Hive account, but there are many reviews, where there is a web link to their page on Distriator. [#7843](https://github.com/Waiviogit/waivio/issues/7843)
 
 * [reject / delays] The response time to Reject voice updates has increased dramatically. The most annoying thing is that when you click the Reject link, nothing happens for several seconds [#7957](https://github.com/Waiviogit/waivio/issues/7957)
+
+* Create a new library for managing objects
+[#7445](https://github.com/Waiviogit/waivio/issues/7445)
