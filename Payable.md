@@ -54,7 +54,7 @@ After clicking on the arrow. The table opens.
 |`Title`|Do you want to pay all payable?|
 |`Cross`|cross button to close the window|
 |`List Title`|"Payable list:"|
-|`User list`|list of users to whom payment can be made. Having limit 30-40 transaction per one time. User card in list consist of:<ul><li>checkbox - means the possibility of including the user in the general transaction. Active by default - that means user will be included in transaction.</li><li>user avatar</li><li>username</li><li>payment amount with currency WAIV</li></ul>|
+|`User list`|list of users to whom payment can be made. Having limit 20 transaction per one time. User card in list consist of:<ul><li>checkbox - means the possibility of including the user in the general transaction. Active by default - that means user will be included in transaction.</li><li>user avatar</li><li>username</li><li>payment amount with currency WAIV</li></ul>|
 |`Total amount`|total amount, that sponsor will pay according to the user list with an active checkbox.|
 |`User balance`|current sponsor balance|
 |`Est value`|the approximate value of the transaction in the user's currency|
@@ -64,3 +64,6 @@ After clicking on the arrow. The table opens.
 
 ![image](https://user-images.githubusercontent.com/67378322/224724669-a873c220-5da0-4e5d-810c-a0eab0031ad4.png)
 
+
+### Additional information
+- Fix maximum transaction amount from one user in a single block should be 20 for Pay all functionality [#7294](https://github.com/Waiviogit/waivio/issues/7294)
