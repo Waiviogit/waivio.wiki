@@ -93,3 +93,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [posts / Odyssey] Check Odyssey video integration in posts [#7993](https://github.com/Waiviogit/waivio/issues/7993)
 - [post / images] In this particular case, the images from the post are displayed normally in the feed, but when the post is opened, they are broken. [#7980](https://github.com/Waiviogit/waivio/issues/7980)
 - Fix image spacing in posts on mobile [#7841](https://github.com/Waiviogit/waivio/issues/7841)
+- Images from the post are not added to the related album of objects that was connected to the post via comments [#7415](https://github.com/Waiviogit/waivio/issues/7415)
