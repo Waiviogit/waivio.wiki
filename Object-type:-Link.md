@@ -53,7 +53,7 @@ Reviews will include all posts where the URL was added. The link object won't be
 - [link / url] The URL for the object link should have two states: full match and initial (using *, which means that after the asterisk there can be any continuation of the URL) [#6766](https://github.com/Waiviogit/waivio/issues/6766) [6771](https://github.com/Waiviogit/waivio/issues/6771)
 - [social site / link object] The link object type page should resemble a business page. [#6782](https://github.com/Waiviogit/waivio/issues/6782)
 - [social.gifts / link] when displaying a link object with a URL containing *, when you click on such a link, this service character must be removed to avoid broken transitions [#6856](https://github.com/Waiviogit/waivio/issues/6856)
-- [link / *] Remove note text about * for URL link object field [#7333](https://github.com/Waiviogit/waivio/issues/7333)
+- [link / *] Remove note text about * for URL link object field [#7333](https://github.com/Waiviogit/waivio/issues/7333) [#7332](https://github.com/Waiviogit/waivio/issues/7332)
 
 
 
