@@ -79,4 +79,4 @@ ___
 ### Additional information
 - [updates / generate ID] Fix the styles for the Generate ID button for Product ID, Group ID, and Company ID. The button should be less noticeable. [#7020](https://github.com/Waiviogit/waivio/issues/7020)
 - Fix product micro-markup [#6959](https://github.com/Waiviogit/waivio/issues/6959)
-
+- [SEO / products] Google Search Console reports that the products are missing the "priceValidUntil" parameters (in "offers"); "review"; "aggregateRating" [#6259](https://github.com/Waiviogit/waivio/issues/6259)
