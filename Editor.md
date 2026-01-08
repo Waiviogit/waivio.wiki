@@ -191,3 +191,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / object] when adding an object, the cursor should remain on the same line, and not jump to the end of the post [#4084](https://github.com/Waiviogit/waivio/issues/4084)
 - [editor / new tag] if you type a non-existent hashtag in the editor (for example, #raretag), then Enter stops working in this line (and even after the first space). [#3977](https://github.com/Waiviogit/waivio/issues/3977)
 - [editor / copy-paste] format is broken when copying lists [#4111](https://github.com/Waiviogit/waivio/issues/4111)
+- [editor / tables] if there is a bullet point list in the table, then the formatting is already destroyed in preview [#6389](https://github.com/Waiviogit/waivio/issues/6389)
