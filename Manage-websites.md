@@ -101,7 +101,7 @@ The user can stop the website at any time. All traffic is redirected to the base
 
 |`TITLE`|Manage websites|
 |--|--|
-|`PRICE`|text about price for sites: <br><br>**Active website pricing:**<ul><li>0.005 USD per day per active user;</li><li>Minimum 1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>|
+|`PRICE`|text about price for sites: <br><br>**Active website pricing:**<ul><li>1 USD per day.</li></ul> **Inactive website pricing:**<ul><li>0.2 USD per day.</li></ul>|
 |`EXPLANATION`|Explanation about price: <br><br>Daily Active Users (DAU) refers to the total number of website visitors that interact with either the desktop or mobile version of the site from a single device or browser. Users accessing the website via multiple devices or browsers will be counted multiple times.|
 |`PAY`|orange button "Pay now". After clicking, "Transfer funds" modal window is opened. It is a way to pay for sites. In the modal window, a user has already been selected who needs to pay for sites. Pricing is $1 per day, but billed at the current rate and reports are in dollars.|
 |`TABLE_PRICE`|table "Account balance (USD)" with columns: <ul><li>Paid (USD) - shows how many USD you have for a website or how much you need to pay; </li><li>Average DAU* - shows daily active users are averaged over the last 7 days;</li><li>Daily cost (USD) - shows how much it will cost per user per day;</li><li>Days remaining (est)** - shows how many days the balance will last for the operation of sites;</li></ul>|
@@ -131,3 +131,4 @@ The user can stop the website at any time. All traffic is redirected to the base
 - [suspended / notification] Improve the warning message about site payment expiration. [#7308](https://github.com/Waiviogit/waivio/issues/7308)
 - [site / redirect] After the site is activated from suspended, the same browser will still show the main redirect site instead of the actual site. [#7386](https://github.com/Waiviogit/waivio/issues/7386)
 - Add ability to cancel PayPal site subscription [#7388](https://github.com/Waiviogit/waivio/issues/7388)
+- [site / payment] Change the site payment price to $1, regardless of the number of users. Fix text. [#7605](https://github.com/Waiviogit/waivio/issues/7605)
