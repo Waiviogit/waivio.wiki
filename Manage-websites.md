@@ -132,3 +132,4 @@ The user can stop the website at any time. All traffic is redirected to the base
 - [site / redirect] After the site is activated from suspended, the same browser will still show the main redirect site instead of the actual site. [#7386](https://github.com/Waiviogit/waivio/issues/7386)
 - Add ability to cancel PayPal site subscription [#7388](https://github.com/Waiviogit/waivio/issues/7388)
 - [site / payment] Change the site payment price to $1, regardless of the number of users. Fix text. [#7605](https://github.com/Waiviogit/waivio/issues/7605)
+- [sites / PayPal] Add PayPal integration as site subscription [#7377](https://github.com/Waiviogit/waivio/issues/7377) https://github.com/Waiviogit/waivio/issues/7306
