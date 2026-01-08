@@ -97,3 +97,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [posts / day 7] there are a couple of problems with day 7, when the calculation of rewards is done. [#7136](https://github.com/Waiviogit/waivio/issues/7136)
 - [gallery / related] If a post is linked to an object with a comment, then the photos from the post should also end up in the Related album, so that later it would be easy to transfer them to Photos or other albums. [#7127](https://github.com/Waiviogit/waivio/issues/7127)
 - [table / view] The column width in the table should adjust based on the content, not be fixed, in preview and posts. [#7470](https://github.com/Waiviogit/waivio/issues/7470)
+- [rewards / posts] Sponsored rewards are not shown on posts. [#7524](https://github.com/Waiviogit/waivio/issues/7524)
