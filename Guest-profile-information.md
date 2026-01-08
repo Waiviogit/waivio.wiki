@@ -40,3 +40,4 @@ Guest users can create sites and have the ability to import objects.
 - [guest / comments] we fixed the links in the signatures on guest posts, but there are still errors in the guest comments [#7708](https://github.com/Waiviogit/waivio/issues/7708)
 - [guests / HIVE] Guests' earnings have stopped being credited to HIVE wallets. [#7884](https://github.com/Waiviogit/waivio/issues/7884)
 - [guests / HIVE] Guests' earnings have stopped being credited to HIVE wallets. [#7884](https://github.com/Waiviogit/waivio/issues/7884)
+- [guest / post] when a guest has too low VP and tries to submit a new post, a message box is shown, but the interface goes further. The post is saved in drafts, but this is strange behavior. [#6971](https://github.com/Waiviogit/waivio/issues/6971)
