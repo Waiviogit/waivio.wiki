@@ -194,3 +194,4 @@ A video is highlighted before deletion, similar to how it works for images: on t
 - [editor / tables] if there is a bullet point list in the table, then the formatting is already destroyed in preview [#6389](https://github.com/Waiviogit/waivio/issues/6389)
 - [Editor / Image] If the image is the first element in the post, then it is impossible to place the cursor in front of it to add text above it. [#6226](https://github.com/Waiviogit/waivio/issues/6226)
 - [Editor / Bullets] if there is a bold highlight in the bullet point line, then the formatting in preview is destroyed [#6211](https://github.com/Waiviogit/waivio/issues/6211)
+- [post / editing] The user complains that he can't publish changes to the post. Even if he changes one character, he can't click Publish from Preview. On other posts, publishing corrections works fine. [#7202](https://github.com/Waiviogit/waivio/issues/7202)
