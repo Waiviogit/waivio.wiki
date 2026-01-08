@@ -95,3 +95,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - Fix image spacing in posts on mobile [#7841](https://github.com/Waiviogit/waivio/issues/7841)
 - Images from the post are not added to the related album of objects that was connected to the post via comments [#7415](https://github.com/Waiviogit/waivio/issues/7415)
 - [posts / day 7] there are a couple of problems with day 7, when the calculation of rewards is done. [#7136](https://github.com/Waiviogit/waivio/issues/7136)
+- [gallery / related] If a post is linked to an object with a comment, then the photos from the post should also end up in the Related album, so that later it would be easy to transfer them to Photos or other albums. [#7127](https://github.com/Waiviogit/waivio/issues/7127)
