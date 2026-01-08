@@ -375,3 +375,4 @@ For all contracts:
 - [HIVE / RC] Fix RC max by adding delegationOut, and add a new modal window displaying all RC information. [#7534](https://github.com/Waiviogit/waivio/issues/7534)
 - [wallet / zeros] All accounts show zero balances. [#7872](https://github.com/Waiviogit/waivio/issues/7872)
 - [wallet / guest] Only a limited history of transactions on the public network account is shown. [#7871](https://github.com/Waiviogit/waivio/issues/7871)
+- [wallet / NaN] Several users complained that in their wallets (iPhone, Safari) on the general balance there is a NaN error when they signed in. In anonymous mode everything is OK. This problem does not affect all accounts. [#7335](https://github.com/Waiviogit/waivio/issues/7335)
