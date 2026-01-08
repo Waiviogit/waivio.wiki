@@ -33,3 +33,4 @@ Main modal windows details [Add update object modal window. Main template](https
 - Add opportunity to add the same photo to different album [#5992](https://github.com/Waiviogit/waivio/issues/5992)
 - [image / slideshow] Add the ability to assign images to different objects and albums. Unify the slideshow for post and object images into a single view. [#7416](https://github.com/Waiviogit/waivio/issues/7416)
 - [social.gifts / gallery] when inserting images into the description on products, it is important that the sequence matches the votes on updates [#7599](https://github.com/Waiviogit/waivio/issues/7599)
+- [gallery / related] If a post is linked to an object with a comment, then the photos from the post should also end up in the Related album, so that later it would be easy to transfer them to Photos or other albums. [#7127](https://github.com/Waiviogit/waivio/issues/7127)
