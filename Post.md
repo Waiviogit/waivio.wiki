@@ -98,3 +98,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [gallery / related] If a post is linked to an object with a comment, then the photos from the post should also end up in the Related album, so that later it would be easy to transfer them to Photos or other albums. [#7127](https://github.com/Waiviogit/waivio/issues/7127)
 - [table / view] The column width in the table should adjust based on the content, not be fixed, in preview and posts. [#7470](https://github.com/Waiviogit/waivio/issues/7470)
 - [rewards / posts] Sponsored rewards are not shown on posts. [#7524](https://github.com/Waiviogit/waivio/issues/7524)
+- [social.gifts / post] on a particular post the reward is shown as $0.02, although in reality it is much higher. Psot was made 7 days ago. Maybe this is some period in the final calculation when such a discrepancy arises. [#6558](https://github.com/Waiviogit/waivio/issues/6558)
