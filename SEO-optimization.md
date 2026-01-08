@@ -12,7 +12,7 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - [system / user] Move page generation from front-server to client browser (for users) [#6748](https://github.com/Waiviogit/waivio/issues/6748)
 - SEO fixes [#7217](https://github.com/Waiviogit/waivio/issues/7217)
 - Change redirect from 302 to 301 for search bots [#7256](https://github.com/Waiviogit/waivio/issues/7256)
-
+- [social.gifts / indexing] perhaps you need to add all search pages with brands, departments, tags, etc. to sitemap.xml (so that there are no redirects) and do not make canonical on them (so that this page is indexed in Google Search). [#7216](https://github.com/Waiviogit/waivio/issues/7216)
 
 
 
