@@ -94,3 +94,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [post / images] In this particular case, the images from the post are displayed normally in the feed, but when the post is opened, they are broken. [#7980](https://github.com/Waiviogit/waivio/issues/7980)
 - Fix image spacing in posts on mobile [#7841](https://github.com/Waiviogit/waivio/issues/7841)
 - Images from the post are not added to the related album of objects that was connected to the post via comments [#7415](https://github.com/Waiviogit/waivio/issues/7415)
+- [posts / day 7] there are a couple of problems with day 7, when the calculation of rewards is done. [#7136](https://github.com/Waiviogit/waivio/issues/7136)
