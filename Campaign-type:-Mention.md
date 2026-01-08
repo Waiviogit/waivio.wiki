@@ -27,3 +27,4 @@ Users do not need to reserve a campaign. The user writes a post with campaign re
 - [campaigns / mentions] if the campaign requires eligibility to receive WAIV rewards, then you need to add the condition: 3. Hashtag #waivio [#7253](https://github.com/Waiviogit/waivio/issues/7253)
 - [dining.gifts / mentions] when trying to participate in the mentions campaign via pacific.dining.gifts the site makes a reservation (?) and the reward itself is not processed. The whole path needs to be checked. [#7645](https://github.com/Waiviogit/waivio/issues/7645)
 - [mention / requirements] No waivio tag requirement if the mentioned campaign is opened from an object page, but it displays if opened from Earn. [#7947](https://github.com/Waiviogit/waivio/issues/7947)
+- [mentions / link] For a mentions campaign with a link object, the reward should be for the final URL, not the link to the object. [#7505](https://github.com/Waiviogit/waivio/issues/7505)
