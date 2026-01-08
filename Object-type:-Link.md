@@ -54,7 +54,7 @@ Reviews will include all posts where the URL was added. The link object won't be
 - [social site / link object] The link object type page should resemble a business page. [#6782](https://github.com/Waiviogit/waivio/issues/6782)
 - [social.gifts / link] when displaying a link object with a URL containing *, when you click on such a link, this service character must be removed to avoid broken transitions [#6856](https://github.com/Waiviogit/waivio/issues/6856)
 - [link / *] Remove note text about * for URL link object field [#7333](https://github.com/Waiviogit/waivio/issues/7333) [#7332](https://github.com/Waiviogit/waivio/issues/7332)
-
+- [mentions / link] For a mentions campaign with a link object, the reward should be for the final URL, not the link to the object. [#7505](https://github.com/Waiviogit/waivio/issues/7505)
 
 
 
