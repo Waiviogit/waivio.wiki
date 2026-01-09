@@ -116,6 +116,125 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 
 ![2021-09-17_09-25](https://user-images.githubusercontent.com/67378322/133734707-262d5470-5542-4b9f-b736-5db20c57d664.png)
 
+## Vote & Time: Curation Rewards
+It turns out that **curation rewards on HIVE depend on the voting time via `vote_weight`**.
+
+### Voting Phases and Weight
+
+- **First 24 hours (`early_voting_seconds`)** — weight is **100%**
+- **Next 48 hours (`mid_voting_seconds`)** — weight is **divided by 2**
+- **Up to day 7** — weight is **divided by 8**
+
+---
+
+### Example
+
+A post receives **10 HBD** in total rewards.
+
+- **50% (5 HBD)** goes to curators
+- **50% (5 HBD)** goes to the author
+
+Your `vote_weight` after division by 8 = **X**  
+Total `total_vote_weight` of all votes = **Y**
+
+Your share of the curation reward:
+
+```
+(5 HBD * X) / Y
+```
+
+The author always receives their **5 HBD**, regardless of when you voted.
+
+---
+
+### What Happens With Late Voting
+
+If you vote **after 72 hours**, your `vote_weight` is divided by **8**:
+
+```cpp
+// hive_evaluator.cpp Lines 2080–2083
+if( _seconds < ( dgpo.early_voting_seconds + dgpo.mid_voting_seconds ) )
+  vote_weight /= phase_1_factor;
+else
+  vote_weight /= phase_2_factor;
+```
+
+### Consequences
+
+- Your weight in `total_vote_weight` becomes smaller
+- Your share of the curation reward decreases
+- The remaining reward is redistributed among other curators  
+  (especially those who voted earlier)
+
+---
+
+### Example With Late Voting
+
+**Total curation reward:** 10 HBD
+
+Early curator
+- `vote_weight = 1000`
+- `total_vote_weight = 2000`
+
+Reward:
+```
+(10 * 1000) / 2000 = 5 HBD
+```
+
+You (late vote)
+- `vote_weight = 1000 / 8 = 125`
+- `total_vote_weight = 2000 + 125 = 2125`
+
+Reward:
+```
+(10 * 125) / 2125 = 0.588 HBD
+```
+
+If you had voted early
+```
+(10 * 1000) / 3000 = 3.33 HBD
+```
+
+---
+
+### Conclusion
+
+With late voting:
+
+- **Your reward decreases**
+- **Early curators gain a relatively larger share**
+
+---
+
+### Additional Factors
+
+1. Competition With Other Posts
+If multiple posts are cashed out at the same time, `total_claims` increases, and your reward share decreases.
+
+2. Different `rshares`
+If posts have different `rshares` (even with 100% vote weight), rewards differ due to the **non-linear reward curve**.
+
+---
+
+### On HIVE Engine
+
+- No explicit time-based penalties
+- If non-linear parameters are used (e.g. `0.5`), early votes gain more weight due to marginal calculations, **not time coefficients**
+
+---
+
+On WAIV
+
+```
+curationRewardCurveParameter = 1
+```
+
+This is a **linear function**, meaning:
+
+> **It does not matter when you vote** — first or last curator, the curation reward will be the same.
+
+
+
 ### Additional information
 - [Bots / Curator] there were 3 accounts that repeated coffee.time's votes, but only shoppingguide voted. VP on bookguide and localguide 100%. [#6253](https://github.com/Waiviogit/waivio/issues/6253)
 - Check the engine of the node for lags; if it lags behind by more than 100 blocks, do not request data from it. [#6574](https://github.com/Waiviogit/waivio/issues/6574)
