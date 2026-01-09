@@ -125,8 +125,6 @@ It turns out that **curation rewards on HIVE depend on the voting time via `vote
 - **Next 48 hours (`mid_voting_seconds`)** — weight is **divided by 2**
 - **Up to day 7** — weight is **divided by 8**
 
----
-
 ### Example
 
 A post receives **10 HBD** in total rewards.
@@ -145,7 +143,6 @@ Your share of the curation reward:
 
 The author always receives their **5 HBD**, regardless of when you voted.
 
----
 
 ### What Happens With Late Voting
 
@@ -165,8 +162,6 @@ else
 - Your share of the curation reward decreases
 - The remaining reward is redistributed among other curators  
   (especially those who voted earlier)
-
----
 
 ### Example With Late Voting
 
@@ -195,16 +190,12 @@ If you had voted early
 (10 * 1000) / 3000 = 3.33 HBD
 ```
 
----
-
 ### Conclusion
 
 With late voting:
 
 - **Your reward decreases**
 - **Early curators gain a relatively larger share**
-
----
 
 ### Additional Factors
 
@@ -221,7 +212,6 @@ If posts have different `rshares` (even with 100% vote weight), rewards differ d
 - No explicit time-based penalties
 - If non-linear parameters are used (e.g. `0.5`), early votes gain more weight due to marginal calculations, **not time coefficients**
 
----
 
 On WAIV
 
@@ -233,7 +223,8 @@ This is a **linear function**, meaning:
 
 > **It does not matter when you vote** — first or last curator, the curation reward will be the same.
 
-
+_______
+_______
 
 ### Additional information
 - [Bots / Curator] there were 3 accounts that repeated coffee.time's votes, but only shoppingguide voted. VP on bookguide and localguide 100%. [#6253](https://github.com/Waiviogit/waivio/issues/6253)
