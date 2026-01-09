@@ -117,6 +117,8 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 ![2021-09-17_09-25](https://user-images.githubusercontent.com/67378322/133734707-262d5470-5542-4b9f-b736-5db20c57d664.png)
 
 ## Vote & Time: Curation Rewards
+https://www.notion.so/Research-2e1a84d2ab3f80988108cefc04f19bbf
+
 It turns out that **curation rewards on HIVE depend on the voting time via `vote_weight`**.
 
 ### Voting Phases and Weight
