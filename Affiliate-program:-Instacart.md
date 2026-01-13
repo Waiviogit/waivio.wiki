@@ -86,3 +86,4 @@ This approach reduces repeated link generation and ensures consistent affiliate 
 - [instacart / items] Many ingredients are currently not recognized when generating an order through Instacart. [#8102](https://github.com/Waiviogit/waivio/issues/8102)
 - [instacart / API] initiate the process of testing and obtaining production API codes from Instacart so that Waivio customers can run integrations with the Instacart Affiliate Program (via Impact) [#8075](https://github.com/Waiviogit/waivio/issues/8075)
 - [social.gifts / instacart] The site settings have a custom Instacart code, but the link to Instacart still uses the old (default) one. [#8192](https://github.com/Waiviogit/waivio/issues/8192)
+- If a user has a personal Instacart affiliate code but not one for sites, the system should also use this personal code for sites. [#8193](https://github.com/Waiviogit/waivio/issues/8193)
