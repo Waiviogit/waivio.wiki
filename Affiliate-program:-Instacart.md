@@ -85,3 +85,4 @@ This approach reduces repeated link generation and ensures consistent affiliate 
 - [instacart / preparation] Now that we're processing the ingredient list with AI before moving it to Instacart, you can try taking both the ingredients and the Preparation from the recipe post. [#8113](https://github.com/Waiviogit/waivio/issues/8113)
 - [instacart / items] Many ingredients are currently not recognized when generating an order through Instacart. [#8102](https://github.com/Waiviogit/waivio/issues/8102)
 - [instacart / API] initiate the process of testing and obtaining production API codes from Instacart so that Waivio customers can run integrations with the Instacart Affiliate Program (via Impact) [#8075](https://github.com/Waiviogit/waivio/issues/8075)
+- [social.gifts / instacart] The site settings have a custom Instacart code, but the link to Instacart still uses the old (default) one. [#8192](https://github.com/Waiviogit/waivio/issues/8192)
