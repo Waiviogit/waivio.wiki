@@ -16,3 +16,4 @@ This section includes:
 - [profiles / filters] There are filters by tags in the recipes section of the profile, but this list must correspond to a subset of the user's objects. [#7996](https://github.com/Waiviogit/waivio/issues/7996)
 - [recipes / tags] Sort tags alphabetically in Shop, Recipes. [#8069](https://github.com/Waiviogit/waivio/issues/8069)
 - [recipes / tags] Cuisine tag category is not displayed in user profile Recipes tab. [#8043](https://github.com/Waiviogit/waivio/issues/8043)
+- [recipes / tags] Add display of tags in the feed, after the page title, for Recipes and Shop tabs, so they are visible when the link is shared or after the page reloads. Increase tags default amount up to 10. [#8022](https://github.com/Waiviogit/waivio/issues/8022)
