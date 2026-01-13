@@ -29,7 +29,7 @@ At the moment, the check is carried out as follows:
 ||Page elements|
 |---|---|
 |`Title`|"Fraud detection assistant"|
-|`Description`| "**Disclaimer**: It is an experimental service with a limited scope and is provided "as is" with no guarantee of applicability for the detection of probable fraud attempts. All submissions must always be manually verified and confirmed by the campaign sponsor."|
+|`Description`| "**Disclaimer**: This is an experimental service with limited capabilities and is provided "as is", without any guarantees regarding its effectiveness in identifying potential fraud attempts. All submissions must be manually reviewed and verified by the campaign sponsor."|
 |`Sorting`|Sort by <ul><li>Reservation</li><li>Action (date)</li></ul>|
 |`Cards`| [secondary cards](https://github.com/Waiviogit/waivio/wiki/Secondary-card) with status "Completed" are displayed.|
 |`Codes`|codes with the reason for suspicion of fraud are displayed, under the comment field.|
@@ -39,3 +39,4 @@ At the moment, the check is carried out as follows:
 
 ### Additional information
 - [reviews / fraud] Fix fraud detection: webp images are not correctly processed by fraud tools, and errors with 1xx occur all the time. [#7363](https://github.com/Waiviogit/waivio/issues/7363)
+- [earn / descriptions] Update text description on different pages using AI. [#8018](https://github.com/Waiviogit/waivio/issues/8018)
