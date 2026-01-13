@@ -50,6 +50,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`Vote in last block`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
@@ -68,6 +69,7 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
 |`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`Vote in last block`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
@@ -125,3 +127,4 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 - Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - [earn bots / author] can't add waivio_hivecooking on social.gifts account (big list of authors). On other accounts guests are added correctly. [#7042](https://github.com/Waiviogit/waivio/issues/7042)
 - [match bot / author] Add a downvote option for the Author Match bot. [#7934](https://github.com/Waiviogit/waivio/issues/7934) [#7935](https://github.com/Waiviogit/waivio/issues/7935)
+- [match bot / author] Add ability to vote in the last block (before post payout) for author match bot. [#7917](https://github.com/Waiviogit/waivio/issues/7917) [#7918](https://github.com/Waiviogit/waivio/issues/7918)
