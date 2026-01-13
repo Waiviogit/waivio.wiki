@@ -18,8 +18,8 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |---|--|
 |`Title`|Authors match bot|
 |`Switch`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
-|`Description`|The Authors match bot automatically upvotes posts published by the specified authors. It does not upvote comments or re-blogs. <br><br> For each author, please specify the upvoting power in the range from +1% to +100% (maximum upvote). Actual value of the upvote depends on the current upvoting mana on the account at the time of the action.<br><br> Important: The Authors match bot only publishes upvotes with estimated combined value of 0.01 HBD or more.<br><br> Votes will be processed as long as the mana (voting power) on the account remains above the threshold as specified for each author.|
-|`Auth Block`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br> The authorization is completed via HiveSigner and can be revoked at any time.** <br> <br> **Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
+|`Description`|The Authors Match Bot automatically upvotes posts published by specified authors. It does not upvote comments or reblogs. <br> For each author, you can set an upvote weight ranging from +1% to +100% (maximum vote). The actual vote value will depend on the current voting mana available on your account at the moment the vote is cast. <br> Voting will continue as long as your account’s voting mana remains above the threshold defined for each author. <br> Important: The Authors Match Bot only casts upvotes estimated to have a combined value of at least 0.01 HBD.|
+|`Auth Block`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br> Authorization is handled via HiveSigner and can be revoked at any time.** <br> <br> **Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
 |`Link`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`Add`| button "Add author" for adding authors, after clicking the modal window "Add new author" opens|
 
@@ -43,14 +43,14 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |`Title`|Add new author|
 |`Close`|button to close the modal window|
 |`Author`| "Author" user search field. Placeholder - "Find author". Starred as a required field|
-|`Value Text`|Specify the value for the vote:|
+|`Value Text`|Specify upvote value:|
 |`Value Slider`|slider for choosing the strength of the bot's vote or downvote. Default 100%. Options on the slider: -100% -50% 0% 50% 100%|
-|`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
-|`Mana Text`|Min. Voting Power (mana):|
+|`Value Note`|Select a positive value for upvotes or a negative value for downvotes. Only upvotes estimated to exceed 0.01 HBD will be cast.|
+|`Mana Text`|Min. voting power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
-|`Vote in last block`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
+|`Mana Note`|Votes will only be processed if the account’s voting power exceeds the specified threshold at the time the vote is cast (typically about 5 minutes after the post is published).|
+|`Last Vote`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
@@ -62,14 +62,14 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 |---|--|
 |`Title`|Edit match bot rules for author {@username}|
 |`Close`|button to close the modal window|
-|`Value Text`|Specify the value for the vote:|
-|`Value Slider`|slider for editing the strength of the bot's vote or downvote.|
-|`Value Note`|The Authors match bot only publishes upvotes with estimated value of 0.01 HBD or more.|
-|`Mana Text`|Min. Voting Power (mana):|
+|`Value Text`|Specify upvote value:|
+|`Value Slider`|slider for editing the strength of the bot's vote or downvote. Default 100%. Options on the slider: -100% -50% 0% 50% 100%|
+|`Value Note`|Select a positive value for upvotes or a negative value for downvotes. Only upvotes estimated to exceed 0.01 HBD will be cast.|
+|`Mana Text`|Min. voting power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul><br> By default - WAIV |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
-|`Vote in last block`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
+|`Mana Note`|Votes will only be processed if the account’s voting power exceeds the specified threshold at the time the vote is cast (typically about 5 minutes after the post is published).|
+|`Last Vote`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
@@ -128,3 +128,4 @@ So far, the bot is limited to only positive votes. In order not to publish votes
 - [earn bots / author] can't add waivio_hivecooking on social.gifts account (big list of authors). On other accounts guests are added correctly. [#7042](https://github.com/Waiviogit/waivio/issues/7042)
 - [match bot / author] Add a downvote option for the Author Match bot. [#7934](https://github.com/Waiviogit/waivio/issues/7934) [#7935](https://github.com/Waiviogit/waivio/issues/7935)
 - [match bot / author] Add ability to vote in the last block (before post payout) for author match bot. [#7917](https://github.com/Waiviogit/waivio/issues/7917) [#7918](https://github.com/Waiviogit/waivio/issues/7918)
+- [earn / descriptions] Update text description on different pages using AI. [#8018](https://github.com/Waiviogit/waivio/issues/8018)
