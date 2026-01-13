@@ -68,4 +68,9 @@ Shows all swaps connected to the WAIV token.
 ![image](https://github.com/user-attachments/assets/abffcba2-8f0d-4870-b53f-a7880fb6d8e8)
 
 ### Additional information
-
+- [about / WAIV] create a status page for the WAIV token [#4681](https://github.com/Waiviogit/waivio/issues/4681) [#4677](https://github.com/Waiviogit/waivio/issues/4677) [#4680](https://github.com/Waiviogit/waivio/issues/4680)
+- [WAIV / price] Check the rounding of the current token price [#7992](https://github.com/Waiviogit/waivio/issues/7992)
+- [WAIV stats / page] on the charts the WAIV price on the last day should match the current price [#7201](https://github.com/Waiviogit/waivio/issues/7201)
+- [waiv / statistic] Add account numbers for WAIV statistic page. [#7221](https://github.com/Waiviogit/waivio/issues/7221)
+- [waiv / stats] add low / high values ​​for the selected period [#7213](https://github.com/Waiviogit/waivio/issues/7213)
+- [WAIV stats / formatting] changes to the presentation of the page with information about the WAIV token [#7171](https://github.com/Waiviogit/waivio/issues/7171)
