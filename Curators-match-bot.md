@@ -21,8 +21,8 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |---|--|
 |`Title`|Curators match bot|
 |`Switch`|switch for authorization match bot. If it is red, then the bot is inactive, if green is active |
-|`Description`|The Curators match bot automatically repeats the upvotes and downvotes of specified users (curators) on posts and comments. <br><br>For each curator, please specify the voting ratio - the proportion of your vote to the curator's vote. For example, 100% means that you want the same vote as the curator. Sometimes, if your vote value is less than the curator's, you can amplify your vote. If you specified a 200% vote ratio and the curator voted 10%, your vote would be 20%. Please note that all votes are capped at a maximum of 100%.<br><br>Important: If the estimated value of the vote combined is less than 0.01 HBD, the Curator match bot will skip this vote.<br><br>If you also want to repeat curator’s downvotes, please check the corresponding box. <br><br>Votes will be processed as long as the mana (voting power) on the account remains above the threshold specified for each curator.|
-|`Auth Block`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br>The authorization is completed via HiveSigner and can be revoked at any time.**<br><br>**Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
+|`Description`|The Curators Match Bot automatically mirrors the upvotes and downvotes of selected users (curators) on both posts and comments. You simply choose which curators you want to follow, and the bot will apply a proportionate version of their voting actions from your account. <br> For each curator, you can choose how your vote should be applied. In proportional mode, the voting ratio determines the strength of your vote in relation to the curator's. A ratio of 100% means your vote will mirror the curator's exactly, while a 200% ratio will double their vote strength on your behalf. In absolute mode, you set a fixed voting strength that will always be used, regardless of the curator's vote value. This ensures that every mirrored vote reflects your selected power consistently. In both modes, votes are capped at a maximum of 100%. <br> You may also enable the option to repeat downvotes from selected curators if you wish to align fully with their curation behavior. <br> Voting will continue as long as your account's voting mana remains above the threshold defined for each curator. <br> Important: The Curators Match Bot only casts upvotes estimated to have a combined value of at least 0.01 HBD.|
+|`Auth Block`|**The Authors match bot requires authorization to distribute votes on your behalf: Authorize now <br>Authorization is handled via HiveSigner and can be revoked at any time.**<br><br>**Disclaimer:** The Authors match bot service is provided on as-is / as-available basis.|
 |`Link`| "Authorize now" link for authorization https://github.com/Waiviogit/waivio/wiki/Match-bot-(Sponsor)#how-to-become-a-match-bot|
 |`Add`| button "Add curator" for adding curator, after clicking the modal window "Add new curator" opens|
 
@@ -46,14 +46,17 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |`Title`|Add new curator|
 |`Close`|button to close the modal window|
 |`Curator`| "Curator" user search field. Placeholder - "Find curator". Starred as a required field|
-|`Ratio`|"Vote ratio (1%-10 000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote|
-|`Ratio Note`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.|
+|`Vote Option`|radio buttons to select vote type. Options: "Absolute" (default) and "Proportional".|
+|`Absolute Ratio`|"Absolute vote ratio (1%-100%)" allows choosing a fixed percentage for the bot vote, independent of the curator's vote.|
+|`Proportional Ratio`|"Proportional vote ratio (1%-10000%)" determines the ratio of the bot's vote strength relative to the curator's vote. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote.|
+|`Ratio Note`|The Curators Match Bot only casts upvotes estimated to have a combined value of at least 0.01 HBD.|
 |`Dislike`|"Match downvotes" checkbox, which means that the bot will repeat dislikes |
 |`Comments Like`|"Match votes on comments" a checkbox that means that the bot will repeat likes on comments|
+|`Last Vote`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Mana Text`|Min. Voting Power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV. HIVE OR WAIV - means if one is less than the specified percentage, then the bot stops liking |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting.|
+|`Mana Note`|Votes will only be processed if the account's voting power exceeds the specified threshold at the time the vote is cast.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
@@ -65,17 +68,22 @@ Authorization like a sponsored match bot https://github.com/Waiviogit/waivio/wik
 |---|--|
 |`Title`|Edit match bot rules for curator {@username}|
 |`Close`|button to close the modal window|
-|`Ratio`|"Vote ratio (1%-10000%):" determines the ratio of the strength of the bot's like that needs to be placed, in relation to the curator's like. The maximum coefficient is 10000%, which is equal to 1000% of the curator's vote|
-|`Ratio Note`|The Curators match bot only publishes votes with estimated value of 0.01 HBD or more.
+|`Vote Option`|radio buttons to select vote type. Options: "Absolute" (default) and "Proportional".|
+|`Absolute Ratio`|"Absolute vote ratio (1%-100%)" allows choosing a fixed percentage for the bot vote, independent of the curator's vote.|
+|`Proportional Ratio`|"Proportional vote ratio (1%-10000%)" determines the ratio of the bot's vote strength relative to the curator's vote. The maximum coefficient is 10 000%, which is equal to 1000% of the curator's vote.|
+|`Ratio Note`|The Curators Match Bot only casts upvotes estimated to have a combined value of at least 0.01 HBD.|
+|`Dislike`|"Match downvotes" checkbox, which means that the bot will repeat dislikes |
+|`Comments Like`|"Match votes on comments" a checkbox that means that the bot will repeat likes on comments|
+|`Last Vote`|checkbox "Vote in last block". When enabled, the bot can vote in the almost last block before post payout.|
 |`Mana Text`|Min. Voting Power (mana):|
 |`Mana Dropdown`|dropdown for selecting tokens for min. voting power. Dropdown has 3 options: <br><ul><li>HIVE</li><li>WAIV</li><li>HIVE OR WAIV </li></ul>By default - WAIV |
 |`Mana Slider`|a slider for choosing at what minimum mana value the bot will like, that is, if the mana is less than this value, the likes will not be put until it is restored. Default 75%|
-|`Mana Note`|Votes will only be processed if the VP on the account is greater than the specified threshold at the time of voting (typically, 5 min after the post is published).|
+|`Mana Note`|Votes will only be processed if the account's voting power exceeds the specified threshold at the time the vote is cast.|
 |`Date`|"Expiry date:" the date until which the likes will be put|
 |`Notes`|textarea for comments, maxlength="255"|
 |`Cancel`|"Cancel" button to cancel the action and close the modal window|
 |`Save`|"Save changes" button to confirm the action, after clicking, a modal window opens to confirm the action "Confirm changes" |
-|`Delete text`|To remove the match bot rule, click the delete button:|
+|`Delete text`|To remove this rule, click the Delete button:|
 |`Delete button`| "Delete rule" delete button, after clicking, a modal window opens to confirm the action "Delete confirmation" |
 
 
@@ -233,5 +241,5 @@ _______
 - Check the engine of the node for lags; if it lags behind by more than 100 blocks, do not request data from it. [#6574](https://github.com/Waiviogit/waivio/issues/6574)
 - Should work with guest users. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
-
+- [curators / vote] Add the ability to choose a vote option as a radio button. Add new absolute type. [#7913](https://github.com/Waiviogit/waivio/issues/7913)
 
