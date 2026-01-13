@@ -58,11 +58,14 @@ The WAIV Page widget is a public dashboard for the WAIV token. It is designed fo
 - Values update over time; charts and figures are live token metrics.
 - The widget view emphasizes readability and quick scanning over deep analytics.
 
-<img width="1080" height="2193" alt="image" src="https://github.com/user-attachments/assets/b012f58f-4341-4613-82cf-52758b10d332" />
+![image](https://github.com/user-attachments/assets/b012f58f-4341-4613-82cf-52758b10d332)
 
 
 
 ## Trading history
 Shows all swaps connected to the WAIV token.
 
-<img width="1236" height="1019" alt="image" src="https://github.com/user-attachments/assets/abffcba2-8f0d-4870-b53f-a7880fb6d8e8" />
+![image](https://github.com/user-attachments/assets/abffcba2-8f0d-4870-b53f-a7880fb6d8e8)
+
+### Additional information
+
