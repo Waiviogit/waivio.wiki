@@ -108,3 +108,4 @@ And confirmation of the action in the "Confirm rule inactivation" modal window
 
 ### Additional information
 - Table has skip / limit (#6920)[https://github.com/Waiviogit/waivio/issues/6920]
+- [earn / descriptions] Update text description on different pages using AI. [#8018](https://github.com/Waiviogit/waivio/issues/8018)
