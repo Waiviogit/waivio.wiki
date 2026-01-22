@@ -424,3 +424,4 @@ In the modal window, there is a switch that toggles between post mode and commen
 - [extension / person] Add social links field for Person, Business. [#8200](https://github.com/Waiviogit/waivio/issues/8200)
 - [extension / analyze] The app can't read the name, address, photos, etc. from Distriator. [#8142](https://github.com/Waiviogit/waivio/issues/8142)
 - [extension / youtube] Add a pop-up message to inform the user that this YouTube video is restricted from being displayed on external platforms. Show this pop-up before generating the post with AI. [#8120](https://github.com/Waiviogit/waivio/issues/8120)
+- [extension / recipe] On a specific video, recipe generation does not start (the button in the extension does not click). [#8054](https://github.com/Waiviogit/waivio/issues/8054)
