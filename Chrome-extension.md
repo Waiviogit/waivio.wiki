@@ -422,4 +422,4 @@ In the modal window, there is a switch that toggles between post mode and commen
 - [extension / recipe] The recipe generated from the post on Waivio is not accurate. [#8174](https://github.com/Waiviogit/waivio/issues/8174)
 - [extension / ai] Add Product, Business, and Person buttons for YouTube, Instagram, and TikTok. [#8198](https://github.com/Waiviogit/waivio/issues/8198)
 - [extension / person] Add social links field for Person, Business. [#8200](https://github.com/Waiviogit/waivio/issues/8200)
-
+- [extension / analyze] The app can't read the name, address, photos, etc. from Distriator. [#8142](https://github.com/Waiviogit/waivio/issues/8142)
