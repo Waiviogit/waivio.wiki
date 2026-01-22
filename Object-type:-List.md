@@ -61,7 +61,7 @@ After creating object this way, we create object and the list as parent to this 
 
 ## View mode
 - **Left sidebar**: Basic information about the object.
-- **Central feed**: List of items. Can be sorted by Rank, Recency, A..Z, Z..A, Custom. When navigating through items in the list, pages of certain types of objects should open inside, including pages, newsfeeds, widgets, webpages, maps, and lists. And breadcrumbs lining up. When opening nested lists and adding an item to them, they are correctly added to the last opened object.
+- **Central feed**: List of items. Can be sorted by Newest first (Reverce recency), Oldest first (Recency), Rank, A..Z, Z..A, Custom. When navigating through items in the list, pages of certain types of objects should open inside, including pages, newsfeeds, widgets, webpages, maps, and lists. And breadcrumbs lining up. When opening nested lists and adding an item to them, they are correctly added to the last opened object.
 - **Right sidebar**: Includes "Related" and "Experts" blocks. 
 - **Object navigation**: About (mobile), List, Reviews, Gallery, Updates, Followers, Experts.
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/dc091870-054a-4f35-a427-4af75637271b)
@@ -90,3 +90,4 @@ After creating object this way, we create object and the list as parent to this 
 - yammer 926 у списков должно быть поле Custom Sorting - это не сортировка кнопок в меню, а сортировка items в списке. И если такая сортировка есть, то она используется вместо default сортировки. Кнопок List/Page в списках нет.
 ![2021-11-01_14-39](https://user-images.githubusercontent.com/67378322/139672820-46416aea-e710-41a0-a109-c3cd69b3168e.png)
 - [list / duplicates] If you remove (Reject) an item from the list and then try to add it again, nothing will happen. But you had to add an Approve vote to the old entry. [#7381](https://github.com/Waiviogit/waivio/issues/7381)
+- [list / sorting] Rename List sorting options in feed. [#8201](https://github.com/Waiviogit/waivio/issues/8201)
