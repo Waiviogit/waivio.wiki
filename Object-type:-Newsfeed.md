@@ -5,3 +5,4 @@
 - [social.gifts / newsfeeds] if the news filter is made by object type, then for the site it should be limited to objects that are hearted by site authorities (same as in search on the site) [#6900](https://github.com/Waiviogit/waivio/issues/6900)
 - [social.gifts / newsfeed] This feed includes posts with links to recipes, but in the context of the site, only posts with links to recipes that are hearted by the site owner - diningguide (there are no other authorities on the site) should be shown. [#7107](https://github.com/Waiviogit/waivio/issues/7107)
 - [social.gifts / feed] Incorrect aspect ratio when changing screen width. Pay special attention to mobile view. [#7325](https://github.com/Waiviogit/waivio/issues/7325)
+- [social.gifts / instagram] Instagram is not showing correctly in news feeds, although everything is OK in compressed PC view. [#8180](https://github.com/Waiviogit/waivio/issues/8180)
