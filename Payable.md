@@ -67,3 +67,4 @@ After clicking on the arrow. The table opens.
 
 ### Additional information
 - Fix maximum transaction amount from one user in a single block should be 20 for Pay all functionality [#7294](https://github.com/Waiviogit/waivio/issues/7294)
+- [payable / amount] If the payment amount is too small, the payment cannot be completed. [#8051](https://github.com/Waiviogit/waivio/issues/8051)
