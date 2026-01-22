@@ -78,3 +78,4 @@ Card title: Giveaway - {amount} Days Left!
 - [giveaway / comments] For some reason, two comments were posted. One campaign is active. The second was stopped, but it may still be playing out its final round. Both comments are about the new campaign format. [#8161](https://github.com/Waiviogit/waivio/issues/8161)
 - [giveaway / mention]the comment links to an object (hashtag), but the link must point to waivio (or the social.gifts site if it is specified in the campaign) [#8076](https://github.com/Waiviogit/waivio/issues/8076)
 - [campaigns / giveaway] The campaign has ended and 58 participants are listed, but only 8 mentions are in the sponsor's notifications. [#8090](https://github.com/Waiviogit/waivio/issues/8090)
+- [comments / rewards] In the earnings history, there is a record of a reward being accrued for a comment, but when I click on it, it shows $0 and there is not even a list of votes. [#8105](https://github.com/Waiviogit/waivio/issues/8105)
