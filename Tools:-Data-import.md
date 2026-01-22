@@ -194,7 +194,7 @@ The modal window with to stop the import.
 - [data import / link] Add link object type to data import dropdown [#6883](https://github.com/Waiviogit/waivio/issues/6883)
 - [data import / tags] Add hashtags for objects while importing (5 tags will be added from the suggested ones if we have them) [#6781](https://github.com/Waiviogit/waivio/issues/6781)
 - [data import / object] Show the imported object link in "Posted Objects" as soon as possible [#7088](https://github.com/Waiviogit/waivio/issues/7088)
-
+- [recipes / avatars] New avatars are low-resolution (blurry), but manually generated images produce significantly better quality. Even older avatars look better. [#8050](https://github.com/Waiviogit/waivio/issues/8050)
 
 
 
