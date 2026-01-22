@@ -99,3 +99,4 @@ When publishing a review, include the message: "This review was sponsored in par
 - [table / view] The column width in the table should adjust based on the content, not be fixed, in preview and posts. [#7470](https://github.com/Waiviogit/waivio/issues/7470)
 - [rewards / posts] Sponsored rewards are not shown on posts. [#7524](https://github.com/Waiviogit/waivio/issues/7524)
 - [social.gifts / post] on a particular post the reward is shown as $0.02, although in reality it is much higher. Psot was made 7 days ago. Maybe this is some period in the final calculation when such a discrepancy arises. [#6558](https://github.com/Waiviogit/waivio/issues/6558)
+- [comments / rewards] In the earnings history, there is a record of a reward being accrued for a comment, but when I click on it, it shows $0 and there is not even a list of votes. [#8105](https://github.com/Waiviogit/waivio/issues/8105)
