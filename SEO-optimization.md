@@ -15,6 +15,7 @@ https://developers.google.com/search/docs/crawling-indexing/overview-google-craw
 - [social.gifts / indexing] perhaps you need to add all search pages with brands, departments, tags, etc. to sitemap.xml (so that there are no redirects) and do not make canonical on them (so that this page is indexed in Google Search). [#7216](https://github.com/Waiviogit/waivio/issues/7216) [#7214](https://github.com/Waiviogit/waivio/issues/7214)
 - [social.gifts / SEO] on product pages, Google Search recognizes the product, but complains that we provide the “priceValidUntil” field. You need to add a field and give it the value one month ahead from the current date. [#6876](https://github.com/Waiviogit/waivio/issues/6876)
 - [SEO / products] Google Search Console reports that the products are missing the "priceValidUntil" parameters (in "offers"); "review"; "aggregateRating" [#6259](https://github.com/Waiviogit/waivio/issues/6259)
+- [sites / bots] The same rules should apply to social sites as on Waivio regarding bot access and request limitations. [#8147](https://github.com/Waiviogit/waivio/issues/8147)
 
 
 "Not-seo" bots blocked:
