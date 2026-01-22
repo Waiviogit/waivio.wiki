@@ -1681,3 +1681,5 @@ https://www.npmjs.com/package/@waivio/objects-processor
 * Images from the post are not added to the related album of objects that was connected to the post via comments [#7415](https://github.com/Waiviogit/waivio/issues/7415)
 
 * [new page / reject] on a new page, after publishing the page content on the network, update is shown as rejected. Most likely the error is floating. [#6109](https://github.com/Waiviogit/waivio/issues/6109)
+
+* [social.gifts / #reviews] Adding #reviews to the end of the URL instead of going to Reviews breaks the review feed and shows messages that are not relevant to the business. [#8029](https://github.com/Waiviogit/waivio/issues/8029)
