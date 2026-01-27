@@ -242,4 +242,4 @@ _______
 - Should work with guest users. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - Add hasMore. [#7033](https://github.com/Waiviogit/waivio/issues/7033)
 - [curators / vote] Add the ability to choose a vote option as a radio button. Add new absolute type. [#7913](https://github.com/Waiviogit/waivio/issues/7913)
-
+- [match bot / curator] Add ability to vote in the last block (before post payout) for curator bot. [#7915](https://github.com/Waiviogit/waivio/issues/7915) [#7916](https://github.com/Waiviogit/waivio/issues/7916)
