@@ -70,6 +70,7 @@ VIP ticket links look like this:
 `https://hiveonboard.com/create-account?ticket=%7BID%7D&redirect_url=https://www.waivio.com/?vipticket_redirect_url=https://%7BsocialDomain%7D/&creator=vancouverdining`
 
 The social sites URL includes a special parameter, vipticket_redirect_url, which allows redirection through Waivio to the social site.
+
 ![image](https://github.com/user-attachments/assets/74a8e1f7-195a-4fc5-bf16-d54ae78d0f56)
 
 
