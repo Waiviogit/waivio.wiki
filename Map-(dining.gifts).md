@@ -43,3 +43,4 @@ Search bar depends on the navigation menu, that is, which tab is open. Also, it 
 
 ### Additional information
 - [dining.gifts / users] The map shows messages that have been removed from this restaurant. Obviously, they shouldn't be visible on the restaurant page (that's how it works) or on the map. [#8010](https://github.com/Waiviogit/waivio/issues/8010)
+- [dining.gifts / users] In users mode, posts from blocked users are shown. [#8009](https://github.com/Waiviogit/waivio/issues/8009)
