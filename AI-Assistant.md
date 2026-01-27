@@ -117,3 +117,4 @@ The AI assistant provides improved responses to Waivio-related technical questio
 - [ai / image] Image generation based on an image does not always work. Very often, there is no content or the result is not relevant. [#7932](https://github.com/Waiviogit/waivio/issues/7932)
 - [AI / scroll] When the window is expanded to full screen, scrolling (on the mouse) should be limited to the top window, but now it jumps to scrolling the background. [#7920](https://github.com/Waiviogit/waivio/issues/7920)
 - [ai assistant / info] Improve the AI assistant’s responses to Waivio technical questions. [#7864](https://github.com/Waiviogit/waivio/issues/7864)
+- [ai assistant / system] Update the AI model in order to improve the AI assistant’s answers. [#8233](https://github.com/Waiviogit/waivio/issues/8233)
