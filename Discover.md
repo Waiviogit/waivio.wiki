@@ -10,4 +10,4 @@
 ### Additional information
 - [search / discover] Object loading doesn’t work: if the page has displayed objects by a tag, then after removing the tag (or even without removing it), more than 20 objects are not displayed. [#8035](https://github.com/Waiviogit/waivio/issues/8035)
 - [search / tags] In search results, tags must be combined using AND; check the formation and playback of URLs with multiple tags. [#8036](https://github.com/Waiviogit/waivio/issues/8036)
-- [search / filters] tag filters are indicated for which there are no results if selected [#8038](https://github.com/Waiviogit/waivio/issues/8038)
+- [search / filters] tag filters are indicated for which there are no results if selected [#8038](https://github.com/Waiviogit/waivio/issues/8038) [#8099](https://github.com/Waiviogit/waivio/issues/8099)
