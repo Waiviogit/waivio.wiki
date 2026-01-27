@@ -88,3 +88,4 @@ This approach reduces repeated link generation and ensures consistent affiliate 
 - [social.gifts / instacart] The site settings have a custom Instacart code, but the link to Instacart still uses the old (default) one. [#8192](https://github.com/Waiviogit/waivio/issues/8192)
 - If a user has a personal Instacart affiliate code but not one for sites, the system should also use this personal code for sites. [#8193](https://github.com/Waiviogit/waivio/issues/8193)
 - [social.gifts / instacart] If there are two identical product IDs (in this case, Instacart), there should be only one button. Multiple buttons are possible if the product IDs have different names. [#8136](https://github.com/Waiviogit/waivio/issues/8136)
+- [instacart / region] If a user from Canada clicks the Instacart button, the link should direct them to the Canadian domain (.ca). [#8222](https://github.com/Waiviogit/waivio/issues/8222)
