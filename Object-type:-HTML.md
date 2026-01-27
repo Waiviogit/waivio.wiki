@@ -24,3 +24,4 @@ Entire Width
 - [html / script] Allow adding a script tag in html content update. [#7912](https://github.com/Waiviogit/waivio/issues/7912) [#7919](https://github.com/Waiviogit/waivio/issues/7919)
 - [html / code] Increase the size of code that can be submitted in a single transaction record by removing unnecessary transaction information. This change will double the allowable code size. [#8085](https://github.com/Waiviogit/waivio/issues/8085)
 - [html / script] Allow adding a script tag in html content update. [#7919](https://github.com/Waiviogit/waivio/issues/7919)
+- [social.gifts / HTML] The site owner and admins should see the Edit button on HTML objects so they can edit them directly on the site. [#8145](https://github.com/Waiviogit/waivio/issues/8145)
