@@ -80,3 +80,4 @@ Card title: Giveaway - {amount} Days Left!
 - [campaigns / giveaway] The campaign has ended and 58 participants are listed, but only 8 mentions are in the sponsor's notifications. [#8090](https://github.com/Waiviogit/waivio/issues/8090)
 - [comments / rewards] In the earnings history, there is a record of a reward being accrued for a comment, but when I click on it, it shows $0 and there is not even a list of votes. [#8105](https://github.com/Waiviogit/waivio/issues/8105)
 - [campaigns / giveaways] For giveaway and contest campaigns, you need to leave comments under eligible posts with a 100% beneficiary share for the sponsor, and the sponsor match bot can vote on them to reach the required match percentage. [#7988](https://github.com/Waiviogit/waivio/issues/7988)
+- [giveaway / comment] Fix links in eligibility giveaway-object campaign comments: the sponsor URL should be used for all links. [#8086](https://github.com/Waiviogit/waivio/issues/8086)
