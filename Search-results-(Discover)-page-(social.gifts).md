@@ -1,17 +1,26 @@
-Search includes various categories. After selecting one, a page displaying the search results appears. On the social.gifts template, this page is presented as follows.
-Search by types: product, book, business, restaurant, list, user.
+To open the Search results page (Discover), the user can perform a search and click on a category name located before the results, or click on a tag on a product or business page.
+Search types include: product, book, business, restaurant, list, recipe, and user.
 
+## Search page result
 ### Elements description
-**`CATEGORY_NAME`**: Refers to the name of the category that has been selected.
+**`CATEGORY_NAME`**: Refers to the name of the selected category.
 
-**`SEARCH_STRING`**: Indicates the string that has been used for the search.
+**`SEARCH_STRING`**: Indicates the string used for the search.
 
-**`CARDS`**: Represents a list of cards corresponding to the search results. In the case of the 'Users' category, this list specifically comprises user profiles.
+**`CARDS`**: Represents a list of cards corresponding to the search results. In the case of the Users category, this list consists of user profiles.
+
+**`SORTING`**: Defines the sorting options for the cards feed, including:
+- Newest first — based on the object creation date; the newest items appear first.
+- Oldest first — based on the object creation date; the oldest items appear last.
+- Rank — based on the object weight.
+
+**`FILTERS`**: Filters based on tags available for the current search results. Generated from the Tags and Tag categories fields defined on the object page. Includes tag categories, tags, and Show more buttons for each category.
 
 
-![image](https://github.com/Waiviogit/waivio/assets/67378322/10289f24-5723-454f-b454-e0fe7c0f09a3)
+![image](https://github.com/user-attachments/assets/97631eaa-37fc-4bbb-a0f2-cad937921f9d)
 ____
-![image](https://github.com/Waiviogit/waivio/assets/67378322/def8f1e3-3db3-421a-a8ff-9434f9e0bd7c)
+![image](https://github.com/user-attachments/assets/496bc249-cf83-4f3c-ba19-03802c94dae0)
+
 ___
 ![image](https://github.com/Waiviogit/waivio/assets/67378322/2b51322a-670f-43cc-b769-0a218a4628ec)
 
