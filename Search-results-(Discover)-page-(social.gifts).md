@@ -14,7 +14,7 @@ Search types include: product, book, business, restaurant, list, recipe, and use
 - Oldest first — based on the object creation date; the oldest items appear last.
 - Rank — based on the object weight.
 
-**`FILTERS`**: Filters based on tags available for the current search results. Generated from the Tags and Tag categories fields defined on the object page. Includes tag categories, tags, and Show more buttons for each category.
+**`FILTERS`**: Filters based on tags available for the current search results. Generated from the Tags and Tag categories fields defined on the object page. Includes tag categories, tags, and Show more buttons for each category. After a filter is applied, both the feed and the filters update dynamically to reflect the selected tag and display relevant information.
 
 
 ![image](https://github.com/user-attachments/assets/97631eaa-37fc-4bbb-a0f2-cad937921f9d)
