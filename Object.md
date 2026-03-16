@@ -1,5 +1,5 @@
 **Content:**
-- [Backend documentaion](https://github.com/Waiviogit/waivio/wiki/Object#backend-documentaion)
+- [Backend documentation](https://github.com/Waiviogit/waivio/wiki/Object#backend-documentaion)
 - [Object types](https://github.com/Waiviogit/waivio/wiki/Object#object-types)
 - [How to create an object?](https://github.com/Waiviogit/waivio/wiki/Object#how-to-create-an-object)
 - ["Create new object" modal window](https://github.com/Waiviogit/waivio/wiki/Object#create-new-object-modal-window)
